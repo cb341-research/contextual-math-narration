@@ -1,0 +1,12 @@
+# Local environment (2026-12-27, Europe/Zurich)
+
+🤖 Codex (OpenAI), AI assistant.
+
+- Workspace was an empty initialized Git repository at the requested path. No prior commit.
+- Inspected `/Users/cb341/p/math-writeups` read-only: Typst 0.15.0, Make, New Computer Modern, A4 and documented AI contribution. Its recent Git commits use `Co-Authored-By: … <codex@openai.com>`.
+- macOS 26.6.2 build 25G83, Darwin arm64 T6000. Hardware memory query restricted by sandbox.
+- Python 3.9.6, Typst 0.15.0, Node 25.9.0, npm 11.12.1. macOS `say` available with English and German voices listed.
+- Zotero 10.0.11 local connector HTTP 200; local read API HTTP 403 outside sandbox. In sandbox, localhost request failed with EPERM.
+- Zotero UI displayed existing RESEARCH_PROJECTS parent and built-in Read Aloud control; user then explicitly requested MCP-only Zotero operation. No Zotero-named MCP tool or configured server exposed by `codex mcp list` in this session. Initial subcollection creation action was interrupted and final state is unverified.
+- Agent model identifiers are unavailable in the tool context. Actual assigned prompts are retained separately. No private reasoning is logged.
+- No cloud provider receives document content as part of model experiments.
