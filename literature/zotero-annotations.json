@@ -1,0 +1,75 @@
+{
+  "attribution": "🤖 Codex (OpenAI), AI research annotations, 27 December 2026",
+  "records": {
+    "volbach2026readaloud": {
+      "locator": "arXiv v1, PDF pp. 3–4 §III/Table I and pp. 5–7 §IV/Tables II, III, VI",
+      "note": "The study distinguishes simple and extended formula verbalization and uses surrounding Wikipedia text. Local reaggregation of the pinned 2,400-score export reproduces the reported means. Independent approximate BLEU matches 2,107 scores within 1e-5. BLEU evaluates wording overlap; preceding-only contextual claim preservation needs separate assessment.",
+      "pdf": "https://arxiv.org/pdf/2610.24917v1"
+    },
+    "roychowdhury2025intelligibility": {
+      "locator": "Interspeech pp. 2281–2283, §2.2, §3.1–3.3, Table 4",
+      "note": "The listener experiment separates pronunciation and synthesized speech, with errors involving grouping and matrix dimensions. The project's fixed-transcript listening instrument has eight verified audio clips; human participant results are pending.",
+      "pdf": "https://www.isca-archive.org/interspeech_2025/roychowdhury25_interspeech.pdf"
+    },
+    "hyeon2025mathreader": {
+      "locator": "arXiv v2, PDF pp. 3–4, §III C–E, Algorithm 1, Tables III–IV",
+      "note": "The OCR, formula-wise T5 translation and waveform stages are separable. The actual pinned T5 model was run locally on nine cases (13 translations). All identical barred inputs were read as absolute value regardless of preceding prose. The direct-sum reading was correct; a nested fraction reading remained ambiguous. OCR and original VITS synthesis were not run.",
+      "pdf": "https://arxiv.org/pdf/2501.07088v2"
+    },
+    "carlisle2024intent": {
+      "locator": "arXiv v2, PDF pp. 2–3 §1/Fig. 1; p. 5 §2.1/Fig. 2",
+      "note": "MathML intent and arg attributes carry author-supplied semantic information. The local pinned MathCAT test responded to cardinality, determinant and absolute-value metadata; SRE responded to its explicit style preferences. The project must still establish reliable automated inference of intent from earlier text.",
+      "pdf": "https://arxiv.org/pdf/2407.06720v2"
+    },
+    "alexeeva2020mathalign": {
+      "locator": "LREC pp. 2204–2212, §6 Table 3 p. 2210, §6.1 pp. 2210–2211",
+      "note": "MathAlign evaluates identifier-description alignment. A pinned historical upstream scorer was run on seven original project cases, not the unavailable official dataset. Strict joint F1 rose from 0.182 without context to 0.545 with prior context. Lenient matching accepts nonlinear versus linear map, motivating claim-level review.",
+      "pdf": "https://aclanthology.org/2020.lrec-1.269.pdf"
+    },
+    "joice2025carmen": {
+      "locator": "Printed pp. 921–922, Fig. 3, Tables 1–2; results pp. 923–926",
+      "note": "The paper describes expression detection, LaTeX2Text normalization and context-sensitive verbalization. A local conceptual implementation with pylatexenc 2.10 found two normalization losses and increased transcribed cases from 7 to 12 per language with preceding context. Exact upstream CARMEN rules and reported ROUGE metrics remain unreplicated.",
+      "pdf": "https://arhivzatehnickenauke.com/article/802/pdf"
+    },
+    "li2026formulaspeech": {
+      "locator": "IJCAI pp. 7303–7306, §3–5.1, Fig. 2, Tables 1–3",
+      "note": "Formula-Speech adapts a speech-language model and evaluates accuracy and fluency separately. Pinned upstream token demultiplexing and WER functions were executed on local stimuli. Symbol removal yielded zero WER and a faithful paraphrase had high WER. Full model inference and original ASR were timeboxed.",
+      "pdf": "https://ijcai.org/proceedings/2026/0812.pdf"
+    },
+    "frankel2016clearspeak": {
+      "locator": "ETS RR-16-23, printed pp. 8–11 (PDF pp. 10–13), pp. 18–19",
+      "note": "The original study compares mathematical speech styles and listener comprehension. Local ClearSpeak and MathSpeak recordings were generated at fixed voice settings (12 clips); all six ClearSpeak recordings were shorter. The participant-facing instrument is ready; no human results are claimed.",
+      "pdf": "https://files.eric.ed.gov/fulltext/ED570857.pdf"
+    },
+    "asakura2024disambiguation": {
+      "locator": "LREC-COLING pp. 17500–17512; §1 pp. 17500–17501",
+      "note": "Intra-document identifier disambiguation is treated as coreference. Candidate definitions, position and local formula structure contribute to identification. A useful next experiment is held-out scoped reuse with preceding context only.",
+      "pdf": "https://aclanthology.org/2024.lrec-main.1522.pdf"
+    },
+    "bengl2026proofs": {
+      "locator": "December 2026, pp. 2–3 definitions/rules, pp. 4–13 ten proof presentations; Lean section X p. 13",
+      "note": "Dani Bengl's source proof supplies equivalent set-distributivity presentations. The corpus adapts ten presentations with source locators; local tracing verified 19 Lean states and 12/12 local-scope checks. Preserve the author's original authorship and AI disclosure.",
+      "pdf": "https://cb341.dev/math-writeups/exploring-notations-for-proofs.pdf"
+    },
+    "ginosar2021lineare": {
+      "locator": "§2.3.4 pp. 82–83 (direct sums); §3.2 pp. 95–101 (kernel, image, rank-nullity)",
+      "note": "The source provides standard linear-algebra definitions and theorem conditions. The corpus uses independently authored examples grounded in these results, with direct sums distinguished from ordinary sums and finite-dimensional assumptions preserved.",
+      "pdf": "https://metaphor.ethz.ch/x/2025/hs/401-1151-00L/sc/Menny-Akka%20-%20Lineare_Algebra_I.pdf"
+    },
+    "hattori2025informalization": {
+      "locator": "INLG pp. 379–380 §§4.2–4.3, p. 384 §6",
+      "note": "The pipeline uses LeanDojo tactic transitions, premises, templates and recursive summarization. The project locally traced the actual source proof and authored bilingual descriptions from displayed states; full upstream LLM/premise retrieval pipeline remains unexecuted.",
+      "pdf": "https://aclanthology.org/2025.inlg-main.23.pdf"
+    },
+    "meadows2023mathnlp": {
+      "locator": "TACL pp. 1162–1184, Table 1 p. 1165",
+      "note": "The survey situates identifier-definition extraction, premise selection, informal proofs and mathematical language processing. These terms connect discourse-level narration with related evaluation methods.",
+      "pdf": "https://aclanthology.org/2023.tacl-1.66.pdf"
+    },
+    "stapleton2020codesumm": {
+      "locator": "Author-hosted paper PDF pp. 1–2, 9–10",
+      "note": "The code comprehension study motivates evaluating behavior and comprehension separately from summary overlap. The project uses ordered JavaScript deduplication as an original technical-narration case.",
+      "pdf": "https://dijkstra.eecs.umich.edu/kleach/icpc2020-code-summarization.pdf"
+    }
+  }
+}
