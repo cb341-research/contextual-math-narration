@@ -1,0 +1,1114 @@
+{
+  "attribution": "Codex (OpenAI), conceptual rule pipeline; Philippe Faist, pylatexenc",
+  "status": "conceptual reimplementation; not author's CARMEN code",
+  "python": "3.9.6",
+  "pylatexenc_version": "2.10",
+  "cases": [
+    {
+      "id": "c01",
+      "language": "en",
+      "scope": "none",
+      "document": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T. The following decomposition holds. $V=\\ker(T)\\oplus\\operatorname{im}(T)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "V=\\ker(T)\\oplus\\operatorname{im}(T)",
+          "normalized": "V=(T)⊕im(T)",
+          "context": "",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "The written expression requires structured interpretation."
+        }
+      ],
+      "reconstructed_document": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T. The following decomposition holds. $V=\\ker(T)\\oplus\\operatorname{im}(T)$"
+    },
+    {
+      "id": "c01",
+      "language": "en",
+      "scope": "prefix",
+      "document": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T. The following decomposition holds. $V=\\ker(T)\\oplus\\operatorname{im}(T)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "V=\\ker(T)\\oplus\\operatorname{im}(T)",
+          "normalized": "V=(T)⊕im(T)",
+          "context": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T. The following decomposition holds. ",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "The written expression requires structured interpretation."
+        }
+      ],
+      "reconstructed_document": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T. The following decomposition holds. $V=\\ker(T)\\oplus\\operatorname{im}(T)$"
+    },
+    {
+      "id": "c01",
+      "language": "de",
+      "scope": "none",
+      "document": "Sei V ein Vektorraum. T ist eine lineare Projektion von V nach V, das heisst T zum Quadrat ist T. Es gilt die folgende Zerlegung. $V=\\ker(T)\\oplus\\operatorname{im}(T)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "V=\\ker(T)\\oplus\\operatorname{im}(T)",
+          "normalized": "V=(T)⊕im(T)",
+          "context": "",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "Der schriftliche Ausdruck braucht eine strukturierte Interpretation."
+        }
+      ],
+      "reconstructed_document": "Sei V ein Vektorraum. T ist eine lineare Projektion von V nach V, das heisst T zum Quadrat ist T. Es gilt die folgende Zerlegung. $V=\\ker(T)\\oplus\\operatorname{im}(T)$"
+    },
+    {
+      "id": "c01",
+      "language": "de",
+      "scope": "prefix",
+      "document": "Sei V ein Vektorraum. T ist eine lineare Projektion von V nach V, das heisst T zum Quadrat ist T. Es gilt die folgende Zerlegung. $V=\\ker(T)\\oplus\\operatorname{im}(T)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "V=\\ker(T)\\oplus\\operatorname{im}(T)",
+          "normalized": "V=(T)⊕im(T)",
+          "context": "Sei V ein Vektorraum. T ist eine lineare Projektion von V nach V, das heisst T zum Quadrat ist T. Es gilt die folgende Zerlegung. ",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "Der schriftliche Ausdruck braucht eine strukturierte Interpretation."
+        }
+      ],
+      "reconstructed_document": "Sei V ein Vektorraum. T ist eine lineare Projektion von V nach V, das heisst T zum Quadrat ist T. Es gilt die folgende Zerlegung. $V=\\ker(T)\\oplus\\operatorname{im}(T)$"
+    },
+    {
+      "id": "c04",
+      "language": "en",
+      "scope": "none",
+      "document": "A is a finite set; vertical bars denote cardinality throughout this section. We obtain the following value. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is unclear"
+        }
+      ],
+      "reconstructed_document": "A is a finite set; vertical bars denote cardinality throughout this section. We obtain the following value. A between vertical bars equals 3. The meaning of the bars is unclear"
+    },
+    {
+      "id": "c04",
+      "language": "en",
+      "scope": "prefix",
+      "document": "A is a finite set; vertical bars denote cardinality throughout this section. We obtain the following value. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "A is a finite set; vertical bars denote cardinality throughout this section. We obtain the following value. ",
+          "rule": "cardinality",
+          "status": "transcribed",
+          "transcript": "the cardinality of A equals 3"
+        }
+      ],
+      "reconstructed_document": "A is a finite set; vertical bars denote cardinality throughout this section. We obtain the following value. the cardinality of A equals 3"
+    },
+    {
+      "id": "c04",
+      "language": "de",
+      "scope": "none",
+      "document": "A ist eine endliche Menge; Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität. Wir erhalten folgenden Wert. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+        }
+      ],
+      "reconstructed_document": "A ist eine endliche Menge; Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität. Wir erhalten folgenden Wert. A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+    },
+    {
+      "id": "c04",
+      "language": "de",
+      "scope": "prefix",
+      "document": "A ist eine endliche Menge; Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität. Wir erhalten folgenden Wert. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "A ist eine endliche Menge; Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität. Wir erhalten folgenden Wert. ",
+          "rule": "cardinality",
+          "status": "transcribed",
+          "transcript": "die Kardinalität von A ist gleich 3"
+        }
+      ],
+      "reconstructed_document": "A ist eine endliche Menge; Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität. Wir erhalten folgenden Wert. die Kardinalität von A ist gleich 3"
+    },
+    {
+      "id": "c05",
+      "language": "en",
+      "scope": "none",
+      "document": "A is a real square matrix. Here vertical bars around a square matrix denote its determinant. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is unclear"
+        }
+      ],
+      "reconstructed_document": "A is a real square matrix. Here vertical bars around a square matrix denote its determinant. A between vertical bars equals 3. The meaning of the bars is unclear"
+    },
+    {
+      "id": "c05",
+      "language": "en",
+      "scope": "prefix",
+      "document": "A is a real square matrix. Here vertical bars around a square matrix denote its determinant. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "A is a real square matrix. Here vertical bars around a square matrix denote its determinant. ",
+          "rule": "determinant",
+          "status": "transcribed",
+          "transcript": "the determinant of A equals 3"
+        }
+      ],
+      "reconstructed_document": "A is a real square matrix. Here vertical bars around a square matrix denote its determinant. the determinant of A equals 3"
+    },
+    {
+      "id": "c05",
+      "language": "de",
+      "scope": "none",
+      "document": "A ist eine reelle quadratische Matrix. Hier bezeichnen Betragsstriche um eine quadratische Matrix ihre Determinante. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+        }
+      ],
+      "reconstructed_document": "A ist eine reelle quadratische Matrix. Hier bezeichnen Betragsstriche um eine quadratische Matrix ihre Determinante. A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+    },
+    {
+      "id": "c05",
+      "language": "de",
+      "scope": "prefix",
+      "document": "A ist eine reelle quadratische Matrix. Hier bezeichnen Betragsstriche um eine quadratische Matrix ihre Determinante. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "A ist eine reelle quadratische Matrix. Hier bezeichnen Betragsstriche um eine quadratische Matrix ihre Determinante. ",
+          "rule": "determinant",
+          "status": "transcribed",
+          "transcript": "die Determinante von A ist gleich 3"
+        }
+      ],
+      "reconstructed_document": "A ist eine reelle quadratische Matrix. Hier bezeichnen Betragsstriche um eine quadratische Matrix ihre Determinante. die Determinante von A ist gleich 3"
+    },
+    {
+      "id": "c06",
+      "language": "en",
+      "scope": "none",
+      "document": "We are working over the real numbers. Let A be a real number and the vertical bars denote absolute value. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is unclear"
+        }
+      ],
+      "reconstructed_document": "We are working over the real numbers. Let A be a real number and the vertical bars denote absolute value. A between vertical bars equals 3. The meaning of the bars is unclear"
+    },
+    {
+      "id": "c06",
+      "language": "en",
+      "scope": "prefix",
+      "document": "We are working over the real numbers. Let A be a real number and the vertical bars denote absolute value. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "We are working over the real numbers. Let A be a real number and the vertical bars denote absolute value. ",
+          "rule": "absolute-value",
+          "status": "transcribed",
+          "transcript": "the absolute value of A equals 3"
+        }
+      ],
+      "reconstructed_document": "We are working over the real numbers. Let A be a real number and the vertical bars denote absolute value. the absolute value of A equals 3"
+    },
+    {
+      "id": "c06",
+      "language": "de",
+      "scope": "none",
+      "document": "Wir arbeiten mit den reellen Zahlen. Sei A eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+        }
+      ],
+      "reconstructed_document": "Wir arbeiten mit den reellen Zahlen. Sei A eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag. A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+    },
+    {
+      "id": "c06",
+      "language": "de",
+      "scope": "prefix",
+      "document": "Wir arbeiten mit den reellen Zahlen. Sei A eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "Wir arbeiten mit den reellen Zahlen. Sei A eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag. ",
+          "rule": "absolute-value",
+          "status": "transcribed",
+          "transcript": "der Absolutbetrag von A ist gleich 3"
+        }
+      ],
+      "reconstructed_document": "Wir arbeiten mit den reellen Zahlen. Sei A eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag. der Absolutbetrag von A ist gleich 3"
+    },
+    {
+      "id": "c07",
+      "language": "en",
+      "scope": "none",
+      "document": "We record the following expression. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is unclear"
+        }
+      ],
+      "reconstructed_document": "We record the following expression. A between vertical bars equals 3. The meaning of the bars is unclear"
+    },
+    {
+      "id": "c07",
+      "language": "en",
+      "scope": "prefix",
+      "document": "We record the following expression. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "We record the following expression. ",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is unclear"
+        }
+      ],
+      "reconstructed_document": "We record the following expression. A between vertical bars equals 3. The meaning of the bars is unclear"
+    },
+    {
+      "id": "c07",
+      "language": "de",
+      "scope": "none",
+      "document": "Wir halten folgenden Ausdruck fest. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+        }
+      ],
+      "reconstructed_document": "Wir halten folgenden Ausdruck fest. A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+    },
+    {
+      "id": "c07",
+      "language": "de",
+      "scope": "prefix",
+      "document": "Wir halten folgenden Ausdruck fest. $|A|=3$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "|A|=3",
+          "normalized": "|A|=3",
+          "context": "Wir halten folgenden Ausdruck fest. ",
+          "rule": "bars-unknown",
+          "status": "ambiguous",
+          "transcript": "A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+        }
+      ],
+      "reconstructed_document": "Wir halten folgenden Ausdruck fest. A zwischen senkrechten Strichen ist gleich 3, die Bedeutung der Striche ist unklar"
+    },
+    {
+      "id": "c10",
+      "language": "en",
+      "scope": "none",
+      "document": "f is a real-valued function defined for real x other than minus two. Its explicit formula is as follows. $f(x)=\\frac{1}{1+\\frac{x}{2}}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)=\\frac{1}{1+\\frac{x}{2}}",
+          "normalized": "f(x)=1/1+x/2",
+          "context": "",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "The written expression requires structured interpretation."
+        }
+      ],
+      "reconstructed_document": "f is a real-valued function defined for real x other than minus two. Its explicit formula is as follows. $f(x)=\\frac{1}{1+\\frac{x}{2}}$"
+    },
+    {
+      "id": "c10",
+      "language": "en",
+      "scope": "prefix",
+      "document": "f is a real-valued function defined for real x other than minus two. Its explicit formula is as follows. $f(x)=\\frac{1}{1+\\frac{x}{2}}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)=\\frac{1}{1+\\frac{x}{2}}",
+          "normalized": "f(x)=1/1+x/2",
+          "context": "f is a real-valued function defined for real x other than minus two. Its explicit formula is as follows. ",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "The written expression requires structured interpretation."
+        }
+      ],
+      "reconstructed_document": "f is a real-valued function defined for real x other than minus two. Its explicit formula is as follows. $f(x)=\\frac{1}{1+\\frac{x}{2}}$"
+    },
+    {
+      "id": "c10",
+      "language": "de",
+      "scope": "none",
+      "document": "f ist eine reellwertige Funktion auf den reellen Zahlen ausser minus zwei. Ihre explizite Formel lautet wie folgt. $f(x)=\\frac{1}{1+\\frac{x}{2}}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)=\\frac{1}{1+\\frac{x}{2}}",
+          "normalized": "f(x)=1/1+x/2",
+          "context": "",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "Der schriftliche Ausdruck braucht eine strukturierte Interpretation."
+        }
+      ],
+      "reconstructed_document": "f ist eine reellwertige Funktion auf den reellen Zahlen ausser minus zwei. Ihre explizite Formel lautet wie folgt. $f(x)=\\frac{1}{1+\\frac{x}{2}}$"
+    },
+    {
+      "id": "c10",
+      "language": "de",
+      "scope": "prefix",
+      "document": "f ist eine reellwertige Funktion auf den reellen Zahlen ausser minus zwei. Ihre explizite Formel lautet wie folgt. $f(x)=\\frac{1}{1+\\frac{x}{2}}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)=\\frac{1}{1+\\frac{x}{2}}",
+          "normalized": "f(x)=1/1+x/2",
+          "context": "f ist eine reellwertige Funktion auf den reellen Zahlen ausser minus zwei. Ihre explizite Formel lautet wie folgt. ",
+          "rule": "lossy-normalization",
+          "status": "deferred",
+          "transcript": "Der schriftliche Ausdruck braucht eine strukturierte Interpretation."
+        }
+      ],
+      "reconstructed_document": "f ist eine reellwertige Funktion auf den reellen Zahlen ausser minus zwei. Ihre explizite Formel lautet wie folgt. $f(x)=\\frac{1}{1+\\frac{x}{2}}$"
+    },
+    {
+      "id": "fraction",
+      "language": "en",
+      "scope": "none",
+      "document": "$\\frac{a}{b}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{a}{b}",
+          "normalized": "a/b",
+          "context": "",
+          "rule": "fraction",
+          "status": "transcribed",
+          "transcript": "a divided by b"
+        }
+      ],
+      "reconstructed_document": "a divided by b"
+    },
+    {
+      "id": "fraction",
+      "language": "en",
+      "scope": "prefix",
+      "document": "$\\frac{a}{b}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{a}{b}",
+          "normalized": "a/b",
+          "context": "",
+          "rule": "fraction",
+          "status": "transcribed",
+          "transcript": "a divided by b"
+        }
+      ],
+      "reconstructed_document": "a divided by b"
+    },
+    {
+      "id": "fraction",
+      "language": "de",
+      "scope": "none",
+      "document": "$\\frac{a}{b}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{a}{b}",
+          "normalized": "a/b",
+          "context": "",
+          "rule": "fraction",
+          "status": "transcribed",
+          "transcript": "a geteilt durch b"
+        }
+      ],
+      "reconstructed_document": "a geteilt durch b"
+    },
+    {
+      "id": "fraction",
+      "language": "de",
+      "scope": "prefix",
+      "document": "$\\frac{a}{b}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{a}{b}",
+          "normalized": "a/b",
+          "context": "",
+          "rule": "fraction",
+          "status": "transcribed",
+          "transcript": "a geteilt durch b"
+        }
+      ],
+      "reconstructed_document": "a geteilt durch b"
+    },
+    {
+      "id": "power",
+      "language": "en",
+      "scope": "none",
+      "document": "$x^n$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "x^n",
+          "normalized": "x^n",
+          "context": "",
+          "rule": "power",
+          "status": "transcribed",
+          "transcript": "x raised to the power n"
+        }
+      ],
+      "reconstructed_document": "x raised to the power n"
+    },
+    {
+      "id": "power",
+      "language": "en",
+      "scope": "prefix",
+      "document": "$x^n$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "x^n",
+          "normalized": "x^n",
+          "context": "",
+          "rule": "power",
+          "status": "transcribed",
+          "transcript": "x raised to the power n"
+        }
+      ],
+      "reconstructed_document": "x raised to the power n"
+    },
+    {
+      "id": "power",
+      "language": "de",
+      "scope": "none",
+      "document": "$x^n$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "x^n",
+          "normalized": "x^n",
+          "context": "",
+          "rule": "power",
+          "status": "transcribed",
+          "transcript": "x hoch n"
+        }
+      ],
+      "reconstructed_document": "x hoch n"
+    },
+    {
+      "id": "power",
+      "language": "de",
+      "scope": "prefix",
+      "document": "$x^n$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "x^n",
+          "normalized": "x^n",
+          "context": "",
+          "rule": "power",
+          "status": "transcribed",
+          "transcript": "x hoch n"
+        }
+      ],
+      "reconstructed_document": "x hoch n"
+    },
+    {
+      "id": "root",
+      "language": "en",
+      "scope": "none",
+      "document": "$\\sqrt{a}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\sqrt{a}",
+          "normalized": "√(a)",
+          "context": "",
+          "rule": "root",
+          "status": "transcribed",
+          "transcript": "square root of a"
+        }
+      ],
+      "reconstructed_document": "square root of a"
+    },
+    {
+      "id": "root",
+      "language": "en",
+      "scope": "prefix",
+      "document": "$\\sqrt{a}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\sqrt{a}",
+          "normalized": "√(a)",
+          "context": "",
+          "rule": "root",
+          "status": "transcribed",
+          "transcript": "square root of a"
+        }
+      ],
+      "reconstructed_document": "square root of a"
+    },
+    {
+      "id": "root",
+      "language": "de",
+      "scope": "none",
+      "document": "$\\sqrt{a}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\sqrt{a}",
+          "normalized": "√(a)",
+          "context": "",
+          "rule": "root",
+          "status": "transcribed",
+          "transcript": "Quadratwurzel von a"
+        }
+      ],
+      "reconstructed_document": "Quadratwurzel von a"
+    },
+    {
+      "id": "root",
+      "language": "de",
+      "scope": "prefix",
+      "document": "$\\sqrt{a}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\sqrt{a}",
+          "normalized": "√(a)",
+          "context": "",
+          "rule": "root",
+          "status": "transcribed",
+          "transcript": "Quadratwurzel von a"
+        }
+      ],
+      "reconstructed_document": "Quadratwurzel von a"
+    },
+    {
+      "id": "integral",
+      "language": "en",
+      "scope": "none",
+      "document": "\\[\\int_a^b f(x)\\,dx\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\int_a^b f(x)\\,dx",
+          "normalized": "∫_a^b f(x) dx",
+          "context": "",
+          "rule": "integral",
+          "status": "transcribed",
+          "transcript": "integral from a to b of f of x, with respect to x"
+        }
+      ],
+      "reconstructed_document": "integral from a to b of f of x, with respect to x"
+    },
+    {
+      "id": "integral",
+      "language": "en",
+      "scope": "prefix",
+      "document": "\\[\\int_a^b f(x)\\,dx\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\int_a^b f(x)\\,dx",
+          "normalized": "∫_a^b f(x) dx",
+          "context": "",
+          "rule": "integral",
+          "status": "transcribed",
+          "transcript": "integral from a to b of f of x, with respect to x"
+        }
+      ],
+      "reconstructed_document": "integral from a to b of f of x, with respect to x"
+    },
+    {
+      "id": "integral",
+      "language": "de",
+      "scope": "none",
+      "document": "\\[\\int_a^b f(x)\\,dx\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\int_a^b f(x)\\,dx",
+          "normalized": "∫_a^b f(x) dx",
+          "context": "",
+          "rule": "integral",
+          "status": "transcribed",
+          "transcript": "Integral von a bis b über f von x, bezüglich x"
+        }
+      ],
+      "reconstructed_document": "Integral von a bis b über f von x, bezüglich x"
+    },
+    {
+      "id": "integral",
+      "language": "de",
+      "scope": "prefix",
+      "document": "\\[\\int_a^b f(x)\\,dx\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\int_a^b f(x)\\,dx",
+          "normalized": "∫_a^b f(x) dx",
+          "context": "",
+          "rule": "integral",
+          "status": "transcribed",
+          "transcript": "Integral von a bis b über f von x, bezüglich x"
+        }
+      ],
+      "reconstructed_document": "Integral von a bis b über f von x, bezüglich x"
+    },
+    {
+      "id": "summation",
+      "language": "en",
+      "scope": "none",
+      "document": "\\begin{equation}\\sum_{i=1}^n a_i\\end{equation}",
+      "expressions": [
+        {
+          "format": "equation",
+          "source": "\\sum_{i=1}^n a_i",
+          "normalized": "∑_i=1^n a_i",
+          "context": "",
+          "rule": "summation",
+          "status": "transcribed",
+          "transcript": "sum of a sub i, from i equals 1 to n"
+        }
+      ],
+      "reconstructed_document": "sum of a sub i, from i equals 1 to n"
+    },
+    {
+      "id": "summation",
+      "language": "en",
+      "scope": "prefix",
+      "document": "\\begin{equation}\\sum_{i=1}^n a_i\\end{equation}",
+      "expressions": [
+        {
+          "format": "equation",
+          "source": "\\sum_{i=1}^n a_i",
+          "normalized": "∑_i=1^n a_i",
+          "context": "",
+          "rule": "summation",
+          "status": "transcribed",
+          "transcript": "sum of a sub i, from i equals 1 to n"
+        }
+      ],
+      "reconstructed_document": "sum of a sub i, from i equals 1 to n"
+    },
+    {
+      "id": "summation",
+      "language": "de",
+      "scope": "none",
+      "document": "\\begin{equation}\\sum_{i=1}^n a_i\\end{equation}",
+      "expressions": [
+        {
+          "format": "equation",
+          "source": "\\sum_{i=1}^n a_i",
+          "normalized": "∑_i=1^n a_i",
+          "context": "",
+          "rule": "summation",
+          "status": "transcribed",
+          "transcript": "Summe von a Index i, für i gleich 1 bis n"
+        }
+      ],
+      "reconstructed_document": "Summe von a Index i, für i gleich 1 bis n"
+    },
+    {
+      "id": "summation",
+      "language": "de",
+      "scope": "prefix",
+      "document": "\\begin{equation}\\sum_{i=1}^n a_i\\end{equation}",
+      "expressions": [
+        {
+          "format": "equation",
+          "source": "\\sum_{i=1}^n a_i",
+          "normalized": "∑_i=1^n a_i",
+          "context": "",
+          "rule": "summation",
+          "status": "transcribed",
+          "transcript": "Summe von a Index i, für i gleich 1 bis n"
+        }
+      ],
+      "reconstructed_document": "Summe von a Index i, für i gleich 1 bis n"
+    },
+    {
+      "id": "limit",
+      "language": "en",
+      "scope": "none",
+      "document": "\\[\\lim_{x\\to0} f(x)\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\lim_{x\\to0} f(x)",
+          "normalized": "lim_x→0 f(x)",
+          "context": "",
+          "rule": "limit",
+          "status": "transcribed",
+          "transcript": "limit of f of x as x approaches 0"
+        }
+      ],
+      "reconstructed_document": "limit of f of x as x approaches 0"
+    },
+    {
+      "id": "limit",
+      "language": "en",
+      "scope": "prefix",
+      "document": "\\[\\lim_{x\\to0} f(x)\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\lim_{x\\to0} f(x)",
+          "normalized": "lim_x→0 f(x)",
+          "context": "",
+          "rule": "limit",
+          "status": "transcribed",
+          "transcript": "limit of f of x as x approaches 0"
+        }
+      ],
+      "reconstructed_document": "limit of f of x as x approaches 0"
+    },
+    {
+      "id": "limit",
+      "language": "de",
+      "scope": "none",
+      "document": "\\[\\lim_{x\\to0} f(x)\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\lim_{x\\to0} f(x)",
+          "normalized": "lim_x→0 f(x)",
+          "context": "",
+          "rule": "limit",
+          "status": "transcribed",
+          "transcript": "Grenzwert von f von x, für x gegen 0"
+        }
+      ],
+      "reconstructed_document": "Grenzwert von f von x, für x gegen 0"
+    },
+    {
+      "id": "limit",
+      "language": "de",
+      "scope": "prefix",
+      "document": "\\[\\lim_{x\\to0} f(x)\\]",
+      "expressions": [
+        {
+          "format": "display",
+          "source": "\\lim_{x\\to0} f(x)",
+          "normalized": "lim_x→0 f(x)",
+          "context": "",
+          "rule": "limit",
+          "status": "transcribed",
+          "transcript": "Grenzwert von f von x, für x gegen 0"
+        }
+      ],
+      "reconstructed_document": "Grenzwert von f von x, für x gegen 0"
+    },
+    {
+      "id": "derivative",
+      "language": "en",
+      "scope": "none",
+      "document": "$\\frac{dy}{dx}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{dy}{dx}",
+          "normalized": "dy/dx",
+          "context": "",
+          "rule": "derivative",
+          "status": "transcribed",
+          "transcript": "derivative of y with respect to x"
+        }
+      ],
+      "reconstructed_document": "derivative of y with respect to x"
+    },
+    {
+      "id": "derivative",
+      "language": "en",
+      "scope": "prefix",
+      "document": "$\\frac{dy}{dx}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{dy}{dx}",
+          "normalized": "dy/dx",
+          "context": "",
+          "rule": "derivative",
+          "status": "transcribed",
+          "transcript": "derivative of y with respect to x"
+        }
+      ],
+      "reconstructed_document": "derivative of y with respect to x"
+    },
+    {
+      "id": "derivative",
+      "language": "de",
+      "scope": "none",
+      "document": "$\\frac{dy}{dx}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{dy}{dx}",
+          "normalized": "dy/dx",
+          "context": "",
+          "rule": "derivative",
+          "status": "transcribed",
+          "transcript": "Ableitung von y nach x"
+        }
+      ],
+      "reconstructed_document": "Ableitung von y nach x"
+    },
+    {
+      "id": "derivative",
+      "language": "de",
+      "scope": "prefix",
+      "document": "$\\frac{dy}{dx}$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "\\frac{dy}{dx}",
+          "normalized": "dy/dx",
+          "context": "",
+          "rule": "derivative",
+          "status": "transcribed",
+          "transcript": "Ableitung von y nach x"
+        }
+      ],
+      "reconstructed_document": "Ableitung von y nach x"
+    },
+    {
+      "id": "call-function",
+      "language": "en",
+      "scope": "none",
+      "document": "Here f is a function. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "",
+          "rule": "function-unknown",
+          "status": "ambiguous",
+          "transcript": "f followed by open parenthesis x close parenthesis. The intended operation is unclear"
+        }
+      ],
+      "reconstructed_document": "Here f is a function. f followed by open parenthesis x close parenthesis. The intended operation is unclear"
+    },
+    {
+      "id": "call-function",
+      "language": "en",
+      "scope": "prefix",
+      "document": "Here f is a function. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "Here f is a function. ",
+          "rule": "function",
+          "status": "transcribed",
+          "transcript": "f applied to x"
+        }
+      ],
+      "reconstructed_document": "Here f is a function. f applied to x"
+    },
+    {
+      "id": "call-product",
+      "language": "en",
+      "scope": "none",
+      "document": "Here f and x are factors and the notation denotes their product. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "",
+          "rule": "function-unknown",
+          "status": "ambiguous",
+          "transcript": "f followed by open parenthesis x close parenthesis. The intended operation is unclear"
+        }
+      ],
+      "reconstructed_document": "Here f and x are factors and the notation denotes their product. f followed by open parenthesis x close parenthesis. The intended operation is unclear"
+    },
+    {
+      "id": "call-product",
+      "language": "en",
+      "scope": "prefix",
+      "document": "Here f and x are factors and the notation denotes their product. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "Here f and x are factors and the notation denotes their product. ",
+          "rule": "product",
+          "status": "transcribed",
+          "transcript": "f multiplied by x"
+        }
+      ],
+      "reconstructed_document": "Here f and x are factors and the notation denotes their product. f multiplied by x"
+    },
+    {
+      "id": "call-function",
+      "language": "de",
+      "scope": "none",
+      "document": "Hier ist f eine Funktion. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "",
+          "rule": "function-unknown",
+          "status": "ambiguous",
+          "transcript": "f gefolgt von Klammer auf x Klammer zu, die gemeinte Operation ist unklar"
+        }
+      ],
+      "reconstructed_document": "Hier ist f eine Funktion. f gefolgt von Klammer auf x Klammer zu, die gemeinte Operation ist unklar"
+    },
+    {
+      "id": "call-function",
+      "language": "de",
+      "scope": "prefix",
+      "document": "Hier ist f eine Funktion. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "Hier ist f eine Funktion. ",
+          "rule": "function",
+          "status": "transcribed",
+          "transcript": "f angewandt auf x"
+        }
+      ],
+      "reconstructed_document": "Hier ist f eine Funktion. f angewandt auf x"
+    },
+    {
+      "id": "call-product",
+      "language": "de",
+      "scope": "none",
+      "document": "Hier sind f und x Faktoren und die Schreibweise bezeichnet ihr Produkt. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "",
+          "rule": "function-unknown",
+          "status": "ambiguous",
+          "transcript": "f gefolgt von Klammer auf x Klammer zu, die gemeinte Operation ist unklar"
+        }
+      ],
+      "reconstructed_document": "Hier sind f und x Faktoren und die Schreibweise bezeichnet ihr Produkt. f gefolgt von Klammer auf x Klammer zu, die gemeinte Operation ist unklar"
+    },
+    {
+      "id": "call-product",
+      "language": "de",
+      "scope": "prefix",
+      "document": "Hier sind f und x Faktoren und die Schreibweise bezeichnet ihr Produkt. $f(x)$",
+      "expressions": [
+        {
+          "format": "inline",
+          "source": "f(x)",
+          "normalized": "f(x)",
+          "context": "Hier sind f und x Faktoren und die Schreibweise bezeichnet ihr Produkt. ",
+          "rule": "product",
+          "status": "transcribed",
+          "transcript": "f multipliziert mit x"
+        }
+      ],
+      "reconstructed_document": "Hier sind f und x Faktoren und die Schreibweise bezeichnet ihr Produkt. f multipliziert mit x"
+    }
+  ],
+  "counts": {
+    "en": {
+      "none": {
+        "deferred": 2,
+        "ambiguous": 6,
+        "transcribed": 7
+      },
+      "prefix": {
+        "deferred": 2,
+        "transcribed": 12,
+        "ambiguous": 1
+      }
+    },
+    "de": {
+      "none": {
+        "deferred": 2,
+        "ambiguous": 6,
+        "transcribed": 7
+      },
+      "prefix": {
+        "deferred": 2,
+        "transcribed": 12,
+        "ambiguous": 1
+      }
+    }
+  }
+}

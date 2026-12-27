@@ -1,0 +1,85 @@
+{
+  "attribution": "Codex (OpenAI), source retrieval and verification; Philippe Faist, upstream pylatexenc",
+  "source": "https://github.com/phfaist/pylatexenc/tree/v2.10",
+  "commit": "4acd5adbe634b8b51f71cb6d09680e6eb4df638a",
+  "tag": "v2.10",
+  "license": "MIT",
+  "retrieval": "GitHub connector, original files saved locally in /private/tmp/carmen-pylatexenc-2.10, all Git blob hashes verified against tree",
+  "files": [
+    {
+      "path": "pylatexenc/__init__.py",
+      "sha": "c7d2d393dc9eba35c406400b5224106c9785ed4f",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/_util.py",
+      "sha": "c2ba1c20b10cf4bc64229c82081e5625db28e1af",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latex2text/__init__.py",
+      "sha": "67b28de616c81efda56a6d3bc2234dca118c2ce0",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latex2text/_defaultspecs.py",
+      "sha": "c9ec5b7d4e0efe65fae9779f3a0553b7400686fd",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexencode/__init__.py",
+      "sha": "76b4b56a4fbc9ecde3a53e492e6dd448f71c0a74",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexencode/_partial_latex_encoder.py",
+      "sha": "4c47cc77bb18874459f748bb5c5a049f12d2bf50",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexencode/_uni2latexmap.py",
+      "sha": "391f3f4f1a95dfcc58f12317ed8388ec8432f437",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexencode/_uni2latexmap_xml.py",
+      "sha": "62a36431c84ead7fd86269a3754cf23a248fe296",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexencode/_unicode_to_latex_encoder.py",
+      "sha": "485e16af5f8ac38c34940908c68182dc56f976de",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexwalker/__init__.py",
+      "sha": "2aa107f304f1d1dbcefa68288b44dafd1bf2ad30",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/latexwalker/_defaultspecs.py",
+      "sha": "3306a89d3c1cb7ee1d3f6fc5e60aedfc7d604be7",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/macrospec/__init__.py",
+      "sha": "3596ec3131336cc916eeb3c071631e6353ad38e8",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/macrospec/_argparsers.py",
+      "sha": "5d067241c4ad707f5ebfec649d0862f9f6872c58",
+      "verified": true
+    },
+    {
+      "path": "pylatexenc/version.py",
+      "sha": "e176ff2d7f815e2170fe0ec0295b49b0f1cc607e",
+      "verified": true
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha": "56110d0afcb38edc9c9cb6148c9064b44968f45f",
+      "verified": true
+    }
+  ]
+}

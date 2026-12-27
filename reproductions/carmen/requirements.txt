@@ -1,0 +1,2 @@
+# Codex (OpenAI), dependency pin for conceptual CARMEN experiment
+pylatexenc==2.10

@@ -1,0 +1,1337 @@
+{
+  "attribution": "Codex (OpenAI), analysis code; Volbach and Schlippe, upstream data",
+  "source_url": "https://raw.githubusercontent.com/peter1706/verbalize-math-corpus/6a95064b9e178066cd7e7414d5cec5ea0dcb0f13/verbalization_results/transcriptions_with_bleu_export_complete.csv",
+  "source_commit": "6a95064b9e178066cd7e7414d5cec5ea0dcb0f13",
+  "source_git_blob": "b218017e459d28a801ba12544c8be4993b99db41",
+  "formulas": 120,
+  "python": "3.9.6",
+  "metric": {
+    "unit": "BLEU points (0\u2013100)",
+    "independent": "sentence BLEU, clipped multi-reference counts, 4 grams, effective order, exponential smoothing, inferred lowercase and ASCII punctuation removal excluding hyphen",
+    "match_tolerance": 1e-05,
+    "semantic_accuracy": "unmeasured"
+  },
+  "conditions": {
+    "simple_without_context": {
+      "comparisons": 600,
+      "exported_mean": 69.30774789829317,
+      "independent_mean": 69.5162617462348,
+      "exact_within_1e-5": 570,
+      "mean_absolute_difference": 0.22098322951237934,
+      "by_model": {
+        "gemini": {
+          "exported_mean": 65.32324883331272,
+          "independent_mean": 65.39643832088016
+        },
+        "deepseek": {
+          "exported_mean": 60.74743818217747,
+          "independent_mean": 61.25755638166964
+        },
+        "openai": {
+          "exported_mean": 75.89479875137127,
+          "independent_mean": 76.23375625358995
+        },
+        "claude": {
+          "exported_mean": 71.27527212550196,
+          "independent_mean": 71.36906829074888
+        },
+        "grok": {
+          "exported_mean": 73.29798159910249,
+          "independent_mean": 73.32448948428535
+        }
+      },
+      "by_domain": {
+        "Chemistry": {
+          "comparisons": 100,
+          "exported_mean": 66.11572757900947,
+          "independent_mean": 66.32410838577745,
+          "exact_within_1e-5": 96,
+          "mean_absolute_difference": 0.21531930795295273,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 60.26476642893748,
+              "independent_mean": 60.26476642893746
+            },
+            "deepseek": {
+              "exported_mean": 54.32111552646935,
+              "independent_mean": 55.29645661439466
+            },
+            "openai": {
+              "exported_mean": 77.49304021822874,
+              "independent_mean": 77.55960316414337
+            },
+            "claude": {
+              "exported_mean": 63.04436020524907,
+              "independent_mean": 63.04436020524907
+            },
+            "grok": {
+              "exported_mean": 75.45535551616271,
+              "independent_mean": 75.45535551616268
+            }
+          }
+        },
+        "Computer Science": {
+          "comparisons": 100,
+          "exported_mean": 70.49051132848167,
+          "independent_mean": 70.83157353664356,
+          "exact_within_1e-5": 97,
+          "mean_absolute_difference": 0.34106220816192656,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 70.46387045878329,
+              "independent_mean": 70.46387045878328
+            },
+            "deepseek": {
+              "exported_mean": 61.05705918090983,
+              "independent_mean": 62.5274575153095
+            },
+            "openai": {
+              "exported_mean": 76.45106558263704,
+              "independent_mean": 76.68597828904686
+            },
+            "claude": {
+              "exported_mean": 74.26676009205099,
+              "independent_mean": 74.26676009205096
+            },
+            "grok": {
+              "exported_mean": 70.21380132802723,
+              "independent_mean": 70.21380132802722
+            }
+          }
+        },
+        "Economics": {
+          "comparisons": 100,
+          "exported_mean": 72.02071637921878,
+          "independent_mean": 72.18309853943185,
+          "exact_within_1e-5": 97,
+          "mean_absolute_difference": 0.22338133744553437,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 64.85130266180984,
+              "independent_mean": 65.29604179443666
+            },
+            "deepseek": {
+              "exported_mean": 63.61080137667521,
+              "independent_mean": 63.610801376675205
+            },
+            "openai": {
+              "exported_mean": 77.08053386827429,
+              "independent_mean": 77.6002034797939
+            },
+            "claude": {
+              "exported_mean": 79.00865831822622,
+              "independent_mean": 79.0086583182262
+            },
+            "grok": {
+              "exported_mean": 75.55228567110835,
+              "independent_mean": 75.39978772802725
+            }
+          }
+        },
+        "Mathematics": {
+          "comparisons": 100,
+          "exported_mean": 67.04532428021724,
+          "independent_mean": 67.13466493528037,
+          "exact_within_1e-5": 94,
+          "mean_absolute_difference": 0.09166979222802833,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 59.9286463101827,
+              "independent_mean": 59.924339338446806
+            },
+            "deepseek": {
+              "exported_mean": 62.95837170580353,
+              "independent_mean": 63.019975551534266
+            },
+            "openai": {
+              "exported_mean": 68.68040615914842,
+              "independent_mean": 68.7582673062908
+            },
+            "claude": {
+              "exported_mean": 67.36118278856524,
+              "independent_mean": 67.36118278856523
+            },
+            "grok": {
+              "exported_mean": 76.29801443738634,
+              "independent_mean": 76.60955969156475
+            }
+          }
+        },
+        "Physics": {
+          "comparisons": 100,
+          "exported_mean": 64.12843137568078,
+          "independent_mean": 64.22104868040243,
+          "exact_within_1e-5": 96,
+          "mean_absolute_difference": 0.09261730472167955,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 60.74981431155991,
+              "independent_mean": 60.749814311559895
+            },
+            "deepseek": {
+              "exported_mean": 54.251865816047186,
+              "independent_mean": 54.370035118998565
+            },
+            "openai": {
+              "exported_mean": 80.84526799727416,
+              "independent_mean": 80.99084952937145
+            },
+            "claude": {
+              "exported_mean": 63.8104429433156,
+              "independent_mean": 64.00977863187522
+            },
+            "grok": {
+              "exported_mean": 60.98476581020704,
+              "independent_mean": 60.98476581020702
+            }
+          }
+        },
+        "Statistics": {
+          "comparisons": 100,
+          "exported_mean": 76.04577644715111,
+          "independent_mean": 76.40307639987313,
+          "exact_within_1e-5": 90,
+          "mean_absolute_difference": 0.36184942656415453,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 75.68109282860306,
+              "independent_mean": 75.6797975931169
+            },
+            "deepseek": {
+              "exported_mean": 68.2854154871597,
+              "independent_mean": 68.72061211310563
+            },
+            "openai": {
+              "exported_mean": 74.81847868266497,
+              "independent_mean": 75.80763575289326
+            },
+            "claude": {
+              "exported_mean": 80.16022840560466,
+              "independent_mean": 80.52366970852665
+            },
+            "grok": {
+              "exported_mean": 81.2836668317232,
+              "independent_mean": 81.28366683172318
+            }
+          }
+        }
+      },
+      "by_token_range": {
+        "1-10": {
+          "comparisons": 150,
+          "exported_mean": 80.18025967289526,
+          "independent_mean": 80.24658429476152,
+          "exact_within_1e-5": 147,
+          "mean_absolute_difference": 0.06870017236243657,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 76.37220425017931,
+              "independent_mean": 76.66869700526385
+            },
+            "deepseek": {
+              "exported_mean": 74.86957594607402,
+              "independent_mean": 74.91064517656116
+            },
+            "openai": {
+              "exported_mean": 84.00969025154558,
+              "independent_mean": 84.00375137530526
+            },
+            "claude": {
+              "exported_mean": 80.44223516164084,
+              "independent_mean": 80.4422351616408
+            },
+            "grok": {
+              "exported_mean": 85.20759275503659,
+              "independent_mean": 85.20759275503656
+            }
+          }
+        },
+        "11-20": {
+          "comparisons": 150,
+          "exported_mean": 61.87671661921989,
+          "independent_mean": 61.95245990617856,
+          "exact_within_1e-5": 143,
+          "mean_absolute_difference": 0.11865952207415596,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 55.039890735872085,
+              "independent_mean": 55.03989073587208
+            },
+            "deepseek": {
+              "exported_mean": 55.670679466963456,
+              "independent_mean": 55.67067946696345
+            },
+            "openai": {
+              "exported_mean": 70.13779854186748,
+              "independent_mean": 70.61818027204824
+            },
+            "claude": {
+              "exported_mean": 61.50494760198151,
+              "independent_mean": 61.5049476019815
+            },
+            "grok": {
+              "exported_mean": 67.03026674941493,
+              "independent_mean": 66.92860145402753
+            }
+          }
+        },
+        "21-30": {
+          "comparisons": 150,
+          "exported_mean": 71.36974421894305,
+          "independent_mean": 71.6060555834426,
+          "exact_within_1e-5": 140,
+          "mean_absolute_difference": 0.2393443470609738,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 67.83184719123088,
+              "independent_mean": 67.83098370090677
+            },
+            "deepseek": {
+              "exported_mean": 61.10573878893536,
+              "independent_mean": 61.83211037613885
+            },
+            "openai": {
+              "exported_mean": 81.74870066194931,
+              "independent_mean": 82.20883301359943
+            },
+            "claude": {
+              "exported_mean": 75.43687391604574,
+              "independent_mean": 75.43279029001397
+            },
+            "grok": {
+              "exported_mean": 70.72556053655396,
+              "independent_mean": 70.72556053655394
+            }
+          }
+        },
+        "31-40": {
+          "comparisons": 150,
+          "exported_mean": 63.804271082114504,
+          "independent_mean": 64.25994720055651,
+          "exact_within_1e-5": 140,
+          "mean_absolute_difference": 0.45722887655195105,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 62.04905315596857,
+              "independent_mean": 62.046181841477974
+            },
+            "deepseek": {
+              "exported_mean": 51.34375852673702,
+              "independent_mean": 52.61679050701508
+            },
+            "openai": {
+              "exported_mean": 67.68300555012273,
+              "independent_mean": 68.10426035340684
+            },
+            "claude": {
+              "exported_mean": 67.71703182233975,
+              "independent_mean": 68.09630010935929
+            },
+            "grok": {
+              "exported_mean": 70.22850635540443,
+              "independent_mean": 70.43620319152338
+            }
+          }
+        }
+      }
+    },
+    "simple_with_context": {
+      "comparisons": 600,
+      "exported_mean": 57.85267526792843,
+      "independent_mean": 57.91421521554446,
+      "exact_within_1e-5": 572,
+      "mean_absolute_difference": 0.07108131522772894,
+      "by_model": {
+        "gemini": {
+          "exported_mean": 45.52990843011358,
+          "independent_mean": 45.630129552520856
+        },
+        "deepseek": {
+          "exported_mean": 57.469625364575045,
+          "independent_mean": 57.46684220262898
+        },
+        "openai": {
+          "exported_mean": 64.92812898506573,
+          "independent_mean": 65.12019186296334
+        },
+        "claude": {
+          "exported_mean": 61.146662474183614,
+          "independent_mean": 61.17527896513037
+        },
+        "grok": {
+          "exported_mean": 60.1890510857042,
+          "independent_mean": 60.17863349447875
+        }
+      },
+      "by_domain": {
+        "Chemistry": {
+          "comparisons": 100,
+          "exported_mean": 50.58061828611537,
+          "independent_mean": 50.5719111400907,
+          "exact_within_1e-5": 99,
+          "mean_absolute_difference": 0.008707146024681183,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 42.125409553900575,
+              "independent_mean": 42.12540955390057
+            },
+            "deepseek": {
+              "exported_mean": 48.585102924762424,
+              "independent_mean": 48.585102924762424
+            },
+            "openai": {
+              "exported_mean": 63.790234390018576,
+              "independent_mean": 63.79023439001857
+            },
+            "claude": {
+              "exported_mean": 53.12979564377239,
+              "independent_mean": 53.12979564377239
+            },
+            "grok": {
+              "exported_mean": 45.272548918122865,
+              "independent_mean": 45.22901318799953
+            }
+          }
+        },
+        "Computer Science": {
+          "comparisons": 100,
+          "exported_mean": 62.01039004572106,
+          "independent_mean": 62.043885982778576,
+          "exact_within_1e-5": 98,
+          "mean_absolute_difference": 0.03349593705754712,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 48.75829291912027,
+              "independent_mean": 48.89743344079583
+            },
+            "deepseek": {
+              "exported_mean": 65.91270582779512,
+              "independent_mean": 65.91270582779511
+            },
+            "openai": {
+              "exported_mean": 69.52439796297931,
+              "independent_mean": 69.55273712659134
+            },
+            "claude": {
+              "exported_mean": 61.247543630300406,
+              "independent_mean": 61.2475436303004
+            },
+            "grok": {
+              "exported_mean": 64.6090098884102,
+              "independent_mean": 64.60900988841018
+            }
+          }
+        },
+        "Economics": {
+          "comparisons": 100,
+          "exported_mean": 61.075789878382714,
+          "independent_mean": 61.213450481962084,
+          "exact_within_1e-5": 97,
+          "mean_absolute_difference": 0.1376606035793968,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 45.588887082031185,
+              "independent_mean": 45.590896460387384
+            },
+            "deepseek": {
+              "exported_mean": 54.12552826593578,
+              "independent_mean": 54.12552826593577
+            },
+            "openai": {
+              "exported_mean": 67.15997018364307,
+              "independent_mean": 67.7109472462036
+            },
+            "claude": {
+              "exported_mean": 73.90305338069311,
+              "independent_mean": 74.03836995767327
+            },
+            "grok": {
+              "exported_mean": 64.60151047961044,
+              "independent_mean": 64.60151047961043
+            }
+          }
+        },
+        "Mathematics": {
+          "comparisons": 100,
+          "exported_mean": 55.47532279846031,
+          "independent_mean": 55.56032409612347,
+          "exact_within_1e-5": 95,
+          "mean_absolute_difference": 0.10810835814358387,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 43.86355198325488,
+              "independent_mean": 43.86355198325488
+            },
+            "deepseek": {
+              "exported_mean": 60.18266355380436,
+              "independent_mean": 60.16969243551201
+            },
+            "openai": {
+              "exported_mean": 57.467034491529276,
+              "independent_mean": 57.94947418338237
+            },
+            "claude": {
+              "exported_mean": 55.27312028065152,
+              "independent_mean": 55.27312028065152
+            },
+            "grok": {
+              "exported_mean": 60.59024368306154,
+              "independent_mean": 60.545781597816585
+            }
+          }
+        },
+        "Physics": {
+          "comparisons": 100,
+          "exported_mean": 50.66760426031137,
+          "independent_mean": 50.716657766069815,
+          "exact_within_1e-5": 94,
+          "mean_absolute_difference": 0.050801694422311784,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 37.06648154414701,
+              "independent_mean": 37.20571783200838
+            },
+            "deepseek": {
+              "exported_mean": 46.839829034957106,
+              "independent_mean": 46.8398290349571
+            },
+            "openai": {
+              "exported_mean": 64.81322125592965,
+              "independent_mean": 64.91925249686051
+            },
+            "claude": {
+              "exported_mean": 52.319487444355296,
+              "independent_mean": 52.31948744435529
+            },
+            "grok": {
+              "exported_mean": 52.299002022167805,
+              "independent_mean": 52.2990020221678
+            }
+          }
+        },
+        "Statistics": {
+          "comparisons": 100,
+          "exported_mean": 67.30632633857978,
+          "independent_mean": 67.37906182624212,
+          "exact_within_1e-5": 89,
+          "mean_absolute_difference": 0.08771415213885286,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 55.77682749822756,
+              "independent_mean": 56.097768044778086
+            },
+            "deepseek": {
+              "exported_mean": 69.1719225801955,
+              "independent_mean": 69.16819472681148
+            },
+            "openai": {
+              "exported_mean": 66.81391562629449,
+              "independent_mean": 66.79850573472366
+            },
+            "claude": {
+              "exported_mean": 71.00697446532898,
+              "independent_mean": 71.04335683402935
+            },
+            "grok": {
+              "exported_mean": 73.76199152285236,
+              "independent_mean": 73.787483790868
+            }
+          }
+        }
+      },
+      "by_token_range": {
+        "1-10": {
+          "comparisons": 150,
+          "exported_mean": 61.799537164103064,
+          "independent_mean": 61.793564293048554,
+          "exact_within_1e-5": 149,
+          "mean_absolute_difference": 0.005972871054513077,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 43.24646248189878,
+              "independent_mean": 43.246462481898774
+            },
+            "deepseek": {
+              "exported_mean": 72.00192209065187,
+              "independent_mean": 72.00192209065185
+            },
+            "openai": {
+              "exported_mean": 64.68622346621099,
+              "independent_mean": 64.68622346621098
+            },
+            "claude": {
+              "exported_mean": 54.656020576214864,
+              "independent_mean": 54.65602057621486
+            },
+            "grok": {
+              "exported_mean": 74.4070572055388,
+              "independent_mean": 74.37719285026633
+            }
+          }
+        },
+        "11-20": {
+          "comparisons": 150,
+          "exported_mean": 53.62134846846779,
+          "independent_mean": 53.77411688520845,
+          "exact_within_1e-5": 143,
+          "mean_absolute_difference": 0.1562273816186401,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 42.7112558845234,
+              "independent_mean": 42.80646921032872
+            },
+            "deepseek": {
+              "exported_mean": 48.83728627356509,
+              "independent_mean": 48.8286388613702
+            },
+            "openai": {
+              "exported_mean": 64.27482704619469,
+              "independent_mean": 64.86189216496749
+            },
+            "claude": {
+              "exported_mean": 58.990817997103115,
+              "independent_mean": 59.08102904842321
+            },
+            "grok": {
+              "exported_mean": 53.292555140952636,
+              "independent_mean": 53.29255514095263
+            }
+          }
+        },
+        "21-30": {
+          "comparisons": 150,
+          "exported_mean": 62.066026181409676,
+          "independent_mean": 62.073555567832486,
+          "exact_within_1e-5": 141,
+          "mean_absolute_difference": 0.02135128373334525,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 51.9795255353502,
+              "independent_mean": 52.00015192971466
+            },
+            "deepseek": {
+              "exported_mean": 57.9127535471794,
+              "independent_mean": 57.91238260516564
+            },
+            "openai": {
+              "exported_mean": 69.64825784946841,
+              "independent_mean": 69.66628713488566
+            },
+            "claude": {
+              "exported_mean": 71.22662984547891,
+              "independent_mean": 71.2561757378812
+            },
+            "grok": {
+              "exported_mean": 59.56296412957147,
+              "independent_mean": 59.53278043151527
+            }
+          }
+        },
+        "31-40": {
+          "comparisons": 150,
+          "exported_mean": 53.92378925773321,
+          "independent_mean": 54.015624116088354,
+          "exact_within_1e-5": 139,
+          "mean_absolute_difference": 0.1007737245044173,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 44.18238981868193,
+              "independent_mean": 44.46743458814126
+            },
+            "deepseek": {
+              "exported_mean": 51.12653954690383,
+              "independent_mean": 51.12442525332825
+            },
+            "openai": {
+              "exported_mean": 61.10320757838882,
+              "independent_mean": 61.26636468578925
+            },
+            "claude": {
+              "exported_mean": 59.713181477937574,
+              "independent_mean": 59.707890498002214
+            },
+            "grok": {
+              "exported_mean": 53.49362786675389,
+              "independent_mean": 53.512005555180785
+            }
+          }
+        }
+      }
+    },
+    "extended_without_context": {
+      "comparisons": 600,
+      "exported_mean": 29.01283947990769,
+      "independent_mean": 29.13675220114937,
+      "exact_within_1e-5": 479,
+      "mean_absolute_difference": 0.1430875365767766,
+      "by_model": {
+        "gemini": {
+          "exported_mean": 29.14536635206881,
+          "independent_mean": 29.155463570285246
+        },
+        "deepseek": {
+          "exported_mean": 22.727074635332766,
+          "independent_mean": 22.827755723936292
+        },
+        "openai": {
+          "exported_mean": 21.048347489286144,
+          "independent_mean": 21.153239232108625
+        },
+        "claude": {
+          "exported_mean": 36.49902152455213,
+          "independent_mean": 36.54510480436547
+        },
+        "grok": {
+          "exported_mean": 35.6443873982986,
+          "independent_mean": 36.002197675051214
+        }
+      },
+      "by_domain": {
+        "Chemistry": {
+          "comparisons": 100,
+          "exported_mean": 29.443078006325162,
+          "independent_mean": 29.532508491503897,
+          "exact_within_1e-5": 83,
+          "mean_absolute_difference": 0.10513800195097749,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 25.539128377283834,
+              "independent_mean": 25.54689994582877
+            },
+            "deepseek": {
+              "exported_mean": 24.814450780765732,
+              "independent_mean": 25.212866604229085
+            },
+            "openai": {
+              "exported_mean": 21.869363283388303,
+              "independent_mean": 21.92793336719756
+            },
+            "claude": {
+              "exported_mean": 36.71916600171164,
+              "independent_mean": 36.71916600171164
+            },
+            "grok": {
+              "exported_mean": 38.2732815884763,
+              "independent_mean": 38.25567653855243
+            }
+          }
+        },
+        "Computer Science": {
+          "comparisons": 100,
+          "exported_mean": 29.854017894290102,
+          "independent_mean": 29.951031507746087,
+          "exact_within_1e-5": 77,
+          "mean_absolute_difference": 0.13850649385271738,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 34.37946612502932,
+              "independent_mean": 34.43909362900165
+            },
+            "deepseek": {
+              "exported_mean": 25.227344027853206,
+              "independent_mean": 25.200004747073255
+            },
+            "openai": {
+              "exported_mean": 20.341165483371412,
+              "independent_mean": 20.386186491678536
+            },
+            "claude": {
+              "exported_mean": 36.85921908036738,
+              "independent_mean": 36.98893530599664
+            },
+            "grok": {
+              "exported_mean": 32.46289475482919,
+              "independent_mean": 32.74093736498036
+            }
+          }
+        },
+        "Economics": {
+          "comparisons": 100,
+          "exported_mean": 26.30047136493608,
+          "independent_mean": 26.3431631994537,
+          "exact_within_1e-5": 79,
+          "mean_absolute_difference": 0.04657071070220002,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 24.007383237262,
+              "independent_mean": 24.045017733021552
+            },
+            "deepseek": {
+              "exported_mean": 20.214354605832142,
+              "independent_mean": 20.270608645550695
+            },
+            "openai": {
+              "exported_mean": 21.48749864123532,
+              "independent_mean": 21.606482256696044
+            },
+            "claude": {
+              "exported_mean": 38.58925624903199,
+              "independent_mean": 38.599540461142695
+            },
+            "grok": {
+              "exported_mean": 27.203864091318945,
+              "independent_mean": 27.194166900857514
+            }
+          }
+        },
+        "Mathematics": {
+          "comparisons": 100,
+          "exported_mean": 30.36665751295065,
+          "independent_mean": 30.553161842917575,
+          "exact_within_1e-5": 83,
+          "mean_absolute_difference": 0.2079597133615797,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 30.627579666908268,
+              "independent_mean": 30.63985968013226
+            },
+            "deepseek": {
+              "exported_mean": 23.38828453073869,
+              "independent_mean": 23.432977164390294
+            },
+            "openai": {
+              "exported_mean": 20.284477607936513,
+              "independent_mean": 20.41280808489488
+            },
+            "claude": {
+              "exported_mean": 38.17155708912978,
+              "independent_mean": 38.206152025641344
+            },
+            "grok": {
+              "exported_mean": 39.36138867004001,
+              "independent_mean": 40.0740122595291
+            }
+          }
+        },
+        "Physics": {
+          "comparisons": 100,
+          "exported_mean": 25.064413017840575,
+          "independent_mean": 25.13109532318565,
+          "exact_within_1e-5": 77,
+          "mean_absolute_difference": 0.0666823053450818,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 22.31188769183459,
+              "independent_mean": 22.316490735940206
+            },
+            "deepseek": {
+              "exported_mean": 19.547294381296442,
+              "independent_mean": 19.611065268826167
+            },
+            "openai": {
+              "exported_mean": 19.100641415244628,
+              "independent_mean": 19.304059933358037
+            },
+            "claude": {
+              "exported_mean": 31.294469984592375,
+              "independent_mean": 31.33677350262274
+            },
+            "grok": {
+              "exported_mean": 33.067771616234836,
+              "independent_mean": 33.0870871751811
+            }
+          }
+        },
+        "Statistics": {
+          "comparisons": 100,
+          "exported_mean": 33.04839908310356,
+          "independent_mean": 33.3095528420893,
+          "exact_within_1e-5": 80,
+          "mean_absolute_difference": 0.29366799424810336,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 38.00675301409484,
+              "independent_mean": 37.94541969778704
+            },
+            "deepseek": {
+              "exported_mean": 23.170719485510375,
+              "independent_mean": 23.239011913548254
+            },
+            "openai": {
+              "exported_mean": 23.206938504540698,
+              "independent_mean": 23.2819652588267
+            },
+            "claude": {
+              "exported_mean": 37.3604607424796,
+              "independent_mean": 37.42006152907775
+            },
+            "grok": {
+              "exported_mean": 43.49712366889231,
+              "independent_mean": 44.661305811206795
+            }
+          }
+        }
+      },
+      "by_token_range": {
+        "1-10": {
+          "comparisons": 150,
+          "exported_mean": 17.412230968756248,
+          "independent_mean": 17.440524488222234,
+          "exact_within_1e-5": 136,
+          "mean_absolute_difference": 0.028293519465993438,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 14.303932242465276,
+              "independent_mean": 14.315869056635488
+            },
+            "deepseek": {
+              "exported_mean": 14.054739276104895,
+              "independent_mean": 14.12701440883249
+            },
+            "openai": {
+              "exported_mean": 12.119025311216713,
+              "independent_mean": 12.176280961648851
+            },
+            "claude": {
+              "exported_mean": 23.440710457958467,
+              "independent_mean": 23.440710457958467
+            },
+            "grok": {
+              "exported_mean": 23.14274755603589,
+              "independent_mean": 23.142747556035886
+            }
+          }
+        },
+        "11-20": {
+          "comparisons": 150,
+          "exported_mean": 27.421535057706986,
+          "independent_mean": 27.49214080400867,
+          "exact_within_1e-5": 127,
+          "mean_absolute_difference": 0.08215364652225772,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 27.766790700800435,
+              "independent_mean": 27.771189649992493
+            },
+            "deepseek": {
+              "exported_mean": 23.482173960111904,
+              "independent_mean": 23.765869108412012
+            },
+            "openai": {
+              "exported_mean": 20.41338831886138,
+              "independent_mean": 20.468320217663997
+            },
+            "claude": {
+              "exported_mean": 33.08301857811848,
+              "independent_mean": 33.107071432741826
+            },
+            "grok": {
+              "exported_mean": 32.36230373064273,
+              "independent_mean": 32.34825361123302
+            }
+          }
+        },
+        "21-30": {
+          "comparisons": 150,
+          "exported_mean": 37.91677788668316,
+          "independent_mean": 38.12872498480098,
+          "exact_within_1e-5": 115,
+          "mean_absolute_difference": 0.24611991907319183,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 39.02015700070394,
+              "independent_mean": 38.983096521656286
+            },
+            "deepseek": {
+              "exported_mean": 27.7959271703223,
+              "independent_mean": 27.81554816100253
+            },
+            "openai": {
+              "exported_mean": 28.83617085475296,
+              "independent_mean": 29.009450457055117
+            },
+            "claude": {
+              "exported_mean": 47.10593042611076,
+              "independent_mean": 47.17350132159913
+            },
+            "grok": {
+              "exported_mean": 46.82570398152581,
+              "independent_mean": 47.662028462691836
+            }
+          }
+        },
+        "31-40": {
+          "comparisons": 150,
+          "exported_mean": 33.300814006484366,
+          "independent_mean": 33.48561852756559,
+          "exact_within_1e-5": 101,
+          "mean_absolute_difference": 0.2157830612456635,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 35.49058546430558,
+              "independent_mean": 35.55169905285671
+            },
+            "deepseek": {
+              "exported_mean": 25.57545813479196,
+              "independent_mean": 25.602591217498137
+            },
+            "openai": {
+              "exported_mean": 22.82480547231352,
+              "independent_mean": 22.95890529206654
+            },
+            "claude": {
+              "exported_mean": 42.36642663602081,
+              "independent_mean": 42.459136005162456
+            },
+            "grok": {
+              "exported_mean": 40.24679432498997,
+              "independent_mean": 40.855761070244114
+            }
+          }
+        }
+      }
+    },
+    "extended_with_context": {
+      "comparisons": 600,
+      "exported_mean": 40.3506807200051,
+      "independent_mean": 40.53751515068685,
+      "exact_within_1e-5": 486,
+      "mean_absolute_difference": 0.23107017842941788,
+      "by_model": {
+        "gemini": {
+          "exported_mean": 31.799062636498295,
+          "independent_mean": 31.843916329634624
+        },
+        "deepseek": {
+          "exported_mean": 33.317096387174146,
+          "independent_mean": 33.37249953635308
+        },
+        "openai": {
+          "exported_mean": 42.65857869595288,
+          "independent_mean": 42.91550841642954
+        },
+        "claude": {
+          "exported_mean": 45.15110028506832,
+          "independent_mean": 45.20181721714604
+        },
+        "grok": {
+          "exported_mean": 48.827565595331876,
+          "independent_mean": 49.35383425387096
+        }
+      },
+      "by_domain": {
+        "Chemistry": {
+          "comparisons": 100,
+          "exported_mean": 37.40130835944479,
+          "independent_mean": 37.480945266976235,
+          "exact_within_1e-5": 82,
+          "mean_absolute_difference": 0.12998311073695523,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 28.84712907466663,
+              "independent_mean": 28.920781887958917
+            },
+            "deepseek": {
+              "exported_mean": 29.09924226031287,
+              "independent_mean": 29.023339656996498
+            },
+            "openai": {
+              "exported_mean": 45.75685080965315,
+              "independent_mean": 45.856678343628865
+            },
+            "claude": {
+              "exported_mean": 40.139338679620785,
+              "independent_mean": 40.13933867962078
+            },
+            "grok": {
+              "exported_mean": 43.163980972970535,
+              "independent_mean": 43.464587766676104
+            }
+          }
+        },
+        "Computer Science": {
+          "comparisons": 100,
+          "exported_mean": 39.21976410345539,
+          "independent_mean": 39.2994982607255,
+          "exact_within_1e-5": 78,
+          "mean_absolute_difference": 0.2175278318409805,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 32.2264349245877,
+              "independent_mean": 32.36612518602205
+            },
+            "deepseek": {
+              "exported_mean": 39.992513518872954,
+              "independent_mean": 39.921592017754094
+            },
+            "openai": {
+              "exported_mean": 38.91304961296102,
+              "independent_mean": 39.21948466071926
+            },
+            "claude": {
+              "exported_mean": 40.365635787701436,
+              "independent_mean": 40.36563578770143
+            },
+            "grok": {
+              "exported_mean": 44.60118667315385,
+              "independent_mean": 44.62465365143067
+            }
+          }
+        },
+        "Economics": {
+          "comparisons": 100,
+          "exported_mean": 40.2095459340537,
+          "independent_mean": 40.2904157359639,
+          "exact_within_1e-5": 87,
+          "mean_absolute_difference": 0.08877034493360188,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 33.20379000971671,
+              "independent_mean": 33.2183641096111
+            },
+            "deepseek": {
+              "exported_mean": 24.914611894437556,
+              "independent_mean": 24.92334631143735
+            },
+            "openai": {
+              "exported_mean": 43.10325325903685,
+              "independent_mean": 43.243039846680475
+            },
+            "claude": {
+              "exported_mean": 47.90310949443145,
+              "independent_mean": 47.90310949443144
+            },
+            "grok": {
+              "exported_mean": 51.922965012645925,
+              "independent_mean": 52.16421891765912
+            }
+          }
+        },
+        "Mathematics": {
+          "comparisons": 100,
+          "exported_mean": 45.56544921497201,
+          "independent_mean": 45.99689511385255,
+          "exact_within_1e-5": 82,
+          "mean_absolute_difference": 0.44857527822472465,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 36.71279310042965,
+              "independent_mean": 36.683652663581995
+            },
+            "deepseek": {
+              "exported_mean": 41.438853044981244,
+              "independent_mean": 41.6037237226484
+            },
+            "openai": {
+              "exported_mean": 45.13990542153819,
+              "independent_mean": 45.56793367650491
+            },
+            "claude": {
+              "exported_mean": 50.113834766633005,
+              "independent_mean": 50.34943392301093
+            },
+            "grok": {
+              "exported_mean": 54.42185974127799,
+              "independent_mean": 55.77973158351654
+            }
+          }
+        },
+        "Physics": {
+          "comparisons": 100,
+          "exported_mean": 34.93756053350722,
+          "independent_mean": 35.03735485237803,
+          "exact_within_1e-5": 84,
+          "mean_absolute_difference": 0.1002679543808846,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 25.661596181025292,
+              "independent_mean": 25.698976265758716
+            },
+            "deepseek": {
+              "exported_mean": 26.733324665532887,
+              "independent_mean": 26.764967160549105
+            },
+            "openai": {
+              "exported_mean": 37.91836811095537,
+              "independent_mean": 38.159836373878306
+            },
+            "claude": {
+              "exported_mean": 44.76600600124052,
+              "independent_mean": 44.90409239159655
+            },
+            "grok": {
+              "exported_mean": 39.60850770878201,
+              "independent_mean": 39.65890207010746
+            }
+          }
+        },
+        "Statistics": {
+          "comparisons": 100,
+          "exported_mean": 44.77045617459751,
+          "independent_mean": 45.11998167422488,
+          "exact_within_1e-5": 73,
+          "mean_absolute_difference": 0.40129655045936047,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 34.14263252856379,
+              "independent_mean": 34.17559786487495
+            },
+            "deepseek": {
+              "exported_mean": 37.724032938907364,
+              "independent_mean": 37.99802834873304
+            },
+            "openai": {
+              "exported_mean": 45.120044961572745,
+              "independent_mean": 45.4460775971654
+            },
+            "claude": {
+              "exported_mean": 47.618676980782716,
+              "independent_mean": 47.54929302651515
+            },
+            "grok": {
+              "exported_mean": 59.246893463160944,
+              "independent_mean": 60.43091153383586
+            }
+          }
+        }
+      },
+      "by_token_range": {
+        "1-10": {
+          "comparisons": 150,
+          "exported_mean": 35.53231142715209,
+          "independent_mean": 35.60915578615667,
+          "exact_within_1e-5": 139,
+          "mean_absolute_difference": 0.10154644916149612,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 29.15886603506767,
+              "independent_mean": 29.171554855106127
+            },
+            "deepseek": {
+              "exported_mean": 28.541977005145313,
+              "independent_mean": 28.546084074012906
+            },
+            "openai": {
+              "exported_mean": 40.527974831255975,
+              "independent_mean": 40.76211424251066
+            },
+            "claude": {
+              "exported_mean": 34.17324177738339,
+              "independent_mean": 34.17324177738338
+            },
+            "grok": {
+              "exported_mean": 45.25949748690811,
+              "independent_mean": 45.39278398177026
+            }
+          }
+        },
+        "11-20": {
+          "comparisons": 150,
+          "exported_mean": 35.775697476276534,
+          "independent_mean": 35.92726661023611,
+          "exact_within_1e-5": 133,
+          "mean_absolute_difference": 0.15396822822990788,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 26.190474705096708,
+              "independent_mean": 26.239576580624906
+            },
+            "deepseek": {
+              "exported_mean": 30.027300218754153,
+              "independent_mean": 30.03204018250931
+            },
+            "openai": {
+              "exported_mean": 36.87058531344832,
+              "independent_mean": 37.17761394313451
+            },
+            "claude": {
+              "exported_mean": 40.15049952822571,
+              "independent_mean": 40.159820310705
+            },
+            "grok": {
+              "exported_mean": 45.639627615857776,
+              "independent_mean": 46.02728203420684
+            }
+          }
+        },
+        "21-30": {
+          "comparisons": 150,
+          "exported_mean": 46.935952209048054,
+          "independent_mean": 47.24875719349152,
+          "exact_within_1e-5": 108,
+          "mean_absolute_difference": 0.4225123491290493,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 35.6720945939037,
+              "independent_mean": 35.64179903377192
+            },
+            "deepseek": {
+              "exported_mean": 41.087414090005986,
+              "independent_mean": 41.12869058538899
+            },
+            "openai": {
+              "exported_mean": 49.00587260935521,
+              "independent_mean": 49.32147811923928
+            },
+            "claude": {
+              "exported_mean": 56.62410274989531,
+              "independent_mean": 56.801227149768685
+            },
+            "grok": {
+              "exported_mean": 52.29027700208005,
+              "independent_mean": 53.35059107928871
+            }
+          }
+        },
+        "31-40": {
+          "comparisons": 150,
+          "exported_mean": 43.15876176754374,
+          "independent_mean": 43.3648810128631,
+          "exact_within_1e-5": 106,
+          "mean_absolute_difference": 0.2462536871972183,
+          "by_model": {
+            "gemini": {
+              "exported_mean": 36.1748152119251,
+              "independent_mean": 36.32273484903554
+            },
+            "deepseek": {
+              "exported_mean": 33.61169423479114,
+              "independent_mean": 33.78318330350112
+            },
+            "openai": {
+              "exported_mean": 44.229882029752034,
+              "independent_mean": 44.400827360833695
+            },
+            "claude": {
+              "exported_mean": 49.656557084768856,
+              "independent_mean": 49.67297963072711
+            },
+            "grok": {
+              "exported_mean": 52.12086027648156,
+              "independent_mean": 52.644679920218024
+            }
+          }
+        }
+      }
+    }
+  },
+  "overall": {
+    "comparisons": 2400,
+    "exported_mean": 49.1309858415336,
+    "independent_mean": 49.27618607840387,
+    "exact_within_1e-5": 2107,
+    "mean_absolute_difference": 0.1665555649365757,
+    "by_model": {
+      "gemini": {
+        "exported_mean": 42.94939656299835,
+        "independent_mean": 43.00648694333022
+      },
+      "deepseek": {
+        "exported_mean": 43.565308642314854,
+        "independent_mean": 43.731163461147
+      },
+      "openai": {
+        "exported_mean": 51.132463480419005,
+        "independent_mean": 51.35567394127286
+      },
+      "claude": {
+        "exported_mean": 53.518014102326504,
+        "independent_mean": 53.57281731934769
+      },
+      "grok": {
+        "exported_mean": 54.48974641960929,
+        "independent_mean": 54.71478872692157
+      }
+    }
+  }
+}

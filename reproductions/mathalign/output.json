@@ -1,0 +1,636 @@
+{
+  "attribution": "Codex (OpenAI), retrieval harness, fixture and extraction baseline; AutoMATES, original scorer",
+  "status": "partial reproduction (upstream scorer on project data)",
+  "source": "https://raw.githubusercontent.com/ml4ai/automates/8de5be301e86b6297a4d4e58bec8ffe275c14771/src/apps/pdfalign/align_latex/evaluate_alignments.py",
+  "source_commit": "8de5be301e86b6297a4d4e58bec8ffe275c14771",
+  "source_git_blob": "87ead87d39970162eef1ae21e6cf56b7249fa7fd",
+  "python": "3.9.6",
+  "fixture_count": 7,
+  "scope_results": {
+    "none": {
+      "gold_count": 11,
+      "prediction_count": 11,
+      "metrics": {
+        "strict_joint": {
+          "precision": 0.18181818181818182,
+          "recall": 0.18181818181818182,
+          "f1": 0.18181818181818182,
+          "original_counts": "tp:2, fp:9, fn:9"
+        },
+        "strict_segmentation": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091,
+          "original_counts": "tp:10, fp:1, fn:1"
+        },
+        "lenient_joint": {
+          "precision": 0.18181818181818182,
+          "recall": 0.18181818181818182,
+          "f1": 0.18181818181818182,
+          "original_counts": "tp:2, fp:9, fn:9"
+        },
+        "lenient_segmentation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "original_counts": "tp:11, fp:0, fn:0"
+        },
+        "soft_joint": {
+          "precision": 0.18181818181818182,
+          "recall": 0.18181818181818182,
+          "f1": 0.18181818181818182,
+          "original_counts": "tp:2, fp:9, fn:9"
+        },
+        "soft_segmentation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "original_counts": "tp:11, fp:0, fn:0"
+        }
+      },
+      "cases": [
+        {
+          "id": "c01",
+          "predictions": [
+            {
+              "id": "V",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "T",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "V",
+              "description": "a vector space"
+            },
+            {
+              "id": "T",
+              "description": "a linear projection from V to V"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "predictions": [
+            {
+              "id": "U",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "W",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "V",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "U",
+              "description": "subspaces of the vector space V"
+            },
+            {
+              "id": "W",
+              "description": "subspaces of the vector space V"
+            },
+            {
+              "id": "V",
+              "description": "vector space"
+            }
+          ]
+        },
+        {
+          "id": "c04",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a finite set"
+            }
+          ]
+        },
+        {
+          "id": "c05",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a real square matrix"
+            }
+          ]
+        },
+        {
+          "id": "c06",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a real number"
+            }
+          ]
+        },
+        {
+          "id": "c07",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ]
+        },
+        {
+          "id": "c10",
+          "predictions": [
+            {
+              "id": "f",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "x",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "f(x)",
+              "description": "a real-valued function defined for real x other than minus two"
+            },
+            {
+              "id": "x",
+              "description": "<<NO_DESC>>"
+            }
+          ]
+        }
+      ]
+    },
+    "neighboring": {
+      "gold_count": 11,
+      "prediction_count": 11,
+      "metrics": {
+        "strict_joint": {
+          "precision": 0.18181818181818182,
+          "recall": 0.18181818181818182,
+          "f1": 0.18181818181818182,
+          "original_counts": "tp:2, fp:9, fn:9"
+        },
+        "strict_segmentation": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091,
+          "original_counts": "tp:10, fp:1, fn:1"
+        },
+        "lenient_joint": {
+          "precision": 0.2727272727272727,
+          "recall": 0.2727272727272727,
+          "f1": 0.2727272727272727,
+          "original_counts": "tp:3, fp:8, fn:8"
+        },
+        "lenient_segmentation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "original_counts": "tp:11, fp:0, fn:0"
+        },
+        "soft_joint": {
+          "precision": 0.2727272727272727,
+          "recall": 0.2727272727272727,
+          "f1": 0.2727272727272727,
+          "original_counts": "tp:3, fp:8, fn:8"
+        },
+        "soft_segmentation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "original_counts": "tp:11, fp:0, fn:0"
+        }
+      },
+      "cases": [
+        {
+          "id": "c01",
+          "predictions": [
+            {
+              "id": "V",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "T",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "V",
+              "description": "a vector space"
+            },
+            {
+              "id": "T",
+              "description": "a linear projection from V to V"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "predictions": [
+            {
+              "id": "U",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "W",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "V",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "U",
+              "description": "subspaces of the vector space V"
+            },
+            {
+              "id": "W",
+              "description": "subspaces of the vector space V"
+            },
+            {
+              "id": "V",
+              "description": "vector space"
+            }
+          ]
+        },
+        {
+          "id": "c04",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a finite set"
+            }
+          ]
+        },
+        {
+          "id": "c05",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a real square matrix"
+            }
+          ]
+        },
+        {
+          "id": "c06",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "a real number and the vertical bars denote absolute value"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a real number"
+            }
+          ]
+        },
+        {
+          "id": "c07",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ]
+        },
+        {
+          "id": "c10",
+          "predictions": [
+            {
+              "id": "f",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "x",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "f(x)",
+              "description": "a real-valued function defined for real x other than minus two"
+            },
+            {
+              "id": "x",
+              "description": "<<NO_DESC>>"
+            }
+          ]
+        }
+      ]
+    },
+    "prior": {
+      "gold_count": 11,
+      "prediction_count": 11,
+      "metrics": {
+        "strict_joint": {
+          "precision": 0.5454545454545454,
+          "recall": 0.5454545454545454,
+          "f1": 0.5454545454545454,
+          "original_counts": "tp:6, fp:5, fn:5"
+        },
+        "strict_segmentation": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9090909090909091,
+          "f1": 0.9090909090909091,
+          "original_counts": "tp:10, fp:1, fn:1"
+        },
+        "lenient_joint": {
+          "precision": 0.7272727272727273,
+          "recall": 0.7272727272727273,
+          "f1": 0.7272727272727273,
+          "original_counts": "tp:8, fp:3, fn:3"
+        },
+        "lenient_segmentation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "original_counts": "tp:11, fp:0, fn:0"
+        },
+        "soft_joint": {
+          "precision": 0.7272727272727273,
+          "recall": 0.7272727272727273,
+          "f1": 0.7272727272727273,
+          "original_counts": "tp:8, fp:3, fn:3"
+        },
+        "soft_segmentation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "original_counts": "tp:11, fp:0, fn:0"
+        }
+      },
+      "cases": [
+        {
+          "id": "c01",
+          "predictions": [
+            {
+              "id": "V",
+              "description": "a vector space"
+            },
+            {
+              "id": "T",
+              "description": "a linear projection from V to V"
+            }
+          ],
+          "gold": [
+            {
+              "id": "V",
+              "description": "a vector space"
+            },
+            {
+              "id": "T",
+              "description": "a linear projection from V to V"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "predictions": [
+            {
+              "id": "U",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "W",
+              "description": "<<NO_DESC>>"
+            },
+            {
+              "id": "V",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "U",
+              "description": "subspaces of the vector space V"
+            },
+            {
+              "id": "W",
+              "description": "subspaces of the vector space V"
+            },
+            {
+              "id": "V",
+              "description": "vector space"
+            }
+          ]
+        },
+        {
+          "id": "c04",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "a finite set"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a finite set"
+            }
+          ]
+        },
+        {
+          "id": "c05",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "a real square matrix"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a real square matrix"
+            }
+          ]
+        },
+        {
+          "id": "c06",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "a real number and the vertical bars denote absolute value"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "a real number"
+            }
+          ]
+        },
+        {
+          "id": "c07",
+          "predictions": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "A",
+              "description": "<<NO_DESC>>"
+            }
+          ]
+        },
+        {
+          "id": "c10",
+          "predictions": [
+            {
+              "id": "f",
+              "description": "a real-valued function defined for real x other than minus two"
+            },
+            {
+              "id": "x",
+              "description": "<<NO_DESC>>"
+            }
+          ],
+          "gold": [
+            {
+              "id": "f(x)",
+              "description": "a real-valued function defined for real x other than minus two"
+            },
+            {
+              "id": "x",
+              "description": "<<NO_DESC>>"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "matcher_probes": [
+    {
+      "id": "extra-definition-word",
+      "gold": {
+        "id": "x",
+        "description": "mass"
+      },
+      "prediction": {
+        "id": "x",
+        "description": "positive mass"
+      },
+      "original_upstream_matches": {
+        "strict": false,
+        "lenient": true,
+        "soft": true
+      }
+    },
+    {
+      "id": "compound-identifier",
+      "gold": {
+        "id": "f(x)",
+        "description": "function"
+      },
+      "prediction": {
+        "id": "f",
+        "description": "function"
+      },
+      "original_upstream_matches": {
+        "strict": false,
+        "lenient": true,
+        "soft": true
+      }
+    },
+    {
+      "id": "contradictory-description",
+      "gold": {
+        "id": "T",
+        "description": "linear map"
+      },
+      "prediction": {
+        "id": "T",
+        "description": "nonlinear map"
+      },
+      "original_upstream_matches": {
+        "strict": false,
+        "lenient": true,
+        "soft": true
+      }
+    },
+    {
+      "id": "wrong-identifier",
+      "gold": {
+        "id": "x",
+        "description": "mass"
+      },
+      "prediction": {
+        "id": "y",
+        "description": "mass"
+      },
+      "original_upstream_matches": {
+        "strict": false,
+        "lenient": false,
+        "soft": false
+      }
+    },
+    {
+      "id": "missing-description",
+      "gold": {
+        "id": "x",
+        "description": "mass"
+      },
+      "prediction": {
+        "id": "x",
+        "description": "<<NO_DESC>>"
+      },
+      "original_upstream_matches": {
+        "strict": false,
+        "lenient": false,
+        "soft": false
+      }
+    }
+  ]
+}

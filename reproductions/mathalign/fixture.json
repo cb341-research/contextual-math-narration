@@ -1,0 +1,20 @@
+{
+  "attribution": "Codex (OpenAI), manually annotated project fixtures and original evaluator probes",
+  "source": "corpus/cases.json, English preceding input; independently selected identifier-description spans from supplied context",
+  "cases": [
+    {"id": "c01", "gold": [{"id": "V", "description": "a vector space"}, {"id": "T", "description": "a linear projection from V to V"}]},
+    {"id": "c02", "gold": [{"id": "U", "description": "subspaces of the vector space V"}, {"id": "W", "description": "subspaces of the vector space V"}, {"id": "V", "description": "vector space"}]},
+    {"id": "c04", "gold": [{"id": "A", "description": "a finite set"}]},
+    {"id": "c05", "gold": [{"id": "A", "description": "a real square matrix"}]},
+    {"id": "c06", "gold": [{"id": "A", "description": "a real number"}]},
+    {"id": "c07", "gold": [{"id": "A", "description": "<<NO_DESC>>"}]},
+    {"id": "c10", "gold": [{"id": "f(x)", "description": "a real-valued function defined for real x other than minus two"}, {"id": "x", "description": "<<NO_DESC>>"}]}
+  ],
+  "matcher_probes": [
+    {"id": "extra-definition-word", "gold": {"id": "x", "description": "mass"}, "prediction": {"id": "x", "description": "positive mass"}},
+    {"id": "compound-identifier", "gold": {"id": "f(x)", "description": "function"}, "prediction": {"id": "f", "description": "function"}},
+    {"id": "contradictory-description", "gold": {"id": "T", "description": "linear map"}, "prediction": {"id": "T", "description": "nonlinear map"}},
+    {"id": "wrong-identifier", "gold": {"id": "x", "description": "mass"}, "prediction": {"id": "y", "description": "mass"}},
+    {"id": "missing-description", "gold": {"id": "x", "description": "mass"}, "prediction": {"id": "x", "description": "<<NO_DESC>>"}}
+  ]
+}
