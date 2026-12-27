@@ -14,11 +14,11 @@ The same printed expression supports different mathematical interpretations unde
 
 | ID / page | Symbolic representation | Interpretation 1 | Interpretation 2 | Interpretation 3 | Without disambiguating context |
 | --- | --- | --- | --- | --- | --- |
-| A01 · 1 | `f⁻¹(y)` | The unique input mapped to y (f is bijective). | One divided by f(y) (pointwise multiplicative inverse convention). | The set of inputs mapped to y (fiber or singleton-preimage convention). | Operation and result type unresolved. |
-| A02 · 2 | `\|A\| = 3` | Set A has three elements (finite-set context). | Determinant of A is three (square-matrix context). | Absolute value of A is three (real-number context). | Retain the visible bars and mark the ambiguity. |
-| A03 · 3 | `x′ = 2` | The time derivative of x is two (differentiation convention). | The state value after a transition is two (primed-state convention). | | Role of the prime unresolved. |
-| A04 · 4 | `A ⊂ B` | A is a proper subset of B (strict convention). | A is a subset of B, allowing equality (inclusive convention). | | Inclusion is established. Strictness is unresolved. |
-| A05 · 5 | `A²` | Matrix A multiplied by itself (square matrix). | Ordered pairs of elements of A (Cartesian square of a set). | | Object type and operation unresolved. |
+| A01 · 1 | $f^{-1}(y)$ | Unique $x$ with $f(x)=y$ ($f$ bijective). | $\frac{1}{f(y)}$ (pointwise multiplicative inverse convention). | $\{x\in X:f(x)=y\}$ (fiber or singleton-preimage convention). | Operation and result type unresolved. |
+| A02 · 2 | $\lvert A\rvert=3$ | Cardinality $\#A=3$ (finite-set context). | $\det(A)=3$ (square-matrix context). | Absolute value, $A\in\{-3,3\}$ (real-number context). | Retain the visible bars and mark the ambiguity. |
+| A03 · 3 | $x'=2$ | $\frac{dx}{dt}=2$ (differentiation convention). | $x_{\mathrm{next}}=2$ (primed-state convention). | | Role of the prime unresolved. |
+| A04 · 4 | $A\subset B$ | $A\subseteq B$ and $A\ne B$ (strict convention). | $A\subseteq B$ (inclusive convention). | | Inclusion is established. Strictness is unresolved. |
+| A05 · 5 | $A^2$ | $AA$ (matrix multiplication, square matrix). | $A\times A=\{(a,b):a,b\in A\}$ (Cartesian square of a set). | | Object type and operation unresolved. |
 
 ### Structure and communicative focus
 
@@ -26,12 +26,12 @@ These representations also admit different faithful readings according to the in
 
 | ID / page | Symbolic or visual representation | Reading 1: reconstruct structure | Reading 2: explain relationship or meaning | Reading 3: alternative focus | Ambiguity or limitation |
 | --- | --- | --- | --- | --- | --- |
-| S01 · 6 | `(1 + x/y)/z`, y,z ≠ 0 | Outer numerator one plus x divided by y; outer denominator z; both nonzero conditions. | Divide x by y, add one, then divide by z. | | “One plus x over y over z” under-specifies grouping. Flattened text can lose the fraction boundaries. |
-| S02 · 7 | `∀x ∈ ℝ, ∃y ∈ ℝ: y > x` | For every real x, there exists a real y greater than x. | The real numbers have no greatest element. | | The compact reading hides quantifier syntax. Reversing their order changes the claim. |
-| G01 · 8 | [Change-of-basis diagram](sources/change-of-basis-user.png) | Describe the four states and arrows P, M, P⁻¹ and M′. | Convert coordinates, apply M and return to the new basis. | Both paths represent the same underlying linear map, with M′ = P⁻¹MP. | The diagram alone cannot establish that the author intended to teach eigenvalue invariance. |
-| G02 · 9 | [Directed diamond graph](figures/diamond.svg) | A → B → D and A → C → D. | Two possible routes to D (transition-edge semantics). | D requires both B and C (mandatory-prerequisite semantics). | Graph topology establishes the paths. Edge meaning requires a legend or context. |
-| G03 · 10 | [Plot of y = x²](figures/square-plot.svg) | Upward-opening parabola through the origin on [−2,2]. | Opposite inputs have the same output. | Minimum displayed value zero at x = 0. | Several supported mathematical features compete for explanatory focus. The author's priority remains unknown. |
-| G04 · 11 | [Set-distributivity proof tree](sources/proof-tree-user.png) | Follow premises, inference rules, branch assumptions and discharge. | Both branches use the same membership argument pattern. | Reverse inclusion follows by cases; together the inclusions give equality. | Compression loses individual inference details. The author may intend the symmetry, the theorem, or the full derivation. |
+| S01 · 6 | $\frac{1+\frac{x}{y}}{z}$, $y,z\ne0$ | Outer numerator $1+\frac{x}{y}$, denominator $z$, and both nonzero conditions. | Compute $u=\frac{x}{y}$, then $v=1+u$, then $\frac{v}{z}$. | | “One plus x over y over z” could also express $1+\frac{x}{yz}$. Flattened text can lose the fraction boundaries. |
+| S02 · 7 | $\forall x\in\mathbb{R}\;\exists y\in\mathbb{R}:y>x$ | For every real $x$, there exists a real $y>x$. | No greatest real element: $\neg\exists m\in\mathbb{R}\;\forall x\in\mathbb{R}:x\le m$. | | The compact reading hides quantifier syntax. $\exists y\in\mathbb{R}\;\forall x\in\mathbb{R}:y>x$ reverses the order and changes the claim. |
+| G01 · 8 | [Change-of-basis diagram](sources/change-of-basis-user.png), $M'=P^{-1}MP$ | New $\xrightarrow{P}$ standard $\xrightarrow{M}$ transformed standard $\xrightarrow{P^{-1}}$ transformed new, or direct $M'$. | Convert coordinates, apply $M$ and return to the new basis. | Both paths represent the same underlying linear map, with $M'=P^{-1}MP$. | The diagram alone cannot establish that the author intended to teach eigenvalue invariance. |
+| G02 · 9 | [Directed diamond graph](figures/diamond.svg), $A\to B\to D$, $A\to C\to D$ | Two directed paths from $A$ to $D$. | Alternative routes via $B$ or $C$ (transition-edge semantics). | $D$ requires both $B$ and $C$ (mandatory-prerequisite semantics). | Graph topology establishes the paths. Edge meaning requires a legend or context. |
+| G03 · 10 | [Function plot](figures/square-plot.svg), $f(x)=x^2$, $x\in[-2,2]$ | Upward-opening parabola through $(0,0)$ on $[-2,2]$. | Even symmetry, $f(-x)=f(x)$. | $\min_{x\in[-2,2]} f(x)=f(0)=0$. | Several supported mathematical features compete for explanatory focus. The author's priority remains unknown. |
+| G04 · 11 | [Set-distributivity proof tree](sources/proof-tree-user.png), $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$ | Follow premises, inference rules, branch assumptions and discharge. | Both cases, $x\in A\cap B$ and $x\in A\cap C$, establish $x\in A\cap(B\cup C)$. | Prove $\supseteq$ by cases, then combine $\subseteq$ and $\supseteq$ to obtain equality. | Compression loses individual inference details. The author may intend the symmetry, the theorem, or the full derivation. |
 
 The [visual atlas](examples.pdf) expands each row into the complete English transcript candidates, explicit source evidence, and a question for the author. The JSON includes their German versions.
 

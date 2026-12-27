@@ -16,11 +16,11 @@ A mathematical representation can carry information in three distinct ways. Iden
 
 | Representation | Plausible interpretations or readings | Research problem |
 | --- | --- | --- |
-| `f⁻¹(y)` | Inverse function, pointwise reciprocal, or preimage under different conventions. | Ground the mathematical meaning in the appropriate definition and object type. |
-| Nested fractions | Describe numerator and denominator, or explain the calculation in order. | Linearize grouping while preserving precedence and hypotheses. |
-| [Directed graph](examples/figures/diamond.svg) | Two alternative routes, or two mandatory prerequisites under different edge semantics. | Distinguish observable topology from the meaning assigned to its edges. |
-| [Change-of-basis diagram](examples/sources/change-of-basis-user.png) | Reconstruct arrows, explain the computation, or describe the equivalence of the paths. | Identify the relationships that matter for a requested explanation. |
-| [Set-distributivity proof tree](examples/sources/proof-tree-user.png) | List inferences, explain the parallel branch pattern, or state the proof strategy. | Preserve dependencies while studying which visual patterns can be communicated efficiently in linear text. |
+| $f^{-1}(y)$ | A unique input $x$ with $f(x)=y$, the reciprocal $\frac{1}{f(y)}$, or the preimage $\{x\in X:f(x)=y\}$ under different conventions. | Ground the mathematical meaning in the appropriate definition and object type. |
+| $\frac{1+\frac{x}{y}}{z}$ | Describe the numerator $1+\frac{x}{y}$ and denominator $z$, or explain the calculation in order. | Linearize grouping while preserving precedence and hypotheses. |
+| [Directed graph](examples/figures/diamond.svg), $A\to B\to D$, $A\to C\to D$ | Two alternative routes, or two mandatory prerequisites under different edge semantics. | Distinguish observable topology from the meaning assigned to its edges. |
+| [Change-of-basis diagram](examples/sources/change-of-basis-user.png), $M'=P^{-1}MP$ | Reconstruct arrows, explain the computation, or describe the equivalence of the paths. | Identify the relationships that matter for a requested explanation. |
+| [Set-distributivity proof tree](examples/sources/proof-tree-user.png), $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$ | List inferences, explain the parallel branch pattern, or state the proof strategy. | Preserve dependencies while studying which visual patterns can be communicated efficiently in linear text. |
 
 The [full comparison tables](examples/README.md#compare-interpretations-at-a-glance) and visual atlas make these differences explicit. They supply concrete research examples rather than a single canonical reading for each representation.
 
