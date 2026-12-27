@@ -7,7 +7,7 @@ Short, compiled Typst documents describe the first iteration of the project. The
 | [Contextual mathematical narration — first iteration](iteration-1.pdf) | Two-page overview of the problem, common benchmark, key failures and proposed Zotero direction. | [Typst](iteration-1.typ) |
 | [Experiment notes](experiments.pdf) | Two-page record of the structural, extraction, local model, plugin lexical and synthesis experiments. | [Typst](experiments.typ) |
 
-The first report includes a plot of [mean completed transcript word counts](../benchmarks/word-count.svg). The figure and [summary data](summary.json) are generated from actual benchmark results. The full attempt records, status counts, timings and evaluation caveats are in [Benchmarks](../benchmarks/README.md).
+The first report includes a plot of [mean completed transcript word counts](../benchmarks/word-count.svg). The [context-probe plot](../benchmarks/context-probes.svg) additionally shows the recorded lexical checks by context scope. The figures and [summary data](summary.json) are generated from actual benchmark results. The full attempt records, status counts, timings and evaluation caveats are in [Benchmarks](../benchmarks/README.md).
 
 ## Build
 

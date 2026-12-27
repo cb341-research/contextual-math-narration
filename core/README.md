@@ -37,6 +37,27 @@ The second return value records which rule or fallback was selected.
 
 Supported rules include simple barred quantities, kernel/image direct sums, rank-nullity, ordinary subspace sums and the JavaScript Set/spread idiom. German inputs can use a localized source string where the corpus supplies one.
 
+## How context changes the output
+
+```mermaid
+flowchart TD
+    A["Source expression and permitted preceding text"] --> B["Recognize limited syntax patterns"]
+    B -->|"Barred quantity"| C{"Unique meaning cue?"}
+    C -->|Yes| D["Explicit cardinality, determinant or absolute-value reading"]
+    C -->|No| E["Retain bars and state ambiguity"]
+    B -->|"Other recognized pattern"| F["Pattern-specific spoken transcript"]
+    B -->|"No matching rule"| G{"Structural reading available?"}
+    G -->|Yes| H["MathSpeak fallback"]
+    G -->|No| I["Literal fallback"]
+    D --> J["Transcript and decision"]
+    E --> J
+    F --> J
+    H --> J
+    I --> J
+```
+
+The diagram follows the current `contextual` function. Each path returns the text and a decision label. 🤖 Diagram authored by Codex (OpenAI).
+
 ## Limits and evaluation
 
 Keyword cues do not reliably handle negation, scope shadowing or irrelevant mentions. The rule provider was developed against the same corpus used for evaluation. Its controlled results demonstrate context responsiveness within those examples. Arbitrary notation and complete proof interpretation require broader analysis.

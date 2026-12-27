@@ -11,6 +11,21 @@ The shared benchmark records 48 structural transcripts and 40 unsupported attemp
 - [Raw SRE outputs](../../benchmarks/sre-results.json) include MathML, transcript and separate conversion/setup/generation timings.
 - [Common benchmark](../../benchmarks/README.md) compares these readings with literal and contextual alternatives.
 
+## Processing stages
+
+```mermaid
+flowchart LR
+    L["Standalone LaTeX"] --> M["MathJax 3.2.2"]
+    M --> X["MathML tree"]
+    X --> S["Speech Rule Engine 4.1.6"]
+    S --> MS["MathSpeak"]
+    S --> CS["ClearSpeak"]
+    MS --> T["Recorded transcript"]
+    CS --> T
+```
+
+MathML conversion, SRE setup and speaking rule execution are timed separately. The run supplies no document context. 🤖 Diagram authored by Codex (OpenAI).
+
 ## Reproduce
 
 Pinned dependencies in the [package manifest](package.json) and [lockfile](package-lock.json): MathJax 3.2.2 and Speech Rule Engine 4.1.6. Node 25.9.0, npm 11.12.1. Sources and API: [Speech Rule Engine](https://github.com/zorkow/speech-rule-engine), [MathJax](https://github.com/mathjax/MathJax-src). The installed SRE README documents `setupEngine`, `engineReady`, `toSpeech`, and locale/domain/style options. `node_modules/.bin/sre --locale de --opt` lists both German MathSpeak and ClearSpeak support. Both languages use default styles.

@@ -1,7 +1,7 @@
 # Codex (OpenAI), AI author
 PYTHON ?= python3
 TYPST ?= typst
-.PHONY: all setup check benchmark summary demo audio report run
+.PHONY: all setup check benchmark summary demo audio report figures run
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -10,6 +10,9 @@ benchmark:
 	$(MAKE) summary
 summary:
 	$(PYTHON) scripts/summarize.py
+figures: summary
+	pdftoppm -f 1 -l 1 -r 144 -png -singlefile reproductions/pdf-extraction/sample.pdf reproductions/pdf-extraction/sample-preview
+
 demo: summary
 	$(PYTHON) scripts/build-demo.py
 audio:

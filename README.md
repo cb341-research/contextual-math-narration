@@ -4,6 +4,17 @@ How should a document reader pronounce mathematical notation when its meaning de
 
 Consider `|A| = 3`. Depending on the document, this might mean that a set has three elements, the determinant of a matrix equals three, or a real number has absolute value three. A reader needs the preceding discourse to select the intended meaning. If that information is unavailable, an explicit ambiguity is a faithful outcome.
 
+```mermaid
+flowchart LR
+    F["Expression |A| = 3"]
+    F -->|"Finite set context"| S["Cardinality of A is 3"]
+    F -->|"Square matrix context"| M["Determinant of A is 3"]
+    F -->|"Real number context"| R["Absolute value of A is 3"]
+    F -->|"Insufficient context"| U["Meaning of the bars is ambiguous"]
+```
+
+*Conceptual illustration of cases c04–c07; AI author: Codex (OpenAI).*
+
 ## Explore the project
 
 Start with the [interactive demonstration](demos/index.html). Select cases c04–c07 to compare the same expression under different contexts. Switch between English and German, compare reference readings with generated transcripts, and optionally listen to the result. The demo includes recorded speech samples and works directly from the checked-in files.

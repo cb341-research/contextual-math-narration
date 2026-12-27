@@ -6,7 +6,8 @@ These Python scripts turn the recorded experiments into the static demo, figures
 | --- | --- | --- |
 | `make setup` | `npm ci` in the Speech Rule Engine reproduction | Pinned structural baseline dependencies. |
 | `make benchmark` | [benchmarks/run.py](../benchmarks/run.py), [summarize.py](summarize.py) | Fresh deterministic outputs, recorded model attempts if available, summary and plot. |
-| `make summary` | [summarize.py](summarize.py) | [summary.json](../reports/summary.json), [word-count.svg](../benchmarks/word-count.svg). |
+| `make summary` | [summarize.py](summarize.py) | [summary.json](../reports/summary.json), [word-count.svg](../benchmarks/word-count.svg) and [context-probes.svg](../benchmarks/context-probes.svg). |
+| `make figures` | Summary generation and Poppler `pdftoppm` | Benchmark figures and [PDF fixture preview](../reproductions/pdf-extraction/sample-preview.png). |
 | `make demo` | [build-demo.py](build-demo.py) | [data.js](../demos/data.js) containing current corpus, results, summary and speech samples. |
 | `make audio` | [generate-audio.py](generate-audio.py) | Two local macOS samples and their [manifest](../demos/audio/manifest.json). |
 | `make report` | Summary generation and Typst compilation | Compiled [reports](../reports/README.md). |

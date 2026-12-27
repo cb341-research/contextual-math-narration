@@ -6,7 +6,22 @@ PDF text may preserve individual mathematical symbols while losing their spatial
 
 ## Inspect the same formula across extraction modes
 
-Open the [one-page PDF](sample.pdf) and its [Typst source](sample.typ). Compare the fraction and quantifier expressions against these recorded extraction outputs:
+Open the [one-page PDF](sample.pdf) and its [Typst source](sample.typ). The rendered page makes the inner and outer fraction bars visible:
+
+![Rendered one-page Typst PDF fixture showing nested fraction and quantifiers](sample-preview.png)
+
+*Rendered source fixture by Codex (OpenAI), using Poppler at 144 DPI.*
+
+Compare the visual fraction against the recorded plain-text output, which joins the inner numerator and denominator as adjacent mathematical letters:
+
+```text
+𝑓(𝑥, 𝑦, 𝑧) =
+
+1 + 𝑥𝑦
+𝑧
+```
+
+The layout and raw variants are also available:
 
 | Mode | Output |
 | --- | --- |
@@ -36,7 +51,7 @@ Install Python 3.9+, Typst 0.15.0 and Poppler (the recorded version is 26.02.0).
 python3 reproductions/pdf-extraction/run.py
 ```
 
-The script compiles the authored fixture and records all three text extraction modes. Extraction timing includes subprocess startup. The probe covers a single born-digital page; OCR, visual recognition and verbalization require separate experiments.
+The script compiles the authored fixture and records all three text extraction modes. Run `make figures` afterward to regenerate the rendered page preview and benchmark plots. Extraction timing includes subprocess startup. The probe covers a single born-digital page; OCR, visual recognition and verbalization require separate experiments.
 
 [Back to reproduction studies](../README.md)
 

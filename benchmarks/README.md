@@ -21,6 +21,12 @@ The structural harness supports standalone LaTeX, accounting for its unsupported
 
 Word counts measure length, and generation timings are conditioned on the invocation being measured. A concise output can omit mathematical content, while a detailed one can help a listener reconstruct structure.
 
+## Context and lexical probes
+
+![Targeted lexical probe counts by preceding-context scope and language](context-probes.svg)
+
+This figure uses the recorded counts for both languages. The probes target specific lexical cues and were designed on the development corpus. They are a limited measure of contextual responsiveness.
+
 ## Selected findings
 
 - The four identical vertical-bar inputs receive the same absolute-value interpretation from the default SRE baseline. Contextual rules select determinant or absolute value from neighboring prose, cardinality from an earlier definition, and explicitly mark ambiguity where context is insufficient.
@@ -51,6 +57,7 @@ make check
 | [ollama-raw-results.json](ollama-raw-results.json) | Eight separate raw ChatML recovery requests with response-format failure classification. |
 | [claim-review.md](claim-review.md) | Qualitative AI review of selected claim elements and a proposed listening assessment. |
 | [word-count.svg](word-count.svg) | Generated mean word-count visualization. |
+| [context-probes.svg](context-probes.svg) | Recorded targeted lexical probe counts by context scope and language. |
 | [run.py](run.py) | Common benchmark runner, lexical probes and grouped summary. |
 
 ## Evaluation protocol
