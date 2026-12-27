@@ -33,7 +33,9 @@ An authored Typst fixture contains direct sum, quantifier and nested fraction ex
 
 Ollama 0.40.14 serves installed Qwen3 4B Q4_K_M via local loopback. The initial recovered eight-request test uses identical vertical-bar expressions, English/German, no context or prior-plus-neighboring context, fixed seed 42, temperature zero and 120 output tokens. All eight public responses reached the length cap. Median end-to-end request time was 3.69 seconds. First response text arrived at a median 195 milliseconds. The installed template opens a thinking block even when the user-level prompt and API request discourage it.
 
-🤖 A response that ends at the token cap and contains planning prose is marked failed. The test exposes a template/configuration issue. It does not establish the model's mathematical capability after the configuration is corrected.
+A separate raw ChatML recovery trial closes an empty thinking block, prefills a transcript label and uses the same eight input conditions. Five requests reach the output cap. Three terminate normally but include duplicated speech or formatting commentary. None meets the single-transcript interface. Median request time is 3.87 s and median first response text is 207 ms. The recovery outputs and exact prompts are preserved separately.
+
+🤖 A response that ends at the token cap or contains planning prose is marked failed. The test exposes a template/configuration issue. It does not establish the model's mathematical capability after the configuration is corrected.
 
 = Existing plugin lexical tier
 

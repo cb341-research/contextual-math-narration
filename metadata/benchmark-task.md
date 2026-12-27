@@ -24,3 +24,11 @@ Formula-level rule engines can preserve nested structure, yet assign the wrong m
 ## Recovered model rerun
 
 `python3 /tmp/narration-bench-backup/reproductions/ollama-qwen3/run.py --start-server --corpus /tmp/narration-bench-backup/cases.json --cases c04 c06 --scopes none prior --output /tmp/narration-bench-backup/benchmarks/ollama-results.json` completed all 8 attempts with actual responses (2 cases × 2 languages × 2 preceding-context scopes), all with output budget exhaustion. Median wall time 3691.4509165 ms, median first response text 194.788354 ms. The rerun's exact public response text and prompt/configuration are retained. The process was stopped by the runner. Combined benchmark includes these unsuccessful model rows explicitly.
+
+## Raw recovery follow-up
+
+Exact delegated task:
+
+> One final timeboxed local-model recovery attempt, if feasible within 2 minutes: use raw ChatML prompt with Qwen3 prefilled closed empty think block to bypass broken template (or validated native raw completion). Run small identical c04/c06 EN/DE none/prior pilot, preserve separate actual raw outputs/params and limit, record success/failure honestly. Keep existing failed artifacts unchanged; only merge valid new rows after checking statuses and corpus SHA, distinguish method id. If blocked or too expensive, stop with exact reason. Back up before syncing. No commits.
+
+Eight requests completed. Five hit the length limit and three had invalid format. No clean outputs were accepted or merged. Corpus SHA-256 matches original common benchmark and original model pilot. Exact prompts, timing, response text, options and reproduction command are in the separate raw-pilot artifacts.

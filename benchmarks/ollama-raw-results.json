@@ -1,0 +1,225 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "model": "qwen3:4b",
+  "endpoint": "http://127.0.0.1:11435",
+  "corpus_sha256": "b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01",
+  "prompt_template": "/no_think\nWrite a spoken mathematical or technical transcript in {language}. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\n{context}\nSource ({format}):\n{source}",
+  "raw_chatml_template": "<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+  "options": {
+    "raw": true,
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 120,
+    "num_ctx": 2048,
+    "stop": [
+      "<|im_end|>",
+      "<|im_start|>"
+    ]
+  },
+  "results": [
+    {
+      "case_id": "c04",
+      "language": "en",
+      "scope": "none",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in English. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\n(none)\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "The cardinality of set A is equal to 3.\n\nWait, the problem says \"Return only the transcript, without commentary, markdown or reasoning.\" So I need to make sure I'm following the instructions precisely.\n\nLet me re-read the problem:\n\n\"Write a spoken mathematical or technical transcript in English. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\"\n\nThe",
+      "elapsed_ms": 5489.383292,
+      "first_token_ms": 1877.079875,
+      "done_reason": "length",
+      "model_metrics": {
+        "total_duration": 5487684792,
+        "load_duration": 1551490917,
+        "prompt_eval_count": 104,
+        "prompt_eval_duration": 320124000,
+        "eval_count": 120,
+        "eval_duration": 3612759000
+      },
+      "transport_status": "error",
+      "validation": "incomplete_generation"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "scope": "prior",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in English. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\nA is a finite set; vertical bars denote cardinality throughout this section.\nWe obtain the following value.\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "The cardinality of set A is equal to 3.\n</think>\n\nThe cardinality of set A is equal to 3.",
+      "elapsed_ms": 959.152875,
+      "first_token_ms": 203.05037500000012,
+      "done_reason": "stop",
+      "model_metrics": {
+        "total_duration": 957150083,
+        "load_duration": 2362875,
+        "prompt_eval_count": 122,
+        "prompt_eval_duration": 188757000,
+        "eval_count": 27,
+        "eval_duration": 755082000
+      },
+      "transport_status": "ok",
+      "validation": "format_error"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "scope": "none",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in Swiss Standard German. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\n(none)\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "|A| = 3\n\nExplanation: The user requested a spoken mathematical transcript in Swiss Standard German. The source is given as |A|=3, which is a standard mathematical notation meaning the cardinality of set A is 3. In Swiss Standard German, this would be spoken as \"Die Kardinalität von A ist 3\". However, the user specified to return only the transcript without commentary, markdown, or reasoning. The instruction says to preserve every claim, condition, quantifier scope, operation and logical dependency. The notation |A| is standard for cardinality in mathematics,",
+      "elapsed_ms": 3837.7561250000003,
+      "first_token_ms": 293.24283299999985,
+      "done_reason": "length",
+      "model_metrics": {
+        "total_duration": 3835494208,
+        "load_duration": 2899333,
+        "prompt_eval_count": 106,
+        "prompt_eval_duration": 281967000,
+        "eval_count": 120,
+        "eval_duration": 3544470000
+      },
+      "transport_status": "error",
+      "validation": "incomplete_generation"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "scope": "prior",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in Swiss Standard German. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\nA ist eine endliche Menge; Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität.\nWir erhalten folgenden Wert.\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "|A| ist gleich 3.\n\nExplanation: The preceding context states that \"Betragsstriche bezeichnen in diesem Abschnitt die Kardinalität\" (absolute value bars denote cardinality in this section). Therefore, the LaTeX expression |A|=3 translates to \"The cardinality of A is equal to 3\" in Swiss Standard German. The transcript preserves the claim that the cardinality of set A is 3 without adding any new assumptions or interpretations.\n</think>\n\n|A| ist gleich 3.",
+      "elapsed_ms": 3448.9377500000005,
+      "first_token_ms": 209.80800000000067,
+      "done_reason": "stop",
+      "model_metrics": {
+        "total_duration": 3447045625,
+        "load_duration": 2165875,
+        "prompt_eval_count": 135,
+        "prompt_eval_duration": 198502000,
+        "eval_count": 107,
+        "eval_duration": 3238920000
+      },
+      "transport_status": "ok",
+      "validation": "format_error"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "scope": "none",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in English. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\n(none)\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "The cardinality of set A is equal to 3.\n\nWait, the problem says \"Return only the transcript, without commentary, markdown or reasoning.\" So I need to make sure I'm following the instructions precisely.\n\nLet me re-read the problem:\n\n\"Write a spoken mathematical or technical transcript in English. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\"\n\nThe",
+      "elapsed_ms": 3900.998833999999,
+      "first_token_ms": 45.654041999998896,
+      "done_reason": "length",
+      "model_metrics": {
+        "total_duration": 3899250583,
+        "load_duration": 2105042,
+        "prompt_eval_count": 104,
+        "prompt_eval_duration": 29314000,
+        "eval_count": 120,
+        "eval_duration": 3856425000
+      },
+      "transport_status": "error",
+      "validation": "incomplete_generation"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "scope": "prior",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in English. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\nWe are working over the real numbers.\nLet A be a real number and the vertical bars denote absolute value.\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "The vertical bars denote absolute value.  Let A be a real number.  The equation |A| = 3 holds.\n</think>\n\nThe vertical bars denote absolute value. Let A be a real number. The equation |A| = 3 holds.",
+      "elapsed_ms": 1910.1399170000022,
+      "first_token_ms": 226.4823749999998,
+      "done_reason": "stop",
+      "model_metrics": {
+        "total_duration": 1908377042,
+        "load_duration": 3000333,
+        "prompt_eval_count": 123,
+        "prompt_eval_duration": 216030000,
+        "eval_count": 53,
+        "eval_duration": 1683644000
+      },
+      "transport_status": "ok",
+      "validation": "format_error"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "scope": "none",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in Swiss Standard German. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\n(none)\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "|A| = 3\n\nExplanation: The user requested a spoken mathematical transcript in Swiss Standard German. The source is given as |A|=3, which is a standard mathematical notation meaning the cardinality of set A is 3. In Swiss Standard German, this would be spoken as \"Die Kardinalität von A ist 3\". However, the user specified to return only the transcript without commentary, markdown, or reasoning. The instruction says to preserve every claim, condition, quantifier scope, operation and logical dependency. The notation |A| is standard for cardinality in mathematics,",
+      "elapsed_ms": 3914.165624999999,
+      "first_token_ms": 58.61779099999964,
+      "done_reason": "length",
+      "model_metrics": {
+        "total_duration": 3912351292,
+        "load_duration": 1992917,
+        "prompt_eval_count": 106,
+        "prompt_eval_duration": 30432000,
+        "eval_count": 120,
+        "eval_duration": 3863169000
+      },
+      "transport_status": "error",
+      "validation": "incomplete_generation"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "scope": "prior",
+      "method": "ollama-qwen3-4b-raw",
+      "prompt": "<|im_start|>user\n/no_think\nWrite a spoken mathematical or technical transcript in Swiss Standard German. Preserve every claim, condition, quantifier scope, operation and logical dependency. Use supplied preceding context to resolve ambiguous notation. If a symbol is ambiguous, explicitly retain its notation and state the ambiguity. Do not infer new mathematical assumptions. Return only the transcript, without commentary, markdown or reasoning.\nPreceding context:\nWir arbeiten mit den reellen Zahlen.\nSei A eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag.\nSource (latex):\n|A|=3<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nTranscript: ",
+      "status": "error",
+      "transcript": "\"Wir arbeiten mit den reellen Zahlen. Sei $A$ eine reelle Zahl; die Betragsstriche bezeichnen den Absolutbetrag. $|A|=3$.\"\n\nExplanation: The transcript is written in Swiss Standard German as requested. The original LaTeX expression $|A|=3$ is preserved exactly, with the notation $|A|$ explicitly retained without any interpretation or modification. The context states that we work with real numbers and that the absolute value bars denote the absolute value. The transcript does not add any new assumptions or interpretations, and it strictly follows",
+      "elapsed_ms": 3992.6853750000005,
+      "first_token_ms": 204.22800000000052,
+      "done_reason": "length",
+      "model_metrics": {
+        "total_duration": 3990555167,
+        "load_duration": 2830083,
+        "prompt_eval_count": 136,
+        "prompt_eval_duration": 194825000,
+        "eval_count": 120,
+        "eval_duration": 3787320000
+      },
+      "transport_status": "error",
+      "validation": "incomplete_generation"
+    }
+  ],
+  "runtime": {
+    "version": "0.40.14"
+  },
+  "model_metadata": {
+    "name": "qwen3:4b",
+    "model": "qwen3:4b",
+    "modified_at": "2026-10-01T00:28:55.874120551+02:00",
+    "size": 2497293931,
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ]
+  }
+}

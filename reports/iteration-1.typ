@@ -32,7 +32,7 @@ There are #data.case_count bilingual cases and #data.run_count recorded common-b
 = Observations and decision
 
 - MathJax and Speech Rule Engine produce actual structural baselines. ClearSpeak can interpret the image operator as imaginary part. German readings also require independent validation.
-- The local Qwen3 4B pilot initially returned eight truncated responses, exposing a chat-template issue. See the experiment notes for details.
+- The local Qwen3 4B pilot returned eight truncated responses. A separate eight-request raw ChatML recovery produced no clean single-transcript responses. This exposes a configuration/interface issue. See the experiment notes for details.
 - The narrow context-sensitive baseline uses syntax patterns and prior cues, enabling controlled comparisons of overloaded symbols. In the targeted lexical probes, each language achieved 10/13 with no context, 12/13 with neighboring context and 13/13 with prior plus neighboring context. These probes were designed for the corpus and cannot establish general semantic accuracy.
 - The competing Zotero TTS for Math v0.2.13 lexical tier transcribed 5 of 11 English probes, deferred 6, and deferred all 11 German probes. The full plugin remains untested.
 - Paired presentations of set distributivity provide a proof-level comparison grounded in the original definitions and inference rules. The AI claim review documents missing B and C membership in the German ClearSpeak c17 output.
