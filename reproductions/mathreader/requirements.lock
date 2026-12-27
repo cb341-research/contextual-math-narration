@@ -1,0 +1,26 @@
+# AI assistant: Codex (OpenAI). Frozen versions from executed local environment.
+
+certifi==2026.11.20
+charset-normalizer==3.5.3
+filelock==4.1.0
+fsspec==2026.9.0
+huggingface-hub==0.24.7
+idna==3.22
+jinja2==3.1.6
+markupsafe==3.0.4
+mpmath==1.3.0
+networkx==3.4.2
+numpy==1.26.4
+packaging==26.4
+pyyaml==6.0.5
+regex==2026.9.29
+requests==2.34.2
+safetensors==0.4.5
+sentencepiece==0.2.0
+sympy==1.14.0
+tokenizers==0.15.2
+torch==2.4.0
+tqdm==4.70.2
+transformers==4.38.2
+typing-extensions==4.16.0
+urllib3==2.8.1

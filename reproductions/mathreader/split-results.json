@@ -1,0 +1,174 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "source_revision": "1faeb6ddde2d2eccd05a78ffbec8fafc054169b6",
+  "source_sha256": "13c936401759ec39d88b6a00e580aa5f500b85271e02f070595861897a7b94ec",
+  "corpus_sha256": "b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01",
+  "mode": "upstream functions, T5 not run",
+  "results": [
+    {
+      "case_id": "c01",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T.\nThe following decomposition holds.\n\\(V=\\ker(T)\\oplus\\operatorname{im}(T)\\)",
+      "split_segments": [
+        "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T.\nThe following decomposition holds.\n",
+        "\\(V=\\ker(T)\\oplus\\operatorname{im}(T)\\)",
+        ""
+      ],
+      "split_ms": 0.14075000000000198,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "scope": "none",
+      "mmd_input": "\n\\(|A|=3\\)",
+      "split_segments": [
+        "\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.040417000000000924,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "A is a finite set; vertical bars denote cardinality throughout this section.\nWe obtain the following value.\n\\(|A|=3\\)",
+      "split_segments": [
+        "A is a finite set; vertical bars denote cardinality throughout this section.\nWe obtain the following value.\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.03841599999999945,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "scope": "none",
+      "mmd_input": "\n\\(|A|=3\\)",
+      "split_segments": [
+        "\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.0356250000000044,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "We are working over the real numbers.\nLet A be a real number and the vertical bars denote absolute value.\n\\(|A|=3\\)",
+      "split_segments": [
+        "We are working over the real numbers.\nLet A be a real number and the vertical bars denote absolute value.\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.03570800000000235,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "Both variables range over the real numbers.\nWe express unboundedness above.\n\\(\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)\\)",
+      "split_segments": [
+        "Both variables range over the real numbers.\nWe express unboundedness above.\n",
+        "\\(\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)\\)",
+        ""
+      ],
+      "split_ms": 0.0354580000000021,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "f is a real-valued function defined for real x other than minus two.\nIts explicit formula is as follows.\n\\(f(x)=\\frac{1}{1+\\frac{x}{2}}\\)",
+      "split_segments": [
+        "f is a real-valued function defined for real x other than minus two.\nIts explicit formula is as follows.\n",
+        "\\(f(x)=\\frac{1}{1+\\frac{x}{2}}\\)",
+        ""
+      ],
+      "split_ms": 0.035666999999996174,
+      "formula_segment_count": 1,
+      "status": "split_only"
+    }
+  ],
+  "edge_cases": [
+    {
+      "probe": "inline",
+      "mmd_input": "Before \\(x=3\\) after.",
+      "segments": [
+        "Before ",
+        "\\(x=3\\)",
+        " after."
+      ],
+      "formula_segment_count": 1
+    },
+    {
+      "probe": "display",
+      "mmd_input": "Before \\[x=3\\] after.",
+      "segments": [
+        "Before ",
+        "\\[x=3\\]",
+        " after."
+      ],
+      "formula_segment_count": 1
+    },
+    {
+      "probe": "multiline",
+      "mmd_input": "Before \\[x=3\n+y\\] after.",
+      "segments": [
+        "Before \\[x=3\n+y\\] after."
+      ],
+      "formula_segment_count": 0
+    },
+    {
+      "probe": "dollar-delimited",
+      "mmd_input": "Before $x=3$ after.",
+      "segments": [
+        "Before $x=3$ after."
+      ],
+      "formula_segment_count": 0
+    },
+    {
+      "probe": "tex-environment",
+      "mmd_input": "Before \\begin{equation}x=3\\end{equation} after.",
+      "segments": [
+        "Before \\begin{equation}x=3\\end{equation} after."
+      ],
+      "formula_segment_count": 0
+    }
+  ],
+  "postprocessing_probes": [
+    {
+      "input": "<pad> x equals three</s>",
+      "result": " x equals three"
+    },
+    {
+      "input": "x equals three",
+      "result": "uals thre"
+    },
+    {
+      "input": "<pad> x equals three",
+      "result": " x equals thre"
+    }
+  ],
+  "chunking_probe": {
+    "input": "For every real number x there exists a real number y greater than x.",
+    "chunks": [
+      "For every real number x there exists a real number",
+      "y greater than x."
+    ]
+  }
+}

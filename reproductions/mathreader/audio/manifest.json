@@ -1,0 +1,40 @@
+{
+  "attribution": "AI assistant: Codex (OpenAI)",
+  "results_sha256": "566dc7cf33e194f40eb366249e840080292c2903677067ce99c00faccb7d41e5",
+  "status": "conceptual local speech synthesis substitute; not upstream MathReader audio",
+  "samples": [
+    {
+      "case_id": "c01",
+      "filename": "c01-en-mathreader-t5.m4a",
+      "transcript": "V equals the kernel of T direct sum the image of T.",
+      "voice": "Daniel (en_GB)",
+      "rate_words_per_minute": 175,
+      "provider": "macOS say (local); substitution for upstream NVIDIA VITS",
+      "synthesis_ms": 873.358125,
+      "duration_seconds": 3.265125,
+      "sha256": "20b9d4a21430fc607d19142fc14d04711b423223871f735f2b2bd7b1f3074845"
+    },
+    {
+      "case_id": "c04",
+      "filename": "c04-en-mathreader-t5.m4a",
+      "transcript": "Absolute value of A equals 3.",
+      "voice": "Daniel (en_GB)",
+      "rate_words_per_minute": 175,
+      "provider": "macOS say (local); substitution for upstream NVIDIA VITS",
+      "synthesis_ms": 851.5487910000002,
+      "duration_seconds": 2.267166,
+      "sha256": "a6c6691126a47cdc870b93de8a1dccec0c6fee55549453603b73ad72259b839b"
+    },
+    {
+      "case_id": "c10",
+      "filename": "c10-en-mathreader-t5.m4a",
+      "transcript": "f of x equals one over one plus x over two.",
+      "voice": "Daniel (en_GB)",
+      "rate_words_per_minute": 175,
+      "provider": "macOS say (local); substitution for upstream NVIDIA VITS",
+      "synthesis_ms": 807.2717500000005,
+      "duration_seconds": 3.033469,
+      "sha256": "c70acd5c616ca4c59ffa6411cd2571fa555368c866f1b2950a44c81a763ecfad"
+    }
+  ]
+}

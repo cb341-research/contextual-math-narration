@@ -1,0 +1,128 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "retrieved_date": "2026-12-27",
+  "repository": "AIDASLab/MathReader",
+  "revision": "1faeb6ddde2d2eccd05a78ffbec8fafc054169b6",
+  "commit_date": "2026-05-14T11:59:34Z",
+  "repository_license": null,
+  "license_files_in_tree": [],
+  "files": [
+    {
+      "path": "MathReader.py",
+      "bytes": 5832,
+      "sha256": "13c936401759ec39d88b6a00e580aa5f500b85271e02f070595861897a7b94ec",
+      "url": "https://raw.githubusercontent.com/AIDASLab/MathReader/1faeb6ddde2d2eccd05a78ffbec8fafc054169b6/MathReader.py"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2127,
+      "sha256": "0b78bb5b6d6dd0048023db6e11d579feecc6e77f86aed5156d37692a853517da",
+      "url": "https://raw.githubusercontent.com/AIDASLab/MathReader/1faeb6ddde2d2eccd05a78ffbec8fafc054169b6/README.md"
+    },
+    {
+      "path": "mathreader_environment.yml",
+      "bytes": 8033,
+      "sha256": "0a3c583cd914c2618fcc48cde4a6c082db1e14a518ce98620c0bef1f1a7fc44b",
+      "url": "https://raw.githubusercontent.com/AIDASLab/MathReader/1faeb6ddde2d2eccd05a78ffbec8fafc054169b6/mathreader_environment.yml"
+    }
+  ],
+  "model": {
+    "id": "Hyeonsieun/GTtoNT_addmoretoken_ver2",
+    "revision": "49d71c2d8c7649b17e2f5afcbd3bdd5360ce8b2f",
+    "license_metadata": null,
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+        "size": 1519
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "cacd7c317b49e2ff5c8009b286ccab8ed385251f",
+        "size": 5178
+      },
+      {
+        "rfilename": "added_tokens.json",
+        "blobId": "5df2aa71581896186d57e6b2a79477ea705da4d0",
+        "size": 9317
+      },
+      {
+        "rfilename": "config.json",
+        "blobId": "3b1d62fc7c37dc91ff50e4f7e68fc432b8449bc5",
+        "size": 1544
+      },
+      {
+        "rfilename": "generation_config.json",
+        "blobId": "55da9c99099629cf9e1e22f5d023c665e6199a2f",
+        "size": 142
+      },
+      {
+        "rfilename": "model.safetensors",
+        "blobId": "18a59a8deb14b2352a670c1c26885129aa6c37aa",
+        "size": 242609192,
+        "lfs": {
+          "sha256": "631b2c4c2e1ff3e7d7b8d956a8574f5bb0bb988c132a7e44a5d284a2762b0cdc",
+          "size": 242609192,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "special_tokens_map.json",
+        "blobId": "b91c0d6abbcabd9ad37da7da73fbbe28335b8a8b",
+        "size": 7742
+      },
+      {
+        "rfilename": "spiece.model",
+        "blobId": "317a5ccbde45300f5d1d970d4d449af2108b147e",
+        "size": 791656,
+        "lfs": {
+          "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+          "size": 791656,
+          "pointerSize": 131
+        }
+      },
+      {
+        "rfilename": "tokenizer_config.json",
+        "blobId": "3edd4d98d7a5f29d28389a2dfc79d8b29d35fc82",
+        "size": 79377
+      }
+    ],
+    "downloaded_files": [
+      {
+        "path": "added_tokens.json",
+        "bytes": 9317,
+        "sha256": "80fe3ab9438024db128f47e5dfe8538f2017f95abccbe378e02904b626ffdfff"
+      },
+      {
+        "path": "config.json",
+        "bytes": 1544,
+        "sha256": "feec916d434d4d5030768fa49775bd24f3c94c0859be1fa0e39a7330244def9d"
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 142,
+        "sha256": "e255d602baf228364ebfd4e787b9fa8a0f41d0ade452f76bdfd5cd57f7f9b8e4"
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 242609192,
+        "sha256": "631b2c4c2e1ff3e7d7b8d956a8574f5bb0bb988c132a7e44a5d284a2762b0cdc"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 7742,
+        "sha256": "e0f4e783a6f959ce941eb70e5ac49b446e8a6bb36b598fc0056989c94aeada1e"
+      },
+      {
+        "path": "spiece.model",
+        "bytes": 791656,
+        "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 79377,
+        "sha256": "78aa828b07893fc1e75a6f5347987404b4e39c777cf7f6aefb873e121375cad3"
+      }
+    ]
+  }
+}

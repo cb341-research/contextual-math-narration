@@ -1,0 +1,1457 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "source_revision": "8d6d9aac1f1f3990de46b2d918b3c25430f27931",
+  "source_hashes": {
+    "evaluation/utils.py": "427c414b9536e0f8a4b4d9729f4339c8657eab0bb94b439bdcb885aac303f70e",
+    "inference/inference.py": "b6ec029c57730868ff4a59fc6cff0a14b5819456a5922529151b2c98da22e302"
+  },
+  "corpus_sha256": "b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01",
+  "baseline_sha256": "30c782450829ad3dd74bc9f6d4670bacd97cc6b2e568ad2a1e24e2e3675f15f3",
+  "mode": "pinned pure upstream functions on synthetic token markers and existing explicit transcripts; no model generation, token decoding, audio or ASR",
+  "demux_results": [
+    {
+      "case_id": "c01",
+      "language": "en",
+      "reference": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+      "synthetic_interleaved_input": "The <|audio_10|> vector space decomposes as the direct sum of the projection's kernel and image. <|audio_21|>",
+      "clean_text": "Thevectorspacedecomposesasthedirectsumoftheprojection'skernelandimage.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.1487079999999974,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "reference": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+      "synthetic_interleaved_input": "Der <|audio_10|> Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion. <|audio_21|>",
+      "clean_text": "DerVektorraumzerfälltindiedirekteSummevonKernundBildderProjektion.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0039999999999970615,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "reference": "The set A contains exactly three elements.",
+      "synthetic_interleaved_input": "The <|audio_10|> set A contains exactly three elements. <|audio_21|>",
+      "clean_text": "ThesetAcontainsexactlythreeelements.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0029580000000042905,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "reference": "Die Menge A enthält genau drei Elemente.",
+      "synthetic_interleaved_input": "Die <|audio_10|> Menge A enthält genau drei Elemente. <|audio_21|>",
+      "clean_text": "DieMengeAenthältgenaudreiElemente.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0029579999999973516,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "reference": "The determinant of the square matrix A is three.",
+      "synthetic_interleaved_input": "The <|audio_10|> determinant of the square matrix A is three. <|audio_21|>",
+      "clean_text": "ThedeterminantofthesquarematrixAisthree.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.002833000000000696,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "reference": "Die Determinante der quadratischen Matrix A ist drei.",
+      "synthetic_interleaved_input": "Die <|audio_10|> Determinante der quadratischen Matrix A ist drei. <|audio_21|>",
+      "clean_text": "DieDeterminantederquadratischenMatrixAistdrei.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0025839999999999197,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "reference": "The real number A has absolute value three.",
+      "synthetic_interleaved_input": "The <|audio_10|> real number A has absolute value three. <|audio_21|>",
+      "clean_text": "TherealnumberAhasabsolutevaluethree.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0024580000000037905,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "reference": "Die reelle Zahl A hat Betrag drei.",
+      "synthetic_interleaved_input": "Die <|audio_10|> reelle Zahl A hat Betrag drei. <|audio_21|>",
+      "clean_text": "DiereelleZahlAhatBetragdrei.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0024589999999963252,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "reference": "A between vertical bars equals three. We need a definition to establish what the bars mean.",
+      "synthetic_interleaved_input": "A <|audio_10|> between vertical bars equals three. We need a definition to establish what the bars mean. <|audio_21|>",
+      "clean_text": "Abetweenverticalbarsequalsthree.Weneedadefinitiontoestablishwhatthebarsmean.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0029169999999981155,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c07",
+      "language": "de",
+      "reference": "A zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition.",
+      "synthetic_interleaved_input": "A <|audio_10|> zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition. <|audio_21|>",
+      "clean_text": "AzwischensenkrechtenStrichenistgleichdrei.FürdieBedeutungderStrichebenötigenwireineDefinition.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0032089999999970753,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "reference": "The real numbers are unbounded above: for any real x, we can choose a real number larger than it.",
+      "synthetic_interleaved_input": "The <|audio_10|> real numbers are unbounded above: for any real x, we can choose a real number larger than it. <|audio_21|>",
+      "clean_text": "Therealnumbersareunboundedabove:foranyrealx,wecanchoosearealnumberlargerthanit.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.002959000000003764,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "reference": "Die reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen.",
+      "synthetic_interleaved_input": "Die <|audio_10|> reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen. <|audio_21|>",
+      "clean_text": "DiereellenZahlensindnachobenunbeschränkt:ZujederreellenZahlxkönnenwireinegrösserereelleZahlwählen.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.003333000000001196,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "reference": "No single real number can serve as a strictly larger number for all real inputs.",
+      "synthetic_interleaved_input": "No <|audio_10|> single real number can serve as a strictly larger number for all real inputs. <|audio_21|>",
+      "clean_text": "Nosinglerealnumbercanserveasastrictlylargernumberforallrealinputs.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.002874999999999406,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "reference": "Keine einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen.",
+      "synthetic_interleaved_input": "Keine <|audio_10|> einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen. <|audio_21|>",
+      "clean_text": "KeineeinzelnereelleZahlkannfürallereellenEingabewertealsstriktgrössereZahldienen.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.003083000000000946,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "reference": "For real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum.",
+      "synthetic_interleaved_input": "For <|audio_10|> real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum. <|audio_21|>",
+      "clean_text": "Forrealinputsotherthanminustwo,ftakeshalftheinput,addsone,andreturnsthereciprocalofthatsum.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0029999999999960614,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "reference": "Für reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück.",
+      "synthetic_interleaved_input": "Für <|audio_10|> reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück. <|audio_21|>",
+      "clean_text": "FürreelleEingabewerteausserminuszweihalbiertfdieEingabe,addierteinsundgibtdenKehrwertdieserSummezurück.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0032079999999976017,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "reference": "Being divisible by four is sufficient for the integer n to be even.",
+      "synthetic_interleaved_input": "Being <|audio_10|> divisible by four is sufficient for the integer n to be even. <|audio_21|>",
+      "clean_text": "Beingdivisiblebyfourissufficientfortheintegerntobeeven.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0030000000000030003,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "reference": "Die Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist.",
+      "synthetic_interleaved_input": "Die <|audio_10|> Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist. <|audio_21|>",
+      "clean_text": "DieTeilbarkeitdurchvieristhinreichenddafür,dassdieganzeZahlngeradeist.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.002874999999999406,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c17",
+      "language": "en",
+      "reference": "Using intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds.",
+      "synthetic_interleaved_input": "Using <|audio_10|> intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds. <|audio_21|>",
+      "clean_text": "Usingintersectionanduniondefinitions,leftmembershipbecomesmembershipinAandinBorC.PropositionaldistributivityrewritesittomembershipinAandB,orinAandC.Foldingthedefinitionsgivestherightmembership.Eachrewriteisreversible,soinparticulartheforwardinclusionholds.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.0045000000000045,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    },
+    {
+      "case_id": "c17",
+      "language": "de",
+      "reference": "Mit den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion.",
+      "synthetic_interleaved_input": "Mit <|audio_10|> den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion. <|audio_21|>",
+      "clean_text": "MitdenDefinitionenvonSchnittundVereinigungwirddielinkeZugehörigkeitzurZugehörigkeitzuAundzuBoderC.DieaussagenlogischeDistributivitätformtsieinZugehörigkeitzuAundBoderzuAundCum.DurchAnwendenderDefinitioneninumgekehrterRichtungentstehtdierechteZugehörigkeit.JedeUmformungistumkehrbar,insbesonderegiltdieVorwärtsinklusion.",
+      "audio_tokens": [
+        "<|audio_10|>",
+        "<|audio_21|>"
+      ],
+      "elapsed_ms": 0.007708000000002102,
+      "token_order_preserved": true,
+      "word_boundaries_preserved": false,
+      "wer_on_demux_text": 1.0
+    }
+  ],
+  "transcript_metric_results": [
+    {
+      "case_id": "c01",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+      "hypothesis": "capital V equal sign kernel open parenthesis capital T close parenthesis circled plus operator name open brace im close brace open parenthesis capital T close parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14658300000000568,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+      "hypothesis": "upper V equals kernel left parenthesis upper T right parenthesis circled plus im left parenthesis upper T right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.10637499999999883,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+      "hypothesis": "V equals kernel T circled plus imaginary T",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.05087499999999884,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+      "hypothesis": "V is the direct sum of the kernel and image of T.",
+      "upstream_wer": 0.5714285714285714,
+      "elapsed_ms": 0.06866700000000142,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+      "hypothesis": "V is the direct sum of the kernel and image of the projection T.",
+      "upstream_wer": 0.7142857142857143,
+      "elapsed_ms": 0.07745900000000194,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+      "hypothesis": "grosses V Gleichheitszeichen Kern runde Klammer auf grosses T runde Klammer zu eingekreistes Plus Operatorname geschweifte Klammer auf im geschweifte Klammer zu runde Klammer auf grosses T runde Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.1508750000000017,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+      "hypothesis": "großes V ist gleich Kern Klammer auf großes T Klammer zu eingekreistes Plus der Imaginärteil der komplexen Zahl Klammer auf großes T Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.12183400000000122,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+      "hypothesis": "V ist gleich Kern T eingekreistes Plus der Imaginärteil der komplexen Zahl T",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.07145799999999647,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+      "hypothesis": "V ist die direkte Summe aus Kern und Bild von T.",
+      "upstream_wer": 0.5384615384615384,
+      "elapsed_ms": 0.06116700000000086,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+      "hypothesis": "V ist die direkte Summe aus Kern und Bild der Projektion T.",
+      "upstream_wer": 0.46153846153846156,
+      "elapsed_ms": 0.06529199999999458,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "The set A contains exactly three elements.",
+      "hypothesis": "vertical bar capital A vertical bar equal sign 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.03195899999999807,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "The set A contains exactly three elements.",
+      "hypothesis": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
+      "upstream_wer": 0.8571428571428571,
+      "elapsed_ms": 0.0244169999999988,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "The set A contains exactly three elements.",
+      "hypothesis": "the absolute value of A equals 3",
+      "upstream_wer": 0.8571428571428571,
+      "elapsed_ms": 0.02604100000000442,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "The set A contains exactly three elements.",
+      "hypothesis": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.041874999999996776,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "The set A contains exactly three elements.",
+      "hypothesis": "The cardinality of A is 3.",
+      "upstream_wer": 0.8571428571428571,
+      "elapsed_ms": 0.02329100000000167,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Die Menge A enthält genau drei Elemente.",
+      "hypothesis": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.030292000000001207,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Die Menge A enthält genau drei Elemente.",
+      "hypothesis": "Anfang Betrag großes A Ende Betrag ist gleich 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.03266700000000011,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Die Menge A enthält genau drei Elemente.",
+      "hypothesis": "der Betrag von A ist gleich 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.026584000000003105,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Die Menge A enthält genau drei Elemente.",
+      "hypothesis": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.045333000000001566,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c04",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Die Menge A enthält genau drei Elemente.",
+      "hypothesis": "Die Mächtigkeit von A ist 3.",
+      "upstream_wer": 0.8571428571428571,
+      "elapsed_ms": 0.02416699999999855,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "The determinant of the square matrix A is three.",
+      "hypothesis": "vertical bar capital A vertical bar equal sign 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.038375000000000214,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "The determinant of the square matrix A is three.",
+      "hypothesis": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.028916000000003828,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "The determinant of the square matrix A is three.",
+      "hypothesis": "the absolute value of A equals 3",
+      "upstream_wer": 0.7777777777777778,
+      "elapsed_ms": 0.03120799999999785,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "The determinant of the square matrix A is three.",
+      "hypothesis": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.05112499999999909,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "The determinant of the square matrix A is three.",
+      "hypothesis": "The determinant of A is 3.",
+      "upstream_wer": 0.4444444444444444,
+      "elapsed_ms": 0.02766599999999564,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Die Determinante der quadratischen Matrix A ist drei.",
+      "hypothesis": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.033124999999994964,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Die Determinante der quadratischen Matrix A ist drei.",
+      "hypothesis": "Anfang Betrag großes A Ende Betrag ist gleich 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.035874999999997714,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Die Determinante der quadratischen Matrix A ist drei.",
+      "hypothesis": "der Betrag von A ist gleich 3",
+      "upstream_wer": 0.75,
+      "elapsed_ms": 0.029208000000002787,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Die Determinante der quadratischen Matrix A ist drei.",
+      "hypothesis": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.047167000000000736,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Die Determinante der quadratischen Matrix A ist drei.",
+      "hypothesis": "Die Determinante von A ist 3.",
+      "upstream_wer": 0.5,
+      "elapsed_ms": 0.02612500000000184,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "The real number A has absolute value three.",
+      "hypothesis": "vertical bar capital A vertical bar equal sign 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.03504200000000596,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "The real number A has absolute value three.",
+      "hypothesis": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
+      "upstream_wer": 0.875,
+      "elapsed_ms": 0.026416999999993862,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "The real number A has absolute value three.",
+      "hypothesis": "the absolute value of A equals 3",
+      "upstream_wer": 0.875,
+      "elapsed_ms": 0.0284579999999951,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "The real number A has absolute value three.",
+      "hypothesis": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.04675000000000512,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "The real number A has absolute value three.",
+      "hypothesis": "The absolute value of A is 3.",
+      "upstream_wer": 0.875,
+      "elapsed_ms": 0.028208000000001787,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Die reelle Zahl A hat Betrag drei.",
+      "hypothesis": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.029832999999999943,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Die reelle Zahl A hat Betrag drei.",
+      "hypothesis": "Anfang Betrag großes A Ende Betrag ist gleich 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.03150000000000375,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Die reelle Zahl A hat Betrag drei.",
+      "hypothesis": "der Betrag von A ist gleich 3",
+      "upstream_wer": 0.8571428571428571,
+      "elapsed_ms": 0.025584000000002105,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Die reelle Zahl A hat Betrag drei.",
+      "hypothesis": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.041667000000002175,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Die reelle Zahl A hat Betrag drei.",
+      "hypothesis": "Der Betrag von A ist 3.",
+      "upstream_wer": 0.8571428571428571,
+      "elapsed_ms": 0.023040999999994483,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "A between vertical bars equals three. We need a definition to establish what the bars mean.",
+      "hypothesis": "vertical bar capital A vertical bar equal sign 3",
+      "upstream_wer": 0.875,
+      "elapsed_ms": 0.06220799999999416,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "A between vertical bars equals three. We need a definition to establish what the bars mean.",
+      "hypothesis": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
+      "upstream_wer": 0.9375,
+      "elapsed_ms": 0.04570799999999847,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "A between vertical bars equals three. We need a definition to establish what the bars mean.",
+      "hypothesis": "the absolute value of A equals 3",
+      "upstream_wer": 0.9375,
+      "elapsed_ms": 0.05041699999999705,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "A between vertical bars equals three. We need a definition to establish what the bars mean.",
+      "hypothesis": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "upstream_wer": 0.625,
+      "elapsed_ms": 0.0821249999999954,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "A between vertical bars equals three. We need a definition to establish what the bars mean.",
+      "hypothesis": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "upstream_wer": 0.625,
+      "elapsed_ms": 0.08225000000000593,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "A zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition.",
+      "hypothesis": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.05833300000000069,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "A zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition.",
+      "hypothesis": "Anfang Betrag großes A Ende Betrag ist gleich 3",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.06291600000000314,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "A zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition.",
+      "hypothesis": "der Betrag von A ist gleich 3",
+      "upstream_wer": 0.875,
+      "elapsed_ms": 0.05158300000000088,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "A zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition.",
+      "hypothesis": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+      "upstream_wer": 0.375,
+      "elapsed_ms": 0.08358299999999819,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c07",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "A zwischen senkrechten Strichen ist gleich drei. Für die Bedeutung der Striche benötigen wir eine Definition.",
+      "hypothesis": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+      "upstream_wer": 0.375,
+      "elapsed_ms": 0.08350000000000024,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "The real numbers are unbounded above: for any real x, we can choose a real number larger than it.",
+      "hypothesis": "for all lowercase x element of blackboard bold open brace capital R close brace there exists lowercase y element of blackboard bold open brace capital R close brace open parenthesis lowercase y greater-than sign lowercase x close parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.25958300000000073,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "The real numbers are unbounded above: for any real x, we can choose a real number larger than it.",
+      "hypothesis": "for all x element of double struck upper R there exists y element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.1821250000000052,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "The real numbers are unbounded above: for any real x, we can choose a real number larger than it.",
+      "hypothesis": "for all x is a member of double struck R there exists y is a member of double struck R of open paren y is greater than x close paren",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.20466599999999918,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "The real numbers are unbounded above: for any real x, we can choose a real number larger than it.",
+      "hypothesis": "for all x element of double struck upper R there exists y element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18116600000000344,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "The real numbers are unbounded above: for any real x, we can choose a real number larger than it.",
+      "hypothesis": "for all x element of double struck upper R there exists y element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18129199999999956,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Die reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen.",
+      "hypothesis": "für alle kleines x Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu es existiert kleines y Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu runde Klammer auf kleines y Grösserzeichen kleines x runde Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.2812499999999968,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Die reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen.",
+      "hypothesis": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18279200000000106,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Die reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen.",
+      "hypothesis": "für alle x Element von R mit Doppelstrich es gibt y Element von R mit Doppelstrich von Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.17583300000000024,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Die reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen.",
+      "hypothesis": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18254100000000134,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Die reellen Zahlen sind nach oben unbeschränkt: Zu jeder reellen Zahl x können wir eine grössere reelle Zahl wählen.",
+      "hypothesis": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18120899999999468,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "No single real number can serve as a strictly larger number for all real inputs.",
+      "hypothesis": "not there exists lowercase y element of blackboard bold open brace capital R close brace for all lowercase x element of blackboard bold open brace capital R close brace open parenthesis lowercase y greater-than sign lowercase x close parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.21320900000000587,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "No single real number can serve as a strictly larger number for all real inputs.",
+      "hypothesis": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.15424999999999467,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "No single real number can serve as a strictly larger number for all real inputs.",
+      "hypothesis": "not sign there exists y is a member of double struck R for all x is a member of double struck R of open paren y is greater than x close paren",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.1737500000000003,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "No single real number can serve as a strictly larger number for all real inputs.",
+      "hypothesis": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.15529199999999438,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "No single real number can serve as a strictly larger number for all real inputs.",
+      "hypothesis": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.15379199999999982,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Keine einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen.",
+      "hypothesis": "nicht es existiert kleines y Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu für alle kleines x Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu runde Klammer auf kleines y Grösserzeichen kleines x runde Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.21820900000000393,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Keine einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen.",
+      "hypothesis": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14308300000000218,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Keine einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen.",
+      "hypothesis": "nicht es gibt y Element von R mit Doppelstrich für alle x Element von R mit Doppelstrich von Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.1381249999999959,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Keine einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen.",
+      "hypothesis": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14220800000000478,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Keine einzelne reelle Zahl kann für alle reellen Eingabewerte als strikt grössere Zahl dienen.",
+      "hypothesis": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.1418340000000004,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "For real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum.",
+      "hypothesis": "lowercase f open parenthesis lowercase x close parenthesis equal sign fraction open brace 1 close brace open brace 1 plus sign fraction open brace lowercase x close brace open brace 2 close brace close brace",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.2622079999999999,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "For real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum.",
+      "hypothesis": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14350000000000473,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "For real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum.",
+      "hypothesis": "f of x equals the fraction with numerator 1 and denominator 1 plus x over 2",
+      "upstream_wer": 0.9523809523809523,
+      "elapsed_ms": 0.12708399999999953,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "For real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum.",
+      "hypothesis": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14337500000000114,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "For real inputs other than minus two, f takes half the input, adds one, and returns the reciprocal of that sum.",
+      "hypothesis": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14224999999999655,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Für reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück.",
+      "hypothesis": "kleines f runde Klammer auf kleines x runde Klammer zu Gleichheitszeichen Bruch geschweifte Klammer auf 1 geschweifte Klammer zu geschweifte Klammer auf 1 Pluszeichen Bruch geschweifte Klammer auf kleines x geschweifte Klammer zu geschweifte Klammer auf 2 geschweifte Klammer zu geschweifte Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.29070800000000063,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Für reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück.",
+      "hypothesis": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18362499999999976,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Für reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück.",
+      "hypothesis": "f von x ist gleich Bruch mit Zähler 1 und Nenner 1 plus x geteilt durch 2",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.12516600000000294,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Für reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück.",
+      "hypothesis": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18116699999999597,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Für reelle Eingabewerte ausser minus zwei halbiert f die Eingabe, addiert eins und gibt den Kehrwert dieser Summe zurück.",
+      "hypothesis": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.18258399999999952,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Being divisible by four is sufficient for the integer n to be even.",
+      "hypothesis": "lowercase n element of 4 blackboard bold open brace capital Z close brace double right arrow lowercase n element of 2 blackboard bold open brace capital Z close brace",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.14754100000000103,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Being divisible by four is sufficient for the integer n to be even.",
+      "hypothesis": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.09658300000000425,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Being divisible by four is sufficient for the integer n to be even.",
+      "hypothesis": "n is a member of 4 the integers right double arrow n is a member of 2 the integers",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.09504200000000351,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Being divisible by four is sufficient for the integer n to be even.",
+      "hypothesis": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.09587500000000221,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Being divisible by four is sufficient for the integer n to be even.",
+      "hypothesis": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.09549999999999836,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Die Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist.",
+      "hypothesis": "kleines n Element von 4 Doppelstrich geschweifte Klammer auf grosses Z geschweifte Klammer zu doppelter Rechtspfeil kleines n Element von 2 Doppelstrich geschweifte Klammer auf grosses Z geschweifte Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.15729200000000332,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Die Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist.",
+      "hypothesis": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.10579100000000091,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Die Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist.",
+      "hypothesis": "n Element von 4 den ganzen Zahlen Doppelpfeil nach rechts n Element von 2 den ganzen Zahlen",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.09437499999999377,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Die Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist.",
+      "hypothesis": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.10454200000000607,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Die Teilbarkeit durch vier ist hinreichend dafür, dass die ganze Zahl n gerade ist.",
+      "hypothesis": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 0.10462499999999708,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "en",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Using intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds.",
+      "hypothesis": "lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis double left right arrow lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis double left right arrow open parenthesis lowercase x element of capital A and lowercase x element of capital B close parenthesis or open parenthesis lowercase x element of capital A and lowercase x element of capital C close parenthesis double left right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.778624999999999,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "en",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Using intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds.",
+      "hypothesis": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.6262499999999958,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "en",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Using intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds.",
+      "hypothesis": "x is a member of A intersection open paren B union C close paren left right double arrow x is a member of A and open paren x is a member of B or x is a member of C close paren left right double arrow open paren x is a member of A and x is a member of B close paren or open paren x is a member of A and x is a member of C close paren left right double arrow x is a member of open paren A intersection B close paren union open paren A intersection C close paren",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.680624999999998,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "en",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Using intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds.",
+      "hypothesis": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.7037089999999977,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "en",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Using intersection and union definitions, left membership becomes membership in A and in B or C. Propositional distributivity rewrites it to membership in A and B, or in A and C. Folding the definitions gives the right membership. Each rewrite is reversible, so in particular the forward inclusion holds.",
+      "hypothesis": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.657333000000004,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "de",
+      "method": "literal",
+      "scope": "none",
+      "reference": "Mit den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion.",
+      "hypothesis": "kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu doppelter Links-Rechts-Pfeil runde Klammer auf kleines x Element von grosses A und kleines x Element von grosses B runde Klammer zu oder runde Klammer auf kleines x Element von grosses A und kleines x Element von grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 2.137165999999996,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "de",
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "reference": "Mit den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion.",
+      "hypothesis": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.8182080000000016,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "de",
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "reference": "Mit den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion.",
+      "hypothesis": "x Element von A Durchschnitt Klammer auf B Vereinigung C Klammer zu Linker rechter Doppelpfeil x Element von A und Klammer auf x Element von B oder x Element von C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von A und x Klammer zu oder Klammer auf x Element von A und x Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf A Durchschnitt B Klammer zu Vereinigung Klammer auf A Durchschnitt C Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.4594170000000046,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "de",
+      "method": "contextual",
+      "scope": "none",
+      "reference": "Mit den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion.",
+      "hypothesis": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.8390419999999992,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    },
+    {
+      "case_id": "c17",
+      "language": "de",
+      "method": "contextual",
+      "scope": "prior",
+      "reference": "Mit den Definitionen von Schnitt und Vereinigung wird die linke Zugehörigkeit zur Zugehörigkeit zu A und zu B oder C. Die aussagenlogische Distributivität formt sie in Zugehörigkeit zu A und B oder zu A und C um. Durch Anwenden der Definitionen in umgekehrter Richtung entsteht die rechte Zugehörigkeit. Jede Umformung ist umkehrbar, insbesondere gilt die Vorwärtsinklusion.",
+      "hypothesis": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
+      "upstream_wer": 1.0,
+      "elapsed_ms": 1.8660000000000065,
+      "warning": "lexical difference between authored and candidate transcripts, not observed speech or fidelity; de uses English-style normalization outside upstream supported ASR languages"
+    }
+  ],
+  "metric_edge_cases": [
+    {
+      "probe": "symbol-loss",
+      "reference": "|A| = 3",
+      "hypothesis": "A = 3",
+      "normalized_reference": "a 3",
+      "normalized_hypothesis": "a 3",
+      "wer": 0.0
+    },
+    {
+      "probe": "negation-loss",
+      "reference": "There does not exist a largest real number.",
+      "hypothesis": "There does exist a largest real number.",
+      "normalized_reference": "there does not exist a largest real number",
+      "normalized_hypothesis": "there does exist a largest real number",
+      "wer": 0.125
+    },
+    {
+      "probe": "equivalent-paraphrase",
+      "reference": "The cardinality of A is equal to three.",
+      "hypothesis": "A contains three elements.",
+      "normalized_reference": "the cardinality of a is equal to three",
+      "normalized_hypothesis": "a contains three elements",
+      "wer": 0.875
+    },
+    {
+      "probe": "capped-insertions",
+      "reference": "three",
+      "hypothesis": "three extra extra extra extra",
+      "normalized_reference": "three",
+      "normalized_hypothesis": "three extra extra extra extra",
+      "wer": 1.0
+    },
+    {
+      "probe": "german-symbol-loss",
+      "reference": "|A| ist 3",
+      "hypothesis": "A ist 3",
+      "normalized_reference": "a ist 3",
+      "normalized_hypothesis": "a ist 3",
+      "wer": 0.0
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "retrieved_date": "2026-12-27",
+  "repository": "ai4ed/FormulaSpeech",
+  "revision": "8d6d9aac1f1f3990de46b2d918b3c25430f27931",
+  "commit_date": "2026-05-21T03:40:04Z",
+  "repository_license": null,
+  "license_files_in_tree": [],
+  "files": [
+    {
+      "path": "evaluation/utils.py",
+      "bytes": 9586,
+      "sha256": "427c414b9536e0f8a4b4d9729f4339c8657eab0bb94b439bdcb885aac303f70e",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/evaluation/utils.py"
+    },
+    {
+      "path": "inference/inference.py",
+      "bytes": 15567,
+      "sha256": "b6ec029c57730868ff4a59fc6cff0a14b5819456a5922529151b2c98da22e302",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/inference/inference.py"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10426,
+      "sha256": "a4ec778f9aaac6503263c7c0e42e53d331da68f2741812063f0a46b044daa1d2",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/README.md"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 1117,
+      "sha256": "9356609d689428e2d1b05a14d11856a52648fcd4cb70ef01fb1b25e7a888b27d",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/requirements.txt"
+    },
+    {
+      "path": "checkpoints/formula-speech-lora/adapter_config.json",
+      "bytes": 827,
+      "sha256": "71131370516975da8e69bd035a0f60153d399b90165e424a603e0429fe9d5468",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/checkpoints/formula-speech-lora/adapter_config.json"
+    },
+    {
+      "path": "configs/inference_config.yaml",
+      "bytes": 1837,
+      "sha256": "3a1462e6f3093c7fcf36771907a0210bd76d379f8a54d69af5538144846edeab",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/configs/inference_config.yaml"
+    },
+    {
+      "path": "token2audio/local_token2audio.py",
+      "bytes": 5912,
+      "sha256": "b7d3442821e9d34740207ada61106c298a5bda812397495cd46afeecbc2b92f7",
+      "url": "https://raw.githubusercontent.com/ai4ed/FormulaSpeech/8d6d9aac1f1f3990de46b2d918b3c25430f27931/token2audio/local_token2audio.py"
+    }
+  ],
+  "model_dependencies": [
+    {
+      "id": "zai-org/glm-4-voice-9b",
+      "revision": "352e5a64063448d5e46394753fb65bf1dbab975b",
+      "license_metadata": null,
+      "license_file_present": true,
+      "weights_bytes": 19085153864,
+      "downloaded": false
+    },
+    {
+      "id": "zai-org/glm-4-voice-decoder",
+      "revision": "81ed541f0350d0b81728681afb628acee62772c2",
+      "license_metadata": null,
+      "license_file_present": true,
+      "weights_bytes": 527068216,
+      "downloaded": false
+    },
+    {
+      "id": "zai-org/glm-4-voice-tokenizer",
+      "revision": "a5f2404e63c84e92f5238908e1706316324ebafa",
+      "license_metadata": null,
+      "license_file_present": true,
+      "weights_bytes": 1458374480,
+      "downloaded": false
+    }
+  ],
+  "adapter": {
+    "path": "checkpoints/formula-speech-lora/adapter_model.safetensors",
+    "bytes": 44577584,
+    "downloaded": false,
+    "base_model_revision_config": null
+  },
+  "dataset": {
+    "id": "Stephen-Lee/FormulaSpeech_datasets",
+    "revision": "e31c6c4bde423472eca320316f82342e64204dfe",
+    "license_metadata": "apache-2.0",
+    "files": [
+      {
+        "rfilename": ".gitattributes",
+        "blobId": "9e90171ff4aeaf7ffc889a26d2d51fee2a137371",
+        "size": 2634
+      },
+      {
+        "rfilename": "EduDialogue/EduDialogue.jsonl",
+        "blobId": "ba014214bc6eb41c0868795095d000d679b4ef9f",
+        "size": 144566368,
+        "lfs": {
+          "sha256": "b0b16c75cb04aa901e37edf44bb84aa65553c487c41d4e1b1f83516a332450b2",
+          "size": 144566368,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "EduDialogue/README.md",
+        "blobId": "f3424ab3559836a9fb21bbe6183d7aa2e3ef7e13",
+        "size": 2580
+      },
+      {
+        "rfilename": "EduDialogue/audio/audio.tar.gz",
+        "blobId": "08d6d84f92b8b9611e3921a1d1da6f0a301c77ba",
+        "size": 11369746508,
+        "lfs": {
+          "sha256": "fc2e57c6594da1b50bdd7e1d3bc17a4e928ae8d04473c73a8c7a6d95eba0ec9b",
+          "size": 11369746508,
+          "pointerSize": 136
+        }
+      },
+      {
+        "rfilename": "README.md",
+        "blobId": "55a2797715d4211d9cb75e60615f7a15818e9ed0",
+        "size": 13391
+      },
+      {
+        "rfilename": "SciFormula/README.md",
+        "blobId": "22a87fcfb5e372a472e9128805049a45a478cacc",
+        "size": 4269
+      },
+      {
+        "rfilename": "SciFormula/SciFormula.jsonl",
+        "blobId": "d079aca8d6fdb12932bc2545bb297ff34086a8c1",
+        "size": 22272623,
+        "lfs": {
+          "sha256": "85cd265c4e084e56b30fa29012297e421ca5c8b5a7dd27bdf85266481ecd748e",
+          "size": 22272623,
+          "pointerSize": 133
+        }
+      },
+      {
+        "rfilename": "SciFormula/audio/audio.tar.gz",
+        "blobId": "dab1b1fdaf19fcbd6fefc0e77f3b8e27011686d0",
+        "size": 2582058894,
+        "lfs": {
+          "sha256": "b8c83d7fc6e84b07e92413faa331d8b62f97fc6b3b2a11c6fb0ab49058fb84ec",
+          "size": 2582058894,
+          "pointerSize": 135
+        }
+      }
+    ],
+    "downloaded": false
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "source_revision": "1faeb6ddde2d2eccd05a78ffbec8fafc054169b6",
+  "source_sha256": "13c936401759ec39d88b6a00e580aa5f500b85271e02f070595861897a7b94ec",
+  "corpus_sha256": "b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01",
+  "mode": "upstream functions, real pinned T5",
+  "results": [
+    {
+      "case_id": "c01",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T.\nThe following decomposition holds.\n\\(V=\\ker(T)\\oplus\\operatorname{im}(T)\\)",
+      "split_segments": [
+        "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T.\nThe following decomposition holds.\n",
+        "\\(V=\\ker(T)\\oplus\\operatorname{im}(T)\\)",
+        ""
+      ],
+      "split_ms": 0.1622500021767337,
+      "formula_segment_count": 1,
+      "translation_ms": 371.2976669994532,
+      "model_calls": [
+        {
+          "formula_input": "$V=\\ker(T)\\oplus\\operatorname{im}(T)$",
+          "decoded_with_special_tokens": "<pad> V equals the kernel of T direct sum the image of T.</s>",
+          "elapsed_ms": 371.28383399976883
+        }
+      ],
+      "segments_after_translation": [
+        "Let V be a vector space. T is a linear projection from V to V, meaning T squared equals T.\nThe following decomposition holds.\n",
+        " V equals the kernel of T direct sum the image of T.",
+        ""
+      ],
+      "chunks": [
+        "Let V be a vector space. T is a linear",
+        "projection from V to V, meaning T squared equals T.",
+        "The following decomposition holds. V equals the kernel of T",
+        "direct sum the image of T."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c03",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "Let V be finite dimensional and T a linear map from V to a vector space W.\nThe dimensions satisfy the following identity.\n\\(\\dim V=\\dim\\ker(T)+\\dim\\operatorname{im}(T)\\)",
+      "split_segments": [
+        "Let V be finite dimensional and T a linear map from V to a vector space W.\nThe dimensions satisfy the following identity.\n",
+        "\\(\\dim V=\\dim\\ker(T)+\\dim\\operatorname{im}(T)\\)",
+        ""
+      ],
+      "split_ms": 0.3277079995314125,
+      "formula_segment_count": 1,
+      "translation_ms": 443.80866599749424,
+      "model_calls": [
+        {
+          "formula_input": "$\\dim V=\\dim\\ker(T)+\\dim\\operatorname{im}(T)$",
+          "decoded_with_special_tokens": "<pad> Dimension of V equals dimension of the kernel of T plus dimension of the image of T.</s>",
+          "elapsed_ms": 443.79504199969233
+        }
+      ],
+      "segments_after_translation": [
+        "Let V be finite dimensional and T a linear map from V to a vector space W.\nThe dimensions satisfy the following identity.\n",
+        " Dimension of V equals dimension of the kernel of T plus dimension of the image of T.",
+        ""
+      ],
+      "chunks": [
+        "Let V be finite dimensional and T a linear map",
+        "from V to a vector space W. The dimensions satisfy",
+        "the following identity. Dimension of V equals dimension of the",
+        "kernel of T plus dimension of the image of T."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "scope": "none",
+      "mmd_input": "\n\\(|A|=3\\)",
+      "split_segments": [
+        "\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.3437080013100058,
+      "formula_segment_count": 1,
+      "translation_ms": 210.21612500044284,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 210.19683300255565
+        }
+      ],
+      "segments_after_translation": [
+        "\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "Absolute value of A equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c04",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "A is a finite set; vertical bars denote cardinality throughout this section.\nWe obtain the following value.\n\\(|A|=3\\)",
+      "split_segments": [
+        "A is a finite set; vertical bars denote cardinality throughout this section.\nWe obtain the following value.\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.3481250023469329,
+      "formula_segment_count": 1,
+      "translation_ms": 211.80712500063237,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 211.79391700206907
+        }
+      ],
+      "segments_after_translation": [
+        "A is a finite set; vertical bars denote cardinality throughout this section.\nWe obtain the following value.\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "A is a finite set; vertical bars denote cardinality throughout",
+        "this section. We obtain the following value. Absolute value of",
+        "A equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "scope": "none",
+      "mmd_input": "\n\\(|A|=3\\)",
+      "split_segments": [
+        "\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.36083400118513964,
+      "formula_segment_count": 1,
+      "translation_ms": 208.94066600158112,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 208.92716700109304
+        }
+      ],
+      "segments_after_translation": [
+        "\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "Absolute value of A equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c05",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "A is a real square matrix.\nHere vertical bars around a square matrix denote its determinant.\n\\(|A|=3\\)",
+      "split_segments": [
+        "A is a real square matrix.\nHere vertical bars around a square matrix denote its determinant.\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.34345799940638244,
+      "formula_segment_count": 1,
+      "translation_ms": 249.41924999802723,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 249.40533300105017
+        }
+      ],
+      "segments_after_translation": [
+        "A is a real square matrix.\nHere vertical bars around a square matrix denote its determinant.\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "A is a real square matrix. Here vertical bars around",
+        "a square matrix denote its determinant. Absolute value of A",
+        "equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "scope": "none",
+      "mmd_input": "\n\\(|A|=3\\)",
+      "split_segments": [
+        "\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.05941600102232769,
+      "formula_segment_count": 1,
+      "translation_ms": 219.57008299796144,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 219.55804199751583
+        }
+      ],
+      "segments_after_translation": [
+        "\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "Absolute value of A equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "We are working over the real numbers.\nLet A be a real number and the vertical bars denote absolute value.\n\\(|A|=3\\)",
+      "split_segments": [
+        "We are working over the real numbers.\nLet A be a real number and the vertical bars denote absolute value.\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.05420800152933225,
+      "formula_segment_count": 1,
+      "translation_ms": 213.6124579992611,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 213.59983400179772
+        }
+      ],
+      "segments_after_translation": [
+        "We are working over the real numbers.\nLet A be a real number and the vertical bars denote absolute value.\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "We are working over the real numbers. Let A be",
+        "a real number and the vertical bars denote absolute value.",
+        "Absolute value of A equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "scope": "none",
+      "mmd_input": "\n\\(|A|=3\\)",
+      "split_segments": [
+        "\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.05158299973118119,
+      "formula_segment_count": 1,
+      "translation_ms": 211.9181660018512,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 211.9044169994595
+        }
+      ],
+      "segments_after_translation": [
+        "\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "Absolute value of A equals 3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c07",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "\nWe record the following expression.\n\\(|A|=3\\)",
+      "split_segments": [
+        "\nWe record the following expression.\n",
+        "\\(|A|=3\\)",
+        ""
+      ],
+      "split_ms": 0.059167003200855106,
+      "formula_segment_count": 1,
+      "translation_ms": 210.59545800017077,
+      "model_calls": [
+        {
+          "formula_input": "$|A|=3$",
+          "decoded_with_special_tokens": "<pad> Absolute value of A equals 3.</s>",
+          "elapsed_ms": 210.5798330012476
+        }
+      ],
+      "segments_after_translation": [
+        "\nWe record the following expression.\n",
+        " Absolute value of A equals 3.",
+        ""
+      ],
+      "chunks": [
+        "We record the following expression. Absolute value of A equals",
+        "3."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c08",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "Both variables range over the real numbers.\nWe express unboundedness above.\n\\(\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)\\)",
+      "split_segments": [
+        "Both variables range over the real numbers.\nWe express unboundedness above.\n",
+        "\\(\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)\\)",
+        ""
+      ],
+      "split_ms": 0.33679199987091124,
+      "formula_segment_count": 1,
+      "translation_ms": 687.7236670006823,
+      "model_calls": [
+        {
+          "formula_input": "$\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)$",
+          "decoded_with_special_tokens": "<pad> For all x in the set of real numbers, there exists y in the set of real numbers such that y is greater than x.</s>",
+          "elapsed_ms": 687.7104580016749
+        }
+      ],
+      "segments_after_translation": [
+        "Both variables range over the real numbers.\nWe express unboundedness above.\n",
+        " For all x in the set of real numbers, there exists y in the set of real numbers such that y is greater than x.",
+        ""
+      ],
+      "chunks": [
+        "Both variables range over the real numbers. We express unboundedness",
+        "above. For all x in the set of real numbers,",
+        "there exists y in the set of real numbers such",
+        "that y is greater than x."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "f is a real-valued function defined for real x other than minus two.\nIts explicit formula is as follows.\n\\(f(x)=\\frac{1}{1+\\frac{x}{2}}\\)",
+      "split_segments": [
+        "f is a real-valued function defined for real x other than minus two.\nIts explicit formula is as follows.\n",
+        "\\(f(x)=\\frac{1}{1+\\frac{x}{2}}\\)",
+        ""
+      ],
+      "split_ms": 0.0503330011270009,
+      "formula_segment_count": 1,
+      "translation_ms": 441.7361250016256,
+      "model_calls": [
+        {
+          "formula_input": "$f(x)=\\frac{1}{1+\\frac{x}{2}}$",
+          "decoded_with_special_tokens": "<pad> f of x equals one over one plus x over two.</s>",
+          "elapsed_ms": 441.7246669981978
+        }
+      ],
+      "segments_after_translation": [
+        "f is a real-valued function defined for real x other than minus two.\nIts explicit formula is as follows.\n",
+        " f of x equals one over one plus x over two.",
+        ""
+      ],
+      "chunks": [
+        "f is a real-valued function defined for real x other",
+        "than minus two. Its explicit formula is as follows. f",
+        "of x equals one over one plus x over two."
+      ],
+      "status": "ok"
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "scope": "prior",
+      "mmd_input": "Let n be an integer. For a positive integer k, kZ is the set of integer multiples of k.\nWe need a sufficient condition for evenness.\n\\(n\\in 4\\mathbb{Z}\\;\\Rightarrow\\;n\\in 2\\mathbb{Z}\\)",
+      "split_segments": [
+        "Let n be an integer. For a positive integer k, kZ is the set of integer multiples of k.\nWe need a sufficient condition for evenness.\n",
+        "\\(n\\in 4\\mathbb{Z}\\;\\Rightarrow\\;n\\in 2\\mathbb{Z}\\)",
+        ""
+      ],
+      "split_ms": 0.2814170002238825,
+      "formula_segment_count": 1,
+      "translation_ms": 482.4766669989913,
+      "model_calls": [
+        {
+          "formula_input": "$n\\in 4\\mathbb{Z}\\;\\Rightarrow\\;n\\in 2\\mathbb{Z}$",
+          "decoded_with_special_tokens": "<pad> n belongs to 4 the set of integers implies n belongs to 2 the set of integers.</s>",
+          "elapsed_ms": 482.46266700152773
+        }
+      ],
+      "segments_after_translation": [
+        "Let n be an integer. For a positive integer k, kZ is the set of integer multiples of k.\nWe need a sufficient condition for evenness.\n",
+        " n belongs to 4 the set of integers implies n belongs to 2 the set of integers.",
+        ""
+      ],
+      "chunks": [
+        "Let n be an integer. For a positive integer k,",
+        "kZ is the set of integer multiples of k. We",
+        "need a sufficient condition for evenness. n belongs to 4",
+        "the set of integers implies n belongs to 2 the",
+        "set of integers."
+      ],
+      "status": "ok"
+    }
+  ],
+  "edge_cases": [
+    {
+      "probe": "inline",
+      "mmd_input": "Before \\(x=3\\) after.",
+      "segments": [
+        "Before ",
+        "\\(x=3\\)",
+        " after."
+      ],
+      "formula_segment_count": 1
+    },
+    {
+      "probe": "display",
+      "mmd_input": "Before \\[x=3\\] after.",
+      "segments": [
+        "Before ",
+        "\\[x=3\\]",
+        " after."
+      ],
+      "formula_segment_count": 1
+    },
+    {
+      "probe": "multiline",
+      "mmd_input": "Before \\[x=3\n+y\\] after.",
+      "segments": [
+        "Before \\[x=3\n+y\\] after."
+      ],
+      "formula_segment_count": 0
+    },
+    {
+      "probe": "dollar-delimited",
+      "mmd_input": "Before $x=3$ after.",
+      "segments": [
+        "Before $x=3$ after."
+      ],
+      "formula_segment_count": 0
+    },
+    {
+      "probe": "tex-environment",
+      "mmd_input": "Before \\begin{equation}x=3\\end{equation} after.",
+      "segments": [
+        "Before \\begin{equation}x=3\\end{equation} after."
+      ],
+      "formula_segment_count": 0
+    }
+  ],
+  "runtime": {
+    "torch": "2.4.0",
+    "transformers": "4.38.2",
+    "device": "cpu",
+    "threads": 2,
+    "model_revision": "49d71c2d8c7649b17e2f5afcbd3bdd5360ce8b2f",
+    "weights_sha256": "631b2c4c2e1ff3e7d7b8d956a8574f5bb0bb988c132a7e44a5d284a2762b0cdc",
+    "model_setup_ms": 437.99512500118
+  },
+  "postprocessing_probes": [
+    {
+      "input": "<pad> x equals three</s>",
+      "result": " x equals three"
+    },
+    {
+      "input": "x equals three",
+      "result": "uals thre"
+    },
+    {
+      "input": "<pad> x equals three",
+      "result": " x equals thre"
+    }
+  ],
+  "chunking_probe": {
+    "input": "For every real number x there exists a real number y greater than x.",
+    "chunks": [
+      "For every real number x there exists a real number",
+      "y greater than x."
+    ]
+  }
+}
