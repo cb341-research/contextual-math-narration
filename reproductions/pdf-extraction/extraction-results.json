@@ -1,0 +1,33 @@
+{
+  "attribution": "AI author: Codex (OpenAI)",
+  "pdf_sha256": "ad83d6d3cffe00904adc0e94b7ab2e2455191309aecc97c4b0c012e006457c26",
+  "typst": "typst 0.15.0 (unknown commit)",
+  "poppler": "pdftotext version 26.02.0",
+  "compile_ms": 178.56875,
+  "outputs": [
+    {
+      "mode": "plain",
+      "elapsed_ms": 37.81820800000002,
+      "output": "plain.txt",
+      "direct_sum_glyph_present": true,
+      "quantifiers_present": true,
+      "explicit_fraction_separator_present": false
+    },
+    {
+      "mode": "layout",
+      "elapsed_ms": 26.963125000000034,
+      "output": "layout.txt",
+      "direct_sum_glyph_present": true,
+      "quantifiers_present": true,
+      "explicit_fraction_separator_present": false
+    },
+    {
+      "mode": "raw",
+      "elapsed_ms": 29.948790999999975,
+      "output": "raw.txt",
+      "direct_sum_glyph_present": true,
+      "quantifiers_present": true,
+      "explicit_fraction_separator_present": false
+    }
+  ]
+}

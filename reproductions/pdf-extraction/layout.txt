@@ -1,0 +1,12 @@
+Formula extraction probe
+AI author: Codex (OpenAI).
+Projection. Let 𝑇 be a projection on 𝑉 .
+                             𝑉 = ker(𝑇 ) ⊕ im(𝑇 )
+
+Nested fraction. Let 𝑥, 𝑦, 𝑧 be real numbers with 𝑧 ≠ 0 and 𝑦 ≠ 0.
+                                             1 + 𝑥𝑦
+                              𝑓(𝑥, 𝑦, 𝑧) =
+                                               𝑧
+Quantified statement.
+                            ∀𝑥 ∈ ℝ, ∃𝑦 ∈ ℝ : 𝑦 > 𝑥
+
