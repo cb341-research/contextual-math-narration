@@ -1,0 +1,127 @@
+AI-assisted instrumentation: Codex (OpenAI); original proof: Dani Bengl.
+CMN STEP 17
+α : Type u
+A B C : Set α
+⊢ A ∩ (B ∪ C) = A ∩ B ∪ A ∩ C
+CMN STEP 18
+α : Type u
+A B C : Set α
+⊢ ∀ (x : α), (A ∩ (B ∪ C)) x = (A ∩ B ∪ A ∩ C) x
+CMN STEP 19
+α : Type u
+A B C : Set α
+x : α
+⊢ (A ∩ (B ∪ C)) x = (A ∩ B ∪ A ∩ C) x
+CMN STEP 20
+α : Type u
+A B C : Set α
+x : α
+⊢ (A ∩ (B ∪ C)) x ↔ (A ∩ B ∪ A ∩ C) x
+CMN STEP 21
+case mp
+α : Type u
+A B C : Set α
+x : α
+⊢ (A ∩ (B ∪ C)) x → (A ∩ B ∪ A ∩ C) x
+CMN STEP 22
+case mp
+α : Type u
+A B C : Set α
+x : α
+hx : (A ∩ (B ∪ C)) x
+⊢ (A ∩ B ∪ A ∩ C) x
+CMN STEP 23
+case mp
+α : Type u
+A B C : Set α
+x : α
+hx : A x ∧ (B x ∨ C x)
+⊢ (A ∩ B ∪ A ∩ C) x
+CMN STEP 24
+case mp
+α : Type u
+A B C : Set α
+x : α
+hx : A x ∧ (B x ∨ C x)
+⊢ A x ∧ B x ∨ A x ∧ C x
+CMN STEP 26
+case mp.intro
+α : Type u
+A B C : Set α
+x : α
+hA : A x
+hBC : B x ∨ C x
+⊢ A x ∧ B x ∨ A x ∧ C x
+CMN STEP 28
+case mp.intro.inl
+α : Type u
+A B C : Set α
+x : α
+hA : A x
+hB : B x
+⊢ A x ∧ B x ∨ A x ∧ C x
+CMN STEP 30
+case mp.intro.inr
+α : Type u
+A B C : Set α
+x : α
+hA : A x
+hC : C x
+⊢ A x ∧ B x ∨ A x ∧ C x
+CMN STEP 31
+case mpr
+α : Type u
+A B C : Set α
+x : α
+⊢ (A ∩ B ∪ A ∩ C) x → (A ∩ (B ∪ C)) x
+CMN STEP 32
+case mpr
+α : Type u
+A B C : Set α
+x : α
+hx : (A ∩ B ∪ A ∩ C) x
+⊢ (A ∩ (B ∪ C)) x
+CMN STEP 33
+case mpr
+α : Type u
+A B C : Set α
+x : α
+hx : A x ∧ B x ∨ A x ∧ C x
+⊢ (A ∩ (B ∪ C)) x
+CMN STEP 34
+case mpr
+α : Type u
+A B C : Set α
+x : α
+hx : A x ∧ B x ∨ A x ∧ C x
+⊢ A x ∧ (B x ∨ C x)
+CMN STEP 36
+case mpr.inl
+α : Type u
+A B C : Set α
+x : α
+hAB : A x ∧ B x
+⊢ A x ∧ (B x ∨ C x)
+CMN STEP 38
+case mpr.inl.intro
+α : Type u
+A B C : Set α
+x : α
+hA : A x
+hB : B x
+⊢ A x ∧ (B x ∨ C x)
+CMN STEP 40
+case mpr.inr
+α : Type u
+A B C : Set α
+x : α
+hAC : A x ∧ C x
+⊢ A x ∧ (B x ∨ C x)
+CMN STEP 42
+case mpr.inr.intro
+α : Type u
+A B C : Set α
+x : α
+hA : A x
+hC : C x
+⊢ A x ∧ (B x ∨ C x)

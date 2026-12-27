@@ -1,0 +1,260 @@
+{
+  "attribution": "AI author: Codex (OpenAI); audio synthesized locally using macOS say.",
+  "study": "roychowdhury-listening",
+  "title": "Synthetic mathematical speech intelligibility",
+  "description": "Compare two local voice settings for an identical transcript within each language.",
+  "generated_utc": "2026-12-27T17:26:25.107811+00:00",
+  "corpus_sha256": "b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01",
+  "sre_results_sha256": null,
+  "sre_version": null,
+  "macos": "26.6.2",
+  "ffprobe_version": "ffprobe version 8.1.1 Copyright (c) 2007-2026 the FFmpeg developers",
+  "generation_command_template": [
+    "say",
+    "-v",
+    "<voice>",
+    "-r",
+    "175",
+    "-o",
+    "<file>",
+    "<transcript>"
+  ],
+  "expected_clips": 8,
+  "clips": [
+    {
+      "clip_id": "clip-en-1-A",
+      "case_id": "c08",
+      "language": "en",
+      "condition": "A",
+      "method": "voice-1",
+      "provider": "macOS say",
+      "voice": "Daniel",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "For every real x, there exists a real y such that y is greater than x.",
+      "generation_ms": 811.025,
+      "path": "audio/clip-en-1-A.m4a",
+      "duration_seconds": 4.775011,
+      "bytes": 64131,
+      "sha256": "780f776893bd3cb93909cf1da8720507377155f7d4549bc2c3edf6e0e33bd710",
+      "audio_codec": "aac",
+      "encoding_ms": 80.597,
+      "verified_mean_volume_db": -18.4
+    },
+    {
+      "clip_id": "clip-en-1-B",
+      "case_id": "c08",
+      "language": "en",
+      "condition": "B",
+      "method": "voice-2",
+      "provider": "macOS say",
+      "voice": "Samantha",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "For every real x, there exists a real y such that y is greater than x.",
+      "generation_ms": 1130.94,
+      "path": "audio/clip-en-1-B.m4a",
+      "duration_seconds": 4.25102,
+      "bytes": 56863,
+      "sha256": "32895aa782e55cc0956f54a0f38350ff72b097c4df46203c026187fb96e2ff14",
+      "audio_codec": "aac",
+      "encoding_ms": 79.664,
+      "verified_mean_volume_db": -15.9
+    },
+    {
+      "clip_id": "clip-en-2-A",
+      "case_id": "c10",
+      "language": "en",
+      "condition": "A",
+      "method": "voice-1",
+      "provider": "macOS say",
+      "voice": "Daniel",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "f of x equals a fraction with numerator one and denominator one plus the fraction x over two.",
+      "generation_ms": 819.107,
+      "path": "audio/clip-en-2-A.m4a",
+      "duration_seconds": 5.61102,
+      "bytes": 75427,
+      "sha256": "2d394cd9bf83282b44efdda2cded9e3a56ba7e536b15733ca1761ec8f3fd38b8",
+      "audio_codec": "aac",
+      "encoding_ms": 75.332,
+      "verified_mean_volume_db": -18.4
+    },
+    {
+      "clip_id": "clip-en-2-B",
+      "case_id": "c10",
+      "language": "en",
+      "condition": "B",
+      "method": "voice-2",
+      "provider": "macOS say",
+      "voice": "Samantha",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "f of x equals a fraction with numerator one and denominator one plus the fraction x over two.",
+      "generation_ms": 1115.483,
+      "path": "audio/clip-en-2-B.m4a",
+      "duration_seconds": 5.51102,
+      "bytes": 74099,
+      "sha256": "7836ac2b676250835000f74527e18be3d217cb27413a90ae12183cc1adf82039",
+      "audio_codec": "aac",
+      "encoding_ms": 78.055,
+      "verified_mean_volume_db": -15.0
+    },
+    {
+      "clip_id": "clip-de-1-A",
+      "case_id": "c08",
+      "language": "de",
+      "condition": "A",
+      "method": "voice-1",
+      "provider": "macOS say",
+      "voice": "Anna",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "Zu jedem reellen x existiert ein reelles y, sodass y grösser ist als x.",
+      "generation_ms": 1246.58,
+      "path": "audio/clip-de-1-A.m4a",
+      "duration_seconds": 6.04,
+      "bytes": 81878,
+      "sha256": "e59a3c3932a311e3e989e321e45e302d927771c9eb3588f1d2203bf718447945",
+      "audio_codec": "aac",
+      "encoding_ms": 79.872,
+      "verified_mean_volume_db": -17.7
+    },
+    {
+      "clip_id": "clip-de-1-B",
+      "case_id": "c08",
+      "language": "de",
+      "condition": "B",
+      "method": "voice-2",
+      "provider": "macOS say",
+      "voice": "Eddy (German (Germany))",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "Zu jedem reellen x existiert ein reelles y, sodass y grösser ist als x.",
+      "generation_ms": 831.06,
+      "path": "audio/clip-de-1-B.m4a",
+      "duration_seconds": 6.057007,
+      "bytes": 68380,
+      "sha256": "6029dd233a7d4777db8e29f52a5c12a0248e39cd6f737874472fcd2d70fd95a6",
+      "audio_codec": "aac",
+      "encoding_ms": 106.06,
+      "verified_mean_volume_db": -22.2
+    },
+    {
+      "clip_id": "clip-de-2-A",
+      "case_id": "c10",
+      "language": "de",
+      "condition": "A",
+      "method": "voice-1",
+      "provider": "macOS say",
+      "voice": "Anna",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "f von x ist ein Bruch mit Zähler eins und Nenner eins plus dem Bruch x durch zwei.",
+      "generation_ms": 1228.834,
+      "path": "audio/clip-de-2-A.m4a",
+      "duration_seconds": 4.90898,
+      "bytes": 66225,
+      "sha256": "d9405c99d2e7f637c80781110a71b09f95ee4a2d40d7ed0dce122dc3207709a3",
+      "audio_codec": "aac",
+      "encoding_ms": 81.849,
+      "verified_mean_volume_db": -18.2
+    },
+    {
+      "clip_id": "clip-de-2-B",
+      "case_id": "c10",
+      "language": "de",
+      "condition": "B",
+      "method": "voice-2",
+      "provider": "macOS say",
+      "voice": "Eddy (German (Germany))",
+      "rate_words_per_minute_requested": 175,
+      "transcript": "f von x ist ein Bruch mit Zähler eins und Nenner eins plus dem Bruch x durch zwei.",
+      "generation_ms": 684.522,
+      "path": "audio/clip-de-2-B.m4a",
+      "duration_seconds": 5.534014,
+      "bytes": 62726,
+      "sha256": "96885fd550fee8e8f7f7f7566e8ccca4cd2cd0c87d9c011dc160eff4dc4b7f0d",
+      "audio_codec": "aac",
+      "encoding_ms": 92.739,
+      "verified_mean_volume_db": -22.6
+    }
+  ],
+  "failures": [],
+  "forms": {
+    "en-1": [
+      {
+        "clip_id": "clip-en-1-A",
+        "path": "audio/clip-en-1-A.m4a",
+        "question": "Does each input get its own possible witness, or is there a single witness that works for every input?",
+        "expected_answer": "Each input may get its own witness.",
+        "source_expression": "\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)"
+      },
+      {
+        "clip_id": "clip-en-2-B",
+        "path": "audio/clip-en-2-B.m4a",
+        "question": "What is the entire denominator of the outer fraction?",
+        "expected_answer": "One plus x divided by two.",
+        "source_expression": "f(x)=\\frac{1}{1+\\frac{x}{2}}"
+      }
+    ],
+    "en-2": [
+      {
+        "clip_id": "clip-en-2-A",
+        "path": "audio/clip-en-2-A.m4a",
+        "question": "What is the entire denominator of the outer fraction?",
+        "expected_answer": "One plus x divided by two.",
+        "source_expression": "f(x)=\\frac{1}{1+\\frac{x}{2}}"
+      },
+      {
+        "clip_id": "clip-en-1-B",
+        "path": "audio/clip-en-1-B.m4a",
+        "question": "Does each input get its own possible witness, or is there a single witness that works for every input?",
+        "expected_answer": "Each input may get its own witness.",
+        "source_expression": "\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)"
+      }
+    ],
+    "de-1": [
+      {
+        "clip_id": "clip-de-1-A",
+        "path": "audio/clip-de-1-A.m4a",
+        "question": "Darf jeder Eingabewert seinen eigenen Zeugen haben, oder gibt es einen einzigen Zeugen für alle Eingaben?",
+        "expected_answer": "Jeder Eingabewert darf seinen eigenen Zeugen haben.",
+        "source_expression": "\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)"
+      },
+      {
+        "clip_id": "clip-de-2-B",
+        "path": "audio/clip-de-2-B.m4a",
+        "question": "Wie lautet der gesamte Nenner des äusseren Bruchs?",
+        "expected_answer": "Eins plus x durch zwei.",
+        "source_expression": "f(x)=\\frac{1}{1+\\frac{x}{2}}"
+      }
+    ],
+    "de-2": [
+      {
+        "clip_id": "clip-de-2-A",
+        "path": "audio/clip-de-2-A.m4a",
+        "question": "Wie lautet der gesamte Nenner des äusseren Bruchs?",
+        "expected_answer": "Eins plus x durch zwei.",
+        "source_expression": "f(x)=\\frac{1}{1+\\frac{x}{2}}"
+      },
+      {
+        "clip_id": "clip-de-1-B",
+        "path": "audio/clip-de-1-B.m4a",
+        "question": "Darf jeder Eingabewert seinen eigenen Zeugen haben, oder gibt es einen einzigen Zeugen für alle Eingaben?",
+        "expected_answer": "Jeder Eingabewert darf seinen eigenen Zeugen haben.",
+        "source_expression": "\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}\\;(y>x)"
+      }
+    ]
+  },
+  "human_participants": 0,
+  "human_results": [],
+  "ffmpeg_version": "ffmpeg version 8.1.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "encoding_command_template": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-i",
+    "<say-output>",
+    "-c:a",
+    "aac",
+    "-b:a",
+    "96k",
+    "<browser-file>"
+  ]
+}

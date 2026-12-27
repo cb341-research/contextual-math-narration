@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathematical listening study</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='1' y='1' width='46' height='46' rx='10' fill='%23245073'/%3E%3Ctext x='24' y='34' text-anchor='middle' font-size='28' fill='white'%3E∫%3C/text%3E%3C/svg%3E">
+  <style>
+    :root { color-scheme: light dark; font: 100%/1.5 system-ui, sans-serif; }
+    body { margin: 2rem auto; padding: 0 1.25rem; max-width: 40rem; }
+    h1 { font-size: 1.85rem; line-height: 1.2; }
+    button, select, textarea { font: inherit; padding: .55rem; }
+    textarea { width: 100%; box-sizing: border-box; min-height: 4.5rem; }
+    label { display:block; margin: 1rem 0 .4rem; }
+    audio { display:block; max-width:100%; width:100%; margin:1rem 0; }
+    footer { border-top:1px solid; margin-top:2rem; padding-top:1rem; font-size:.85rem; }
+    #status { font-weight:600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">Mathematical listening study</h1>
+    <p>Local pilot / Lokaler Pilot. No response is sent to a service. There are no enrolled study participants or collected study results.</p>
+    <p id="instructions">Listen to each clip and reconstruct the mathematical expression in LaTeX, Unicode, or words. Answer the comprehension question from the audio. Replays are counted. Select a clarity rating.</p>
+    <section id="settings" aria-label="Select trial form">
+      <label for="select-form">Language and assigned form / Sprache und Formular</label>
+      <select id="select-form">
+        <option value="en-1">English · Form 1</option>
+        <option value="en-2">English · Form 2</option>
+        <option value="de-1">Deutsch · Formular 1</option>
+        <option value="de-2">Deutsch · Formular 2</option>
+      </select>
+      <button id="start" type="button">Start listening</button>
+    </section>
+    <section id="trial" hidden aria-label="Listening trial">
+      <h2 id="ordinal" tabindex="-1"></h2>
+      <audio id="player" controls preload="metadata"></audio>
+      <label for="speed" id="speed-label">Playback speed</label>
+      <select id="speed">
+        <option value="0.75">0.75×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option>
+      </select>
+      <form id="response-form">
+        <label id="transcription-label" for="transcription">Reconstructed expression</label>
+        <textarea id="transcription" required></textarea>
+        <p id="question"></p>
+        <label for="answer" id="answer-label">Answer</label>
+        <textarea id="answer" aria-describedby="question" required></textarea>
+        <label id="clarity-label" for="clarity">Clarity (1–5)</label>
+        <select id="clarity" required>
+          <option value="">—</option>
+          <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+          <option value="4">4</option><option value="5">5</option>
+        </select>
+        <button id="submit-response" type="submit">Save answer and continue</button>
+      </form>
+    </section>
+    <p id="status" aria-live="polite"></p>
+    <button id="export" hidden type="button">Download anonymous responses</button>
+  </main>
+  <footer>🤖 AI author and instrument design: Codex (OpenAI). Machine-synthesized audio using macOS say. <a href="README.md">Reproduction notes</a>.</footer>
+  <script src="trials.js"></script>
+  <script src="../listening-trials.js"></script>
+</body>
+</html>

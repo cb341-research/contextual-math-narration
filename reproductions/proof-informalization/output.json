@@ -1,0 +1,509 @@
+{
+  "attribution": "AI author of instrumentation and narration: Codex (OpenAI); original proof: Dani Bengl, Dec 2026.",
+  "source_commit": "aa5ff50a489d9345ddc236f1093e8a6a0689c437",
+  "source_sha256": "3d817ec4c973331c98043fad072a732a9819c1a4db6dad5257f9c7c4b3da6a1a",
+  "source_path": "/Users/cb341/p/math-writeups/exploring-notations-for-proofs/SetDistributivity.lean",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lean",
+    "+leanprover/lean4:v4.35.0",
+    "<temporary>/Tracing.lean"
+  ],
+  "exit_code": 0,
+  "steps": [
+    {
+      "source_line": 17,
+      "tactic": "apply funext",
+      "observed_scope": "root",
+      "observed_state": "α : Type u\nA B C : Set α\n⊢ A ∩ (B ∪ C) = A ∩ B ∪ A ∩ C",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Apply function extensionality to the equality of two set predicates.",
+        "de": "Wende Funktionsextensionalität auf die Gleichheit zweier Mengenprädikate an."
+      },
+      "scope_probe": {
+        "requires": [],
+        "forbids": [
+          "hA",
+          "hB",
+          "hC",
+          "hx",
+          "x"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 18,
+      "tactic": "intro x",
+      "observed_scope": "root",
+      "observed_state": "α : Type u\nA B C : Set α\n⊢ ∀ (x : α), (A ∩ (B ∪ C)) x = (A ∩ B ∪ A ∩ C) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Choose an arbitrary element x of the common element type.",
+        "de": "Wähle ein beliebiges Element x des gemeinsamen Elementtyps."
+      }
+    },
+    {
+      "source_line": 19,
+      "tactic": "apply propext",
+      "observed_scope": "root",
+      "observed_state": "α : Type u\nA B C : Set α\nx : α\n⊢ (A ∩ (B ∪ C)) x = (A ∩ B ∪ A ∩ C) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Use propositional extensionality: show equivalence of the two membership propositions.",
+        "de": "Verwende aussagenlogische Extensionalität: Zeige die Äquivalenz der beiden Zugehörigkeitsaussagen."
+      }
+    },
+    {
+      "source_line": 20,
+      "tactic": "constructor",
+      "observed_scope": "root",
+      "observed_state": "α : Type u\nA B C : Set α\nx : α\n⊢ (A ∩ (B ∪ C)) x ↔ (A ∩ B ∪ A ∩ C) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Split the equivalence into a forward and a reverse implication.",
+        "de": "Zerlege die Äquivalenz in die Vorwärts- und die Rückwärtsimplikation."
+      },
+      "scope_probe": {
+        "requires": [
+          "x"
+        ],
+        "forbids": [
+          "hA",
+          "hB",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 21,
+      "tactic": "· intro hx",
+      "observed_scope": "mp",
+      "observed_state": "case mp\nα : Type u\nA B C : Set α\nx : α\n⊢ (A ∩ (B ∪ C)) x → (A ∩ B ∪ A ∩ C) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "For the forward implication assume that x belongs to the left set.",
+        "de": "Nimm für die Vorwärtsimplikation an, dass x zur linken Menge gehört."
+      },
+      "scope_probe": {
+        "requires": [
+          "x"
+        ],
+        "forbids": [
+          "hA",
+          "hB",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 22,
+      "tactic": "change A x ∧ (B x ∨ C x) at hx",
+      "observed_scope": "mp",
+      "observed_state": "case mp\nα : Type u\nA B C : Set α\nx : α\nhx : (A ∩ (B ∪ C)) x\n⊢ (A ∩ B ∪ A ∩ C) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hx",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Unfold the left membership assumption into A membership and a B-or-C disjunction.",
+        "de": "Entfalte die linke Zugehörigkeitsannahme in A-Zugehörigkeit und eine B-oder-C-Disjunktion."
+      },
+      "scope_probe": {
+        "requires": [
+          "hx",
+          "x"
+        ],
+        "forbids": [
+          "hA",
+          "hB",
+          "hC"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 23,
+      "tactic": "change (A x ∧ B x) ∨ (A x ∧ C x)",
+      "observed_scope": "mp",
+      "observed_state": "case mp\nα : Type u\nA B C : Set α\nx : α\nhx : A x ∧ (B x ∨ C x)\n⊢ (A ∩ B ∪ A ∩ C) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hx",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Unfold the right membership goal into the disjunction of two conjunctions.",
+        "de": "Entfalte das rechte Zugehörigkeitsziel in eine Disjunktion zweier Konjunktionen."
+      }
+    },
+    {
+      "source_line": 24,
+      "tactic": "cases hx with",
+      "observed_scope": "mp",
+      "observed_state": "case mp\nα : Type u\nA B C : Set α\nx : α\nhx : A x ∧ (B x ∨ C x)\n⊢ A x ∧ B x ∨ A x ∧ C x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hx",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Separate the conjunction into the A hypothesis and the B-or-C hypothesis.",
+        "de": "Zerlege die Konjunktion in die A-Annahme und die B-oder-C-Annahme."
+      }
+    },
+    {
+      "source_line": 26,
+      "tactic": "cases hBC with",
+      "observed_scope": "mp.intro",
+      "observed_state": "case mp.intro\nα : Type u\nA B C : Set α\nx : α\nhA : A x\nhBC : B x ∨ C x\n⊢ A x ∧ B x ∨ A x ∧ C x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hA",
+        "hBC",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Distinguish the two cases of the disjunction, retaining A membership in both.",
+        "de": "Unterscheide die zwei Fälle der Disjunktion und behalte in beiden die A-Zugehörigkeit."
+      },
+      "scope_probe": {
+        "requires": [
+          "hA",
+          "hBC",
+          "x"
+        ],
+        "forbids": [
+          "hB",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 28,
+      "tactic": "exact Or.inl (And.intro hA hB)",
+      "observed_scope": "mp.intro.inl",
+      "observed_state": "case mp.intro.inl\nα : Type u\nA B C : Set α\nx : α\nhA : A x\nhB : B x\n⊢ A x ∧ B x ∨ A x ∧ C x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hA",
+        "hB",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "In the B branch, combine A and B membership and introduce the left disjunct.",
+        "de": "Verbinde im B-Zweig A- und B-Zugehörigkeit und führe das linke Disjunkt ein."
+      },
+      "scope_probe": {
+        "requires": [
+          "hA",
+          "hB",
+          "x"
+        ],
+        "forbids": [
+          "hBC",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 30,
+      "tactic": "exact Or.inr (And.intro hA hC)",
+      "observed_scope": "mp.intro.inr",
+      "observed_state": "case mp.intro.inr\nα : Type u\nA B C : Set α\nx : α\nhA : A x\nhC : C x\n⊢ A x ∧ B x ∨ A x ∧ C x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hA",
+        "hC",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "In the separate C branch, combine A and C membership and introduce the right disjunct.",
+        "de": "Verbinde im separaten C-Zweig A- und C-Zugehörigkeit und führe das rechte Disjunkt ein."
+      },
+      "scope_probe": {
+        "requires": [
+          "hA",
+          "hC",
+          "x"
+        ],
+        "forbids": [
+          "hB",
+          "hBC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 31,
+      "tactic": "· intro hx",
+      "observed_scope": "mpr",
+      "observed_state": "case mpr\nα : Type u\nA B C : Set α\nx : α\n⊢ (A ∩ B ∪ A ∩ C) x → (A ∩ (B ∪ C)) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "For the reverse implication assume membership in the right set. No forward hypothesis remains available here.",
+        "de": "Nimm für die Rückwärtsimplikation die Zugehörigkeit zur rechten Menge an. Keine Vorwärtsannahme steht hier weiterhin zur Verfügung."
+      },
+      "scope_probe": {
+        "requires": [
+          "x"
+        ],
+        "forbids": [
+          "hA",
+          "hB",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 32,
+      "tactic": "change (A x ∧ B x) ∨ (A x ∧ C x) at hx",
+      "observed_scope": "mpr",
+      "observed_state": "case mpr\nα : Type u\nA B C : Set α\nx : α\nhx : (A ∩ B ∪ A ∩ C) x\n⊢ (A ∩ (B ∪ C)) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hx",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Unfold this assumption into a disjunction of A-and-B membership and A-and-C membership.",
+        "de": "Entfalte diese Annahme in eine Disjunktion von A-und-B-Zugehörigkeit und A-und-C-Zugehörigkeit."
+      }
+    },
+    {
+      "source_line": 33,
+      "tactic": "change A x ∧ (B x ∨ C x)",
+      "observed_scope": "mpr",
+      "observed_state": "case mpr\nα : Type u\nA B C : Set α\nx : α\nhx : A x ∧ B x ∨ A x ∧ C x\n⊢ (A ∩ (B ∪ C)) x",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hx",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Unfold the left membership goal into A membership and a B-or-C disjunction.",
+        "de": "Entfalte das linke Zugehörigkeitsziel in A-Zugehörigkeit und eine B-oder-C-Disjunktion."
+      }
+    },
+    {
+      "source_line": 34,
+      "tactic": "cases hx with",
+      "observed_scope": "mpr",
+      "observed_state": "case mpr\nα : Type u\nA B C : Set α\nx : α\nhx : A x ∧ B x ∨ A x ∧ C x\n⊢ A x ∧ (B x ∨ C x)",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hx",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Split the right membership assumption into the two alternative conjunctions.",
+        "de": "Zerlege die rechte Zugehörigkeitsannahme in die beiden alternativen Konjunktionen."
+      }
+    },
+    {
+      "source_line": 36,
+      "tactic": "cases hAB with",
+      "observed_scope": "mpr.inl",
+      "observed_state": "case mpr.inl\nα : Type u\nA B C : Set α\nx : α\nhAB : A x ∧ B x\n⊢ A x ∧ (B x ∨ C x)",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hAB",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "In the first branch separate its A-and-B conjunction.",
+        "de": "Zerlege im ersten Zweig dessen A-und-B-Konjunktion."
+      },
+      "scope_probe": {
+        "requires": [
+          "hAB",
+          "x"
+        ],
+        "forbids": [
+          "hAC",
+          "hB",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 38,
+      "tactic": "exact And.intro hA (Or.inl hB)",
+      "observed_scope": "mpr.inl.intro",
+      "observed_state": "case mpr.inl.intro\nα : Type u\nA B C : Set α\nx : α\nhA : A x\nhB : B x\n⊢ A x ∧ (B x ∨ C x)",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hA",
+        "hB",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Construct the B-or-C disjunction from B membership and pair it with A membership.",
+        "de": "Konstruiere die B-oder-C-Disjunktion aus B-Zugehörigkeit und verbinde sie mit A-Zugehörigkeit."
+      },
+      "scope_probe": {
+        "requires": [
+          "hA",
+          "hB",
+          "x"
+        ],
+        "forbids": [
+          "hAB",
+          "hAC",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 40,
+      "tactic": "cases hAC with",
+      "observed_scope": "mpr.inr",
+      "observed_state": "case mpr.inr\nα : Type u\nA B C : Set α\nx : α\nhAC : A x ∧ C x\n⊢ A x ∧ (B x ∨ C x)",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hAC",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "In the second branch separate its A-and-C conjunction.",
+        "de": "Zerlege im zweiten Zweig dessen A-und-C-Konjunktion."
+      },
+      "scope_probe": {
+        "requires": [
+          "hAC",
+          "x"
+        ],
+        "forbids": [
+          "hAB",
+          "hB",
+          "hC",
+          "hx"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "source_line": 42,
+      "tactic": "exact And.intro hA (Or.inr hC)",
+      "observed_scope": "mpr.inr.intro",
+      "observed_state": "case mpr.inr.intro\nα : Type u\nA B C : Set α\nx : α\nhA : A x\nhC : C x\n⊢ A x ∧ (B x ∨ C x)",
+      "observed_local_names": [
+        "A",
+        "B",
+        "C",
+        "hA",
+        "hC",
+        "x",
+        "α"
+      ],
+      "candidate_narration": {
+        "en": "Construct the B-or-C disjunction from C membership and pair it with A membership.",
+        "de": "Konstruiere die B-oder-C-Disjunktion aus C-Zugehörigkeit und verbinde sie mit A-Zugehörigkeit."
+      },
+      "scope_probe": {
+        "requires": [
+          "hA",
+          "hC",
+          "x"
+        ],
+        "forbids": [
+          "hAB",
+          "hAC",
+          "hB",
+          "hx"
+        ],
+        "passed": true
+      }
+    }
+  ],
+  "scope_probes_passed": 12,
+  "scope_probes_total": 12,
+  "success": true
+}
