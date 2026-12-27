@@ -1,0 +1,202 @@
+{
+  "attribution": "Codex (OpenAI), harness and cases; Pavel Ievlev, upstream lexicon",
+  "upstream": "ievlevpn/zotero-tts-for-math@v0.2.13",
+  "node": "v25.9.0",
+  "results": [
+    {
+      "id": "index",
+      "expression": "x_n",
+      "context": "Let [F] denote the nth term.",
+      "language": "en",
+      "status": "transcribed",
+      "result": {
+        "spokenText": "ex sub en",
+        "rule": "simple-term"
+      }
+    },
+    {
+      "id": "index",
+      "expression": "x_n",
+      "context": "Let [F] denote the nth term.",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "limit",
+      "expression": "x_n → x",
+      "context": "We have [F] as n grows.",
+      "language": "en",
+      "status": "transcribed",
+      "result": {
+        "spokenText": "ex sub en to ex",
+        "rule": "simple-relation"
+      }
+    },
+    {
+      "id": "limit",
+      "expression": "x_n → x",
+      "context": "We have [F] as n grows.",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "complexity",
+      "expression": "O(n log n)",
+      "context": "The running time is [F].",
+      "language": "en",
+      "status": "transcribed",
+      "result": {
+        "spokenText": "big oh of en log en",
+        "rule": "whole-expression"
+      }
+    },
+    {
+      "id": "complexity",
+      "expression": "O(n log n)",
+      "context": "The running time is [F].",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "bars-set",
+      "expression": "|A|",
+      "context": "A is a finite set. Its size is [F].",
+      "language": "en",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "bars-set",
+      "expression": "|A|",
+      "context": "A is a finite set. Its size is [F].",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "bars-matrix",
+      "expression": "|A|",
+      "context": "A is a square matrix. Its determinant is [F].",
+      "language": "en",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "bars-matrix",
+      "expression": "|A|",
+      "context": "A is a square matrix. Its determinant is [F].",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "bars-scalar",
+      "expression": "|A|",
+      "context": "A is a real number. Its absolute value is [F].",
+      "language": "en",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "bars-scalar",
+      "expression": "|A|",
+      "context": "A is a real number. Its absolute value is [F].",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "prime",
+      "expression": "f'",
+      "context": "We defined [F] to be the derivative of f.",
+      "language": "en",
+      "status": "transcribed",
+      "result": {
+        "spokenText": "eff prime",
+        "rule": "simple-term"
+      }
+    },
+    {
+      "id": "prime",
+      "expression": "f'",
+      "context": "We defined [F] to be the derivative of f.",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "prime-alternate",
+      "expression": "f'",
+      "context": "We defined [F] to be a second map distinct from f.",
+      "language": "en",
+      "status": "transcribed",
+      "result": {
+        "spokenText": "eff prime",
+        "rule": "simple-term"
+      }
+    },
+    {
+      "id": "prime-alternate",
+      "expression": "f'",
+      "context": "We defined [F] to be a second map distinct from f.",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "projection",
+      "expression": "V=ker(T)⊕im(T)",
+      "kind": "display",
+      "context": "T is a projection.",
+      "language": "en",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "projection",
+      "expression": "V=ker(T)⊕im(T)",
+      "kind": "display",
+      "context": "T is a projection.",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "quantifier",
+      "expression": "∀x∃y x≤y",
+      "kind": "display",
+      "context": "The variables range over the real numbers.",
+      "language": "en",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "quantifier",
+      "expression": "∀x∃y x≤y",
+      "kind": "display",
+      "context": "The variables range over the real numbers.",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "norm",
+      "expression": "‖x‖",
+      "context": "The Euclidean norm is [F].",
+      "language": "en",
+      "status": "deferred_to_vision",
+      "result": null
+    },
+    {
+      "id": "norm",
+      "expression": "‖x‖",
+      "context": "The Euclidean norm is [F].",
+      "language": "de",
+      "status": "deferred_to_vision",
+      "result": null
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "attribution": "Codex (OpenAI), AI assistant",
+  "parent": {
+    "name": "RESEARCH_PROJECTS",
+    "connector_id": "C61"
+  },
+  "project": "Contextual mathematical narration",
+  "literature_subcollection": "Literature",
+  "status": "pending safe destination and read API",
+  "notes": "Connector selected-target confirms parent C61; project and Literature children did not exist at verification. Local read API returned HTTP 403 even after authorized helper enable/restart attempt (restarted=false). Connector supports import into selected collection but not collection creation. No imports made. User asked to create/select exact destination and enable API.",
+  "records": [
+    {
+      "citation_key": "volbach2026readaloud",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "roychowdhury2025intelligibility",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "hyeon2025mathreader",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "carlisle2024intent",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "alexeeva2020mathalign",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "joice2025carmen",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "li2026formulaspeech",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "frankel2016clearspeak",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "asakura2024disambiguation",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "bengl2026proofs",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "ginosar2021lineare",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "hattori2025informalization",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "meadows2023mathnlp",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "stapleton2020codesumm",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    }
+  ]
+}
