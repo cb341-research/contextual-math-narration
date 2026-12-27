@@ -24,12 +24,16 @@ Requires Zotero 10+ with its local API enabled in Settings → Advanced, Python 
 ```sh
 python3 scripts/zotero-sync.py                        # Read-only bibliographic reconciliation
 python3 scripts/zotero-sync.py --apply                # Create/verify project records, notes and source links
+python3 scripts/zotero-high-level-notes.py            # Inspect reading-note coverage
+python3 scripts/zotero-high-level-notes.py --apply    # Enrich and verify the existing child notes
 python3 scripts/zotero-pdfs.py --attach                # Download public PDFs and verify Zotero storage
 python3 scripts/zotero-annotate.py                    # Validate actual PDF word anchors
 python3 scripts/zotero-annotate.py --apply             # Create/reconcile AI-marked PDF highlights
 ```
 
 The PDF download directory defaults to `/private/tmp/narration-zotero-pdfs`; both PDF scripts accept `--pdf-dir` to use another local staging directory. Existing project items, stored files and highlights are reconciled by Zotero item keys, source hashes and stable annotation identifiers. The source files remain local to Zotero and the staging directory. [Zotero status](../literature/zotero-status.md) documents the verified collection and all records.
+
+The high-level note script uses the existing child-note keys and adds the structured summaries from [zotero-high-level-notes.json](../literature/zotero-high-level-notes.json). It reads back every updated note, verifies the original text and the new section, and checks for duplicates on reruns.
 
 [Back to project overview](../README.md)
 

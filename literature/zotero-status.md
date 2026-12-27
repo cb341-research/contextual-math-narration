@@ -17,11 +17,18 @@ Expand the project hierarchy in Zotero and select **Literature**. The umbrella c
 | --- | ---: |
 | Bibliographic records | 31 |
 | AI-marked research child notes | 31 |
+| Structured high-level reading sections | 31 |
 | Public full-text URL attachments | 14 |
 | Locally stored, hash-verified PDFs | 14 |
 | Actual page-positioned AI-marked PDF highlights | 40 |
 
 All records and attachments were independently checked through Zotero 10.0.11’s local API. A second reconciliation matched all 31 existing items and verified the same stored PDFs and highlights without writing duplicates. The 14 public PDFs are stored in Zotero’s local data directory. Temporary download copies are outside Git.
+
+## High-level reading notes
+
+Expand any of the 31 literature items and open its existing research child note. Each note starts with a 🤖 Codex (OpenAI) reading summary containing the central question, approach, findings, relevance to contextual narration, and limitations and local reproduction status. This covers papers, corpus sources, software, models and datasets. The existing source-specific note follows the summary.
+
+All 31 summaries and the original note text were verified by reading the updated Zotero items through the local API. The [structured note source](zotero-high-level-notes.json) contains the same summaries for repository-based access, and the [manifest](zotero-manifest.json) records their verification status.
 
 ## Stored PDFs and annotations
 

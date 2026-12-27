@@ -1,0 +1,222 @@
+{
+  "attribution": "🤖 Codex (OpenAI), AI-authored high-level reading notes, 27 December 2026",
+  "records": {
+    "volbach2026readaloud": {
+      "question": "Can context improve formula speech, and does the desired level of detail matter?",
+      "approach": "The authors compare simple and extended verbalizations of 120 formulas across six domains and five LLMs, with or without surrounding Wikipedia prose.",
+      "findings": "Reported mean BLEU changes from 69.3 to 57.9 for simple speech and from 29.0 to 40.4 for extended speech when context is included. Context can encourage elaboration that changes lexical overlap.",
+      "relevance": "Separate concise glyph or structure readings from explanatory narration. Evaluate preceding-only context, semantic claims and ambiguity resolution independently of wording overlap.",
+      "limitations_and_local_status": "Context in the paper includes following text. BLEU alone does not test mathematical correctness. We reproduced the aggregate results from all 2,400 scores and approximately rescored BLEU (2,107 matches); original LLM generation remains unreplicated."
+    },
+    "roychowdhury2025intelligibility": {
+      "question": "How intelligible is mathematics when an LLM provides pronunciation text for a speech synthesizer?",
+      "approach": "English pronunciations from Qwen2.5-7B and GPT-4 feed TTS systems. Human listeners reconstruct expressions and rate the audio; human recordings provide a comparison.",
+      "findings": "Human recordings perform better in most reported categories. Mispronunciations can originate in the text stage, including matrix dimensions and grouping.",
+      "relevance": "Evaluate transcript correctness, synthesized intelligibility and listener reconstruction separately. Include questions about grouping and scope rather than relying on voice naturalness.",
+      "limitations_and_local_status": "We produced eight fixed-transcript clips with two local voices as a controlled listening instrument. No participants have completed it; the paper's provider comparison and human results remain unreplicated."
+    },
+    "hyeon2025mathreader": {
+      "question": "Can a scientific PDF be converted to spoken mathematics using a modular neural reader?",
+      "approach": "Nougat extracts document text, a MathBridge-trained T5-small translates individual formulas, and VITS synthesizes the resulting narration.",
+      "findings": "The paper reports an average 23.62 seconds to generate speech for a page on its H100 setup. Its formula translation stage receives isolated formula segments.",
+      "relevance": "Our actual pinned T5 checkpoint yielded 13 translations across nine cases. All ambiguous bar cases were rendered as absolute value; some structural examples worked, but nested fraction grouping could be unclear.",
+      "limitations_and_local_status": "The local CPU translation experiment supports a formula-only baseline and the need for a contextual resolver. OCR and VITS were outside the executed component experiment; performance on these fixtures is not an end-to-end PDF reading result."
+    },
+    "carlisle2024intent": {
+      "question": "How can an author communicate mathematical meaning without changing the visible formula?",
+      "approach": "MathML intent and arg attributes supply semantic concepts and named arguments, which an assistive engine can use to construct an intent tree.",
+      "findings": "The same visible vertical bars may represent absolute value, determinant or cardinality. Meaning supplied by the author can yield different speech from the same presentation structure.",
+      "relevance": "Use resolved discourse definitions to emit explicit intent when supported by evidence. Preserve literal structure or flag uncertainty when intent cannot be resolved.",
+      "limitations_and_local_status": "Our local MathCAT 0.7.2 test honored the three explicit bar intents, with an English term remaining in German cardinality speech. SRE explicit ClearSpeak preferences also work. The paper does not measure automatic context inference."
+    },
+    "alexeeva2020mathalign": {
+      "question": "Can a computer identify symbols in formulas and link them to textual descriptions?",
+      "approach": "MathAlign combines formula identifier processing with NLP and rules for extracting descriptions from surrounding document text, evaluated against annotated identifier-description links.",
+      "findings": "The paper reports joint-task F1 of 0.19–0.27 depending on matching criteria and strict segmentation F1 of 0.62. Subscripting, coordinate constructions and context windows cause challenges.",
+      "relevance": "A narration resolver needs a symbol-definition index with matching scope and provenance. Evaluate identifier boundaries and semantic link correctness separately.",
+      "limitations_and_local_status": "We ran the historical upstream scorer on seven local fixtures with eleven gold links. Strict F1 on that fixture rose from 0.182 to 0.545 with prior context. The official dataset and full extraction pipeline were unavailable, so those figures cannot be compared directly to the paper."
+    },
+    "joice2025carmen": {
+      "question": "Can contextual formula verbalization be incorporated into technical-document summarization?",
+      "approach": "The described pipeline detects formulas with regular expressions, normalizes LaTeX using Latex2Text, applies contextual verbalization rules and reintegrates the result into prose.",
+      "findings": "The study evaluates generated summaries using ROUGE. Exact implementation rules and dataset specification are insufficient for a fully independent reproduction.",
+      "relevance": "A useful modular pattern is extraction, normalization, meaning resolution and reintegration. Preserve original formula structure and test for information lost during normalization.",
+      "limitations_and_local_status": "Our conceptual implementation of the pipeline with pylatexenc 2.10 produced seven usable contextual transcripts without prior context and twelve with prior context on the relevant fixture. Kernel and nested grouping losses triggered deferral. The original implementation was unavailable; ROUGE cannot establish fidelity."
+    },
+    "li2026formulaspeech": {
+      "question": "Can a multimodal model speak scientific formulas directly in English and Chinese?",
+      "approach": "The authors adapt a 9B speech model using formula-oriented training and evaluate accuracy and fluency in the generated speech. Their training uses 64 A100 GPUs.",
+      "findings": "Even the reported English Math2k human accuracy mean of 1.19/3 shows room for improvement. Fluent output can still lose mathematical meaning.",
+      "relevance": "Keep transcript and audio stages inspectable. Measure mathematically meaningful omissions and grouping errors alongside fluency, especially for identical notation with changed meanings.",
+      "limitations_and_local_status": "We ran the upstream token demultiplexer on 20 synthetic sequences and transcript metric code on 100 comparisons. The WER normalization can miss removed bars. Full model inference, training and external ASR scoring were not executed."
+    },
+    "frankel2016clearspeak": {
+      "question": "Which math speech conventions support algebra comprehension for learners with visual disabilities?",
+      "approach": "The ETS studies compare ClearSpeak, MathSpeak and SimpleSpeak in MathPlayer. Sixteen learners participated in the algebra study, which assesses comprehension and preference.",
+      "findings": "The initial study favored ClearSpeak on the reported outcomes. The authors identify a MathSpeak implementation bug in three of seven expressions, which complicates the comparison.",
+      "relevance": "Include a configurable spoken style and collect comprehension and preference separately. The same expression can often be read with different explicit grouping cues.",
+      "limitations_and_local_status": "We prepared twelve matched local audio clips for six expressions in two styles. Clear-style clips were shorter in these fixtures, but no participants have been tested. Clip duration alone cannot establish comprehension or preference."
+    },
+    "asakura2024disambiguation": {
+      "question": "Can a document's repeated mathematical identifiers be linked to the intended meanings?",
+      "approach": "The authors formulate intra-document mathematical identifier disambiguation as coreference, using candidate meanings, occurrence positions, formula structure and language features.",
+      "findings": "The best reported model reached 85% accuracy and kappa 0.73 under the specified candidate-meaning conditions; a cascade baseline reached 83%. Position and formula structure were especially informative.",
+      "relevance": "Track definitions and occurrence positions, compare prior-only context with wider windows, and include redefinitions, conflicting candidates and unresolvable cases. Formula structure is useful evidence alongside prose.",
+      "limitations_and_local_status": "The paper was inspected and supplies a research direction. Its candidate annotations and trained model were not independently reproduced; the reported accuracy is conditional on the study's candidate setup."
+    },
+    "bengl2026proofs": {
+      "question": "How can the same proof be represented through different notation and levels of explanation?",
+      "approach": "The document presents definitions, inference rules and ten proof presentations, including a set-distributivity argument, with distinctions between object-language formulas and metanotation.",
+      "findings": "Different presentations expose different proof detail. Bound variables, hypotheses and rule application must remain valid as an expression or proof is linearized.",
+      "relevance": "Use the authored examples as a corpus source for proof narration. Preserve assumption scope and quantified domains, and keep explanation anchored to a formally justified step.",
+      "limitations_and_local_status": "We derived project fixtures from the proof material and exercised an actual Lean trace with 19 states and 12 successful scope probes. That experiment establishes the fixture's scope checks, not equivalence of every presentation in the source."
+    },
+    "ginosar2021lineare": {
+      "question": "Which linear-algebra definitions provide realistic context for notation that is ambiguous out of context?",
+      "approach": "The ETH course script introduces direct sums in §2.3.4 and linear mappings, image, kernel, injectivity, surjectivity, rank and rank-nullity in §3.2.",
+      "findings": "Direct sums express a spanning and uniqueness condition; kernel and image refer to properties of a specified linear map. Rank-nullity requires a finite-dimensional domain in the cited theorem.",
+      "relevance": "Keep the objects, quantified conditions and ambient domain explicit when narrating the project's direct-sum and kernel/image cases. Earlier definitions can make a compact spoken reference accurate.",
+      "limitations_and_local_status": "The source is a textbook rather than a narration experiment. We inspected the cited pages and used original derived fixtures, not a claim of empirical replication."
+    },
+    "hattori2025informalization": {
+      "question": "How can formal proof steps become readable natural-language proofs without dropping key content?",
+      "approach": "The authors use LeanDojo tactic-state transitions, premises, templates, proof structure and recursive LLM summarization.",
+      "findings": "They report 86% key-point retention under their evaluation. Proof structure guides which intermediate claims appear in the final text.",
+      "relevance": "Feed actual proof states and in-scope hypotheses to narration; verify claims against explicit state changes rather than relying on an LLM's plausible explanation.",
+      "limitations_and_local_status": "Our local Lean experiment recorded 19 genuine states and passed all 12 branch-scope probes using hand-authored templates. The upstream full model and recursive summarization were outside this component reproduction."
+    },
+    "meadows2023mathnlp": {
+      "question": "What research problems arise when natural language and mathematical notation occur together?",
+      "approach": "The survey organizes mathematical language processing tasks, including informal theorem proving, premise selection, mathematical word problems and identifier-definition extraction.",
+      "findings": "It provides a useful taxonomy and terminology for distinguishing entity linking, reasoning, generation and evaluation.",
+      "relevance": "Position contextual mathematical narration at the intersection of identifier grounding, mathematical semantic preservation and accessibility. Use task-specific measures for each stage.",
+      "limitations_and_local_status": "This is a literature survey, not a speech experiment. We use the taxonomy as a guide to related work and do not treat it as experimental support for our prototype."
+    },
+    "stapleton2020codesumm": {
+      "question": "Does a summary's similarity to reference text predict whether a programmer understands the code?",
+      "approach": "The authors study 45 participants performing Java comprehension and summarization tasks and examine the relationship between overlap scores and comprehension.",
+      "findings": "Lexical overlap weakly tracks comprehension in the reported study, motivating direct behavioral evaluation.",
+      "relevance": "Apply that lesson to mathematical and code narration. The project's deduplication example should be assessed by whether a listener understands which occurrences are retained and whether order is preserved.",
+      "limitations_and_local_status": "The source concerns code comprehension rather than math speech. It motivates the task design; we have not replicated the participant study or established cross-domain transfer."
+    },
+    "sre416": {
+      "question": "What does a mature rule-based math speech engine provide as a structural baseline?",
+      "approach": "SRE 4.1.6 converts structured math into speech using semantic enrichment and configurable rule sets such as ClearSpeak, with locale-specific rules.",
+      "findings": "Our benchmark captures 48 supported structural outputs and records unsupported non-LaTeX cases separately. Some German term omissions and misleading interpretations occur, and defaults cannot distinguish identical bars with different definitions.",
+      "relevance": "Use SRE for reproducible structural text and explicit preferences, then test context-dependent meaning separately.",
+      "limitations_and_local_status": "Results depend on engine version, locale, input conversion and rule preferences. The fixture coverage is intentionally limited."
+    },
+    "mathjax322": {
+      "question": "How can display formulas be converted into machine-readable structure?",
+      "approach": "MathJax 3.2.2 parses LaTeX and supplies MathML to downstream accessibility components.",
+      "findings": "It preserves many relationships such as numerator/denominator nesting that PDF text extraction can flatten.",
+      "relevance": "Keep LaTeX source and generated MathML together. Check parsing errors and use the structured result for deterministic speech and intent insertion.",
+      "limitations_and_local_status": "Parsing an isolated formula supplies syntax and presentation structure. Prior textual definitions and document scope require additional inputs."
+    },
+    "ievlev2026ttsformath": {
+      "question": "What can an existing Zotero math-reading plugin offer the project?",
+      "approach": "TTS for Math combines document selection, vision/context processing, glossary entries, editable speech text, caching and audio playback.",
+      "findings": "The inspected local lexical component handled five of eleven English examples and deferred six; all eleven German cases deferred. Identical prime notation received identical output under changed definitions.",
+      "relevance": "Reuse the integration ideas, particularly editable transcripts and glossary-based overrides. Test a preceding-only mode and verify context-sensitive cache keys.",
+      "limitations_and_local_status": "The examined version is v0.2.13. The local lexical probe is a component test; provider-based vision, remote models and overall plugin behavior were not independently exercised."
+    },
+    "zotero10011": {
+      "question": "Can the existing document manager host reading, annotation and speech workflows?",
+      "approach": "Zotero 10.0.11 provides a reader and native Read Aloud as well as the documented local API for bibliographic and attachment operations.",
+      "findings": "Native Read Aloud skips equations, tables and figures. The project has verified local API creation of the literature hierarchy, PDFs, notes and page-positioned highlights.",
+      "relevance": "Keep Zotero as the document and reference layer; use an inspectable formula narration component and return reading notes to the library through its authorized API.",
+      "limitations_and_local_status": "Custom speech integration and third-party reader hooks are version-sensitive and remain untested in an installed plugin."
+    },
+    "kokoro82m2025": {
+      "question": "Can lightweight local synthesis render an already verified narration transcript?",
+      "approach": "Kokoro-82M provides compact speech synthesis with language and voice-specific model resources.",
+      "findings": "The inspected stock voice catalogue supports English but does not include German in the consulted release; German work uses separate resources.",
+      "relevance": "Consider Kokoro for local English audio while using a separately validated German voice. Evaluate narration text before voice intelligibility.",
+      "limitations_and_local_status": "The model was not executed in this project. Local macOS speech samples are a different, verified synthesis path."
+    },
+    "kokororeader": {
+      "question": "How does an existing Zotero extension handle on-device narration?",
+      "approach": "Kokoro Reader uses local ONNX/WebAssembly inference and reader-side worker, prefetch and cache logic.",
+      "findings": "The architecture offers low-latency playback and locality. Its reader integration uses an internal reader hook.",
+      "relevance": "Study the buffering and audio-cache design for an interactive formula reader with stable transcript identifiers.",
+      "limitations_and_local_status": "The extension is AGPL-licensed. Its private API assumptions and installed behavior were inspected in source only, and language/reader compatibility need validation."
+    },
+    "zoteroopenreader": {
+      "question": "What existing local and remote TTS integration patterns are available in Zotero?",
+      "approach": "OpenReader extends Zotero narration with configurable providers, including a local Kokoro-FastAPI option, and interacts with reader internals.",
+      "findings": "The source demonstrates provider abstraction and playback integration. The README describes Zotero 10.x support.",
+      "relevance": "Use the approach to evaluate whether context-aware transcripts can be injected into a reader's existing speech queue and cached by transcript identity.",
+      "limitations_and_local_status": "The AGPL extension was not installed or run in this project. Private hook compatibility and licensing constraints need review before code reuse."
+    },
+    "ollama04014": {
+      "question": "Can a local model runtime provide a privacy-preserving contextual narration experiment?",
+      "approach": "Ollama 0.40.14 serves the locally installed Qwen model through an isolated loopback endpoint.",
+      "findings": "Our recorded benchmark had eight initial attempts and eight raw recovery attempts without usable contract-compliant output.",
+      "relevance": "The runtime is a candidate for a bounded local contextual resolver. Verify prompt formatting, output parsing and abstention before interpreting model behavior.",
+      "limitations_and_local_status": "The execution exposed integration/template issues. It establishes the observed harness failures rather than the model's intrinsic ability to resolve mathematical symbols."
+    },
+    "qwen2025qwen3_4b": {
+      "question": "Can a small instruction model resolve a symbol's intended meaning from prior definitions?",
+      "approach": "The project uses the locally installed Qwen3-4B quantized model artifact, with verified digest, in an experimental bounded-output resolver.",
+      "findings": "The recorded structured attempts failed; some raw template retries suggested the correct meaning but produced extra text or otherwise unusable responses.",
+      "relevance": "Compare the same formula across definitions, require an evidence-linked meaning or explicit deferral, and test output contracts before measuring accuracy.",
+      "limitations_and_local_status": "The attempt did not yield a usable benchmark condition. A clean inference harness remains necessary for a meaningful capability measurement."
+    },
+    "typst0150": {
+      "question": "How can mathematical structure and reproducible reports be authored for the experiment?",
+      "approach": "Typst 0.15 renders source-level math and prose into the project fixtures and compiled research reports.",
+      "findings": "The nested-fraction fixture shows how a meaningful source structure becomes less clear when its PDF is flattened into text.",
+      "relevance": "Preserve the original structured math alongside the rendered document and use authoring-source references as ground truth.",
+      "limitations_and_local_status": "Visible PDF correctness does not guarantee semantic extraction. The local fixture is an illustrative rendering and extraction test."
+    },
+    "poppler26020": {
+      "question": "What mathematical information survives ordinary PDF extraction?",
+      "approach": "Poppler 26.02.0 supplies text, layout and bounding-box extraction and page rendering for the project's local PDF experiments.",
+      "findings": "The tested extraction modes flatten nested fraction grouping, while some direct-sum quantifiers remain recognizable. Word boxes were used to construct 40 verified Zotero highlights.",
+      "relevance": "Use PDF text coordinates for provenance and document windows, and retain or recover formula structure through a specialized representation.",
+      "limitations_and_local_status": "Results are fixture- and document-dependent. A PDF's two-dimensional layout and reading order may introduce losses even when the visible formula is correct."
+    },
+    "mathcat072": {
+      "question": "Does explicit MathML author intent change actual synthesized mathematical speech?",
+      "approach": "MathCAT 0.7.2 interprets MathML using semantic trees, explicit intent and language/style preferences.",
+      "findings": "Our 20 recorded outputs cover five fixtures in two languages and two styles. The engine honors explicit cardinality, determinant and absolute-value concepts; the default and malformed-argument behavior differ and German localization has gaps.",
+      "relevance": "Use MathCAT as an intent-aware speech backend for trusted semantic annotations; test the same presentation with diverse meanings.",
+      "limitations_and_local_status": "The observed behavior depends on the version and rules. Inferring intent from preceding discourse is a distinct responsibility."
+    },
+    "volbach2026corpus": {
+      "question": "What data allow independent inspection of the Read-Aloud Math results?",
+      "approach": "The pinned 6a95064b corpus/result revision contains the formula examples, contextual conditions, outputs and recorded lexical scores used by the study.",
+      "findings": "We reaggregated 2,400 scores and recovered the reported aggregate means. Independent approximate BLEU matched 2,107 rows within the stated tolerance.",
+      "relevance": "Use the four-condition structure as a comparison design while adding prior-only context and semantic claim checks.",
+      "limitations_and_local_status": "The original normalization details and redistribution terms remain uncertain. The dataset was used for local analysis and was not vendored into the repository."
+    },
+    "automates2020evaluator": {
+      "question": "How can identifier-description linking quality be scored using the historical MathAlign evaluator?",
+      "approach": "The pinned 8de5be30 AutoMATES evaluator implements exact and lenient matching of identifier-description predictions against gold links.",
+      "findings": "We ran the original historical scorer on seven local fixtures with eleven gold links. Lenient matching can accept a 'linear' versus 'nonlinear' description, highlighting the need for semantic checks.",
+      "relevance": "Use matching-based scores alongside exact meaning and scope checks, especially when an incorrect word changes the mathematical claim.",
+      "limitations_and_local_status": "The historical official dataset and complete upstream extraction system were unavailable. The executed fixture is a narrow scorer reproduction."
+    },
+    "faist2021pylatexenc": {
+      "question": "Can LaTeX normalization provide readable input for a contextual verbalization pipeline?",
+      "approach": "pylatexenc 2.10 supplies configurable LatexNodes2Text conversion and macro handling.",
+      "findings": "The conceptual CARMEN experiment exposes lost kernel notation and nested fraction grouping under default normalization.",
+      "relevance": "Preserve raw source, detect structure or token loss, and defer uncertain conversions before contextual rewriting.",
+      "limitations_and_local_status": "This is the actual pinned library used in the conceptual reproduction. Its behavior cannot establish equivalence with the CARMEN authors' unspecified configuration."
+    },
+    "mathreader_t5_checkpoint": {
+      "question": "What can the actual MathReader formula-specific translation model accomplish locally?",
+      "approach": "The pinned 60.6M-parameter T5 checkpoint translates isolated LaTeX formula input into English speech text; the project ran it on CPU.",
+      "findings": "Thirteen translations across nine cases included a correct projection reading and repeated absolute-value readings for identical bar inputs despite changed contexts. Nested fractions showed ambiguity.",
+      "relevance": "Treat it as a learned formula-only baseline and compare it with explicit structure and prior-definition resolution.",
+      "limitations_and_local_status": "The median local translation time was about 220 ms for the tested inputs. OCR, speech synthesis and full-page performance were outside this checkpoint test; weights were not redistributed."
+    },
+    "formulaspeech_source": {
+      "question": "Which Formula-Speech implementation components can be tested without large-model training?",
+      "approach": "The pinned upstream code includes a text/audio token demultiplexer and the transcript normalization and WER scoring routines.",
+      "findings": "The demultiplexer preserved expected ordering across 20 synthetic probes but removed spaces. The 100 transcript comparisons show that normalizing away vertical bars can give WER zero for a meaningful omission.",
+      "relevance": "Test upstream metrics alongside an explicit semantic claim checklist and preserve transcript boundaries in a speech pipeline.",
+      "limitations_and_local_status": "This component reproduction executes the upstream code. Large-model inference, training and ASR-based audio evaluation were not executed, and source was not vendored."
+    }
+  }
+}

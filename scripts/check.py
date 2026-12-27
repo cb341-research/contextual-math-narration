@@ -46,6 +46,18 @@ assert len(manifest_keys) == len(set(manifest_keys)), "Duplicate manifest citati
 assert set(citation_keys) == set(manifest_keys), "BibTeX and Zotero manifest keys differ"
 print(f"Validated {len(citation_keys)} bibliography and Zotero manifest keys.")
 
+# Reading notes are required for research, software, model and dataset records.
+reading_notes = json.loads((root / "literature/zotero-high-level-notes.json").read_text())["records"]
+assert set(reading_notes) == set(citation_keys), "Reading-note coverage differs from bibliography"
+required_sections = {"question", "approach", "findings", "relevance", "limitations_and_local_status"}
+for key, note in reading_notes.items():
+    assert set(note) == required_sections and all(value.strip() for value in note.values()), key
+assert manifest["high_level_note_count"] == len(reading_notes)
+for record in manifest["records"]:
+    assert record["high_level_note_status"] == "verified high-level reading section", record["citation_key"]
+    assert record["annotation_item_key"], record["citation_key"]
+print(f"Validated high-level reading-note coverage for {len(reading_notes)} Zotero records.")
+
 
 # The author-intent experiment has its own input fixtures and recorded outputs.
 intent_dir = root / "reproductions/mathml-intent"

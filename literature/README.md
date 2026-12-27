@@ -9,7 +9,7 @@ This reading guide connects contextual mathematical narration with formula acces
 - **Document pipelines:** MathReader and Formula-Speech address formula-to-speech generation. Their distinction between extraction, verbalization and audio is important for this project.
 - **Software integration:** Read [Tooling and Zotero](tooling.md) for Speech Rule Engine, Kokoro, native Read Aloud and the existing TTS for Math plugin. See [Reproductions](../reproductions/README.md) for the local experiments and planned replications.
 
-Download the [BibTeX bibliography](../references.bib) containing research, corpus-source, software, model and dataset records. The [Zotero collection](zotero-status.md) contains 31 verified records, 14 stored PDFs and 40 page-positioned AI-marked highlights. The [import manifest](zotero-manifest.json) and [PDF annotation records](zotero-pdf-annotations.json) preserve actual Zotero keys and source geometry.
+Download the [BibTeX bibliography](../references.bib) containing research, corpus-source, software, model and dataset records. The [Zotero collection](zotero-status.md) contains 31 verified records, 14 stored PDFs and 40 page-positioned AI-marked highlights. Expand a literature item and open its research note for a high-level reading guide covering the central question, approach, findings, project relevance, limitations and local reproduction status. The [reading-note source](zotero-high-level-notes.json), [import manifest](zotero-manifest.json) and [PDF annotation records](zotero-pdf-annotations.json) preserve the summaries, actual Zotero keys and source geometry.
 
 ## Source map
 
@@ -52,7 +52,8 @@ Use the stable citation keys above in reports and reproduction notes. The [tooli
 1. Record the primary source, consulted version or revision, DOI or URL, and specific supporting pages or sections.
 2. Add its BibTeX record to [references.bib](../references.bib), retaining existing citation keys.
 3. Add the same citation key to the [Zotero manifest](zotero-manifest.json). Use a null Zotero item key until the actual item is verified.
-4. Run `make check` to verify bibliography and manifest key consistency.
+4. Add a structured reading summary to [zotero-high-level-notes.json](zotero-high-level-notes.json).
+5. Reconcile the new record and its note using the [Zotero scripts](../scripts/README.md). Run `make check` to verify bibliography, reading notes and manifest key consistency.
 
 [Back to project overview](../README.md)
 
