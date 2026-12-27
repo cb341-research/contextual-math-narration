@@ -20,27 +20,9 @@ The proposed pipeline is representation acquisition, structure interpretation, g
 
 Reference readings, expected claims, known failure modes and forbidden additions are withheld from the method for independent evaluation. A separately labeled oracle condition may supply verified structure or intended meaning to test the renderer in isolation.
 
-The proposed result contract separates transcript emission, interpretation decision and reviewer assessment. The following JSON is an illustrative design, not a measured run.
+The proposed result contract separates transcript emission, interpretation decision and reviewer assessment. Its [JSON Schema](transcript-result.schema.json) specifies the required fields, controlled status and reading-goal values, evidence-span structure, and typed mathematical representations shared with the [example atlas schema](examples/examples.schema.json). It imposes conditional requirements for emitted, failed, resolved, unresolved and fallback results.
 
-```json
-{
-  "case_id": "illustrative-set-cardinality",
-  "language": "en",
-  "reading_level": "contextual",
-  "source": "|A| = 3",
-  "transcript": "The set A has three elements.",
-  "emission_status": "ok",
-  "interpretation": "resolved",
-  "meaning": "cardinality",
-  "reading_goal": "mathematical claim",
-  "focus_evidence": "task-supplied",
-  "evidence": [
-    {"source_span": "earlier-definition", "symbol": "A", "text": "A is a finite set."}
-  ],
-  "warnings": [],
-  "attribution": "Codex (OpenAI), AI-authored illustrative contract"
-}
-```
+Read the [schema-validated illustrative result](transcript-result.example.json) for the interpretation of $\lvert A\rvert=3$ from an explicit cardinality convention. The source is a typed LaTeX formula, the meaning has a symbolic counterpart, and evidence spans carry document IDs and ordered locations. The example is a proposed contract instance rather than a measured run. `make check` validates both schema and instance and checks the preceding-evidence order.
 
 Proposed emission statuses are `ok`, `unsupported` and `error`. Record the interpretation independently as `resolved`, `structural`, `literal`, `unresolved` or `fallback`, with the provider and explicit reason. A fallback can still produce a useful faithful reading. The evaluator determines semantic preservation from the actual output and evidence.
 

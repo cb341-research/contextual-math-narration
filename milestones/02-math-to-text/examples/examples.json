@@ -1,7 +1,10 @@
 {
+  "$schema": "./examples.schema.json",
+  "schema_version": "1.0.0",
   "attribution": "🤖 Codex (OpenAI), AI-authored example designs, candidate transcripts and assessments; research direction and supplied images: Dani Bengl.",
   "date": "2026-12-27",
-  "status": "Proposed development examples; AI-authored candidates, no independent human review or evaluated provider runs.",
+  "status": "authored-development",
+  "status_detail": "Proposed development examples; AI-authored candidates, no independent human review or evaluated provider runs.",
   "purpose": "Separate notation meaning, recoverable structure and communicative focus; distinguish evidence-supported interpretations from uncertain intention and deliberate counterexamples.",
   "languages": [
     "en",
@@ -12,17 +15,41 @@
       "id": "A01",
       "title": "Inverse function, reciprocal, or preimage?",
       "visual": "inverse",
-      "source": "f^{-1}(y)",
-      "origin": "Original setup, inspired by the research lead's f^{-1} example.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "f^{-1}(y)",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A01",
+        "description": "Original setup, inspired by the research lead's f^{-1} example."
+      },
       "ambiguity_kind": "Notation and type",
+      "ambiguity_axes": [
+        "notation-meaning",
+        "object-type"
+      ],
       "visible_or_established": "The superscript is minus one and the expression has argument y.",
       "ambiguity": "The notation can designate a unique inverse-function value, a pointwise reciprocal, or a set of preimages under an explicit convention. The types and operations differ.",
       "author_question": "Which operation is intended, and have you established its convention and domain?",
       "candidates": [
         {
+          "id": "A01-C01",
           "label": "Inverse function",
-          "condition": "Let f: X → Y be bijective.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Let f: X → Y be bijective."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\exists!x\\in X:\\ f(x)=y"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The unique element of X that f maps to y.",
             "de": "Das eindeutige Element von X, das f auf y abbildet."
@@ -30,9 +57,20 @@
           "difference": "Returns an element of X. The bijection establishes an inverse function."
         },
         {
+          "id": "A01-C02",
           "label": "Pointwise reciprocal",
-          "condition": "We work in the algebra of nowhere-zero real-valued functions, and f^{-1} denotes the multiplicative inverse.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "We work in the algebra of nowhere-zero real-valued functions, and f^{-1} denotes the multiplicative inverse."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\frac{1}{f(y)}"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "One divided by the value of f at y.",
             "de": "Eins geteilt durch den Funktionswert von f an der Stelle y."
@@ -40,9 +78,20 @@
           "difference": "Returns a number. This convention supplies reciprocal meaning."
         },
         {
+          "id": "A01-C03",
           "label": "Preimage / fiber",
-          "condition": "Let f: X → Y be any map. Here f^{-1}(y) abbreviates the inverse image of the singleton {y}.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Let f: X → Y be any map. Here f^{-1}(y) abbreviates the inverse image of the singleton {y}."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\{x\\in X:f(x)=y\\}"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The set of all elements of X that f maps to y.",
             "de": "Die Menge aller Elemente von X, die f auf y abbildet."
@@ -50,9 +99,17 @@
           "difference": "Returns a set, possibly empty or with multiple elements. Invertibility is unnecessary."
         },
         {
+          "id": "A01-C04",
           "label": "Meaning unavailable",
-          "condition": "No definition or convention supplied.",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No definition or convention supplied."
+          },
           "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Inverse operation and result type are unknown."
+          },
           "transcript": {
             "en": "f with superscript minus one, applied to y. The intended operation is unresolved.",
             "de": "f mit dem hochgestellten Ausdruck minus eins, angewandt auf y. Die gemeinte Operation ist unklar."
@@ -65,17 +122,41 @@
       "id": "A02",
       "title": "The same vertical bars",
       "visual": "bars",
-      "source": "|A| = 3",
-      "origin": "Reuses the M01 development cases c04–c07; new candidates authored for this atlas.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\lvert A\\rvert=3",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "m01-derived",
+        "locator": "corpus/cases.json, c04–c07",
+        "description": "Reuses the M01 development cases c04–c07; new candidates authored for this atlas."
+      },
       "ambiguity_kind": "Notation and object type",
+      "ambiguity_axes": [
+        "notation-meaning",
+        "object-type"
+      ],
       "visible_or_established": "The same expression is shown in each condition.",
       "ambiguity": "A could denote a finite set, a square matrix, or a real number. A glyph-based reader has insufficient information to choose.",
       "author_question": "Has A been defined in this section, and what do the bars designate here?",
       "candidates": [
         {
+          "id": "A02-C01",
           "label": "Cardinality",
-          "condition": "A is a finite set and bars denote cardinality.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is a finite set and bars denote cardinality."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\#A=3"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The set A has three elements.",
             "de": "Die Menge A hat drei Elemente."
@@ -83,9 +164,20 @@
           "difference": "A count of elements."
         },
         {
+          "id": "A02-C02",
           "label": "Determinant",
-          "condition": "A is a real square matrix and bars denote its determinant.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is a real square matrix and bars denote its determinant."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\det(A)=3"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The determinant of A equals three.",
             "de": "Die Determinante von A ist gleich drei."
@@ -93,9 +185,20 @@
           "difference": "A scalar invariant of the matrix."
         },
         {
+          "id": "A02-C03",
           "label": "Absolute value",
-          "condition": "A is real and bars denote absolute value.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is real and bars denote absolute value."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\in\\{-3,3\\}"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The absolute value of A equals three.",
             "de": "Der Betrag von A ist gleich drei."
@@ -103,9 +206,17 @@
           "difference": "A magnitude of a real number."
         },
         {
+          "id": "A02-C04",
           "label": "Meaning unavailable",
-          "condition": "No definition of A or bars.",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No definition of A or bars."
+          },
           "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "The meaning of the bars is not established."
+          },
           "transcript": {
             "en": "Vertical bar capital A vertical bar equal sign three. The meaning of the bars is ambiguous.",
             "de": "Senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen drei. Die Bedeutung der Striche ist mehrdeutig."
@@ -118,17 +229,40 @@
       "id": "A03",
       "title": "Derivative or next state?",
       "visual": "prime",
-      "source": "x' = 2",
-      "origin": "Original matched context pair.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "x'=2",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A03",
+        "description": "Original matched context pair."
+      },
       "ambiguity_kind": "Notation and role",
+      "ambiguity_axes": [
+        "notation-meaning"
+      ],
       "visible_or_established": "The prime mark applies to x, and the result equals two.",
       "ambiguity": "The prime may denote a derivative or a distinct, updated variable. The notation alone provides no temporal or differential semantics.",
       "author_question": "Does the prime denote differentiation, a new coordinate, or an updated state in this passage?",
       "candidates": [
         {
+          "id": "A03-C01",
           "label": "Derivative",
-          "condition": "x is a differentiable function of time t; primes denote derivatives with respect to t.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "x is a differentiable function of time t; primes denote derivatives with respect to t."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\frac{dx}{dt}=2"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The time derivative of x equals two.",
             "de": "Die zeitliche Ableitung von x ist gleich zwei."
@@ -136,9 +270,20 @@
           "difference": "Asserts a rate of change."
         },
         {
+          "id": "A03-C02",
           "label": "Updated state",
-          "condition": "x denotes a state before a transition and x' the state after it.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "x denotes a state before a transition and x' the state after it."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "x_{\\mathrm{next}}=2"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The value of x after the transition is two.",
             "de": "Der Wert von x nach dem Übergang ist zwei."
@@ -146,9 +291,17 @@
           "difference": "Asserts a state value, with no derivative assumption."
         },
         {
+          "id": "A03-C03",
           "label": "Literal when unclear",
-          "condition": "No relevant prior definition.",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No relevant prior definition."
+          },
           "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "The role of the prime is not established."
+          },
           "transcript": {
             "en": "x prime equals two. The role of the prime is unresolved.",
             "de": "x Strich ist gleich zwei. Die Bedeutung des Strichs ist unklar."
@@ -161,17 +314,42 @@
       "id": "A04",
       "title": "Strict or inclusive subset?",
       "visual": "subset",
-      "source": "A ⊂ B",
-      "origin": "Original notation-convention example.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "A\\subset B",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A04",
+        "description": "Original notation-convention example."
+      },
       "ambiguity_kind": "Convention and logical strength",
+      "ambiguity_axes": [
+        "notation-convention",
+        "logical-strength"
+      ],
       "visible_or_established": "The visible relation is the subset-shaped symbol.",
       "ambiguity": "Different mathematical texts use this glyph for strict inclusion or for inclusion that permits equality. The distinction changes the claim.",
       "author_question": "Does your notation convention exclude A = B?",
       "candidates": [
         {
+          "id": "A04-C01",
           "label": "Strict inclusion",
-          "condition": "The text defines ⊂ as proper subset; equality is excluded.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "The text defines ⊂ as proper subset; equality is excluded."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\subseteq B",
+              "A\\ne B"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "A is a proper subset of B.",
             "de": "A ist eine echte Teilmenge von B."
@@ -179,9 +357,20 @@
           "difference": "A is included in B and differs from B."
         },
         {
+          "id": "A04-C02",
           "label": "Inclusive inclusion",
-          "condition": "The text uses ⊂ for subset, including equality.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "The text uses ⊂ for subset, including equality."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\subseteq B"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "A is a subset of B, possibly equal to B.",
             "de": "A ist eine Teilmenge von B, möglicherweise gleich B."
@@ -189,9 +378,17 @@
           "difference": "Equality is allowed."
         },
         {
+          "id": "A04-C03",
           "label": "Convention unavailable",
-          "condition": "No convention and no equivalent explicit statement.",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No convention and no equivalent explicit statement."
+          },
           "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Inclusion is known; strictness is unresolved."
+          },
           "transcript": {
             "en": "A is a subset of B. Whether the inclusion is strict is unclear.",
             "de": "A ist eine Teilmenge von B. Ob die Inklusion echt ist, ist unklar."
@@ -204,17 +401,41 @@
       "id": "A05",
       "title": "Squaring a matrix or taking a Cartesian square?",
       "visual": "square",
-      "source": "A^2",
-      "origin": "Original typed-notation example.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "A^2",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A05",
+        "description": "Original typed-notation example."
+      },
       "ambiguity_kind": "Notation and object type",
+      "ambiguity_axes": [
+        "notation-meaning",
+        "object-type"
+      ],
       "visible_or_established": "A has superscript two.",
       "ambiguity": "The operation and result type depend on A: multiplication of a square matrix or a Cartesian product of a set.",
       "author_question": "What kind of mathematical object is A here, and what operation is signified by the exponent?",
       "candidates": [
         {
+          "id": "A05-C01",
           "label": "Matrix square",
-          "condition": "A is a square real matrix and powers denote matrix multiplication.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is a square real matrix and powers denote matrix multiplication."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "AA"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The matrix A multiplied by itself.",
             "de": "Die Matrix A mit sich selbst multipliziert."
@@ -222,9 +443,20 @@
           "difference": "Returns a matrix, with multiplication defined for matching square dimensions."
         },
         {
+          "id": "A05-C02",
           "label": "Cartesian square",
-          "condition": "A is a set and A^2 denotes A × A.",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is a set and A^2 denotes A × A."
+          },
           "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\times A=\\{(a,b):a,b\\in A\\}"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "The set of ordered pairs whose two entries belong to A.",
             "de": "Die Menge der geordneten Paare, deren beide Einträge zu A gehören."
@@ -232,9 +464,17 @@
           "difference": "Returns a set of ordered pairs."
         },
         {
+          "id": "A05-C03",
           "label": "Meaning unavailable",
-          "condition": "A is undeclared.",
+          "condition": {
+            "kind": "missing-context",
+            "description": "A is undeclared."
+          },
           "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Object type and operation are unknown."
+          },
           "transcript": {
             "en": "A squared. The intended operation depends on the type of A.",
             "de": "A hoch zwei. Die gemeinte Operation hängt vom Typ von A ab."
@@ -247,17 +487,47 @@
       "id": "S01",
       "title": "A fraction inside a fraction",
       "visual": "fraction",
-      "source": "f(x,y,z) = (1 + x/y)/z; y ≠ 0, z ≠ 0",
-      "origin": "M01 authored PDF extraction fixture; the recorded flattened output is in reproductions/pdf-extraction/plain.txt.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "f(x,y,z)=\\frac{1+\\frac{x}{y}}{z}",
+        "conditions_latex": [
+          "y\\ne0",
+          "z\\ne0"
+        ]
+      },
+      "origin": {
+        "kind": "m01-derived",
+        "locator": "reproductions/pdf-extraction/sample.typ and plain.txt",
+        "description": "M01 authored PDF extraction fixture; the recorded flattened output is in reproductions/pdf-extraction/plain.txt."
+      },
       "ambiguity_kind": "Spatial grouping and extraction",
+      "ambiguity_axes": [
+        "spatial-grouping",
+        "source-loss",
+        "reading-goal"
+      ],
       "visible_or_established": "The outer numerator is 1 + (x/y), and the outer denominator is z. The source assumes y and z are nonzero.",
       "ambiguity": "Visual fraction bars encode grouping. Removing them can underdetermine the original expression. Even with full structure, varying the reading level changes what a listener can reconstruct.",
       "author_question": "Do you want precise structural reconstruction, the computational order, or merely the result?",
       "candidates": [
         {
+          "id": "S01-C01",
           "label": "Structural",
-          "condition": "Full structured formula and nonzero conditions available.",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Full structured formula and nonzero conditions available."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "f(x,y,z)=\\frac{1+\\frac{x}{y}}{z}",
+              "y\\ne0",
+              "z\\ne0"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "For nonzero y and z, f of x, y, z is a fraction whose numerator is one plus x divided by y, and whose denominator is z.",
             "de": "Für y und z ungleich null ist f von x, y, z ein Bruch mit dem Zähler eins plus x geteilt durch y und dem Nenner z."
@@ -265,9 +535,24 @@
           "difference": "Makes both levels and the conditions explicit."
         },
         {
+          "id": "S01-C02",
           "label": "Process-focused",
-          "condition": "Same full source; task is to explain the calculation.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Same full source; task is to explain the calculation."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "u=\\frac{x}{y}",
+              "v=1+u",
+              "f(x,y,z)=\\frac{v}{z}",
+              "y\\ne0",
+              "z\\ne0"
+            ],
+            "relation": "equivalent-procedure"
+          },
           "transcript": {
             "en": "With y and z nonzero, divide x by y, add one to that quotient, then divide the result by z.",
             "de": "Für y und z ungleich null teile x durch y, addiere eins zu diesem Quotienten und teile das Ergebnis durch z."
@@ -275,9 +560,20 @@
           "difference": "Preserves operations and their order while replacing spatial grouping with sequential instructions."
         },
         {
+          "id": "S01-C03",
           "label": "Ambiguous linear text",
-          "condition": "The phrase attempts to read the full formula without grouping markers.",
+          "condition": {
+            "kind": "negative-control",
+            "description": "The phrase attempts to read the full formula without grouping markers."
+          },
           "status": "under-specified",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "1+\\frac{x}{yz}"
+            ],
+            "relation": "possible-unintended-reading"
+          },
           "transcript": {
             "en": "One plus x over y over z.",
             "de": "Eins plus x durch y durch z."
@@ -285,9 +581,17 @@
           "difference": "Can be parsed as 1 + ((x/y)/z), rather than (1 + x/y)/z. Conditions are also omitted."
         },
         {
+          "id": "S01-C04",
           "label": "Flattened input",
-          "condition": "Actual M01 plain-text extraction loses explicit fraction separators.",
+          "condition": {
+            "kind": "incomplete-representation",
+            "description": "Actual M01 plain-text extraction loses explicit fraction separators."
+          },
           "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "The available flattened text does not specify the grouping."
+          },
           "transcript": {
             "en": "The text contains one plus x y and z, but the fraction grouping is missing. The original structure is needed.",
             "de": "Der Text enthält eins plus x y und z, aber die Bruchstruktur fehlt. Die ursprüngliche Struktur ist erforderlich."
@@ -300,17 +604,41 @@
       "id": "S02",
       "title": "Quantifier order changes the claim",
       "visual": "quantifiers",
-      "source": "∀x ∈ ℝ, ∃y ∈ ℝ: y > x",
-      "origin": "M01 quantifier pattern, with explicitly contrasted transcripts.",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}:y>x",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "m01-derived",
+        "locator": "corpus/cases.json, c08",
+        "description": "M01 quantifier pattern, with explicitly contrasted transcripts."
+      },
       "ambiguity_kind": "Scope and abstraction",
+      "ambiguity_axes": [
+        "quantifier-scope",
+        "reading-goal"
+      ],
       "visible_or_established": "The universal quantifier over x precedes the existential quantifier over y. Both range over real numbers.",
       "ambiguity": "A purpose-focused reading can express the same proposition compactly. Reversing the quantifier order introduces a different proposition, and the compact reading may conceal the original syntax.",
       "author_question": "Is the intended task to reconstruct the quantifier arrangement or understand the proposition?",
       "candidates": [
         {
+          "id": "S02-C01",
           "label": "Structural claim",
-          "condition": "The task requires the original order and domains.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "The task requires the original order and domains."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\forall x\\in\\mathbb{R}\\;\\exists y\\in\\mathbb{R}:y>x"
+            ],
+            "relation": "meaning"
+          },
           "transcript": {
             "en": "For every real number x, there exists a real number y greater than x.",
             "de": "Für jede reelle Zahl x existiert eine reelle Zahl y, die grösser als x ist."
@@ -318,9 +646,20 @@
           "difference": "Preserves both quantifiers, domains, order and comparison."
         },
         {
+          "id": "S02-C02",
           "label": "Mathematical gist",
-          "condition": "The task is to understand the proposition.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "The task is to understand the proposition."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\neg\\exists m\\in\\mathbb{R}\\;\\forall x\\in\\mathbb{R}:x\\le m"
+            ],
+            "relation": "equivalent-claim"
+          },
           "transcript": {
             "en": "The real numbers have no greatest element.",
             "de": "Die reellen Zahlen haben kein grösstes Element."
@@ -328,9 +667,20 @@
           "difference": "Faithful equivalent proposition, but the original names and quantifier arrangement are implicit."
         },
         {
+          "id": "S02-C03",
           "label": "Wrong scope",
-          "condition": "A reading reverses the quantifier dependency.",
+          "condition": {
+            "kind": "negative-control",
+            "description": "A reading reverses the quantifier dependency."
+          },
           "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\exists y\\in\\mathbb{R}\\;\\forall x\\in\\mathbb{R}:y>x"
+            ],
+            "relation": "distorted-claim"
+          },
           "transcript": {
             "en": "There exists one real number y greater than every real number x.",
             "de": "Es existiert eine reelle Zahl y, die grösser als jede reelle Zahl x ist."
@@ -343,17 +693,49 @@
       "id": "G01",
       "title": "Two routes through a change-of-basis diagram",
       "visual": "basis-diagram",
-      "source": "Four displayed coordinate-state boxes connected by P, M, P^{-1}, and M' = P^{-1}MP.",
-      "origin": "User-provided Image 1, 27 December 2026; original creator not established. Local source preserved in sources/change-of-basis-user.png.",
+      "source": {
+        "kind": "image-diagram",
+        "diagram_type": "commutative-diagram",
+        "image": {
+          "path": "sources/change-of-basis-user.png",
+          "sha256": "20307e2069686b120762066866dfe514492e03fa51a0bb529c1b7e5b26a35568",
+          "attribution": "User-supplied source image; original authorship retained in origin field."
+        },
+        "description": "Four displayed coordinate-state boxes connected by P, M, P^{-1}, and M' = P^{-1}MP.",
+        "symbolic_latex": [
+          "M'=P^{-1}MP"
+        ]
+      },
+      "origin": {
+        "kind": "user-supplied",
+        "locator": "Image 1, 27 December 2026",
+        "description": "User-provided Image 1, 27 December 2026; original creator not established. Local source preserved in sources/change-of-basis-user.png."
+      },
       "ambiguity_kind": "Diagram topology and communicative purpose",
+      "ambiguity_axes": [
+        "topology",
+        "communicative-focus"
+      ],
       "visible_or_established": "The diagram gives the direct map in the new basis and a three-edge route through standard coordinates, with M' labelled P^{-1}MP.",
       "ambiguity": "The same square supports reconstruction of its edges, a calculation procedure, or an explanation of similarity. Its author may intend one of those purposes, but the image alone does not establish pedagogical priority.",
       "author_question": "Are you trying to derive M', explain coordinate change, show why the routes commute, or introduce a later result?",
       "candidates": [
         {
+          "id": "G01-C01",
           "label": "Diagram reconstruction",
-          "condition": "Task: recover the nodes, edge directions and labels.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: recover the nodes, edge directions and labels."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "v_{\\mathrm{new}}\\xrightarrow{P}v_{\\mathrm{std}}\\xrightarrow{M}Mv_{\\mathrm{std}}\\xrightarrow{P^{-1}}v'_{\\mathrm{new}}",
+              "M'=P^{-1}MP"
+            ],
+            "relation": "relationships"
+          },
           "transcript": {
             "en": "From a vector in the new basis, multiply by P to obtain standard coordinates, by M to transform them, and by P inverse to return to the new basis. The direct arrow is M prime, equal to P inverse M P.",
             "de": "Multipliziere die Koordinaten in der neuen Basis mit P, dann die Standardkoordinaten mit M und schliesslich mit P invers zurück in die neue Basis. Der direkte Pfeil ist M Strich gleich P invers M P."
@@ -361,9 +743,20 @@
           "difference": "Preserves the three-edge route and the direct edge, allowing reconstruction of the commutative square."
         },
         {
+          "id": "G01-C02",
           "label": "Process and relation",
-          "condition": "Task: explain the computation of the new representation.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: explain the computation of the new representation."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "M'v_{\\mathrm{new}}=P^{-1}MPv_{\\mathrm{new}}"
+            ],
+            "relation": "equivalent-procedure"
+          },
           "transcript": {
             "en": "To apply the map in the new basis, first convert to standard coordinates, apply M, and convert back. The resulting matrix is P inverse M P.",
             "de": "Um die Abbildung in der neuen Basis anzuwenden, rechne zuerst in Standardkoordinaten um, wende M an und rechne zurück. Die resultierende Matrix ist P invers M P."
@@ -371,9 +764,20 @@
           "difference": "Preserves the ordered computation and conclusion, while the four-node layout becomes implicit."
         },
         {
+          "id": "G01-C03",
           "label": "Conceptual insight",
-          "condition": "Task: understand what the two routes illustrate.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: understand what the two routes illustrate."
+          },
           "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "M'=P^{-1}MP"
+            ],
+            "relation": "relationships"
+          },
           "transcript": {
             "en": "Changing basis changes the coordinate matrix while representing the same linear map. The two routes express the same transformation in the new coordinates.",
             "de": "Ein Basiswechsel verändert die Koordinatenmatrix derselben linearen Abbildung. Beide Wege drücken dieselbe Transformation in den neuen Koordinaten aus."
@@ -381,65 +785,31 @@
           "difference": "Explains the relationship suggested by the labelled composition and basis-change interpretation. The author's chosen teaching goal is unknown."
         },
         {
+          "id": "G01-C04",
           "label": "Speculative next topic",
-          "condition": "No preceding discussion of eigenvalues supplied.",
+          "condition": {
+            "kind": "negative-control",
+            "description": "No preceding discussion of eigenvalues supplied."
+          },
           "status": "unsupported-emphasis",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The candidate claims the author's purpose is eigenvalue invariance. The purpose is unsupported by the available source."
+          },
           "transcript": {
             "en": "The purpose of the diagram is to prove that the eigenvalues are unchanged.",
             "de": "Der Zweck des Diagramms ist es zu beweisen, dass die Eigenwerte unverändert bleiben."
           },
           "difference": "Similarity preserves eigenvalues under the usual assumptions, but the screenshot gives neither that theorem nor the author's intention to teach it."
         }
-      ],
-      "image": {
-        "path": "sources/change-of-basis-user.png",
-        "sha256": "20307e2069686b120762066866dfe514492e03fa51a0bb529c1b7e5b26a35568",
-        "attribution": "User-supplied source image; original authorship retained in origin field."
-      }
+      ]
     },
     {
       "id": "G02",
       "title": "The same directed graph, different edge meanings",
       "visual": "diamond",
-      "source": "A → B, A → C, B → D, C → D",
-      "origin": "Original diamond graph authored for the M02 atlas.",
-      "ambiguity_kind": "Graph semantics and topology",
-      "visible_or_established": "The drawn graph has four vertices, four directed edges, and two length-two directed paths from A to D.",
-      "ambiguity": "Edge semantics are missing. A path can be a possible route, or an arrow can denote a mandatory dependency. A topology-only reading cannot determine task execution rules.",
-      "author_question": "What do arrows mean in this graph: possible transitions, prerequisites, or something else?",
-      "candidates": [
-        {
-          "label": "Topology",
-          "condition": "No semantic legend or preceding text.",
-          "status": "source-supported",
-          "transcript": {
-            "en": "From A there are arrows to B and C. Both B and C have arrows to D, yielding two directed paths of length two from A to D.",
-            "de": "Von A führen Pfeile zu B und C. Von B und C führt je ein Pfeil zu D. Damit gibt es zwei gerichtete Wege der Länge zwei von A nach D."
-          },
-          "difference": "Describes the observable adjacency and path pattern, leaving edge semantics unresolved."
-        },
-        {
-          "label": "Alternative routes",
-          "condition": "Arrows are allowed transitions in a state graph.",
-          "status": "context-supported",
-          "transcript": {
-            "en": "Starting at A, we can reach D through B or through C.",
-            "de": "Von A aus können wir D über B oder über C erreichen."
-          },
-          "difference": "The branches are alternatives because the context defines a transition path."
-        },
-        {
-          "label": "Mandatory prerequisites",
-          "condition": "An arrow points from a prerequisite to a task; every incoming prerequisite must be completed.",
-          "status": "context-supported",
-          "transcript": {
-            "en": "B and C both depend on A. D requires both B and C to be completed.",
-            "de": "B und C hängen beide von A ab. Für D müssen sowohl B als auch C abgeschlossen sein."
-          },
-          "difference": "The branches are jointly required under the supplied dependency semantics."
-        }
-      ],
-      "graph": {
+      "source": {
+        "kind": "directed-graph",
         "nodes": [
           "A",
           "B",
@@ -447,40 +817,162 @@
           "D"
         ],
         "edges": [
-          [
-            "A",
-            "B"
-          ],
-          [
-            "A",
-            "C"
-          ],
-          [
-            "B",
-            "D"
-          ],
-          [
-            "C",
-            "D"
-          ]
-        ]
-      }
+          {
+            "from": "A",
+            "to": "B"
+          },
+          {
+            "from": "A",
+            "to": "C"
+          },
+          {
+            "from": "B",
+            "to": "D"
+          },
+          {
+            "from": "C",
+            "to": "D"
+          }
+        ],
+        "edge_legend": null
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G02",
+        "description": "Original diamond graph authored for the M02 atlas."
+      },
+      "ambiguity_kind": "Graph semantics and topology",
+      "ambiguity_axes": [
+        "topology",
+        "edge-semantics"
+      ],
+      "visible_or_established": "The drawn graph has four vertices, four directed edges, and two length-two directed paths from A to D.",
+      "ambiguity": "Edge semantics are missing. A path can be a possible route, or an arrow can denote a mandatory dependency. A topology-only reading cannot determine task execution rules.",
+      "author_question": "What do arrows mean in this graph: possible transitions, prerequisites, or something else?",
+      "candidates": [
+        {
+          "id": "G02-C01",
+          "label": "Topology",
+          "condition": {
+            "kind": "source-only",
+            "description": "No semantic legend or preceding text."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\to B\\to D",
+              "A\\to C\\to D"
+            ],
+            "relation": "relationships"
+          },
+          "transcript": {
+            "en": "From A there are arrows to B and C. Both B and C have arrows to D, yielding two directed paths of length two from A to D.",
+            "de": "Von A führen Pfeile zu B und C. Von B und C führt je ein Pfeil zu D. Damit gibt es zwei gerichtete Wege der Länge zwei von A nach D."
+          },
+          "difference": "Describes the observable adjacency and path pattern, leaving edge semantics unresolved."
+        },
+        {
+          "id": "G02-C02",
+          "label": "Alternative routes",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Arrows are allowed transitions in a state graph."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\to B\\to D",
+              "A\\to C\\to D"
+            ],
+            "relation": "relationships"
+          },
+          "transcript": {
+            "en": "Starting at A, we can reach D through B or through C.",
+            "de": "Von A aus können wir D über B oder über C erreichen."
+          },
+          "difference": "The branches are alternatives because the context defines a transition path."
+        },
+        {
+          "id": "G02-C03",
+          "label": "Mandatory prerequisites",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "An arrow points from a prerequisite to a task; every incoming prerequisite must be completed."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "With mandatory-prerequisite semantics, both B and C are required before D."
+          },
+          "transcript": {
+            "en": "B and C both depend on A. D requires both B and C to be completed.",
+            "de": "B und C hängen beide von A ab. Für D müssen sowohl B als auch C abgeschlossen sein."
+          },
+          "difference": "The branches are jointly required under the supplied dependency semantics."
+        }
+      ]
     },
     {
       "id": "G03",
       "title": "What is the plot meant to show?",
       "visual": "plot",
-      "source": "Plot of y = x^2 for -2 ≤ x ≤ 2",
-      "origin": "Original mathematical plot authored for the M02 atlas.",
+      "source": {
+        "kind": "function-plot",
+        "function": {
+          "kind": "power",
+          "variable": "x",
+          "exponent": 2,
+          "latex": "f(x)=x^2"
+        },
+        "domain": {
+          "minimum": -2,
+          "maximum": 2,
+          "include_minimum": true,
+          "include_maximum": true
+        },
+        "display_y_range": {
+          "minimum": 0,
+          "maximum": 4
+        },
+        "axes": {
+          "x": "x",
+          "y": "y"
+        }
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G03",
+        "description": "Original mathematical plot authored for the M02 atlas."
+      },
       "ambiguity_kind": "Graphic content and communicative purpose",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
       "visible_or_established": "The labelled graph is symmetric about the vertical axis, has its minimum at (0,0) on the displayed interval, and increases from x = 0 to x = 2.",
       "ambiguity": "Geometry supports multiple valid insights. The visible plot alone does not determine whether the author's focus is symmetry, an extremum, or growth.",
       "author_question": "Which feature matters for your argument: evenness, minimum, growth, or the ability to reconstruct the graph?",
       "candidates": [
         {
+          "id": "G03-C01",
           "label": "Geometric description",
-          "condition": "Task: reconstruct the salient shape and axes.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: reconstruct the salient shape and axes."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "f(x)=x^2",
+              "x\\in[-2,2]",
+              "f(0)=0",
+              "f(-2)=f(2)=4"
+            ],
+            "relation": "relationships"
+          },
           "transcript": {
             "en": "The graph of y equals x squared runs from x equals minus two to two. It opens upward, passes through the origin, and has y value four at both endpoints.",
             "de": "Der Graph von y gleich x Quadrat verläuft von x gleich minus zwei bis zwei. Er ist nach oben geöffnet, verläuft durch den Ursprung und hat an beiden Endpunkten den y-Wert vier."
@@ -488,9 +980,20 @@
           "difference": "Preserves the visible interval, shape, vertex and endpoint values."
         },
         {
+          "id": "G03-C02",
           "label": "Symmetry insight",
-          "condition": "Task: identify even symmetry in the displayed plot.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: identify even symmetry in the displayed plot."
+          },
           "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "f(-x)=f(x)"
+            ],
+            "relation": "equivalent-claim"
+          },
           "transcript": {
             "en": "The graph is symmetric about the y axis: opposite input values have the same output.",
             "de": "Der Graph ist symmetrisch zur y-Achse: Entgegengesetzte Eingabewerte haben denselben Funktionswert."
@@ -498,45 +1001,73 @@
           "difference": "Emphasizes the relationship between x and minus x. This purpose is supplied by the task."
         },
         {
+          "id": "G03-C03",
           "label": "Minimum insight",
-          "condition": "Task: understand the minimum in the displayed interval.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: understand the minimum in the displayed interval."
+          },
           "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\min_{x\\in[-2,2]}f(x)=f(0)=0"
+            ],
+            "relation": "equivalent-claim"
+          },
           "transcript": {
             "en": "The smallest displayed value is zero at x equals zero.",
             "de": "Der kleinste dargestellte Wert ist null bei x gleich null."
           },
           "difference": "Highlights the extremum and omits the symmetry explanation. The claim is restricted to the displayed interval."
         }
-      ],
-      "plot": {
-        "function": "x^2",
-        "x_domain": [
-          -2,
-          2
-        ],
-        "y_range": [
-          0,
-          4
-        ],
-        "x_label": "x",
-        "y_label": "y"
-      }
+      ]
     },
     {
       "id": "G04",
       "title": "A proof tree is a visible reasoning pattern",
       "visual": "proof-tree",
-      "source": "Reverse set-distributivity inclusion, followed by equality using both inclusions.",
-      "origin": "User-provided Image 2, 27 December 2026, matching Dani Bengl's Exploring notations for proofs; source screenshot preserved in sources/proof-tree-user.png.",
+      "source": {
+        "kind": "image-diagram",
+        "diagram_type": "proof-tree",
+        "image": {
+          "path": "sources/proof-tree-user.png",
+          "sha256": "0e5533261f6300308eb871bd35267b9ac962014b9dab22fbc85a2946de23533c",
+          "attribution": "User-supplied source image; original authorship retained in origin field."
+        },
+        "description": "Reverse set-distributivity inclusion, followed by equality using both inclusions.",
+        "symbolic_latex": [
+          "A\\cap(B\\cup C)\\supseteq(A\\cap B)\\cup(A\\cap C)",
+          "A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)"
+        ]
+      },
+      "origin": {
+        "kind": "user-supplied",
+        "locator": "Image 2, 27 December 2026",
+        "description": "User-provided Image 2, 27 December 2026, matching Dani Bengl's Exploring notations for proofs; source screenshot preserved in sources/proof-tree-user.png."
+      },
       "ambiguity_kind": "Logical dependencies, visual symmetry and communicative purpose",
+      "ambiguity_axes": [
+        "proof-dependency",
+        "communicative-focus",
+        "reading-goal"
+      ],
       "visible_or_established": "The screenshot derives A∩(B∪C) ⊇ (A∩B)∪(A∩C). Under a union-membership assumption, the two branch subproofs derive the same membership conclusion; union elimination discharges branch assumptions 5 and 6. Equality is introduced from the two inclusion statements.",
       "ambiguity": "The same proof tree admits an inference-by-inference transcription and a strategy description. The visual parallelism of the branches suggests a repeated pattern. Whether that pattern is the author's teaching focus remains unknown.",
       "author_question": "Should the reader recover every rule and discharge, recognize the shared branch strategy, or understand only the theorem and proof idea?",
       "candidates": [
         {
+          "id": "G04-C01",
           "label": "Inference reconstruction",
-          "condition": "Task: follow the proof dependencies and discharge.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: follow the proof dependencies and discharge."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The text describes the branch and discharge structure of the supplied proof tree."
+          },
           "transcript": {
             "en": "Assume x belongs to the union of A intersection B and A intersection C. In the first branch assume x belongs to A intersection B. Obtain x in A and B, then x in the union of B and C, and hence x in the intersection of A with that union. Repeat with C in the second branch. Discharge the two branch assumptions by union elimination, then discharge the original assumption by reverse-inclusion introduction. Combine both inclusions to obtain equality.",
             "de": "Sei angenommen, dass x zur Vereinigung von A geschnitten B und A geschnitten C gehört. Im ersten Fall: x gehört zu A geschnitten B. Erhalte x in A und B, führe x in B vereinigt C ein und folgere x in A geschnitten mit der Vereinigung von B und C. Wiederhole das Argument im zweiten Fall mit C. Entlade die beiden Fallannahmen durch Vereinigungselimination und anschliessend die Vereinigungsannahme durch Einführung der umgekehrten Inklusion. Kombiniere beide Inklusionen zur Gleichheit."
@@ -544,9 +1075,21 @@
           "difference": "Preserves the branch structure, shared conclusion and assumption discharge. Full original rule labels are recoverable only with more detailed transcription."
         },
         {
+          "id": "G04-C02",
           "label": "Pattern-focused",
-          "condition": "Task: understand the symmetry of the two cases.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: understand the symmetry of the two cases."
+          },
           "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "x\\in A\\cap B\\Rightarrow x\\in A\\cap(B\\cup C)",
+              "x\\in A\\cap C\\Rightarrow x\\in A\\cap(B\\cup C)"
+            ],
+            "relation": "relationships"
+          },
           "transcript": {
             "en": "Both cases use the same reasoning pattern: membership in either intersection gives membership in A and in one of B or C. Therefore both cases give membership in the intersection of A with the union of B and C.",
             "de": "Beide Fälle verwenden dasselbe Argumentationsmuster: Zugehörigkeit zu einem der Schnitte ergibt Zugehörigkeit zu A und zu B oder C. Daher ergibt sich in beiden Fällen die Zugehörigkeit zum Schnitt von A mit der Vereinigung von B und C."
@@ -554,9 +1097,20 @@
           "difference": "Makes the repeated visual pattern explicit and preserves the logical idea, compressing individual inference steps."
         },
         {
+          "id": "G04-C03",
           "label": "Theorem-focused",
-          "condition": "Task: state the result and role of the reverse direction.",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Task: state the result and role of the reverse direction."
+          },
           "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)"
+            ],
+            "relation": "equivalent-claim"
+          },
           "transcript": {
             "en": "The reverse inclusion follows by cases. Together with the forward inclusion, it establishes the distributive identity: the intersection of A with the union of B and C equals the union of the two intersections A with B and A with C.",
             "de": "Die umgekehrte Inklusion folgt durch Fallunterscheidung. Zusammen mit der ersten Inklusion ergibt sie die Distributivitätsidentität: A geschnitten mit der Vereinigung von B und C ist die Vereinigung von A geschnitten B und A geschnitten C."
@@ -564,21 +1118,24 @@
           "difference": "States the proof strategy and result, but individual rule labels and discharges remain implicit."
         },
         {
+          "id": "G04-C04",
           "label": "Unsupported claim of completeness",
-          "condition": "Only the displayed crop is available.",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Only the displayed crop is available."
+          },
           "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The candidate falsely claims that the full proof of both directions appears in the crop."
+          },
           "transcript": {
             "en": "This image displays both full inclusion derivations.",
             "de": "Dieses Bild zeigt beide vollständigen Inklusionsbeweise."
           },
           "difference": "The other inclusion appears as a premise of equality introduction; its full derivation lies outside the supplied crop."
         }
-      ],
-      "image": {
-        "path": "sources/proof-tree-user.png",
-        "sha256": "0e5533261f6300308eb871bd35267b9ac962014b9dab22fbc85a2946de23533c",
-        "attribution": "User-supplied source image; original authorship retained in origin field."
-      }
+      ]
     }
   ]
 }

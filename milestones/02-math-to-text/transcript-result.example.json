@@ -1,0 +1,55 @@
+{
+  "$schema": "./transcript-result.schema.json",
+  "schema_version": "1.0.0",
+  "attribution": "Codex (OpenAI), AI-authored illustrative contract; not a measured run.",
+  "case_id": "illustrative-set-cardinality",
+  "language": "en",
+  "reading_level": "contextual",
+  "source": {
+    "kind": "formula",
+    "notation": "latex",
+    "latex": "\\lvert A\\rvert=3",
+    "conditions_latex": []
+  },
+  "source_span": {
+    "document_id": "illustrative-doc",
+    "segment_id": "expression",
+    "order": 1
+  },
+  "reading_goal": "mathematical-claim",
+  "focus_evidence": "task-supplied",
+  "emission_status": "ok",
+  "interpretation": "resolved",
+  "transcript": "The set A has three elements.",
+  "meaning": {
+    "label": "cardinality",
+    "symbolic_latex": [
+      "\\#A=3"
+    ]
+  },
+  "evidence": [
+    {
+      "kind": "preceding-definition",
+      "span": {
+        "document_id": "illustrative-doc",
+        "segment_id": "earlier-definition",
+        "order": 0
+      },
+      "symbol_latex": "A",
+      "quote": "A is a finite set.",
+      "supports": "A denotes a finite set in this fixture."
+    },
+    {
+      "kind": "preceding-convention",
+      "span": {
+        "document_id": "illustrative-doc",
+        "segment_id": "earlier-definition",
+        "order": 0
+      },
+      "symbol_latex": "\\lvert A\\rvert",
+      "quote": "For a finite set A, vertical bars denote its cardinality.",
+      "supports": "The bars denote cardinality under the given convention."
+    }
+  ],
+  "warnings": []
+}

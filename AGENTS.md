@@ -3,6 +3,7 @@
 - Keep HTML demos lightweight, with a favicon and visible credits.
 - Write reader-oriented READMEs for each major section and reproduction. Include Mermaid diagrams, screenshots or figures where they communicate evidence or structure, and regenerate figures from source data where practical.
 - Use [the milestone index](milestones/README.md) for the current research direction. Give new experiments milestone-specific IDs, retain the evidence and original scope of prior milestones, and link reusable code and datasets from the relevant milestone record.
+- For every newly authored structured JSON artifact, include a companion JSON Schema (Draft 2020-12) and validate the actual instance. Specify required fields, enums, discriminated object types, identifier patterns, units and bounds as appropriate. Give free-text and symbolic fields precise semantics, and distinguish missing, unresolved and failed values explicitly.
 - Maintain the project BibTeX bibliography and Zotero citation-key manifest together.
 - Use Make and Typst for reproducibility. Run `make check` before committing.
 - Document source versions, exact prompts, parameters and actual results. Flag unavailable evidence and unrun methods.

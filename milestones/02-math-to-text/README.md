@@ -66,6 +66,8 @@ M02 studies the transformation from the document's representation and earlier di
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 
+The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
+
 Start with the [mathematical interpretation atlas](examples/README.md). It contains 11 example families and 38 bilingual candidate contrasts, including the two user-supplied diagrams. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus. It is a development resource for the three investigations.
 
 ## Exit criteria

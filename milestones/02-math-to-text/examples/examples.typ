@@ -57,7 +57,7 @@
   } else if c.visual == "quantifiers" {
     formula-body[$forall x in RR, exists y in RR: y > x$]
   } else if c.visual in ("basis-diagram", "proof-tree") {
-    align(center, image(c.image.path, width: 100%, height: if c.visual == "proof-tree" { 159pt } else { 120pt }, fit: "contain"))
+    align(center, image(c.source.image.path, width: 100%, height: if c.visual == "proof-tree" { 159pt } else { 120pt }, fit: "contain"))
   } else if c.visual == "diamond" {
     align(center, image("figures/diamond.svg", width: 100%, height: 119pt, fit: "contain"))
   } else if c.visual == "plot" {
@@ -66,7 +66,7 @@
     align(center, image("figures/square-plot.svg", width: 100%, height: 139pt, fit: "contain"))
   }
   #v(2pt)
-  #small(c.origin)
+  #small(c.origin.description)
 ]
 #let status-color(status) = {
   if status in ("context-supported", "source-supported") { pale }
@@ -92,7 +92,7 @@
         text(size: 8pt, weight: "bold", status-label(c.status)))
     ],
     [
-      #text(size: if compact { 8.8pt } else { 9.8pt }, fill: muted)[#c.condition]
+      #text(size: if compact { 8.8pt } else { 9.8pt }, fill: muted)[#c.condition.description]
       #linebreak()
       #text(size: if compact { 9.6pt } else { 11.5pt }, weight: "medium")[“#c.transcript.en”]
       #linebreak()

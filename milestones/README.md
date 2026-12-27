@@ -22,6 +22,7 @@ flowchart LR
 - Begin with the milestone's research question and protocol. Record hypotheses, inputs, comparison conditions and evaluation before running new experiments.
 - Give experiments milestone-specific IDs such as `M02-E01`. Preserve the original `E01`–`E07` identifiers in M01. The [experiment template](../docs/experiments/template.md) remains reusable.
 - Put a milestone's decisions and experiment records under its directory. Keep reusable core code, source corpora, benchmarks, reproduction directories and bibliographic records at their existing top-level locations. Link to the exact relevant artifacts and revisions.
+- Accompany new structured JSON artifacts with a documented, explicit JSON Schema and validate their instances. Use discriminated representations and constrained fields for mathematical structure, outcome status and provenance.
 - Close a milestone with a review identifying supported findings, unresolved questions, evidence limits and the decision for subsequent work. Proposed work remains visibly marked until executed.
 
 M01 preserves the original exploration and its report, including the previous recommendation to attempt Zotero integration. The updated project direction places transcript research first and reader integration in M04. The historical measurements retain their original scope and interpretation.

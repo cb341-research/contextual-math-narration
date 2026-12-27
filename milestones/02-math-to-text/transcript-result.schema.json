@@ -1,0 +1,376 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02 transcript result contract, version 1.0.0",
+  "description": "A single emitted or failed mathematical transcript with interpretation and evidence status.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "./transcript-result.schema.json",
+      "description": "Relative instance schema location."
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "description": "Transcript result contract version."
+    },
+    "attribution": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifies AI/human authorship of this result."
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable fixture or example ID.",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "de"
+      ],
+      "description": "Output language; de is authored Swiss High German."
+    },
+    "reading_level": {
+      "enum": [
+        "literal",
+        "structural",
+        "semantic",
+        "contextual"
+      ],
+      "description": "Requested level of verbalization."
+    },
+    "source": {
+      "$ref": "examples/examples.schema.json#/$defs/source"
+    },
+    "source_span": {
+      "$ref": "#/$defs/sourceSpan"
+    },
+    "reading_goal": {
+      "enum": [
+        "structure-reconstruction",
+        "mathematical-claim",
+        "relationship",
+        "pattern",
+        "explanation"
+      ],
+      "description": "Stated task for the transcript."
+    },
+    "focus_evidence": {
+      "enum": [
+        "explicit-author",
+        "task-supplied",
+        "inferred",
+        "unknown"
+      ],
+      "description": "Evidence status of the chosen communicative focus; independent of mathematical meaning."
+    },
+    "emission_status": {
+      "enum": [
+        "ok",
+        "unsupported",
+        "error"
+      ],
+      "description": "Whether a transcript was emitted."
+    },
+    "interpretation": {
+      "enum": [
+        "resolved",
+        "structural",
+        "literal",
+        "unresolved",
+        "fallback",
+        null
+      ],
+      "description": "Interpretation decision, null for failed emissions."
+    },
+    "transcript": {
+      "description": "Natural-language mathematical transcript, null for failed emissions.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "meaning": {
+      "description": "Grounded meaning, when established.",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/meaning"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "description": "Evidence spans and claims that support the interpretation or communicative focus.",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 0
+    },
+    "warnings": {
+      "type": "array",
+      "description": "Explicit uncertainty, structure loss, fallback or failure details.",
+      "items": {
+        "$ref": "#/$defs/warning"
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "$schema",
+    "schema_version",
+    "attribution",
+    "case_id",
+    "language",
+    "reading_level",
+    "source",
+    "source_span",
+    "reading_goal",
+    "focus_evidence",
+    "emission_status",
+    "interpretation",
+    "transcript",
+    "meaning",
+    "evidence",
+    "warnings"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "sourceSpan": {
+      "type": "object",
+      "description": "Source locator with explicit logical reading order.",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Stable document or fixture ID.",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+        },
+        "segment_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Stable source span identifier within the document.",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Zero-based logical document order. Prior definitions must precede the current source."
+        }
+      },
+      "required": [
+        "document_id",
+        "segment_id",
+        "order"
+      ],
+      "additionalProperties": false
+    },
+    "meaning": {
+      "type": "object",
+      "description": "Resolved interpretation and any explicit symbolic counterparts.",
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Mathematical meaning supported by evidence."
+        },
+        "symbolic_latex": {
+          "type": "array",
+          "description": "Symbolic form or equivalent mathematical claim when available.",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Nonempty LaTeX math source, without surrounding dollar delimiters. The schema checks the field and notation contract, while rendering and mathematical fidelity are evaluated separately."
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "label",
+        "symbolic_latex"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "description": "Grounding evidence with a locatable source span.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "preceding-definition",
+            "preceding-convention",
+            "prior-claim",
+            "source-structure",
+            "explicit-author",
+            "task"
+          ],
+          "description": "Which type of evidence supports the meaning or focus."
+        },
+        "span": {
+          "$ref": "#/$defs/sourceSpan"
+        },
+        "symbol_latex": {
+          "description": "Symbol to which evidence applies, or null if evidence concerns a whole representation or task.",
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "description": "Nonempty LaTeX math source, without surrounding dollar delimiters. The schema checks the field and notation contract, while rendering and mathematical fidelity are evaluated separately."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Actual supplied source text or structured-evidence description."
+        },
+        "supports": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific meaning or focus licensed by the evidence."
+        }
+      },
+      "required": [
+        "kind",
+        "span",
+        "symbol_latex",
+        "quote",
+        "supports"
+      ],
+      "additionalProperties": false
+    },
+    "warning": {
+      "type": "object",
+      "description": "Machine-readable warning and human-readable explanation.",
+      "properties": {
+        "code": {
+          "enum": [
+            "ambiguous-meaning",
+            "missing-structure",
+            "conflicting-evidence",
+            "focus-unknown",
+            "unsupported-representation",
+            "provider-error",
+            "fallback"
+          ],
+          "description": "Explicit warning category."
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific observed uncertainty or failure."
+        }
+      },
+      "required": [
+        "code",
+        "message"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "emission_status": {
+            "const": "ok"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "transcript": {
+            "type": "string",
+            "minLength": 1
+          },
+          "interpretation": {
+            "enum": [
+              "resolved",
+              "structural",
+              "literal",
+              "unresolved",
+              "fallback"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "transcript": {
+            "type": "null"
+          },
+          "meaning": {
+            "type": "null"
+          },
+          "interpretation": {
+            "type": "null"
+          },
+          "warnings": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "interpretation": {
+            "const": "resolved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "meaning": {
+            "$ref": "#/$defs/meaning"
+          },
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "interpretation": {
+            "const": "unresolved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "meaning": {
+            "type": "null"
+          },
+          "warnings": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "interpretation": {
+            "const": "fallback"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "warnings": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

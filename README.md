@@ -84,6 +84,7 @@ From the repository root:
 
 ```sh
 make setup       # Install pinned Node dependencies
+python3 -m pip install -r requirements-check.txt  # Install schema validation dependencies in the active Python environment
 make benchmark   # Run deterministic baselines and include recorded model attempts
 make             # Regenerate the HTML demo data and all three PDF reports
 make check       # Validate data, bibliography keys and JavaScript syntax

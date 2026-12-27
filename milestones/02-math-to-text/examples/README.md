@@ -2,7 +2,7 @@
 
 This M02 development atlas collects contrasting interpretations of the same mathematical notation or representation. It examines recoverable content, differences in mathematical meaning, and the author's potentially underspecified communicative purpose.
 
-**[Open the visual atlas (PDF)](examples.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [Typst source](examples.typ)
+**[Open the visual atlas (PDF)](examples.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json) · [Typst source](examples.typ)
 
 Eleven example families contain 38 AI-authored candidate contrasts in English and Swiss High German. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
 
@@ -59,6 +59,12 @@ The atlas serves the [structural linearization](../experiments/README.md#m02-e01
 For a human study, provide the source and defined task to several independent reviewers. Ask them to describe the mathematical content, identify what the picture makes clear, and explain which information their transcript preserves or compresses. Separately ask the source author about their intended takeaway when available. Compare the reviewers' transcripts, their claim fidelity and their stated task assumptions. The candidate differences in this atlas are hypotheses and designed contrasts for that evaluation, not measured agreement or intention-recovery results.
 
 The two supplied screenshots are retained as [local source evidence](sources/README.md), and the original [graph and plot](figures/README.md) are generated from exact data. The German candidates are in the JSON. The visual PDF uses English for compact comparison.
+
+## Structured data contract
+
+The [Draft 2020-12 schema](examples.schema.json) defines each source as one of four explicit representation types. A formula has LaTeX and separate hypothesis expressions. A graph has vertex identifiers and directed edge objects. A function plot has a typed function, interval and axes. A supplied diagram has a diagram type, original image hash and explicit symbolic content. Candidate records require a condition type, evidence status, symbolic interpretation (LaTeX counterpart, underdetermined meaning, or descriptive focus), bilingual transcript, and concrete interpretation difference. The data carries its schema version and relative `$schema` reference.
+
+`make check` validates the actual JSON against this schema and additionally checks ID uniqueness, edge endpoints, coordinate bounds and source hashes. Schema validity establishes the data contract. Mathematical fidelity and author intention remain separate research judgments.
 
 ## Regenerate
 

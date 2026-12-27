@@ -1,0 +1,886 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02 mathematical interpretation atlas, version 1.0.0",
+  "description": "Well-formed M02 mathematical interpretation atlas.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "const": "./examples.schema.json",
+      "description": "Relative instance schema location."
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "description": "Atlas schema version."
+    },
+    "attribution": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human and AI contribution attribution."
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date on which this development atlas was authored."
+    },
+    "status": {
+      "const": "authored-development",
+      "description": "Authored development contrast set, not an independent evaluation."
+    },
+    "status_detail": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Scope and measurement limitations."
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Research use and comparison objective."
+    },
+    "languages": {
+      "const": [
+        "en",
+        "de"
+      ],
+      "description": "English and Swiss High German transcript keys."
+    },
+    "cases": {
+      "type": "array",
+      "description": "Example families. Family and candidate IDs must be unique.",
+      "items": {
+        "$ref": "#/$defs/case"
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "$schema",
+    "schema_version",
+    "attribution",
+    "date",
+    "status",
+    "status_detail",
+    "purpose",
+    "languages",
+    "cases"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "latex": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nonempty LaTeX math source, without surrounding dollar delimiters. The schema checks the field and notation contract, while rendering and mathematical fidelity are evaluated separately."
+    },
+    "sha256": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Lowercase SHA-256 of the original image bytes.",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "vertexId": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable vertex identifier.",
+      "pattern": "^[A-Za-z][A-Za-z0-9_-]*$"
+    },
+    "edge": {
+      "type": "object",
+      "description": "Directed edge from one named source vertex to one named target vertex.",
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/vertexId"
+        },
+        "to": {
+          "$ref": "#/$defs/vertexId"
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    "formulaSource": {
+      "type": "object",
+      "description": "Formula source plus any conditions explicitly supplied with that source.",
+      "properties": {
+        "kind": {
+          "const": "formula",
+          "description": "Symbolic mathematical expression."
+        },
+        "notation": {
+          "const": "latex",
+          "description": "Math source is LaTeX."
+        },
+        "latex": {
+          "$ref": "#/$defs/latex"
+        },
+        "conditions_latex": {
+          "type": "array",
+          "description": "Explicit source hypotheses or domain restrictions as LaTeX expressions.",
+          "items": {
+            "$ref": "#/$defs/latex"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "kind",
+        "notation",
+        "latex",
+        "conditions_latex"
+      ],
+      "additionalProperties": false
+    },
+    "graphSource": {
+      "type": "object",
+      "description": "Graph topology, kept separate from edge meaning.",
+      "properties": {
+        "kind": {
+          "const": "directed-graph",
+          "description": "Directed network representation."
+        },
+        "nodes": {
+          "type": "array",
+          "description": "Distinct vertex identifiers.",
+          "items": {
+            "$ref": "#/$defs/vertexId"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "edges": {
+          "type": "array",
+          "description": "Distinct directed edges; endpoints must belong to nodes.",
+          "items": {
+            "$ref": "#/$defs/edge"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "edge_legend": {
+          "description": "Explicit edge semantics supplied by the source, or null when the diagram gives no such legend.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "nodes",
+        "edges",
+        "edge_legend"
+      ],
+      "additionalProperties": false
+    },
+    "numericRange": {
+      "type": "object",
+      "description": "Numeric range for plot display.",
+      "properties": {
+        "minimum": {
+          "type": "number",
+          "description": "Lower coordinate bound."
+        },
+        "maximum": {
+          "type": "number",
+          "description": "Upper coordinate bound; greater than minimum."
+        }
+      },
+      "required": [
+        "minimum",
+        "maximum"
+      ],
+      "additionalProperties": false
+    },
+    "domain": {
+      "type": "object",
+      "description": "Interval on which this function is shown.",
+      "properties": {
+        "minimum": {
+          "type": "number",
+          "description": "Lower input bound."
+        },
+        "maximum": {
+          "type": "number",
+          "description": "Upper input bound; greater than minimum."
+        },
+        "include_minimum": {
+          "type": "boolean",
+          "description": "Whether the lower endpoint is displayed."
+        },
+        "include_maximum": {
+          "type": "boolean",
+          "description": "Whether the upper endpoint is displayed."
+        }
+      },
+      "required": [
+        "minimum",
+        "maximum",
+        "include_minimum",
+        "include_maximum"
+      ],
+      "additionalProperties": false
+    },
+    "powerFunction": {
+      "type": "object",
+      "description": "Explicit mathematical function used to render the plot.",
+      "properties": {
+        "kind": {
+          "const": "power",
+          "description": "Power function of one variable."
+        },
+        "variable": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Input variable's identifier.",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+        },
+        "exponent": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Positive integral exponent."
+        },
+        "latex": {
+          "$ref": "#/$defs/latex"
+        }
+      },
+      "required": [
+        "kind",
+        "variable",
+        "exponent",
+        "latex"
+      ],
+      "additionalProperties": false
+    },
+    "plotSource": {
+      "type": "object",
+      "description": "A structured function plot including expression, coordinate domain and displayed range.",
+      "properties": {
+        "kind": {
+          "const": "function-plot",
+          "description": "Plot of an explicit function."
+        },
+        "function": {
+          "$ref": "#/$defs/powerFunction"
+        },
+        "domain": {
+          "$ref": "#/$defs/domain"
+        },
+        "display_y_range": {
+          "$ref": "#/$defs/numericRange"
+        },
+        "axes": {
+          "type": "object",
+          "description": "Axis labels from the source.",
+          "properties": {
+            "x": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Horizontal axis label."
+            },
+            "y": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Vertical axis label."
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "kind",
+        "function",
+        "domain",
+        "display_y_range",
+        "axes"
+      ],
+      "additionalProperties": false
+    },
+    "sourceImage": {
+      "type": "object",
+      "description": "Preserved user-supplied source image, byte-identified.",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Local source PNG path relative to the atlas.",
+          "pattern": "^sources/[A-Za-z0-9_-]+\\.png$"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Source-image attribution and provenance."
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "attribution"
+      ],
+      "additionalProperties": false
+    },
+    "diagramSource": {
+      "type": "object",
+      "description": "Mathematical diagram with the original image and known symbolic content. The schema does not assert inferred author intention.",
+      "properties": {
+        "kind": {
+          "const": "image-diagram",
+          "description": "Diagram available as a supplied image."
+        },
+        "diagram_type": {
+          "enum": [
+            "commutative-diagram",
+            "proof-tree"
+          ],
+          "description": "Specific family of mathematical diagram."
+        },
+        "image": {
+          "$ref": "#/$defs/sourceImage"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Brief account of the displayed mathematical objects and layout."
+        },
+        "symbolic_latex": {
+          "type": "array",
+          "description": "Explicit formulae visible in or directly identified from the supplied diagram.",
+          "items": {
+            "$ref": "#/$defs/latex"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "kind",
+        "diagram_type",
+        "image",
+        "description",
+        "symbolic_latex"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "description": "Discriminated mathematical representation with its actual typed content.",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/formulaSource"
+        },
+        {
+          "$ref": "#/$defs/graphSource"
+        },
+        {
+          "$ref": "#/$defs/plotSource"
+        },
+        {
+          "$ref": "#/$defs/diagramSource"
+        }
+      ]
+    },
+    "condition": {
+      "type": "object",
+      "description": "Candidate interpretation condition.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "preceding-context",
+            "missing-context",
+            "incomplete-representation",
+            "negative-control",
+            "full-structure",
+            "source-only",
+            "reading-goal"
+          ],
+          "description": "Whether the candidate is licensed by a definition, supplied structure, requested task, missing evidence or a deliberately flawed control."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific context, acquisition condition or reading goal associated with this candidate."
+        }
+      },
+      "required": [
+        "kind",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "symbolicLatex": {
+      "type": "object",
+      "description": "Typed mathematical interpretation expressed in LaTeX.",
+      "properties": {
+        "kind": {
+          "const": "latex",
+          "description": "Mathematical counterpart is expressible in LaTeX."
+        },
+        "expressions": {
+          "type": "array",
+          "description": "One or more explicit symbolic counterparts. Their relationship to the displayed source is given by relation.",
+          "items": {
+            "$ref": "#/$defs/latex"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "relation": {
+          "enum": [
+            "meaning",
+            "equivalent-claim",
+            "equivalent-procedure",
+            "relationships",
+            "possible-unintended-reading",
+            "distorted-claim"
+          ],
+          "description": "How the symbolic counterpart relates to the source or candidate; a deliberate negative control is distinguished from a valid equivalence."
+        }
+      },
+      "required": [
+        "kind",
+        "expressions",
+        "relation"
+      ],
+      "additionalProperties": false
+    },
+    "symbolicUnknown": {
+      "type": "object",
+      "description": "Preserve uncertainty where committing a mathematical interpretation would be unsupported.",
+      "properties": {
+        "kind": {
+          "const": "underdetermined",
+          "description": "A symbolic counterpart cannot be uniquely established."
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific unresolved mathematical choice or missing structural evidence."
+        }
+      },
+      "required": [
+        "kind",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "symbolicFocus": {
+      "type": "object",
+      "description": "A goal or explanatory focus for which a single symbolic counterpart would mischaracterize the candidate.",
+      "properties": {
+        "kind": {
+          "const": "descriptive-focus",
+          "description": "The candidate concerns a relationship, purpose or reading strategy described in words."
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Explain the focus, including unsupported intention claims when this is a negative control."
+        }
+      },
+      "required": [
+        "kind",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "symbolicInterpretation": {
+      "description": "Explicit mathematical expression, unresolved choice or descriptive focus.",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/symbolicLatex"
+        },
+        {
+          "$ref": "#/$defs/symbolicUnknown"
+        },
+        {
+          "$ref": "#/$defs/symbolicFocus"
+        }
+      ]
+    },
+    "bilingualTranscript": {
+      "type": "object",
+      "description": "Paired author-created natural-language text candidates, not independent human annotations.",
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Candidate transcript in English."
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Candidate transcript in Swiss High German."
+        }
+      },
+      "required": [
+        "en",
+        "de"
+      ],
+      "additionalProperties": false
+    },
+    "candidate": {
+      "type": "object",
+      "description": "Designed candidate reading, including mathematical counterpart and both languages.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Candidate identifier, unique within the atlas and prefixed by its example family.",
+          "pattern": "^[ASG][0-9]{2}-C[0-9]{2}$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Short name of the reading or deliberate counterexample."
+        },
+        "condition": {
+          "$ref": "#/$defs/condition"
+        },
+        "status": {
+          "enum": [
+            "context-supported",
+            "source-supported",
+            "supported-inference",
+            "unresolved",
+            "under-specified",
+            "distorted",
+            "unsupported-emphasis"
+          ],
+          "description": "Designed evidence status. Supported candidates are conditional on the source or stated context; negative and uncertain readings are separately classified."
+        },
+        "symbolic_interpretation": {
+          "$ref": "#/$defs/symbolicInterpretation"
+        },
+        "transcript": {
+          "$ref": "#/$defs/bilingualTranscript"
+        },
+        "difference": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific information preserved, introduced, distorted, omitted or left uncertain."
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "condition",
+        "status",
+        "symbolic_interpretation",
+        "transcript",
+        "difference"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "context-supported"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "condition": {
+                "properties": {
+                  "kind": {
+                    "const": "preceding-context"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unresolved"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "condition": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "missing-context",
+                      "incomplete-representation"
+                    ]
+                  }
+                }
+              },
+              "symbolic_interpretation": {
+                "properties": {
+                  "kind": {
+                    "const": "underdetermined"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "under-specified",
+                  "distorted",
+                  "unsupported-emphasis"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "condition": {
+                "properties": {
+                  "kind": {
+                    "const": "negative-control"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "origin": {
+      "type": "object",
+      "description": "Evidence origin and source locator.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "original-authored",
+            "m01-derived",
+            "user-supplied"
+          ],
+          "description": "Origin of source representation."
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Identifies a specific experiment fixture, project source or user-supplied image."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific provenance and attribution details."
+        }
+      },
+      "required": [
+        "kind",
+        "locator",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "description": "A source example and multiple explicitly classified candidate interpretations.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Atlas family ID: A notation, S structure, G graphic/proof.",
+          "pattern": "^[ASG][0-9]{2}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Reader-facing research question or example title."
+        },
+        "visual": {
+          "enum": [
+            "inverse",
+            "bars",
+            "prime",
+            "subset",
+            "square",
+            "fraction",
+            "quantifiers",
+            "basis-diagram",
+            "diamond",
+            "plot",
+            "proof-tree"
+          ],
+          "description": "Typst source illustration selector for this atlas."
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "origin": {
+          "$ref": "#/$defs/origin"
+        },
+        "ambiguity_kind": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Reader-facing short ambiguity descriptor."
+        },
+        "ambiguity_axes": {
+          "type": "array",
+          "description": "Relevant ambiguity and representation dimensions.",
+          "items": {
+            "enum": [
+              "notation-meaning",
+              "object-type",
+              "notation-convention",
+              "logical-strength",
+              "spatial-grouping",
+              "source-loss",
+              "reading-goal",
+              "quantifier-scope",
+              "topology",
+              "edge-semantics",
+              "communicative-focus",
+              "proof-dependency"
+            ],
+            "description": "Dimension that changes or remains uncertain."
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "visible_or_established": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Specific source-supported facts and established relations."
+        },
+        "ambiguity": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What is underdetermined, source-limited or subject to multiple legitimate reading goals."
+        },
+        "author_question": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Question about author intention, mathematical convention or reader goal for future human review."
+        },
+        "candidates": {
+          "type": "array",
+          "description": "Contrasting authored readings and conditions.",
+          "items": {
+            "$ref": "#/$defs/candidate"
+          },
+          "minItems": 2
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "visual",
+        "source",
+        "origin",
+        "ambiguity_kind",
+        "ambiguity_axes",
+        "visible_or_established",
+        "ambiguity",
+        "author_question",
+        "candidates"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "visual": {
+                "enum": [
+                  "inverse",
+                  "bars",
+                  "prime",
+                  "subset",
+                  "square",
+                  "fraction",
+                  "quantifiers"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "formula"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "visual": {
+                "const": "diamond"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "directed-graph"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "visual": {
+                "const": "plot"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "function-plot"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "visual": {
+                "enum": [
+                  "basis-diagram",
+                  "proof-tree"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "image-diagram"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
