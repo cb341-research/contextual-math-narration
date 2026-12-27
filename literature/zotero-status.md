@@ -1,9 +1,59 @@
-# Zotero import and annotations
+# Zotero library and PDF annotations
 
-🤖 Codex (OpenAI), AI assistant.
+🤖 Codex (OpenAI), AI assistant, 27 December 2026.
 
-The intended destination is `RESEARCH_PROJECTS / Contextual mathematical narration / Literature`. The authorized Zotero plugin helper verified the existing parent using `selected-target --json` (connector ID C61), but the project and literature children were absent. The desktop API returned HTTP 403, including after the user authorized the helper's enable/restart attempt (`enabled: true, restarted: false`). The connector server still returned HTTP 200. The local API is read-only and the connector helper can import to the selected collection. It has no create-collection operation.
+## Verified destination
 
-The first attempted collection creation via device control was interrupted at the user's request before completion. No collection was created, as verified through the connector. The user then authorized the installed helper. No literature has been imported during these checks.
+```text
+My Library
+└── RESEARCH_PROJECTS (KQXAE6EM)
+    └── Contextual mathematical narration (KVFKCB3Y)
+        └── Literature (A8UTC9KZ)
+```
 
-The project [manifest](zotero-manifest.json) records citation keys separately from actual Zotero item keys. Once Zotero is available, deduplicate by DOI, arXiv identifier and title. Reuse existing items and attach legitimate full texts only where permitted. Use 🤖-marked notes with page-specific evidence from the [literature map](README.md).
+Expand the project hierarchy in Zotero and select **Literature**. The umbrella collections organize the project. The bibliographic items are filed in the Literature subcollection.
+
+| Artifact | Verified count |
+| --- | ---: |
+| Bibliographic records | 31 |
+| AI-marked research child notes | 31 |
+| Public full-text URL attachments | 14 |
+| Locally stored, hash-verified PDFs | 14 |
+| Actual page-positioned AI-marked PDF highlights | 40 |
+
+All records and attachments were independently checked through Zotero 10.0.11’s local API. A second reconciliation matched all 31 existing items and verified the same stored PDFs and highlights without writing duplicates. The 14 public PDFs are stored in Zotero’s local data directory. Temporary download copies are outside Git.
+
+## Stored PDFs and annotations
+
+The source PDF, SHA-256, actual Zotero attachment key and file verification are in [zotero-pdfs.json](zotero-pdfs.json). The [annotation plan](zotero-pdf-annotation-plan.json) records source anchors and comments. [Verified PDF highlights](zotero-pdf-annotations.json) records every actual word rectangle, page index and Zotero annotation key.
+
+| Citation key | PDF pages | Stored attachment key | PDF highlights |
+| --- | ---: | --- | ---: |
+| `volbach2026readaloud` | 8 | `IEABIIQW` | 3 |
+| `roychowdhury2025intelligibility` | 5 | `EB3RAJNC` | 3 |
+| `hyeon2025mathreader` | 5 | `5ID88WKH` | 3 |
+| `carlisle2024intent` | 12 | `7TTZUTYJ` | 3 |
+| `alexeeva2020mathalign` | 9 | `SHL6IG6M` | 2 |
+| `joice2025carmen` | 10 | `X3LSUKM9` | 3 |
+| `li2026formulaspeech` | 9 | `NIQ7NLCP` | 3 |
+| `frankel2016clearspeak` | 45 | `8WCI4QI2` | 3 |
+| `asakura2024disambiguation` | 13 | `Z2R9JC39` | 3 |
+| `bengl2026proofs` | 16 | `HR8WG2ML` | 3 |
+| `ginosar2021lineare` | 443 | `MUJAJN9I` | 4 |
+| `hattori2025informalization` | 14 | `WUERCCWT` | 3 |
+| `meadows2023mathnlp` | 23 | `NY5AXXIU` | 2 |
+| `stapleton2020codesumm` | 12 | `NBRF99SJ` | 2 |
+
+Each annotation is an actual Zotero PDF highlight with a 🤖 Codex (OpenAI) comment, source context and page locator. Poppler word boxes were matched to exact short text spans on the specified actual PDF page; coordinates were converted to the PDF bottom-left coordinate system. Sort character offsets approximate the reader’s text order. The local item API was used to verify each resulting rectangle and annotation key.
+
+## Reconciliation and access
+
+- [Bibliography](../references.bib) contains the stable citation keys.
+- [Zotero manifest](zotero-manifest.json) records the corresponding actual Zotero item keys, notes, stored attachment keys and highlights.
+- [Research annotation sources](zotero-annotations.json) records the cited source versions and public full-text links.
+
+The initial helper returned HTTP 403 while the local API preference was disabled. The user subsequently enabled the setting in Zotero. Its [documented Zotero 10 local write API](https://www.zotero.org/support/dev/web_api/v3/local_api) supports collection and item creation with a native authorization dialog. The [file upload API](https://www.zotero.org/support/dev/web_api/v3/file_upload) was used for the actual stored PDFs. The authorization key remains in process memory only.
+
+To reconcile or regenerate using the documented local API, see [scripts](../scripts/README.md). No original PDF files were added to the repository. The user’s other Zotero records and collections were not modified.
+
+[Back to the literature map](README.md)

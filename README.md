@@ -87,7 +87,7 @@ For optional local playback and further experiments:
 
 The first iteration validates the need for contextual reading on controlled examples. The existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin provides a practical starting point for integration. The next experiments should test independent cases, proof-level claim preservation, context boundaries and actual listener comprehension before adapting the reader.
 
-Zotero bibliographic import is pending access to the intended collection. The local [bibliography](references.bib), [literature map](literature/README.md) and [import manifest](literature/zotero-manifest.json) are available now.
+The Zotero Literature subcollection is populated with 31 bibliographic records, 31 AI research notes, 14 locally stored PDFs and 40 actual PDF highlights. See the [verified Zotero hierarchy and provenance](literature/zotero-status.md), [bibliography](references.bib) and [import manifest](literature/zotero-manifest.json).
 
 ## Authorship
 

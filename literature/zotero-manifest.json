@@ -2,198 +2,384 @@
   "attribution": "Codex (OpenAI), AI assistant",
   "parent": {
     "name": "RESEARCH_PROJECTS",
-    "connector_id": "C61"
+    "connector_id": "C61",
+    "zotero_collection_key": "KQXAE6EM"
   },
   "project": "Contextual mathematical narration",
   "literature_subcollection": "Literature",
-  "status": "pending safe destination and read API",
-  "notes": "Connector selected-target confirms parent C61; project and Literature children did not exist at verification. Local read API returned HTTP 403 even after authorized helper enable/restart attempt (restarted=false). Connector supports import into selected collection but not collection creation. No imports made. User asked to create/select exact destination and enable API.",
+  "status": "31/31 bibliographic records, 31 AI notes, 14 public full-text links, 14 stored PDFs, 40 PDF highlights verified",
+  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately.",
   "records": [
     {
       "citation_key": "volbach2026readaloud",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "ZL5RL53F",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "LQB8I57A",
+      "fulltext_link_item_key": "SX7XWULC",
+      "stored_pdf_item_key": "IEABIIQW",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "d2e154829c23368b6a50a09878dfe523adfd41606c08fcade4e338547c780edb",
+      "pdf_annotation_item_keys": [
+        "HCK4Q9QZ",
+        "I3C4PTPZ",
+        "VJLC3BQL"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "roychowdhury2025intelligibility",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "R8W6XNQT",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "L25WVTX3",
+      "fulltext_link_item_key": "H9SZRA79",
+      "stored_pdf_item_key": "EB3RAJNC",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "702c8f68987fbac3505bf3bc88b0cba5e2895697aea30606404df796f57598df",
+      "pdf_annotation_item_keys": [
+        "YCKC7G8E",
+        "9GIASWZ8",
+        "NLQGDABJ"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "hyeon2025mathreader",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "DYKQ43MJ",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "WQTM8Z3V",
+      "fulltext_link_item_key": "FL37XU8L",
+      "stored_pdf_item_key": "5ID88WKH",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "d0c540675b15df8495a7cc817e6a3f3b82dd2e5cc929d1003256720a60e0182f",
+      "pdf_annotation_item_keys": [
+        "D4UVZ5BC",
+        "MFX8SE27",
+        "CSE2IMUB"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "carlisle2024intent",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "Z48H4LKP",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "EZP98E84",
+      "fulltext_link_item_key": "BP8Y6ASJ",
+      "stored_pdf_item_key": "7TTZUTYJ",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "14bcf000dff6ff88a95bfd0a957523e34330ed3280d319048dd9121348617bf6",
+      "pdf_annotation_item_keys": [
+        "PES8RENE",
+        "QD85G58L",
+        "PB53UCVU"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "alexeeva2020mathalign",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "XLJS7SGW",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "ZH3XDNUB",
+      "fulltext_link_item_key": "3I23I5GC",
+      "stored_pdf_item_key": "SHL6IG6M",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "0befef5b9d00f166855cab3a2283e8e933d71b8f4acab4578baeda49a93215b3",
+      "pdf_annotation_item_keys": [
+        "USWW879Z",
+        "TBLIBEAL"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "joice2025carmen",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "98AW3SML",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "LJZFJAKJ",
+      "fulltext_link_item_key": "7JZ2NPUF",
+      "stored_pdf_item_key": "X3LSUKM9",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "1c59aec6a38aa7e56cee8cbe3a6785f9984485e0dadb4583ba2b7c3466ff6950",
+      "pdf_annotation_item_keys": [
+        "PAT6XEWS",
+        "73T3BCAP",
+        "TP32D6XI"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "li2026formulaspeech",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "PSZ5JURK",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "NACQX4VD",
+      "fulltext_link_item_key": "3MBBSPSB",
+      "stored_pdf_item_key": "NIQ7NLCP",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "69dbd2ec2efdfba31b321360d001e9a2a2c89a48a15d9d26bef8d97020cf9c07",
+      "pdf_annotation_item_keys": [
+        "UQQPXPEX",
+        "P5GR4S4H",
+        "3DA87E4V"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "frankel2016clearspeak",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "RNK6H3AJ",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "MYZAHZ3X",
+      "fulltext_link_item_key": "ECVA9YX3",
+      "stored_pdf_item_key": "8WCI4QI2",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "bd1d3c4acd4de83215e2b6fd27c1f2756bd7108fc01ae6906a92e852ba6d4928",
+      "pdf_annotation_item_keys": [
+        "X7GG9Q7M",
+        "8IB87U45",
+        "6ZU7BRC3"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "asakura2024disambiguation",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "NVITAA5C",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "ZZT5EHRW",
+      "fulltext_link_item_key": "KZIQC7U4",
+      "stored_pdf_item_key": "Z2R9JC39",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "78a26a7a078c872d4daba4830f66fa11f0753b446719f4312b9e3f422afbf8ef",
+      "pdf_annotation_item_keys": [
+        "REQXM9J5",
+        "DLIIWHGK",
+        "DFHMAXXB"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "bengl2026proofs",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "544SIG5M",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "G3IKQ4CV",
+      "fulltext_link_item_key": "YTW84X8Q",
+      "stored_pdf_item_key": "HR8WG2ML",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "1633498b443827b0cb255c4cbd8fb6bd5994b1010a9f90d105907fb0c5e5757b",
+      "pdf_annotation_item_keys": [
+        "TV4LKL42",
+        "GH7CIPIM",
+        "EGSRQV7I"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "ginosar2021lineare",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "SR78F8QW",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "NMAAHMI8",
+      "fulltext_link_item_key": "I43GIPWS",
+      "stored_pdf_item_key": "MUJAJN9I",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "8fdbca29ed73bd6c8d210579909ab193674a897e695e364e97c95b8cdfd6ec25",
+      "pdf_annotation_item_keys": [
+        "WK282223",
+        "NA7XJV96",
+        "JCRGIKZQ",
+        "R7GUHC6E"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "hattori2025informalization",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "E54MLEF8",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "UDECNYLE",
+      "fulltext_link_item_key": "MX9YJEBZ",
+      "stored_pdf_item_key": "WUERCCWT",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "0682f6d1e2c0db2285e3602318b436b169a3d9dd209e8bbb9a998ea9d96f6425",
+      "pdf_annotation_item_keys": [
+        "BSKEFZJQ",
+        "YC4AAIW3",
+        "CQU9FHZ2"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "meadows2023mathnlp",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "92QNNLI7",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "GA86XYIX",
+      "fulltext_link_item_key": "GYAQ9GUD",
+      "stored_pdf_item_key": "NY5AXXIU",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "079f4e187e40575f7ad03fa2c7543150409ecb2cc852e088c97cf3489a745934",
+      "pdf_annotation_item_keys": [
+        "JR62D3N8",
+        "5VK6YRMM"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "stapleton2020codesumm",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "LA48EA3A",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "fulltext_link_status": "verified",
+      "annotation_item_key": "E7QBN5WW",
+      "fulltext_link_item_key": "ZYH45RDN",
+      "stored_pdf_item_key": "NBRF99SJ",
+      "stored_pdf_status": "verified local stored PDF",
+      "stored_pdf_sha256": "d855fa8318d21ed95541751849b974c7c0f53399803a9f7fb22ff1519524f7b8",
+      "pdf_annotation_item_keys": [
+        "IIIMMFKB",
+        "EL2YCCWC"
+      ],
+      "pdf_annotation_status": "verified AI-marked PDF highlights"
     },
     {
       "citation_key": "sre416",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "ZW2MHY2V",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "GE3DEGER"
     },
     {
       "citation_key": "mathjax322",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "PUIUKFLC",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "NVX4T29R"
     },
     {
       "citation_key": "ievlev2026ttsformath",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "9XXJUWLS",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "V69253G3"
     },
     {
       "citation_key": "zotero10011",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "IUJNPBJU",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "RQL3ZX9C"
     },
     {
       "citation_key": "kokoro82m2025",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "IK5MTLC2",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "UZYMUP7W"
     },
     {
       "citation_key": "kokororeader",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "Q2FMCWH9",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "KHKIZY42"
     },
     {
       "citation_key": "zoteroopenreader",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "URPL4L5N",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "VXS2LREJ"
     },
     {
       "citation_key": "ollama04014",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "W4RGTSGP",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "3AK2ERDC"
     },
     {
       "citation_key": "qwen2025qwen3_4b",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "6V7UDPGT",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "QWWBTWVW"
     },
     {
       "citation_key": "typst0150",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "MNNHN9X8",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "LUICSE4P"
     },
     {
       "citation_key": "poppler26020",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "GAGBMBQC",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "ZYZ66WQF"
     },
     {
       "citation_key": "mathcat072",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "GVEFF7UH",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "UDBGP9YT"
     },
     {
       "citation_key": "volbach2026corpus",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "N2WBIPS4",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "Y7GCZ8BF"
     },
     {
       "citation_key": "automates2020evaluator",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "NUFBAPGC",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "Z8MAVPXU"
     },
     {
       "citation_key": "faist2021pylatexenc",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "3QYEXYSY",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "3ZJLYPW5"
     },
     {
       "citation_key": "mathreader_t5_checkpoint",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "PLJUNHGV",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "TPS4I7HB"
     },
     {
       "citation_key": "formulaspeech_source",
-      "zotero_item_key": null,
-      "import_status": "pending exact destination/deduplication",
-      "annotation_status": "pending"
+      "zotero_item_key": "5YHF5IC5",
+      "import_status": "verified in Literature",
+      "annotation_status": "verified AI research note",
+      "annotation_item_key": "4W8NUKPP"
     }
-  ]
+  ],
+  "project_collection_key": "KVFKCB3Y",
+  "literature_collection_key": "A8UTC9KZ"
 }

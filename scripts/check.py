@@ -83,3 +83,29 @@ for study in ("clearspeak-evaluation", "roychowdhury-listening"):
         audio = (folder / clip["path"]).read_bytes()
         assert clip["duration_seconds"] > 0 and hashlib.sha256(audio).hexdigest() == clip["sha256"], clip["clip_id"]
 print("Validated follow-up data for eight studies, including proof scope and 20 recorded listening clips.")
+
+# Verify the committed Zotero PDF and annotation provenance offline.
+pdf_records = json.loads((root / "literature/zotero-pdfs.json").read_text())["records"]
+pdf_by_citation = {r["citation_key"]: r for r in pdf_records}
+zotero_manifest = json.loads((root / "literature/zotero-manifest.json").read_text())
+manifest_by_citation = {r["citation_key"]: r for r in zotero_manifest["records"]}
+for citation, pdf in pdf_by_citation.items():
+    if pdf.get("storage_status") != "verified local stored PDF":
+        continue
+    item = manifest_by_citation[citation]
+    assert pdf["attachment_key"] == item["stored_pdf_item_key"]
+    assert pdf["sha256"] == item["stored_pdf_sha256"]
+pdf_annotations = json.loads((root / "literature/zotero-pdf-annotations.json").read_text())["annotations"]
+verified = [a for a in pdf_annotations if a["status"] == "verified PDF highlight"]
+annotation_keys = [a["zotero_annotation_key"] for a in verified]
+assert len(annotation_keys) == len(set(annotation_keys))
+for annotation in verified:
+    pdf = pdf_by_citation[annotation["citation_key"]]
+    item = manifest_by_citation[annotation["citation_key"]]
+    assert annotation["attachment_key"] == pdf["attachment_key"]
+    assert annotation["zotero_annotation_key"] in item["pdf_annotation_item_keys"]
+    assert 0 <= annotation["position"]["pageIndex"] < pdf["pages"]
+    assert annotation["position"]["rects"] and all(
+        x0 < x1 and y0 < y1 for x0, y0, x1, y1 in annotation["position"]["rects"]
+    )
+print(f"Validated provenance for {len(pdf_records)} Zotero PDFs and {len(verified)} PDF highlights.")

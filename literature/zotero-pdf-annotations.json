@@ -1,0 +1,1010 @@
+{
+  "attribution": "🤖 Codex (OpenAI), AI author. Highlights anchored in downloaded source PDFs.",
+  "notes": "Word rectangles derived from Poppler page coordinates. Sort offsets approximate PDF reader character order.",
+  "annotations": [
+    {
+      "citation_key": "volbach2026readaloud",
+      "id": "volbach2026readaloud-01",
+      "pdf_page": 3,
+      "printed_label": "3",
+      "anchor": "corpus of 120 formulas",
+      "comment": "Corpus design: 120 formulas across six domains enables stratified comparison. The project uses a smaller bilingual corpus and tests prefix context separately.",
+      "text": "corpus of 120 formulas",
+      "position": {
+        "pageIndex": 2,
+        "rects": [
+          [
+            329.502,
+            559.769,
+            427.454,
+            568.676
+          ]
+        ]
+      },
+      "sort_index": "00002|003356|00223",
+      "match_count": 1,
+      "attachment_key": "IEABIIQW",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "HCK4Q9QZ"
+    },
+    {
+      "citation_key": "volbach2026readaloud",
+      "id": "volbach2026readaloud-02",
+      "pdf_page": 5,
+      "printed_label": "5",
+      "anchor": "average formula-level BLEU scores",
+      "comment": "The reported metric averages formula-level lexical similarity. Independent rescoring remains approximate because the original normalization was not fully specified. Evaluate preservation of hypotheses and semantics independently.",
+      "text": "average formula-level BLEU scores",
+      "position": {
+        "pageIndex": 4,
+        "rects": [
+          [
+            134.045,
+            683.117,
+            283.653,
+            692.024
+          ]
+        ]
+      },
+      "sort_index": "00004|000264|00100",
+      "match_count": 1,
+      "attachment_key": "IEABIIQW",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "I3C4PTPZ"
+    },
+    {
+      "citation_key": "volbach2026readaloud",
+      "id": "volbach2026readaloud-03",
+      "pdf_page": 7,
+      "printed_label": "7",
+      "anchor": "All formulas",
+      "comment": "The aggregate results reproduce 69.3/57.9 for simple and 29.0/40.4 for extended transcription without/with context. The published context includes following prose, whereas our incremental narration uses only earlier text.",
+      "text": "All formulas",
+      "position": {
+        "pageIndex": 6,
+        "rects": [
+          [
+            117.117,
+            672.394,
+            158.426,
+            679.52
+          ]
+        ]
+      },
+      "sort_index": "00006|000122|00112",
+      "match_count": 1,
+      "attachment_key": "IEABIIQW",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "VJLC3BQL"
+    },
+    {
+      "citation_key": "roychowdhury2025intelligibility",
+      "id": "roychowdhury2025intelligibility-01",
+      "pdf_page": 2,
+      "printed_label": "2281",
+      "anchor": "Use of LLM for pronunciation",
+      "comment": "The LLM pronunciation stage can introduce semantic errors before speech. Our transcript-first architecture makes that intermediate representation inspectable.",
+      "text": "Use of LLM for pronunciation",
+      "position": {
+        "pageIndex": 1,
+        "rects": [
+          [
+            338.276,
+            621.302,
+            446.479,
+            629.022
+          ]
+        ]
+      },
+      "sort_index": "00001|000561|00213",
+      "match_count": 1,
+      "attachment_key": "EB3RAJNC",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "YCKC7G8E"
+    },
+    {
+      "citation_key": "roychowdhury2025intelligibility",
+      "id": "roychowdhury2025intelligibility-02",
+      "pdf_page": 3,
+      "printed_label": "2282",
+      "anchor": "clarity and intelligibility",
+      "comment": "The listening study separates reconstruction and subjective judgments. In our prepared fixed-transcript instrument, assess mathematical reconstruction and perceived clarity separately.",
+      "text": "clarity and intelligibility",
+      "position": {
+        "pageIndex": 2,
+        "rects": [
+          [
+            394.66,
+            537.561,
+            481.1,
+            545.577
+          ]
+        ]
+      },
+      "sort_index": "00002|001856|00296",
+      "match_count": 1,
+      "attachment_key": "EB3RAJNC",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "9GIASWZ8"
+    },
+    {
+      "citation_key": "roychowdhury2025intelligibility",
+      "id": "roychowdhury2025intelligibility-03",
+      "pdf_page": 4,
+      "printed_label": "2283",
+      "anchor": "Representative pronunciation errors",
+      "comment": "Table 4 exposes structural and matrix-dimension errors. A better voice cannot correct a mistranslated mathematical claim. Use claim preservation before evaluating TTS provider differences.",
+      "text": "Representative pronunciation errors",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            91.993,
+            658.343,
+            223.572,
+            666.063
+          ]
+        ]
+      },
+      "sort_index": "00003|001239|00176",
+      "match_count": 1,
+      "attachment_key": "EB3RAJNC",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "NLQGDABJ"
+    },
+    {
+      "citation_key": "hyeon2025mathreader",
+      "id": "hyeon2025mathreader-01",
+      "pdf_page": 3,
+      "printed_label": "3",
+      "anchor": "Fine-tuned T5",
+      "comment": "This is the executed component: the pinned T5 formula model ran 13 local translations. Its isolated formula prompt cannot distinguish earlier definitions of the same barred expression.",
+      "occurrence": 2,
+      "text": "fine-tuned T5",
+      "position": {
+        "pageIndex": 2,
+        "rects": [
+          [
+            57.422,
+            657.901,
+            112.924,
+            666.808
+          ]
+        ]
+      },
+      "sort_index": "00002|000339|00125",
+      "match_count": 2,
+      "attachment_key": "5ID88WKH",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "D4UVZ5BC"
+    },
+    {
+      "citation_key": "hyeon2025mathreader",
+      "id": "hyeon2025mathreader-02",
+      "pdf_page": 4,
+      "printed_label": "4",
+      "anchor": "Translate and Replace",
+      "comment": "The published pipeline separates OCR, formula translation and waveform generation. The local reproduction isolates T5 and uses separate local speech synthesis. This preserves attribution of errors to the correct stage.",
+      "text": "Translate and Replace",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            53.168,
+            226.671,
+            125.305,
+            233.797
+          ]
+        ]
+      },
+      "sort_index": "00003|000840|00558",
+      "match_count": 1,
+      "attachment_key": "5ID88WKH",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "MFX8SE27"
+    },
+    {
+      "citation_key": "hyeon2025mathreader",
+      "id": "hyeon2025mathreader-03",
+      "pdf_page": 4,
+      "printed_label": "4",
+      "anchor": "23.62 seconds",
+      "comment": "The reported end-to-end page time includes multiple stages and hardware assumptions. Our measured CPU formula generation median of 220 ms is a different computational scope.",
+      "text": "23.62 seconds",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            134.603,
+            131.947,
+            191.369,
+            140.854
+          ]
+        ]
+      },
+      "sort_index": "00003|001181|00651",
+      "match_count": 1,
+      "attachment_key": "5ID88WKH",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "CSE2IMUB"
+    },
+    {
+      "citation_key": "carlisle2024intent",
+      "id": "carlisle2024intent-01",
+      "pdf_page": 2,
+      "printed_label": "2",
+      "anchor": "speak the expression syntactically",
+      "comment": "The explicit glyph-name baseline is a useful meaning-neutral comparison. Compare 'vertical bar capital A vertical bar equal sign 3' with contextual options while preserving ambiguity.",
+      "text": "speak the expression syntactically.",
+      "position": {
+        "pageIndex": 1,
+        "rects": [
+          [
+            301.8,
+            330.512,
+            463.462,
+            341.421
+          ]
+        ]
+      },
+      "sort_index": "00001|001046|00451",
+      "match_count": 1,
+      "attachment_key": "7TTZUTYJ",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "PES8RENE"
+    },
+    {
+      "citation_key": "carlisle2024intent",
+      "id": "carlisle2024intent-02",
+      "pdf_page": 5,
+      "printed_label": "5",
+      "anchor": "Simple intent example",
+      "comment": "The intent/arg annotation transfers author-supplied meaning to the engine. In our pinned experiment MathCAT uses the three valid annotations; SRE uses native ClearSpeak preferences. Context inference and speech rendering can be separate.",
+      "text": "Simple intent example",
+      "position": {
+        "pageIndex": 4,
+        "rects": [
+          [
+            275.88,
+            562.233,
+            382.124,
+            573.142
+          ]
+        ]
+      },
+      "sort_index": "00004|000108|00219",
+      "match_count": 1,
+      "attachment_key": "7TTZUTYJ",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "QD85G58L"
+    },
+    {
+      "citation_key": "carlisle2024intent",
+      "id": "carlisle2024intent-03",
+      "pdf_page": 6,
+      "printed_label": "6",
+      "anchor": "intent concepts",
+      "comment": "Concept names allow language-specific speech. The pinned German MathCAT run retained the English word cardinality, illustrating a localization issue even with correct semantic metadata.",
+      "text": "Intent Concepts",
+      "position": {
+        "pageIndex": 5,
+        "rects": [
+          [
+            156.48,
+            648.837,
+            250.696,
+            659.609
+          ]
+        ]
+      },
+      "sort_index": "00005|000004|00132",
+      "match_count": 1,
+      "attachment_key": "7TTZUTYJ",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "PB53UCVU"
+    },
+    {
+      "citation_key": "alexeeva2020mathalign",
+      "id": "alexeeva2020mathalign-01",
+      "pdf_page": 3,
+      "printed_label": "2206",
+      "anchor": "Extracting Identifier Descriptions",
+      "comment": "Identifier-description extraction is directly relevant to resolving earlier symbol definitions. Separate correct identifier detection from correct semantic linkage.",
+      "text": "Extracting Identifier Descriptions",
+      "position": {
+        "pageIndex": 2,
+        "rects": [
+          [
+            332.263,
+            656.811,
+            489.94,
+            666.663
+          ]
+        ]
+      },
+      "sort_index": "00002|003500|00175",
+      "match_count": 1,
+      "attachment_key": "SHL6IG6M",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "USWW879Z"
+    },
+    {
+      "citation_key": "alexeeva2020mathalign",
+      "id": "alexeeva2020mathalign-02",
+      "pdf_page": 7,
+      "printed_label": "2210",
+      "anchor": "Segmentation and Full Description",
+      "comment": "Table 3 reports lower joint performance than segmentation. The original historical evaluator ran on our small fixture; its lenient matching accepts a meaning-changing nonlinear/linear distinction. Span overlap is insufficient evidence of semantic correctness.",
+      "text": "Segmentation and Full Description",
+      "position": {
+        "pageIndex": 6,
+        "rects": [
+          [
+            107.012,
+            741.877,
+            232.156,
+            749.893
+          ]
+        ]
+      },
+      "sort_index": "00006|000031|00092",
+      "match_count": 1,
+      "attachment_key": "SHL6IG6M",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "TBLIBEAL"
+    },
+    {
+      "citation_key": "joice2025carmen",
+      "id": "joice2025carmen-01",
+      "pdf_page": 4,
+      "printed_label": "921",
+      "anchor": "Expression to verbalisation",
+      "comment": "The normalization table motivates the local CARMEN-inspired rules. Actual pinned pylatexenc 2.10 removes the kernel operator and flattens nested fraction grouping in selected examples; detect those losses and defer.",
+      "text": "Expression to verbalisation",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            261.05,
+            536.829,
+            369.693,
+            545.793
+          ]
+        ]
+      },
+      "sort_index": "00003|001203|00296",
+      "match_count": 1,
+      "attachment_key": "X3LSUKM9",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "PAT6XEWS"
+    },
+    {
+      "citation_key": "joice2025carmen",
+      "id": "joice2025carmen-02",
+      "pdf_page": 5,
+      "printed_label": "922",
+      "anchor": "contextual information in the surrounding sentence",
+      "comment": "Use preceding, rather than future, discourse to disambiguate the formula. The local conceptual implementation transcribes 12/15 cases per language with prefix context versus 7/15 without; the exact original CARMEN rules remain unavailable.",
+      "text": "contextual information in the surrounding sentence.",
+      "position": {
+        "pageIndex": 4,
+        "rects": [
+          [
+            162.256,
+            609.944,
+            389.415,
+            619.88
+          ]
+        ]
+      },
+      "sort_index": "00004|000568|00222",
+      "match_count": 1,
+      "attachment_key": "X3LSUKM9",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "73T3BCAP"
+    },
+    {
+      "citation_key": "joice2025carmen",
+      "id": "joice2025carmen-03",
+      "pdf_page": 6,
+      "printed_label": "923",
+      "anchor": "Evaluation (ROUGE) scores",
+      "comment": "ROUGE evaluates surface overlap. For an equation, evaluate preservation of the operation, quantifier scope, assumptions and equivalence independently.",
+      "text": "Evaluation (ROUGE) scores,",
+      "position": {
+        "pageIndex": 5,
+        "rects": [
+          [
+            70.584,
+            232.584,
+            201.476,
+            242.52
+          ]
+        ]
+      },
+      "sort_index": "00005|000504|00599",
+      "match_count": 1,
+      "attachment_key": "X3LSUKM9",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "TP32D6XI"
+    },
+    {
+      "citation_key": "li2026formulaspeech",
+      "id": "li2026formulaspeech-01",
+      "pdf_page": 4,
+      "printed_label": "7304",
+      "anchor": "Formula Semantic Adaptor",
+      "comment": "The model aligns symbolic inputs with speech generation, but our verified local component experiment covers token demultiplexing and text metrics only; heavyweight model inference and training were timeboxed.",
+      "occurrence": 1,
+      "text": "Formula Semantic Adaptor",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            54.0,
+            622.026,
+            171.085,
+            630.982
+          ]
+        ]
+      },
+      "sort_index": "00003|000530|00161",
+      "match_count": 2,
+      "attachment_key": "NIQ7NLCP",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "UQQPXPEX"
+    },
+    {
+      "citation_key": "li2026formulaspeech",
+      "id": "li2026formulaspeech-02",
+      "pdf_page": 5,
+      "printed_label": "7305",
+      "anchor": "WER (Word Error Rate)",
+      "comment": "The upstream WER normalization removes vertical bars, yielding zero error for a changed mathematical expression in our probe. Word error rate must be paired with a mathematical claim rubric.",
+      "text": "WER (Word Error Rate):",
+      "position": {
+        "pageIndex": 4,
+        "rects": [
+          [
+            323.469,
+            583.43,
+            424.802,
+            592.337
+          ]
+        ]
+      },
+      "sort_index": "00004|003478|00200",
+      "match_count": 1,
+      "attachment_key": "NIQ7NLCP",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "P5GR4S4H"
+    },
+    {
+      "citation_key": "li2026formulaspeech",
+      "id": "li2026formulaspeech-03",
+      "pdf_page": 6,
+      "printed_label": "7306",
+      "anchor": "Evaluation criteria for accuracy and fluency scoring",
+      "comment": "The paper records qualitative accuracy and fluency separately. Retain separate semantic and listening evaluation dimensions in our bilingual study.",
+      "text": "Evaluation criteria for accuracy and fluency scoring.",
+      "position": {
+        "pageIndex": 5,
+        "rects": [
+          [
+            228.1,
+            613.361,
+            415.588,
+            621.377
+          ]
+        ]
+      },
+      "sort_index": "00005|000772|00171",
+      "match_count": 1,
+      "attachment_key": "NIQ7NLCP",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "3DA87E4V"
+    },
+    {
+      "citation_key": "frankel2016clearspeak",
+      "id": "frankel2016clearspeak-01",
+      "pdf_page": 10,
+      "printed_label": "8",
+      "anchor": "use of speech preferences",
+      "comment": "ClearSpeak exposes alternate conventional readings. The project can map validated context to explicit preferences rather than writing a new structural speech engine.",
+      "text": "use of speech preferences,",
+      "position": {
+        "pageIndex": 9,
+        "rects": [
+          [
+            257.043,
+            628.35,
+            359.691,
+            638.163
+          ]
+        ]
+      },
+      "sort_index": "00009|000965|00154",
+      "match_count": 1,
+      "attachment_key": "8WCI4QI2",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "X7GG9Q7M"
+    },
+    {
+      "citation_key": "frankel2016clearspeak",
+      "id": "frankel2016clearspeak-02",
+      "pdf_page": 20,
+      "printed_label": "18",
+      "anchor": "slower speed and/or more",
+      "comment": "Listener playback and repetition can affect comprehension. Our local study records replay events and holds the requested rate fixed within a voice/style comparison.",
+      "text": "slower speed and/or more",
+      "position": {
+        "pageIndex": 19,
+        "rects": [
+          [
+            450.362,
+            552.598,
+            552.495,
+            562.411
+          ]
+        ]
+      },
+      "sort_index": "00019|001355|00230",
+      "match_count": 1,
+      "attachment_key": "8WCI4QI2",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "8IB87U45"
+    },
+    {
+      "citation_key": "frankel2016clearspeak",
+      "id": "frankel2016clearspeak-03",
+      "pdf_page": 21,
+      "printed_label": "19",
+      "anchor": "decode the math statements",
+      "comment": "This is a human comprehension question. Our 12 verified style-comparison clips and prepared instrument do not constitute a participant study.",
+      "text": "decode the math statements",
+      "position": {
+        "pageIndex": 20,
+        "rects": [
+          [
+            59.527,
+            361.245,
+            170.052,
+            371.058
+          ]
+        ]
+      },
+      "sort_index": "00020|002361|00421",
+      "match_count": 1,
+      "attachment_key": "8WCI4QI2",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "6ZU7BRC3"
+    },
+    {
+      "citation_key": "asakura2024disambiguation",
+      "id": "asakura2024disambiguation-01",
+      "pdf_page": 1,
+      "printed_label": "17500",
+      "anchor": "position data and local formula structure",
+      "comment": "The paper's evaluated features highlight the importance of both position and structure; test earlier definitions, occurrence position and scoped symbol reuse.",
+      "text": "position data and local formula structure",
+      "position": {
+        "pageIndex": 0,
+        "rects": [
+          [
+            86.983,
+            583.919,
+            246.127,
+            592.33
+          ]
+        ]
+      },
+      "sort_index": "00000|000880|00250",
+      "match_count": 1,
+      "attachment_key": "Z2R9JC39",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "REQXM9J5"
+    },
+    {
+      "citation_key": "asakura2024disambiguation",
+      "id": "asakura2024disambiguation-02",
+      "pdf_page": 1,
+      "printed_label": "17500",
+      "anchor": "85% accuracy",
+      "comment": "The reported accuracy is conditioned on the paper's task and candidate meanings. A contextual narration system needs independent claim checks and ambiguity handling.",
+      "text": "85% accuracy",
+      "position": {
+        "pageIndex": 0,
+        "rects": [
+          [
+            85.046,
+            551.042,
+            141.947,
+            559.453
+          ]
+        ]
+      },
+      "sort_index": "00000|001232|00282",
+      "match_count": 1,
+      "attachment_key": "Z2R9JC39",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "DLIIWHGK"
+    },
+    {
+      "citation_key": "asakura2024disambiguation",
+      "id": "asakura2024disambiguation-03",
+      "pdf_page": 9,
+      "printed_label": "17508",
+      "anchor": "rank highest, followed by context",
+      "comment": "Compare position and affix/structure cues against surrounding prose rather than assuming longer context is always helpful.",
+      "text": "rank highest, followed by context.",
+      "position": {
+        "pageIndex": 8,
+        "rects": [
+          [
+            72.0,
+            476.645,
+            219.656,
+            485.99
+          ]
+        ]
+      },
+      "sort_index": "00008|000793|00356",
+      "match_count": 1,
+      "attachment_key": "Z2R9JC39",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "DFHMAXXB"
+    },
+    {
+      "citation_key": "bengl2026proofs",
+      "id": "bengl2026proofs-01",
+      "pdf_page": 2,
+      "printed_label": "2",
+      "anchor": "The turnstile",
+      "comment": "The local proof glossary distinguishes derivability from object-language implication and metanotation equivalence. Preserve this distinction in any spoken proof.",
+      "text": "The turnstile",
+      "position": {
+        "pageIndex": 1,
+        "rects": [
+          [
+            110.551,
+            697.4,
+            173.23,
+            708.4
+          ]
+        ]
+      },
+      "sort_index": "00001|000118|00133",
+      "match_count": 1,
+      "attachment_key": "HR8WG2ML",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "TV4LKL42"
+    },
+    {
+      "citation_key": "bengl2026proofs",
+      "id": "bengl2026proofs-02",
+      "pdf_page": 11,
+      "printed_label": "11",
+      "anchor": "subproofs cannot use each other’s local assumptions",
+      "comment": "Sibling Fitch branches must not inherit one another's local hypotheses. The actual Lean trace reproduction verified 12 branch-scope checks.",
+      "text": "subproofs cannot use each other’s local assumptions.",
+      "position": {
+        "pageIndex": 10,
+        "rects": [
+          [
+            76.535,
+            652.188,
+            332.494,
+            663.188
+          ]
+        ]
+      },
+      "sort_index": "00010|000357|00179",
+      "match_count": 1,
+      "attachment_key": "HR8WG2ML",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "GH7CIPIM"
+    },
+    {
+      "citation_key": "bengl2026proofs",
+      "id": "bengl2026proofs-03",
+      "pdf_page": 13,
+      "printed_label": "13",
+      "anchor": "core-only Lean proof",
+      "comment": "The source proof is by Dani Bengl. Our trace-state instrumentation runs the actual proof and records 19 states without modifying its original tactics; bilingual narration candidates remain independently unvalidated.",
+      "text": "core-only Lean proof,",
+      "position": {
+        "pageIndex": 12,
+        "rects": [
+          [
+            148.109,
+            697.4,
+            255.56,
+            708.4
+          ]
+        ]
+      },
+      "sort_index": "00012|000134|00133",
+      "match_count": 1,
+      "attachment_key": "HR8WG2ML",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "EGSRQV7I"
+    },
+    {
+      "citation_key": "ginosar2021lineare",
+      "id": "ginosar2021lineare-01",
+      "pdf_page": 82,
+      "printed_label": "82",
+      "anchor": "Direkte Summen",
+      "comment": "For a direct-sum assertion, retain directness and the relevant uniqueness/intersection condition. Ordinary vector-space sums are distinct.",
+      "text": "Direkte Summen",
+      "position": {
+        "pageIndex": 81,
+        "rects": [
+          [
+            82.8,
+            180.878,
+            182.369,
+            191.446
+          ]
+        ]
+      },
+      "sort_index": "00081|001526|00651",
+      "match_count": 1,
+      "attachment_key": "MUJAJN9I",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "WK282223"
+    },
+    {
+      "citation_key": "ginosar2021lineare",
+      "id": "ginosar2021lineare-02",
+      "pdf_page": 83,
+      "printed_label": "83",
+      "anchor": "Definition 2.3.42",
+      "comment": "This formal definition grounds corpus c02. Use the previously established subspace and sum terminology when narrating.",
+      "occurrence": 2,
+      "text": "Definition 2.3.42.",
+      "position": {
+        "pageIndex": 82,
+        "rects": [
+          [
+            82.8,
+            541.93,
+            183.069,
+            552.498
+          ]
+        ]
+      },
+      "sort_index": "00082|000402|00290",
+      "match_count": 2,
+      "attachment_key": "MUJAJN9I",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "NA7XJV96"
+    },
+    {
+      "citation_key": "ginosar2021lineare",
+      "id": "ginosar2021lineare-03",
+      "pdf_page": 95,
+      "printed_label": "95",
+      "anchor": "Das Bild von T",
+      "comment": "For linear maps, im(T) denotes the image. A formula-only reader can confuse im with the imaginary-part operator; preceding definitions resolve it.",
+      "text": "Das Bild von T",
+      "position": {
+        "pageIndex": 94,
+        "rects": [
+          [
+            104.196,
+            675.737,
+            183.392,
+            691.278
+          ]
+        ]
+      },
+      "sort_index": "00094|000133|00151",
+      "match_count": 1,
+      "attachment_key": "MUJAJN9I",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "JCRGIKZQ"
+    },
+    {
+      "citation_key": "ginosar2021lineare",
+      "id": "ginosar2021lineare-04",
+      "pdf_page": 98,
+      "printed_label": "98",
+      "anchor": "Satz 3.2.9",
+      "comment": "Rank-nullity requires the finite-dimensional domain specified by the theorem. Preserve this hypothesis when interpreting the dimension equation.",
+      "text": "Satz 3.2.9",
+      "position": {
+        "pageIndex": 97,
+        "rects": [
+          [
+            82.8,
+            720.043,
+            139.178,
+            730.611
+          ]
+        ]
+      },
+      "sort_index": "00097|000104|00112",
+      "match_count": 1,
+      "attachment_key": "MUJAJN9I",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "R7GUHC6E"
+    },
+    {
+      "citation_key": "hattori2025informalization",
+      "id": "hattori2025informalization-01",
+      "pdf_page": 4,
+      "printed_label": "379",
+      "anchor": "Tactic Information",
+      "comment": "The proposed proof pipeline uses tactic evidence. Our local proof-state acquisition executes the original Lean proof, obtaining real branch-local hypotheses and goals.",
+      "occurrence": 1,
+      "text": "Tactic Information",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            92.325,
+            378.819,
+            182.779,
+            393.012
+          ]
+        ]
+      },
+      "sort_index": "00003|001227|00449",
+      "match_count": 3,
+      "attachment_key": "WUERCCWT",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "BSKEFZJQ"
+    },
+    {
+      "citation_key": "hattori2025informalization",
+      "id": "hattori2025informalization-02",
+      "pdf_page": 5,
+      "printed_label": "380",
+      "anchor": "the proof goal before tactic application",
+      "comment": "Spoken proof steps should describe checked goal transitions and assumption scope, including branch completion and discharge.",
+      "text": "\"the proof goal before tactic application,\"",
+      "position": {
+        "pageIndex": 4,
+        "rects": [
+          [
+            107.559,
+            724.857,
+            289.133,
+            738.002
+          ]
+        ]
+      },
+      "sort_index": "00004|000163|00104",
+      "match_count": 1,
+      "attachment_key": "WUERCCWT",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "YC4AAIW3"
+    },
+    {
+      "citation_key": "hattori2025informalization",
+      "id": "hattori2025informalization-03",
+      "pdf_page": 9,
+      "printed_label": "384",
+      "anchor": "86% of the key points",
+      "comment": "The paper's reported preservation measure belongs to its original evaluation. Our 19 observed states and 12 scope checks establish an independent narrow feasibility result.",
+      "text": "86% of the key points.",
+      "position": {
+        "pageIndex": 8,
+        "rects": [
+          [
+            174.851,
+            74.496,
+            271.71,
+            87.641
+          ]
+        ]
+      },
+      "sort_index": "00008|002589|00754",
+      "match_count": 1,
+      "attachment_key": "WUERCCWT",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "CQU9FHZ2"
+    },
+    {
+      "citation_key": "meadows2023mathnlp",
+      "id": "meadows2023mathnlp-01",
+      "pdf_page": 4,
+      "printed_label": "1165",
+      "anchor": "Identifier-Definition Extr.",
+      "comment": "Identifier-definition extraction provides a relevant research vocabulary for context resolution. It complements speech-rule approaches.",
+      "text": "Identifier-Definition Extr.",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            72.0,
+            762.251,
+            138.408,
+            767.523
+          ]
+        ]
+      },
+      "sort_index": "00003|000014|00074",
+      "match_count": 1,
+      "attachment_key": "NY5AXXIU",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "JR62D3N8"
+    },
+    {
+      "citation_key": "meadows2023mathnlp",
+      "id": "meadows2023mathnlp-02",
+      "pdf_page": 4,
+      "printed_label": "1165",
+      "anchor": "Premise Selection",
+      "comment": "Premise selection and proof structure relate to discourse-level fidelity. A spoken proof should retain the logical dependencies needed to reconstruct the argument.",
+      "text": "Premise Selection",
+      "position": {
+        "pageIndex": 3,
+        "rects": [
+          [
+            72.0,
+            569.984,
+            116.984,
+            575.256
+          ]
+        ]
+      },
+      "sort_index": "00003|001881|00267",
+      "match_count": 1,
+      "attachment_key": "NY5AXXIU",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "5VK6YRMM"
+    },
+    {
+      "citation_key": "stapleton2020codesumm",
+      "id": "stapleton2020codesumm-01",
+      "pdf_page": 1,
+      "printed_label": "1",
+      "anchor": "metrics such as BLEU scores",
+      "comment": "Surface-matching metrics have limited validity for technical discourse. Our JavaScript deduplication case evaluates behavior, including order preservation.",
+      "text": "metrics such as BLEU scores,",
+      "position": {
+        "pageIndex": 0,
+        "rects": [
+          [
+            53.798,
+            467.255,
+            156.176,
+            471.353
+          ]
+        ]
+      },
+      "sort_index": "00000|001044|00321",
+      "match_count": 1,
+      "attachment_key": "NBRF99SJ",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "IIIMMFKB"
+    },
+    {
+      "citation_key": "stapleton2020codesumm",
+      "id": "stapleton2020codesumm-02",
+      "pdf_page": 10,
+      "printed_label": "10",
+      "anchor": "very weak correlation using Spearman’s",
+      "comment": "The reported correlation motivates direct comprehension testing instead of lexical summary similarity. Ask listeners to reconstruct behavior and mathematical claims.",
+      "text": "very weak correlation using Spearman’s",
+      "position": {
+        "pageIndex": 9,
+        "rects": [
+          [
+            53.565,
+            464.416,
+            223.272,
+            472.889
+          ]
+        ]
+      },
+      "sort_index": "00009|000438|00319",
+      "match_count": 1,
+      "attachment_key": "NBRF99SJ",
+      "status": "verified PDF highlight",
+      "zotero_annotation_key": "EL2YCCWC"
+    }
+  ]
+}

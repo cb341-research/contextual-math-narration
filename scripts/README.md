@@ -17,6 +17,20 @@ These Python scripts turn the recorded experiments into the static demo, figures
 
 Scripts use the Python 3.9+ standard library. Some operations invoke Node, Typst, macOS `say` or optional `ffprobe`. The [Makefile](../Makefile) is the executable command reference. Data regeneration updates checked-in artifacts, so inspect the resulting Git diff when rerunning experiments.
 
+## Zotero synchronization
+
+Requires Zotero 10+ with its local API enabled in Settings → Advanced, Python 3.9+, curl and Poppler. Its native write-authorization dialog grants the local session access. The project uses only the exact verified Literature subcollection.
+
+```sh
+python3 scripts/zotero-sync.py                        # Read-only bibliographic reconciliation
+python3 scripts/zotero-sync.py --apply                # Create/verify project records, notes and source links
+python3 scripts/zotero-pdfs.py --attach                # Download public PDFs and verify Zotero storage
+python3 scripts/zotero-annotate.py                    # Validate actual PDF word anchors
+python3 scripts/zotero-annotate.py --apply             # Create/reconcile AI-marked PDF highlights
+```
+
+The PDF download directory defaults to `/private/tmp/narration-zotero-pdfs`; both PDF scripts accept `--pdf-dir` to use another local staging directory. Existing project items, stored files and highlights are reconciled by Zotero item keys, source hashes and stable annotation identifiers. The source files remain local to Zotero and the staging directory. [Zotero status](../literature/zotero-status.md) documents the verified collection and all records.
+
 [Back to project overview](../README.md)
 
 🤖 AI author: Codex (OpenAI).

@@ -1,0 +1,173 @@
+{
+  "attribution": "🤖 Codex (OpenAI), AI assistant",
+  "records": [
+    {
+      "citation_key": "volbach2026readaloud",
+      "source_url": "https://arxiv.org/pdf/2610.24917v1",
+      "filename": "volbach2026readaloud.pdf",
+      "status": "downloaded",
+      "bytes": 248942,
+      "sha256": "d2e154829c23368b6a50a09878dfe523adfd41606c08fcade4e338547c780edb",
+      "md5": "fc52f3491f6a8c2667688f08040a822f",
+      "pages": 8,
+      "attachment_key": "IEABIIQW",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "roychowdhury2025intelligibility",
+      "source_url": "https://www.isca-archive.org/interspeech_2025/roychowdhury25_interspeech.pdf",
+      "filename": "roychowdhury2025intelligibility.pdf",
+      "status": "downloaded",
+      "bytes": 414113,
+      "sha256": "702c8f68987fbac3505bf3bc88b0cba5e2895697aea30606404df796f57598df",
+      "md5": "4b8dd84c907290307145db811397a032",
+      "pages": 5,
+      "attachment_key": "EB3RAJNC",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "hyeon2025mathreader",
+      "source_url": "https://arxiv.org/pdf/2501.07088v2",
+      "filename": "hyeon2025mathreader.pdf",
+      "status": "downloaded",
+      "bytes": 1553498,
+      "sha256": "d0c540675b15df8495a7cc817e6a3f3b82dd2e5cc929d1003256720a60e0182f",
+      "md5": "f9897e5597780106d1a017f0dd52974a",
+      "pages": 5,
+      "attachment_key": "5ID88WKH",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "carlisle2024intent",
+      "source_url": "https://arxiv.org/pdf/2407.06720v2",
+      "filename": "carlisle2024intent.pdf",
+      "status": "downloaded",
+      "bytes": 141619,
+      "sha256": "14bcf000dff6ff88a95bfd0a957523e34330ed3280d319048dd9121348617bf6",
+      "md5": "e2cdc5263d267ec02998aa3840284e2e",
+      "pages": 12,
+      "attachment_key": "7TTZUTYJ",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "alexeeva2020mathalign",
+      "source_url": "https://aclanthology.org/2020.lrec-1.269.pdf",
+      "filename": "alexeeva2020mathalign.pdf",
+      "status": "downloaded",
+      "bytes": 1825234,
+      "sha256": "0befef5b9d00f166855cab3a2283e8e933d71b8f4acab4578baeda49a93215b3",
+      "md5": "c5477da71b6bd3b0abcb9d7c467c018a",
+      "pages": 9,
+      "attachment_key": "SHL6IG6M",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "joice2025carmen",
+      "source_url": "https://arhivzatehnickenauke.com/article/802/pdf",
+      "filename": "joice2025carmen.pdf",
+      "status": "downloaded",
+      "bytes": 438140,
+      "sha256": "1c59aec6a38aa7e56cee8cbe3a6785f9984485e0dadb4583ba2b7c3466ff6950",
+      "md5": "5ea761fb0060fafc11d0f0f2beb92bda",
+      "pages": 10,
+      "attachment_key": "X3LSUKM9",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "li2026formulaspeech",
+      "source_url": "https://ijcai.org/proceedings/2026/0812.pdf",
+      "filename": "li2026formulaspeech.pdf",
+      "status": "downloaded",
+      "bytes": 1556452,
+      "sha256": "69dbd2ec2efdfba31b321360d001e9a2a2c89a48a15d9d26bef8d97020cf9c07",
+      "md5": "1ed96729f5cba2c3ae9135776cb3ac4a",
+      "pages": 9,
+      "attachment_key": "NIQ7NLCP",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "frankel2016clearspeak",
+      "source_url": "https://files.eric.ed.gov/fulltext/ED570857.pdf",
+      "filename": "frankel2016clearspeak.pdf",
+      "status": "downloaded",
+      "bytes": 686608,
+      "sha256": "bd1d3c4acd4de83215e2b6fd27c1f2756bd7108fc01ae6906a92e852ba6d4928",
+      "md5": "d838c18d752c5c06c8bcb7e1cd694ae0",
+      "pages": 45,
+      "attachment_key": "8WCI4QI2",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "asakura2024disambiguation",
+      "source_url": "https://aclanthology.org/2024.lrec-main.1522.pdf",
+      "filename": "asakura2024disambiguation.pdf",
+      "status": "downloaded",
+      "bytes": 812035,
+      "sha256": "78a26a7a078c872d4daba4830f66fa11f0753b446719f4312b9e3f422afbf8ef",
+      "md5": "78434a97abed6ea8a34be815ba45a19a",
+      "pages": 13,
+      "attachment_key": "Z2R9JC39",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "bengl2026proofs",
+      "source_url": "https://cb341.dev/math-writeups/exploring-notations-for-proofs.pdf",
+      "filename": "bengl2026proofs.pdf",
+      "status": "downloaded",
+      "bytes": 486718,
+      "sha256": "1633498b443827b0cb255c4cbd8fb6bd5994b1010a9f90d105907fb0c5e5757b",
+      "md5": "92267cff0ebd43ca8bf82eaa5aee06fa",
+      "pages": 16,
+      "attachment_key": "HR8WG2ML",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "ginosar2021lineare",
+      "source_url": "https://metaphor.ethz.ch/x/2025/hs/401-1151-00L/sc/Menny-Akka%20-%20Lineare_Algebra_I.pdf",
+      "filename": "ginosar2021lineare.pdf",
+      "status": "downloaded",
+      "bytes": 3902771,
+      "sha256": "8fdbca29ed73bd6c8d210579909ab193674a897e695e364e97c95b8cdfd6ec25",
+      "md5": "00fcaa08ee446b8ba62c644f2f2fef33",
+      "pages": 443,
+      "attachment_key": "MUJAJN9I",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "hattori2025informalization",
+      "source_url": "https://aclanthology.org/2025.inlg-main.23.pdf",
+      "filename": "hattori2025informalization.pdf",
+      "status": "downloaded",
+      "bytes": 3822528,
+      "sha256": "0682f6d1e2c0db2285e3602318b436b169a3d9dd209e8bbb9a998ea9d96f6425",
+      "md5": "7665f714ada6da48914ee0aaa0c109fe",
+      "pages": 14,
+      "attachment_key": "WUERCCWT",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "meadows2023mathnlp",
+      "source_url": "https://aclanthology.org/2023.tacl-1.66.pdf",
+      "filename": "meadows2023mathnlp.pdf",
+      "status": "downloaded",
+      "bytes": 997165,
+      "sha256": "079f4e187e40575f7ad03fa2c7543150409ecb2cc852e088c97cf3489a745934",
+      "md5": "33bfc7abfe7493c47b4a4c7cf4b9cf96",
+      "pages": 23,
+      "attachment_key": "NY5AXXIU",
+      "storage_status": "verified local stored PDF"
+    },
+    {
+      "citation_key": "stapleton2020codesumm",
+      "source_url": "https://dijkstra.eecs.umich.edu/kleach/icpc2020-code-summarization.pdf",
+      "filename": "stapleton2020codesumm.pdf",
+      "status": "downloaded",
+      "bytes": 633790,
+      "sha256": "d855fa8318d21ed95541751849b974c7c0f53399803a9f7fb22ff1519524f7b8",
+      "md5": "10bd46cffa0d96e2a62774e50f949bf1",
+      "pages": 12,
+      "attachment_key": "NBRF99SJ",
+      "storage_status": "verified local stored PDF"
+    }
+  ]
+}
