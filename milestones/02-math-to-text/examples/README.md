@@ -6,21 +6,34 @@ This M02 development atlas collects contrasting interpretations of the same math
 
 Eleven example families contain 38 AI-authored candidate contrasts in English and Swiss High German. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
 
-## Browse the examples
+## Compare interpretations at a glance
 
-| ID / PDF page | Mathematical representation | What changes between interpretations? |
-| --- | --- | --- |
-| A01 · 1 | `f^{-1}(y)` | A unique inverse-function value, a reciprocal or a set of preimages under differing definitions. |
-| A02 · 2 | `\|A\| = 3` | Cardinality, determinant, absolute value or unresolved meaning. Reuses M01 development cases. |
-| A03 · 3 | `x' = 2` | A derivative versus an updated state value. |
-| A04 · 4 | `A ⊂ B` | Proper inclusion versus inclusion that permits equality, depending on convention. |
-| A05 · 5 | `A^2` | Matrix multiplication versus ordered pairs in a Cartesian square. |
-| S01 · 6 | Nested fraction | Explicit grouping, sequential calculation, under-specified linear text and flattened-source uncertainty. |
-| S02 · 7 | Nested quantifiers | Faithful structure, equivalent proposition and a deliberately reversed quantifier dependency. |
-| G01 · 8 | User's change-of-basis diagram | Reconstruction of the square, computational route, conceptual equivalence and speculative purpose. |
-| G02 · 9 | Original directed diamond graph | Observable topology, alternative transition routes or mandatory joint prerequisites. |
-| G03 · 10 | Original plot of a square function | Visible shape, symmetry and minimum. Each is a possible focus. |
-| G04 · 11 | User's proof tree | Detailed inference reconstruction, symmetric branch pattern, theorem-focused account and a deliberately incorrect completeness claim. |
+### Ambiguous symbolic notation
+
+The same printed expression supports different mathematical interpretations under the stated conventions. Each condition in parentheses supplies the relevant evidence.
+
+| ID / page | Symbolic representation | Interpretation 1 | Interpretation 2 | Interpretation 3 | Without disambiguating context |
+| --- | --- | --- | --- | --- | --- |
+| A01 · 1 | `f⁻¹(y)` | The unique input mapped to y (f is bijective). | One divided by f(y) (pointwise multiplicative inverse convention). | The set of inputs mapped to y (fiber or singleton-preimage convention). | Operation and result type unresolved. |
+| A02 · 2 | `\|A\| = 3` | Set A has three elements (finite-set context). | Determinant of A is three (square-matrix context). | Absolute value of A is three (real-number context). | Retain the visible bars and mark the ambiguity. |
+| A03 · 3 | `x′ = 2` | The time derivative of x is two (differentiation convention). | The state value after a transition is two (primed-state convention). | | Role of the prime unresolved. |
+| A04 · 4 | `A ⊂ B` | A is a proper subset of B (strict convention). | A is a subset of B, allowing equality (inclusive convention). | | Inclusion is established. Strictness is unresolved. |
+| A05 · 5 | `A²` | Matrix A multiplied by itself (square matrix). | Ordered pairs of elements of A (Cartesian square of a set). | | Object type and operation unresolved. |
+
+### Structure and communicative focus
+
+These representations also admit different faithful readings according to the intended task. Deliberately distorted or unsupported readings are marked in the final column.
+
+| ID / page | Symbolic or visual representation | Reading 1: reconstruct structure | Reading 2: explain relationship or meaning | Reading 3: alternative focus | Ambiguity or limitation |
+| --- | --- | --- | --- | --- | --- |
+| S01 · 6 | `(1 + x/y)/z`, y,z ≠ 0 | Outer numerator one plus x divided by y; outer denominator z; both nonzero conditions. | Divide x by y, add one, then divide by z. | | “One plus x over y over z” under-specifies grouping. Flattened text can lose the fraction boundaries. |
+| S02 · 7 | `∀x ∈ ℝ, ∃y ∈ ℝ: y > x` | For every real x, there exists a real y greater than x. | The real numbers have no greatest element. | | The compact reading hides quantifier syntax. Reversing their order changes the claim. |
+| G01 · 8 | [Change-of-basis diagram](sources/change-of-basis-user.png) | Describe the four states and arrows P, M, P⁻¹ and M′. | Convert coordinates, apply M and return to the new basis. | Both paths represent the same underlying linear map, with M′ = P⁻¹MP. | The diagram alone cannot establish that the author intended to teach eigenvalue invariance. |
+| G02 · 9 | [Directed diamond graph](figures/diamond.svg) | A → B → D and A → C → D. | Two possible routes to D (transition-edge semantics). | D requires both B and C (mandatory-prerequisite semantics). | Graph topology establishes the paths. Edge meaning requires a legend or context. |
+| G03 · 10 | [Plot of y = x²](figures/square-plot.svg) | Upward-opening parabola through the origin on [−2,2]. | Opposite inputs have the same output. | Minimum displayed value zero at x = 0. | Several supported mathematical features compete for explanatory focus. The author's priority remains unknown. |
+| G04 · 11 | [Set-distributivity proof tree](sources/proof-tree-user.png) | Follow premises, inference rules, branch assumptions and discharge. | Both branches use the same membership argument pattern. | Reverse inclusion follows by cases; together the inclusions give equality. | Compression loses individual inference details. The author may intend the symmetry, the theorem, or the full derivation. |
+
+The [visual atlas](examples.pdf) expands each row into the complete English transcript candidates, explicit source evidence, and a question for the author. The JSON includes their German versions.
 
 ## Three distinct sources of variation
 
