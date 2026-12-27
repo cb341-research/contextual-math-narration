@@ -32,6 +32,8 @@ Motivation: [M01 adversarial audit](../../../reports/milestone-1/review.json), [
 
 Use two equivalent formula presentations and the author's proof examples, plus an independently authored small second argument. Compare candidate transcripts at equal intended reading level. Review the conclusion, necessary hypotheses, intermediate steps and scope. Identify differences in linear organization that preserve meaning and differences that lose information. Keep related presentations grouped during evaluation.
 
+An additional matched condition fixes one diagram or proof tree and varies the requested reading goal. Compare structural reconstruction, explanation of the relationship, and description of the visual pattern. This addresses the motivation that more than one transcript can be faithful to a single representation, while author intention can remain uncertain.
+
 Motivation: [proof source and corpus](../../../corpus/README.md), [Lean trace](../../../reproductions/proof-informalization/README.md) and [M01 claim review](../../../benchmarks/claim-review.md).
 
 ## Record the results

@@ -10,6 +10,24 @@ Dani Bengl reframed mathematical formulas as miniature presentations. They commu
 
 The target is **mathematically faithful, linear natural-language text**. It can describe an expression literally, render its structure, express its contextual meaning, or guide the reader through the reasoning. The appropriate degree of detail depends on the task and audience.
 
+## Motivation — one representation, multiple interpretations
+
+A mathematical representation can carry information in three distinct ways. Identical notation can designate different mathematical objects, spatial arrangements can convey structure or reasoning, and the same mathematical content can serve different purposes in an exposition.
+
+| Representation | Plausible interpretations or readings | Research problem |
+| --- | --- | --- |
+| `f⁻¹(y)` | Inverse function, pointwise reciprocal, or preimage under different conventions. | Ground the mathematical meaning in the appropriate definition and object type. |
+| Nested fractions | Describe numerator and denominator, or explain the calculation in order. | Linearize grouping while preserving precedence and hypotheses. |
+| [Directed graph](examples/figures/diamond.svg) | Two alternative routes, or two mandatory prerequisites under different edge semantics. | Distinguish observable topology from the meaning assigned to its edges. |
+| [Change-of-basis diagram](examples/sources/change-of-basis-user.png) | Reconstruct arrows, explain the computation, or describe the equivalence of the paths. | Identify the relationships that matter for a requested explanation. |
+| [Set-distributivity proof tree](examples/sources/proof-tree-user.png) | List inferences, explain the parallel branch pattern, or state the proof strategy. | Preserve dependencies while studying which visual patterns can be communicated efficiently in linear text. |
+
+The [full comparison tables](examples/README.md#compare-interpretations-at-a-glance) and visual atlas make these differences explicit. They supply concrete research examples rather than a single canonical reading for each representation.
+
+The author's communicative intention is a separate question from the mathematical meaning supported by the source. A previous definition may determine what `f⁻¹` means. The purpose of a proof tree or diagram may remain open even when its mathematical content is completely interpretable. An author statement, explicit annotation, surrounding discourse or a user-selected reading goal provides evidence for the intended focus. If that evidence is unavailable, several transcripts may be equally faithful at different levels of detail.
+
+This motivates studying both **grounding** (which meaning is licensed by the source) and **task-conditioned transcription** (which supported information to express for a specified purpose). Human transcribers may contribute by identifying relevant patterns and selecting an appropriate abstraction. Comparing independently authored accounts, and the author's stated purpose when available, can reveal the limits of inference about intention.
+
 ## What counts as mathematical document content?
 
 | Representation | What a transcript must convey |
@@ -55,6 +73,7 @@ Start with the [mathematical interpretation atlas](examples/README.md). It conta
 - Define a transcript interface with linear language, source and context provenance, decision status and explicit ambiguity or structure-loss warnings.
 - Execute the three focused comparisons on small documented fixtures. Retain inputs, actual text outputs, provider decisions and claim-level assessments.
 - Identify which classes of information survive, which require contextual interpretation, and where the present representation or method fails.
+- Distinguish mathematical ambiguity from multiple faithful explanatory focuses. Record what is established by explicit source evidence, what is inferred, and what remains uncertain about the author's purpose.
 - Select the most promising method and prepare separate, unseen bilingual cases for M03. Preserve remaining uncertainty in the milestone review.
 
 The primary outputs are human-readable transcripts, structured JSON records, visual source/transcript comparisons, and a Typst evidence review. Audio can illustrate a verified transcript using the existing local synthesis tools.

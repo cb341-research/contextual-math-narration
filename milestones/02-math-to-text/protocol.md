@@ -15,6 +15,7 @@ The proposed pipeline is representation acquisition, structure interpretation, g
 | Source passage and representation | Own-language prose, original mathematical symbols, MathML/LaTeX/Typst, formal proof state, or an explicitly described graphic. |
 | Source span and ordered preceding context | Locate the mathematical object and candidate definitions. |
 | Requested language and reading level | English or Swiss High German. Literal, structural, semantic or contextual. |
+| Requested reading goal and evidence of communicative purpose | Reconstruct the representation, understand the mathematical claim, or explain a relationship or pattern. Distinguish a task supplied by the evaluator from an explicit author-stated intention. |
 | Available structure and extraction warnings | Identify whether interpretation starts from reliable structure or an incomplete representation. |
 
 Reference readings, expected claims, known failure modes and forbidden additions are withheld from the method for independent evaluation. A separately labeled oracle condition may supply verified structure or intended meaning to test the renderer in isolation.
@@ -31,6 +32,8 @@ The proposed result contract separates transcript emission, interpretation decis
   "emission_status": "ok",
   "interpretation": "resolved",
   "meaning": "cardinality",
+  "reading_goal": "mathematical claim",
+  "focus_evidence": "task-supplied",
   "evidence": [
     {"source_span": "earlier-definition", "symbol": "A", "text": "A is a finite set."}
   ],
@@ -41,6 +44,8 @@ The proposed result contract separates transcript emission, interpretation decis
 
 Proposed emission statuses are `ok`, `unsupported` and `error`. Record the interpretation independently as `resolved`, `structural`, `literal`, `unresolved` or `fallback`, with the provider and explicit reason. A fallback can still produce a useful faithful reading. The evaluator determines semantic preservation from the actual output and evidence.
 
+Record communicative focus separately. Its evidence can be `explicit-author`, `task-supplied`, `inferred` or `unknown`. A supported mathematical meaning does not by itself establish the purpose for which its author presented it. Permit multiple candidates when the source admits more than one faithful explanation.
+
 ## 3. Comparison design
 
 | Comparison | Control | Outcome to inspect |
@@ -49,6 +54,7 @@ Proposed emission statuses are `ok`, `unsupported` and `error`. Record the inter
 | Formula-only vs preceding context | Same visible formula; vary context conditions. | Evidence link accuracy, meaning selection and correct uncertainty. |
 | Structured source vs flattened extraction | Known common source and intended claim; vary representation availability. | Structure loss, faithful recovery or explicit deferral. |
 | Equivalent mathematical presentations | Same target claim or argument, different representation. | Preservation of required claims and logical dependencies. |
+| Same representation, different reading goals | Fixed graph, diagram or proof tree; specify structural reconstruction, explanation of a relationship, or pattern-focused description. | What each transcript preserves, abstracts or omits, and its suitability for the stated goal. |
 | Oracle meaning vs inferred meaning | Same renderer and source, vary provided semantic ground truth. | Distinguish grounding errors from verbalization errors. |
 
 Start with selected M01 development cases and a small newly authored development fixture for each representation. Record every case group and its rationale. Keep M03 held-out cases separate from rule development. Report English and German outcomes separately.
@@ -62,6 +68,10 @@ Report counts and denominators per condition. Distinguish emitted transcripts, r
 ### Reconstruction task
 
 Provide the generated transcript to a reviewer who can answer a prewritten mathematical question or reconstruct essential structure. For a fraction, identify the numerator and denominator. For a graph, identify the relevant relation or edge. For a proof, identify the available hypotheses and inferential step. The evaluator judges mathematical understanding of the text directly. Independent human assessment and larger held-out testing are the research objective of M03.
+
+### Communicative focus and human transcription
+
+For a purpose-focused task, ask independent reviewers to describe the same source and explain which feature or pattern they chose to convey. Keep their accounts separate. When possible, obtain the author's own description of their intended takeaway before showing the alternative transcripts. Compare preservation of mathematical claims, fit to the specified reading goal, and agreement about communicative focus. Several different transcripts can satisfy the same goal. Author-intent agreement can be assessed only when the author supplies evidence of that intent. Otherwise, record interpretive disagreement and uncertainty among reviewers. The [interpretation atlas](examples/README.md#compare-interpretations-at-a-glance) supplies the first designed contrasts.
 
 ## 5. Evidence and provenance
 
