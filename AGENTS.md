@@ -2,10 +2,12 @@
 
 - Keep HTML demos lightweight, with a favicon and visible credits.
 - Write reader-oriented READMEs for each major section and reproduction. Include Mermaid diagrams, screenshots or figures where they communicate evidence or structure, and regenerate figures from source data where practical.
+- Use [the milestone index](milestones/README.md) for the current research direction. Give new experiments milestone-specific IDs, retain the evidence and original scope of prior milestones, and link reusable code and datasets from the relevant milestone record.
 - Maintain the project BibTeX bibliography and Zotero citation-key manifest together.
 - Use Make and Typst for reproducibility. Run `make check` before committing.
 - Document source versions, exact prompts, parameters and actual results. Flag unavailable evidence and unrun methods.
 - Keep extraction, verbalization and synthesis independently inspectable. Preserve hypotheses, quantifier scope and mathematical distinctions. Use preceding context only.
+- The active research question concerns mathematical document-to-text and transcript fidelity. Text-to-speech and Zotero playback are downstream reader-application work in M04.
 - Keep document processing local by default. Obtain explicit approval before sending document content to cloud services.
 - Use Swiss High German for authored German prose.
 - Credit Codex (OpenAI) visibly in each generated artifact. Mark AI-authored annotations with 🤖 and preserve all human authorship.

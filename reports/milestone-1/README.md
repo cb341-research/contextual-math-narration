@@ -2,6 +2,8 @@
 
 The first milestone establishes a contextual narration feasibility result on controlled examples and identifies the remaining evidence needed for a real Zotero reader. The recommendation is a bounded transcript-first reader spike alongside independent semantic evaluation.
 
+This is the closed M01 evidence review. The subsequent [research reframing](../../metadata/research-reframing.md) places mathematical document-to-text transformation in M02 and reader application in M04. Follow the [current milestone index](../../milestones/README.md) for the active project direction.
+
 ## Review artifacts
 
 | Artifact | Contents |

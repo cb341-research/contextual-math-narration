@@ -3,7 +3,8 @@
 | Field | Value |
 | --- | --- |
 | Status | Proposed / design approved / running / executed / blocked / cancelled |
-| Stage | Extraction / verbalization / synthesis / listening / integration |
+| Milestone and experiment ID | e.g., M02-E01 |
+| Stage | Representation acquisition / structural interpretation / grounding / transcript generation / evaluation / application |
 | Protocol date and version | Fill before execution |
 | Research lead | |
 | Implementer / agent | |
@@ -26,8 +27,8 @@ For exploratory work, explicitly state whether the experiment is intended to dis
 
 | Element | Specification |
 | --- | --- |
-| Experimental unit | Case, expression, document, listener or run |
-| Input and population | Corpus version, sample selection, language and relevant conditions |
+| Experimental unit | Case, expression, graph, proof, passage, reviewer or run |
+| Input and population | Corpus version, sample selection, representation type, language and relevant conditions |
 | Independent variable | Factor deliberately changed |
 | Dependent variable | Measured outcome |
 | Comparator or baseline | |
@@ -36,7 +37,7 @@ For exploratory work, explicitly state whether the experiment is intended to dis
 | Success criteria | Prespecified thresholds, or clear exploratory evaluation |
 | Stop criteria | Time, cost, safety, failed prerequisites or sufficient evidence |
 
-State how references and test data are held out from the system being evaluated. For an exploratory study with no numerical threshold, specify which observable evidence is sufficient to proceed.
+State how reference transcripts, required claims and test data are held out from the system being evaluated. For an exploratory study with no numerical threshold, specify which observable evidence is sufficient to proceed.
 
 ## 4. Execution and provenance
 

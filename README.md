@@ -1,6 +1,21 @@
 # Contextual mathematical narration
 
-How should a document reader pronounce mathematical notation when its meaning depends on earlier definitions? This project explores faithful, intelligible spoken narration of mathematical and technical documents in English and German. The eventual application is a Zotero reader.
+This research project explores **mathematical document-to-text**. It asks how symbolic and visually structured mathematical discourse can be transformed into faithful, linear natural language in English and Swiss High German. A practical Zotero reader is a downstream application.
+
+Mathematical formulas can be understood as miniature presentations, communicating through structure, grouping and context. The target is an inspectable transcript that preserves the intended mathematical claims. Text-to-speech is an existing application component.
+
+## Start with the milestones
+
+| Milestone | Status | Focus |
+| --- | --- | --- |
+| [M01 · Narration feasibility](milestones/01-narration-feasibility/README.md) | Reviewed | Context experiments, speech engines, extraction and component reproductions. |
+| [M02 · Mathematical document-to-text](milestones/02-math-to-text/README.md) | **Active** | Structural linearization, contextual grounding and equivalent presentations. |
+| [M03 · Independent transcript validation](milestones/03-transcript-validation/README.md) | Proposed | Held-out bilingual evaluation and text-based reconstruction. |
+| [M04 · Reader application](milestones/04-reader-application/README.md) | Proposed | Integrating the transcript interface with a local Zotero reading application. |
+
+The [milestone index](milestones/README.md) explains the research sequence and the evidence required to close each milestone. The M02 [protocol](milestones/02-math-to-text/protocol.md) and [proposed experiments](milestones/02-math-to-text/experiments/README.md) define the active research work.
+
+## Example of the research problem
 
 Consider `|A| = 3`. Depending on the document, this might mean that a set has three elements, the determinant of a matrix equals three, or a real number has absolute value three. A reader needs the preceding discourse to select the intended meaning. If that information is unavailable, an explicit ambiguity is a faithful outcome.
 
@@ -21,7 +36,7 @@ The literal baseline deliberately reads the visible symbols, regardless of which
 
 The structural baseline and contextual reading can then be compared against this explicit glyph-name reading.
 
-## Explore the project
+## Explore the first milestone
 
 Start with the [interactive demonstration](demos/index.html). Select cases c04–c07 to compare the same expression under different contexts. Switch between English and German, compare reference readings with generated transcripts, and optionally listen to the result. The demo includes recorded speech samples and works directly from the checked-in files.
 
@@ -29,7 +44,7 @@ For a concise account of the motivation, experiments and findings, read the [fir
 
 The [Milestone 1 review](reports/milestone-1/README.md) audits the actual experiment coverage, tests five adversarial context examples, identifies the open questions and proposes a narrow software integration milestone. It includes a compiled Typst report, text and JSON evidence, a visual guided presentation, and a narrated MP4 with local reference audio.
 
-## Findings from the first iteration
+## M01 findings
 
 | Experiment | Result |
 | --- | --- |
@@ -41,7 +56,7 @@ The [Milestone 1 review](reports/milestone-1/README.md) audits the actual experi
 
 The evaluation is exploratory. The 22 cases were available during rule development, and the 176 reference transcripts are AI-authored candidates awaiting independent validation.
 
-## Follow-up reproductions
+## M01 follow-up reproductions
 
 The [reproduction index](reproductions/README.md) now records executable work or prepared study materials for each previously planned method. Highlights include the actual MathReader T5 checkpoint, Read-Aloud Math's released score aggregation, MathAlign's historical evaluator, MathCAT's author-intent support, and a real Lean proof-state trace. Two local listening instruments contain 20 verified audio clips; human measurements remain pending.
 
@@ -49,6 +64,7 @@ The [reproduction index](reproductions/README.md) now records executable work or
 
 | Section | Contents |
 | --- | --- |
+| [Milestones](milestones/README.md) | Active research question, status, protocols, experiments and later application. |
 | [Demos](demos/README.md) | Browse cases, compare readings and play audio. |
 | [Reports](reports/README.md) | Compiled Typst reports and generated figures. |
 | [Corpus](corpus/README.md) | Bilingual cases, definitions, hypotheses, claims, provenance and data schema. |
@@ -56,7 +72,7 @@ The [reproduction index](reproductions/README.md) now records executable work or
 | [Reproductions](reproductions/README.md) | Executed experiments, source versions, results and planned literature replications. |
 | [Literature](literature/README.md) | Reading guide, verified sources, Zotero tooling and bibliography. |
 | [Core](core/README.md) | Deterministic verbalizers and their input contract. |
-| [Research design](docs/README.md) | Experimental protocol, evaluation and integration criteria. |
+| [Research design](docs/README.md) | Current and historical experimental protocols and evaluation. |
 | [Scripts](scripts/README.md) | Build, validate and regenerate project artifacts. |
 | [Provenance](metadata/README.md) | Original brief, environment, agent assignments and reproducibility records. |
 
@@ -85,9 +101,11 @@ For optional local playback and further experiments:
 
 `make benchmark` reuses recorded Ollama responses if their result file is present. Running the language model itself is a separate optional experiment. No cloud document processing is required.
 
-## Project direction
+## Current research direction
 
-The first iteration demonstrates the need for contextual reading on controlled examples. The milestone review found that 88 of 132 contextual attempts used a fallback; four of five new adversarial probes made unsupported interpretations. The next step is independently authored, held-out bilingual semantic tests and a bounded transcript-first integration spike using the existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin as a candidate. The milestone's [exit checks](reports/milestone-1/review.pdf) cover grounded definitions, extraction, transcript inspection and playback. Listener comprehension and a full Zotero reader remain open.
+M01 demonstrates context responsiveness and specific limitations on development examples. In the milestone review, 88 of 132 contextual attempts used a fallback, and four of five targeted adversarial probes made unsupported interpretations. M02 studies mathematical document-to-text transformation itself through deliberately separated representation, grounding and transcript-generation comparisons. Independent validation follows in M03. The existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin remains a candidate for the M04 reader application.
+
+The [research reframing record](metadata/research-reframing.md) documents the rationale and transition from the original brief. The previous reports preserve their historical recommendations and measured results.
 
 The Zotero Literature subcollection is populated with 31 bibliographic records, 31 AI research notes, 14 locally stored PDFs and 40 actual PDF highlights. See the [verified Zotero hierarchy and provenance](literature/zotero-status.md), [bibliography](references.bib) and [import manifest](literature/zotero-manifest.json).
 

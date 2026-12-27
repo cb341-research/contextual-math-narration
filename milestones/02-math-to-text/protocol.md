@@ -1,0 +1,78 @@
+# M02 experimental protocol
+
+**Status: proposed protocol, before new M02 runs.** Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
+
+## 1. The transformation
+
+The experimental unit is a mathematical passage with permitted earlier discourse and an authored or extracted representation of its formula, table, graph, diagram or proof structure. The target is a linear natural-language transcript. It may contain a literal reading, a structurally explicit account, a contextual semantic description, or a guided explanation. Each reading should preserve the information required for its declared purpose.
+
+The proposed pipeline is representation acquisition, structure interpretation, grounding in earlier discourse, and transcript realization. For known structured sources, acquisition can supply a faithful representation directly. PDF extraction is a separate acquisition condition when it is tested, because the text representation may omit important structure.
+
+## 2. Inputs and outputs
+
+| Input to method | Purpose |
+| --- | --- |
+| Source passage and representation | Own-language prose, original mathematical symbols, MathML/LaTeX/Typst, formal proof state, or an explicitly described graphic. |
+| Source span and ordered preceding context | Locate the mathematical object and candidate definitions. |
+| Requested language and reading level | English or Swiss High German. Literal, structural, semantic or contextual. |
+| Available structure and extraction warnings | Identify whether interpretation starts from reliable structure or an incomplete representation. |
+
+Reference readings, expected claims, known failure modes and forbidden additions are withheld from the method for independent evaluation. A separately labeled oracle condition may supply verified structure or intended meaning to test the renderer in isolation.
+
+The proposed result contract separates transcript emission, interpretation decision and reviewer assessment. The following JSON is an illustrative design, not a measured run.
+
+```json
+{
+  "case_id": "illustrative-set-cardinality",
+  "language": "en",
+  "reading_level": "contextual",
+  "source": "|A| = 3",
+  "transcript": "The set A has three elements.",
+  "emission_status": "ok",
+  "interpretation": "resolved",
+  "meaning": "cardinality",
+  "evidence": [
+    {"source_span": "earlier-definition", "symbol": "A", "text": "A is a finite set."}
+  ],
+  "warnings": [],
+  "attribution": "Codex (OpenAI), AI-authored illustrative contract"
+}
+```
+
+Proposed emission statuses are `ok`, `unsupported` and `error`. Record the interpretation independently as `resolved`, `structural`, `literal`, `unresolved` or `fallback`, with the provider and explicit reason. A fallback can still produce a useful faithful reading. The evaluator determines semantic preservation from the actual output and evidence.
+
+## 3. Comparison design
+
+| Comparison | Control | Outcome to inspect |
+| --- | --- | --- |
+| Literal vs structural | Same source expression and requested language. | Which grouping, operation and binding information can be reconstructed from the text? |
+| Formula-only vs preceding context | Same visible formula; vary context conditions. | Evidence link accuracy, meaning selection and correct uncertainty. |
+| Structured source vs flattened extraction | Known common source and intended claim; vary representation availability. | Structure loss, faithful recovery or explicit deferral. |
+| Equivalent mathematical presentations | Same target claim or argument, different representation. | Preservation of required claims and logical dependencies. |
+| Oracle meaning vs inferred meaning | Same renderer and source, vary provided semantic ground truth. | Distinguish grounding errors from verbalization errors. |
+
+Start with selected M01 development cases and a small newly authored development fixture for each representation. Record every case group and its rationale. Keep M03 held-out cases separate from rule development. Report English and German outcomes separately.
+
+## 4. Fidelity rubric
+
+Score explicitly defined claim units, such as a quantifier domain, an operation, a hypothesis, an identity, a scope relationship or a graph edge. For each unit use `P` (preserved), `O` (omitted), `D` (distorted), `U` (unresolved and signaled), or `?` (reviewer cannot confidently judge). Record invented mathematical assertions independently. When context is genuinely insufficient, a faithful explicit deferral counts toward correct uncertainty rather than resolved coverage.
+
+Report counts and denominators per condition. Distinguish emitted transcripts, resolved interpretations, correct deferrals, structure-loss warnings, unsupported inputs and errors. Assess reviewer disagreements and the preservation of the same meaning across languages. Lexical overlap and length are supplementary descriptive measures.
+
+### Reconstruction task
+
+Provide the generated transcript to a reviewer who can answer a prewritten mathematical question or reconstruct essential structure. For a fraction, identify the numerator and denominator. For a graph, identify the relevant relation or edge. For a proof, identify the available hypotheses and inferential step. The evaluator judges mathematical understanding of the text directly. Independent human assessment and larger held-out testing are the research objective of M03.
+
+## 5. Evidence and provenance
+
+For each execution retain:
+
+- The versioned source passage and permissible preceding context, representation type and cited source locator.
+- Exact provider code/version, configuration, actual request and output, language and elapsed time where measured.
+- A plain-text transcript and structured result JSON, including explicit failure or fallback information.
+- An independently reviewable reference claim list and observed assessment, with AI or human authorship declared.
+- Meaningful side-by-side visualizations of source and transcript and a Typst review of known and unresolved questions.
+
+No new M02 measurements have been collected yet. Use the [M02 experiment register](experiments/README.md) to record each execution and resulting decision. The [M01 review](../../reports/milestone-1/README.md) remains the evidence base for these hypotheses.
+
+[Back to M02](README.md) · [Milestone index](../README.md)

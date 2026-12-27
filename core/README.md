@@ -1,6 +1,6 @@
 # Local verbalizer core
 
-A small, deterministic prototype demonstrates how preceding definitions can change a spoken reading of an otherwise identical expression. It returns an explicit transcript suitable for inspection or local synthesis.
+A small, deterministic M01 prototype demonstrates how preceding definitions can change the linear reading of an otherwise identical expression. It returns an explicit transcript suitable for inspection or local synthesis. The active [M02 mathematical document-to-text milestone](../milestones/02-math-to-text/README.md) uses this implementation as an exploratory baseline while investigating a richer, grounded transcript contract.
 
 ## Try the literal reader
 
