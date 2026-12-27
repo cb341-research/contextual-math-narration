@@ -16,6 +16,8 @@ Use [corpus cases c04–c07](../../corpus/README.md) to compare nearby definitio
 
 The local [context selector](../../core/README.md) implements an independent conceptual baseline. Reproducing MathAlign requires pinned versions of the legacy extraction pipeline, Odin rules and annotation dataset. These have yet to be installed and executed.
 
+Bibliography: `alexeeva2020mathalign` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

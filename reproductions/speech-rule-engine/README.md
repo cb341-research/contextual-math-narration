@@ -49,6 +49,8 @@ The runner converts standalone LaTeX through MathJax (base and AMS packages) to 
 - German ClearSpeak c17 omits B and C after the two inner x terms in propositional distributivity. German MathSpeak and English outputs preserve them.
 - The experiment supplies isolated LaTeX expressions, and the harness identifies malformed TeX via MathML `merror`. PDF OCR and document-level context are separate experimental stages.
 
+Bibliography: `sre416`, `mathjax322` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI), 27 December 2026.

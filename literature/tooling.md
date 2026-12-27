@@ -2,6 +2,26 @@
 
 🤖 AI author: Codex (OpenAI), 27 December 2026.
 
+## Software and model citations
+
+The [project BibTeX bibliography](../references.bib) includes the following software and model artifacts. Consulted versions, executed configurations and runtime compatibility are distinguished in the linked study notes.
+
+| Software or model | BibTeX key | Version or artifact examined |
+| --- | --- | --- |
+| [Speech Rule Engine](../reproductions/speech-rule-engine/README.md) | `sre416` | Executed 4.1.6 |
+| [MathJax](../reproductions/speech-rule-engine/README.md) | `mathjax322` | Executed 3.2.2 |
+| [Typst](https://github.com/typst/typst) | `typst0150` | Executed 0.15.0 |
+| [Poppler](https://poppler.freedesktop.org/) | `poppler26020` | Executed 26.02.0 |
+| [Ollama](../reproductions/ollama-qwen3/README.md) | `ollama04014` | Executed 0.40.14 |
+| [Qwen3-4B](https://ollama.com/library/qwen3:4b) | `qwen2025qwen3_4b` | Executed Q4_K_M, digest 359d7dd4bcda |
+| [TTS for Math](../reproductions/tts-for-math/README.md) | `ievlev2026ttsformath` | v0.2.13, lexical tier executed |
+| Zotero | `zotero10011` | Installed 10.0.11 |
+| Kokoro-82M | `kokoro82m2025` | Consulted model v1.0 |
+| Kokoro Reader | `kokororeader` | Consulted repository, revision unverified |
+| Zotero-OpenReader | `zoteroopenreader` | Consulted repository, revision unverified |
+
+The [Qwen3 announcement](https://qwenlm.github.io/blog/qwen3/) documents the model family. The official Ollama model listing confirms Q4_K_M and the digest prefix recorded locally. The [Ollama source](https://github.com/ollama/ollama) identifies the runtime; the installed version and request parameters are in the experimental records.
+
 ## Official functionality and interfaces
 
 Local `/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' /Applications/Zotero.app/Contents/Info.plist` returned **10.0.11**. [Official changelog](https://www.zotero.org/support/changelog) lists Zotero 11.0 (21 Dec 2026). The [Zotero 9 announcement](https://www.zotero.org/blog/page/2/) describes Read Aloud on PDF, EPUB and snapshots, navigation and annotations. [Zotero 10 announcement, Smarter Read Aloud](https://www.zotero.org/blog/category/news/page/2/) explicitly says equations, tables and figures are skipped by layout analysis. [Privacy policy](https://www.zotero.org/support/privacy) states Standard voices process text on Zotero servers, Premium uses external providers. Local use needs an explicit local provider. Use the [plugin development docs](https://www.zotero.org/support/dev/client_coding/plugin_development) and an isolated dev profile. No live compatibility test yet.

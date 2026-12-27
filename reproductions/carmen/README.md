@@ -14,6 +14,8 @@ The paper describes regex recognition, LaTeX2Text simplification and context-dep
 
 The project's existing [contextual rule provider](../../core/README.md) offers an independently implemented conceptual comparison that can be run now. The exact CARMEN ruleset, pinned dependencies and a named repository remain unidentified from the consulted source. Replication of CARMEN and its reported summary ROUGE values would require those details.
 
+Bibliography: `joice2025carmen` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

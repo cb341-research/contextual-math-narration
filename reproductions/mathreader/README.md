@@ -24,6 +24,8 @@ First use the project's [one-page PDF fixture](../pdf-extraction/README.md) to c
 
 The full local pipeline has yet to be installed. The simpler Poppler extraction experiment has been executed, and its results are available in the linked fixture study.
 
+Bibliography: `hyeon2025mathreader` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

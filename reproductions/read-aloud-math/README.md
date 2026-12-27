@@ -18,6 +18,8 @@ For a direct reproduction, retrieve the upstream dataset at a pinned revision an
 
 The [local benchmark](../../benchmarks/README.md) already contains controlled prefix-context comparisons for deterministic approaches and a local-model pilot. Upstream result recomputation and network-model trials remain planned.
 
+Bibliography: `volbach2026readaloud` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

@@ -16,6 +16,8 @@ The [proof corpus](../../corpus/README.md) includes ten related representations 
 
 Pin Lean and trace extraction versions before running upstream code. The current benchmark uses supplied text and hand-linearized proof structure. Upstream model calls and dataset runs remain planned.
 
+Bibliography: `hattori2025informalization`, `bengl2026proofs` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

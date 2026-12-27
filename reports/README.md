@@ -17,7 +17,7 @@ From the repository root, with Python 3.9+, Make and Typst 0.15.0 installed:
 make report
 ```
 
-This regenerates the summary and plot, then compiles both PDFs. The reports use local corpus, benchmark and speech artifacts. See [Scripts](../scripts/README.md) for the build steps.
+This regenerates the summary and plot, then compiles both PDFs. The reports use local corpus, benchmark and speech artifacts. The compiler is documented in [references.bib](../references.bib) under citation key `typst0150`. See [Scripts](../scripts/README.md) for the build steps.
 
 [Back to project overview](../README.md)
 

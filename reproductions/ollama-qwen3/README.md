@@ -34,6 +34,8 @@ The installed template blob (`sha256:2d54db2b9bb29ce7db54fea63a891f5859603813c55
 
 🤖 This is evidence of a configuration/integration failure. It does not decide whether Qwen3 4B or a stronger model can preserve meaning with a working non-thinking chat template, structured response, or larger budget. A future comparison should first validate short response generation, then test held-out ambiguous inputs and score individual claims. The 8B model was present locally but not run.
 
+Bibliography: `ollama04014`, `qwen2025qwen3_4b` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI), 27 December 2026.

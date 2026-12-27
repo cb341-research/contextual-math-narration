@@ -58,7 +58,7 @@ From the repository root:
 make setup       # Install pinned Node dependencies
 make benchmark   # Run deterministic baselines and include recorded model attempts
 make             # Regenerate the HTML demo data and PDF reports
-make check       # Validate data consistency and JavaScript syntax
+make check       # Validate data, bibliography keys and JavaScript syntax
 ```
 
 For optional local playback and further experiments:
@@ -66,6 +66,7 @@ For optional local playback and further experiments:
 | Command | Purpose |
 | --- | --- |
 | `make run` | Serve the demo at [localhost:8765/demos/](http://127.0.0.1:8765/demos/). |
+| `make figures` | Regenerate benchmark figures and PDF fixture preview (Poppler required for the latter). |
 | `make audio` | Regenerate two local macOS speech samples. Requires `say`; `ffprobe` verifies duration when available. |
 | `python3 reproductions/pdf-extraction/run.py` | Reproduce the text extraction probe with Typst and Poppler. |
 | [Qwen3 instructions](reproductions/ollama-qwen3/README.md) | Rerun the optional local-model pilot with an installed Ollama model. |

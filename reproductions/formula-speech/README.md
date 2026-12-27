@@ -22,6 +22,8 @@ This is an upstream entry point, pending local environment setup. Before running
 
 Compare reproduced audio with the [bilingual corpus](../../corpus/README.md) and [recorded explicit transcripts](../../benchmarks/README.md), separating claim preservation, speech quality and timing. Training and inference were timeboxed out of the first iteration.
 
+Bibliography: `li2026formulaspeech` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

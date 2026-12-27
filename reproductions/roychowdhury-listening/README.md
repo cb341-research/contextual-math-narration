@@ -16,6 +16,8 @@ The [claim review](../../benchmarks/claim-review.md) provides candidate comprehe
 
 Five original TTS services and the human listening sessions have yet to be replicated. The availability and exact current API versions of those services remain unverified.
 
+Bibliography: `roychowdhury2025intelligibility` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

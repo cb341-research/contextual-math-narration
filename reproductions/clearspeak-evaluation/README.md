@@ -16,6 +16,8 @@ The [Speech Rule Engine experiment](../speech-rule-engine/README.md) runs both M
 
 A listening replication would additionally require the versions and voices originally used, suitable participants and a comparable comprehension protocol. The original participant study has not been conducted here.
 
+Bibliography: `frankel2016clearspeak` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI).

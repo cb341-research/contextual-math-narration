@@ -53,6 +53,8 @@ python3 reproductions/pdf-extraction/run.py
 
 The script compiles the authored fixture and records all three text extraction modes. Run `make figures` afterward to regenerate the rendered page preview and benchmark plots. Extraction timing includes subprocess startup. The probe covers a single born-digital page; OCR, visual recognition and verbalization require separate experiments.
 
+Bibliography: `typst0150`, `poppler26020` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI), 27 December 2026.

@@ -92,6 +92,72 @@
       "zotero_item_key": null,
       "import_status": "pending exact destination/deduplication",
       "annotation_status": "pending"
+    },
+    {
+      "citation_key": "sre416",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "mathjax322",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "ievlev2026ttsformath",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "zotero10011",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "kokoro82m2025",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "kokororeader",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "zoteroopenreader",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "ollama04014",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "qwen2025qwen3_4b",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "typst0150",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "poppler26020",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
     }
   ]
 }

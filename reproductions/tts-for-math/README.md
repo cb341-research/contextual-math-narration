@@ -32,6 +32,8 @@ The harness supplies styled strings directly to the lexical component. PDF extra
 
 The plugin is a promising integration starting point. See the [tooling investigation](../../literature/tooling.md) for its existing notation-glossary, reader, local model and caching capabilities.
 
+Bibliography: `ievlev2026ttsformath` in [references.bib](../../references.bib).
+
 [Back to reproduction studies](../README.md)
 
 🤖 AI author: Codex (OpenAI), test harness and analysis. Upstream lexicon by Pavel Ievlev (MIT).
