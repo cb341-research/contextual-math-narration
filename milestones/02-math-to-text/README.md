@@ -48,6 +48,8 @@ M02 studies the transformation from the document's representation and earlier di
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 
+Start with the [mathematical interpretation atlas](examples/README.md). It contains 11 example families and 38 bilingual candidate contrasts, including the two user-supplied diagrams. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus. It is a development resource for the three investigations.
+
 ## Exit criteria
 
 - Define a transcript interface with linear language, source and context provenance, decision status and explicit ambiguity or structure-loss warnings.

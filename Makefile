@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -36,6 +36,9 @@ milestone:
 	$(TYPST) compile --root . --creation-timestamp $(MILESTONE_TIMESTAMP) reports/milestone-1/walkthrough.typ reports/milestone-1/walkthrough.pdf
 milestone-video: milestone
 	$(PYTHON) scripts/milestone-video.py
+m02-examples:
+	$(PYTHON) scripts/m02-examples.py
+	$(TYPST) compile --root . --creation-timestamp 1798329600 milestones/02-math-to-text/examples/examples.typ milestones/02-math-to-text/examples/examples.pdf
 check:
 	$(PYTHON) scripts/check.py
 	node --check demos/demo.js

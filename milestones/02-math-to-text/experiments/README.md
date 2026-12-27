@@ -2,6 +2,8 @@
 
 These are proposed experiments for the mathematical document-to-text research question. Record the detailed design using the [project experiment template](../../../docs/experiments/template.md) before executing each experiment. Preserve any subsequent changes to the design in the record.
 
+The [M02 mathematical interpretation atlas](../examples/README.md) supplies the first 11 development example families and their contrasting bilingual transcript candidates. These designed comparisons are preliminary artifacts. Provider runs and human assessments are still proposed.
+
 ## M02-E01 — Structural linearization
 
 **Status: proposed.**

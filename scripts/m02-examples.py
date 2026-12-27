@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Render original mathematical pictures for the M02 example atlas.
+
+AI author: Codex (OpenAI). The graph and plot use the explicit mathematical
+data in examples.json. User-provided screenshots are preserved as supplied.
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1] / "milestones/02-math-to-text/examples"
+CASES = {case["id"]: case for case in json.loads((ROOT / "examples.json").read_text())["cases"]}
+FIGURES = ROOT / "figures"
+
+
+def diamond(graph):
+    positions = {"A": (93, 102), "B": (300, 45), "C": (300, 159), "D": (507, 102)}
+    elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="216" viewBox="0 0 600 216">',
+                '<rect width="600" height="216" fill="white"/>',
+                '<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526875"/></marker></defs>']
+    for start, end in graph["edges"]:
+        x1, y1 = positions[start]
+        x2, y2 = positions[end]
+        dx, dy = x2 - x1, y2 - y1
+        length = (dx * dx + dy * dy) ** .5
+        pad = 29 / length
+        ax, ay = x1 + dx * pad, y1 + dy * pad
+        bx, by = x2 - dx * pad, y2 - dy * pad
+        elements.append(f'<line x1="{ax:.2f}" y1="{ay:.2f}" x2="{bx:.2f}" y2="{by:.2f}" stroke="#526875" stroke-width="2.5" marker-end="url(#arrow)"/>')
+    for node in graph["nodes"]:
+        x, y = positions[node]
+        elements.extend([f'<circle cx="{x}" cy="{y}" r="26" fill="#eaf2f1" stroke="#176d70" stroke-width="2"/>',
+                         f'<text x="{x}" y="{y+7}" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#132d3a">{node}</text>'])
+    elements.append('<text x="590" y="208" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>')
+    return "\n".join(elements)
+
+
+def plot(spec):
+    assert spec["function"] == "x^2"
+    xmin, xmax = spec["x_domain"]
+    ymin, ymax = spec["y_range"]
+    width, height = 600, 270
+    left, right, top, bottom = 75, 550, 18, 225
+
+    def x(value):
+        return left + (value - xmin) / (xmax - xmin) * (right - left)
+
+    def y(value):
+        return bottom - (value - ymin) / (ymax - ymin) * (bottom - top)
+
+    items = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+             f'<rect width="{width}" height="{height}" fill="white"/>']
+    for tick in range(xmin, xmax + 1):
+        items.append(f'<line x1="{x(tick)}" x2="{x(tick)}" y1="{top}" y2="{bottom}" stroke="#dce4e7" stroke-width="1"/>')
+        items.append(f'<text x="{x(tick)}" y="{bottom+19}" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#132d3a">{tick}</text>')
+    for tick in range(ymin, ymax + 1):
+        items.append(f'<line x1="{left}" x2="{right}" y1="{y(tick)}" y2="{y(tick)}" stroke="#dce4e7" stroke-width="1"/>')
+        items.append(f'<text x="{left-12}" y="{y(tick)+5}" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#132d3a">{tick}</text>')
+    items.append(f'<line x1="{left}" x2="{right+15}" y1="{y(0)}" y2="{y(0)}" stroke="#132d3a" stroke-width="2"/>')
+    items.append(f'<line x1="{x(0)}" x2="{x(0)}" y1="{top-8}" y2="{bottom}" stroke="#132d3a" stroke-width="2"/>')
+    # Uniform samples of the exact function on the declared interval.
+    values = [xmin + (xmax-xmin)*i/100 for i in range(101)]
+    points = " ".join(f"{x(v):.2f},{y(v*v):.2f}" for v in values)
+    items.append(f'<polyline points="{points}" fill="none" stroke="#176d70" stroke-width="3" stroke-linecap="round"/>')
+    items.append(f'<text x="{right+20}" y="{bottom+5}" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#132d3a">{spec["x_label"]}</text>')
+    items.append(f'<text x="{x(0)+10}" y="{top+6}" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#132d3a">{spec["y_label"]}</text>')
+    items.append('<text x="590" y="260" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>')
+    return "\n".join(items)
+
+
+FIGURES.mkdir(parents=True, exist_ok=True)
+(FIGURES / "diamond.svg").write_text(diamond(CASES["G02"]["graph"]) + "\n")
+(FIGURES / "square-plot.svg").write_text(plot(CASES["G03"]["plot"]) + "\n")
+print("Generated two original figures from the atlas data.")

@@ -172,3 +172,26 @@ assert abs(sum(slide["duration_seconds"] for slide in video["slide_timings"]) - 
 assert (milestone / "review.pdf").read_bytes().startswith(b"%PDF-")
 assert (milestone / "review.txt").read_text().startswith(review["title"])
 print(f"Validated milestone evidence, five audit probes and {len(video['slide_timings'])} video slides with caption and audio hashes.")
+
+# The M02 atlas is authored development material, with source-specific evidence and alternatives.
+atlas_dir = root / "milestones/02-math-to-text/examples"
+atlas = json.loads((atlas_dir / "examples.json").read_text())
+atlas_ids = [case["id"] for case in atlas["cases"]]
+assert len(atlas_ids) == len(set(atlas_ids)) and atlas_ids
+allowed_statuses = {"context-supported", "source-supported", "supported-inference", "unresolved",
+                    "under-specified", "distorted", "unsupported-emphasis"}
+for case in atlas["cases"]:
+    assert all(case[field].strip() for field in ("source", "origin", "ambiguity", "visible_or_established", "author_question")), case["id"]
+    assert len(case["candidates"]) >= 2
+    assert len({c["label"] for c in case["candidates"]}) == len(case["candidates"])
+    for candidate in case["candidates"]:
+        assert candidate["status"] in allowed_statuses, case["id"]
+        assert candidate["condition"].strip() and candidate["difference"].strip(), case["id"]
+        assert set(candidate["transcript"]) == set(atlas["languages"])
+        assert all(text.strip() for text in candidate["transcript"].values()), case["id"]
+    if case.get("image"):
+        source_image = case["image"]
+        assert hashlib.sha256((atlas_dir / source_image["path"]).read_bytes()).hexdigest() == source_image["sha256"]
+assert (atlas_dir / "examples.pdf").read_bytes().startswith(b"%PDF-")
+assert all((atlas_dir / "figures" / name).exists() for name in ("diamond.svg", "square-plot.svg"))
+print(f"Validated {len(atlas_ids)} M02 example families and {sum(len(c['candidates']) for c in atlas['cases'])} bilingual candidate contrasts.")
