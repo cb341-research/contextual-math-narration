@@ -1,7 +1,19 @@
 # CARMEN
 
+CARMEN is a context-aware, rule-based mathematical expression normalization and verbalization method. It is relevant to the project's question of how much semantic information deterministic rules can recover from preceding prose.
+
+**Status:** literature reviewed; upstream reproduction planned.
+
+## Source
+
+Joice & Sathya, *Context-Aware Rule-Based Math Expression Normaliser and Verbalizer Using Latex2Text for Enhanced Document Preprocessing* (2025), DOI 10.70102/afts.2025.1834.918. Consulted [publisher PDF](https://arhivzatehnickenauke.com/article/802/pdf), printed pp. 921–924, on 27 December 2026.
+
+## Proposed comparison
+
+The paper describes regex recognition, LaTeX2Text simplification and context-dependent sentence rules. Compare formula-only reading against rules that have access to preceding descriptions, using [cases c04–c07](../../corpus/README.md) as controlled examples.
+
+The project's existing [contextual rule provider](../../core/README.md) offers an independently implemented conceptual comparison that can be run now. The exact CARMEN ruleset, pinned dependencies and a named repository remain unidentified from the consulted source. Replication of CARMEN and its reported summary ROUGE values would require those details.
+
+[Back to reproduction studies](../README.md)
+
 🤖 AI author: Codex (OpenAI).
-
-Status: planned, paper inspected 2026-12-27. [Publisher PDF](https://arhivzatehnickenauke.com/article/802/pdf), printed pp. 921–924, DOI 10.70102/afts.2025.1834.918.
-
-Objective: compare context-aware rules to formula-only rules. The paper describes regex recognition, LaTeX2Text simplification and sentence-context rules for document preprocessing. A reproducible exact ruleset, pinned dependencies or named repository were not identified from the inspected sections. A controlled project-local approach may use preceding definitions and a conservative fallback. No claim is made that this is a replication of CARMEN or its summary ROUGE values.

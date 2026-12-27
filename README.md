@@ -1,33 +1,72 @@
 # Contextual mathematical narration
 
-An exploratory local implementation for turning mathematics and technical documents into faithful, intelligible spoken discourse. The project tests how preceding definitions and discourse change mathematical narration in English and German.
+How should a document reader pronounce mathematical notation when its meaning depends on earlier definitions? This project explores faithful, intelligible spoken narration of mathematical and technical documents in English and German. The eventual application is a Zotero reader.
 
-**🤖 AI disclosure:** project brief and source proof by Dani Bengl. Codex (OpenAI) authored this implementation, reference candidates, notes, reports and demo. Model outputs and reference transcripts require independent human review.
+Consider `|A| = 3`. Depending on the document, this might mean that a set has three elements, the determinant of a matrix equals three, or a real number has absolute value three. A reader needs the preceding discourse to select the intended meaning. If that information is unavailable, an explicit ambiguity is a faithful outcome.
 
-## Setup
+## Explore the project
 
-Requires Python 3, Node/npm, Make, Typst 0.15.0 and optionally macOS `say` and `ffprobe` for local audio. Speech Rule Engine dependencies are pinned.
+Start with the [interactive demonstration](demos/index.html). Select cases c04–c07 to compare the same expression under different contexts. Switch between English and German, compare reference readings with generated transcripts, and optionally listen to the result. The demo includes recorded speech samples and works directly from the checked-in files.
+
+For a concise account of the motivation, experiments and findings, read the [first iteration report](reports/iteration-1.pdf) (2 pages). The [experiment notes](reports/experiments.pdf) (2 pages) describe setup, results and limitations.
+
+## Findings from the first iteration
+
+| Experiment | Result |
+| --- | --- |
+| Context-sensitive rules | Earlier definitions resolve cardinality, determinant and absolute-value cues in the authored examples. The targeted lexical probes improve from 10/13 to 13/13 in both languages when preceding definitions are available. |
+| Structural speech | Speech Rule Engine can preserve nested grouping but sometimes assigns the wrong mathematical meaning. ClearSpeak reads the image of a linear operator as its imaginary part in one case. |
+| Local language model | Qwen3 4B produced no clean single-transcript response in either the initial eight-request pilot or the separate eight-request recovery trial. The results identify an interface and configuration failure. |
+| PDF extraction | Three Poppler text extraction modes retain direct-sum and quantifier glyphs but lose explicit nested-fraction boundaries in a one-page fixture. |
+| Speech synthesis | Two local macOS voices generated verifiable English and German audio samples. Listener comprehension and first-audible latency remain unmeasured. |
+
+The evaluation is exploratory. The 22 cases were available during rule development, and the 176 reference transcripts are AI-authored candidates awaiting independent validation.
+
+## Repository guide
+
+| Section | Contents |
+| --- | --- |
+| [Demos](demos/README.md) | Browse cases, compare readings and play audio. |
+| [Reports](reports/README.md) | Compiled Typst reports and generated figures. |
+| [Corpus](corpus/README.md) | Bilingual cases, definitions, hypotheses, claims, provenance and data schema. |
+| [Benchmarks](benchmarks/README.md) | 272 common benchmark attempts, result formats, timings and claim review. |
+| [Reproductions](reproductions/README.md) | Executed experiments, source versions, results and planned literature replications. |
+| [Literature](literature/README.md) | Reading guide, verified sources, Zotero tooling and bibliography. |
+| [Core](core/README.md) | Deterministic verbalizers and their input contract. |
+| [Research design](docs/README.md) | Experimental protocol, evaluation and integration criteria. |
+| [Scripts](scripts/README.md) | Build, validate and regenerate project artifacts. |
+| [Provenance](metadata/README.md) | Original brief, environment, agent assignments and reproducibility records. |
+
+## Reproduce the experiments
+
+To browse the checked-in HTML and PDF files, a web browser and PDF reader are sufficient. To regenerate the results, install Python 3.9+, Node.js with npm, Make and [Typst](https://typst.app/) 0.15.0. The experiment uses MathJax 3.2.2 and Speech Rule Engine 4.1.6, installed from a lockfile.
+
+From the repository root:
 
 ```sh
-make setup      # npm ci for the MathJax / SRE baseline
-make benchmark  # run deterministic baselines; merge recorded model pilot and regenerate figure
-make audio      # two local voice examples (macOS)
-make            # rebuild static demo data and PDF
-make check      # validate corpus and results
-make run        # serve locally on 127.0.0.1:8765
+make setup       # Install pinned Node dependencies
+make benchmark   # Run deterministic baselines and include recorded model attempts
+make             # Regenerate the HTML demo data and PDF reports
+make check       # Validate data consistency and JavaScript syntax
 ```
 
-Open [the static demo](demos/index.html) directly or visit `http://127.0.0.1:8765/demos/` with the local server. Browser playback uses local-service voices. Recorded samples use macOS say.
+For optional local playback and further experiments:
 
-## Artifacts
+| Command | Purpose |
+| --- | --- |
+| `make run` | Serve the demo at [localhost:8765/demos/](http://127.0.0.1:8765/demos/). |
+| `make audio` | Regenerate two local macOS speech samples. Requires `say`; `ffprobe` verifies duration when available. |
+| `python3 reproductions/pdf-extraction/run.py` | Reproduce the text extraction probe with Typst and Poppler. |
+| [Qwen3 instructions](reproductions/ollama-qwen3/README.md) | Rerun the optional local-model pilot with an installed Ollama model. |
 
-- [Corpus](corpus/) — bilingual source, context, references, expected claims and failure modes.
-- [Benchmark](benchmarks/) — raw runs, timings, word counts, targeted checks and figure.
-- [Reproductions](reproductions/) — independent objectives, runnable experiments, version and limitation records.
-- [Literature](literature/) and [BibTeX](references.bib) — source verification and provenance.
-- [Report](reports/iteration-1.pdf), [experiment notes](reports/experiments.pdf) and [glossary](demos/glossary.html).
-- [Protocol](docs/protocol.md) and [metadata](metadata/) — brief, tasks and environment.
+`make benchmark` reuses recorded Ollama responses if their result file is present. Running the language model itself is a separate optional experiment. No cloud document processing is required.
 
-## Status
+## Project direction
 
-The first iteration compares deterministic and local model approaches with Speech Rule Engine. Model trial commands and raw outputs are in [the Ollama reproduction](reproductions/ollama-qwen3/README.md). The [raw ChatML recovery](reproductions/ollama-qwen3/raw-pilot.md) is a separate eight-request experiment, with no accepted transcripts. The separate [PDF extraction probe](reproductions/pdf-extraction/README.md) uses Typst and Poppler. A separate reproduction inspects the existing TTS for Math lexical tier. Independent claim-preservation review and listening measurements are pending. Investigate integration with that plugin, focusing on preceding context and editable transcripts. Document processing remains local by default.
+The first iteration validates the need for contextual reading on controlled examples. The existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin provides a practical starting point for integration. The next experiments should test independent cases, proof-level claim preservation, context boundaries and actual listener comprehension before adapting the reader.
+
+Zotero bibliographic import is pending access to the intended collection. The local [bibliography](references.bib), [literature map](literature/README.md) and [import manifest](literature/zotero-manifest.json) are available now.
+
+## Authorship
+
+Dani Bengl supplied the project brief and original mathematical proof material. 🤖 Codex (OpenAI) authored the exploratory implementation, reference candidates, experiments, reports and documentation. The source proof's existing human and AI authorship credits are preserved. Third-party code retains its upstream license.

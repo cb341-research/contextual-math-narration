@@ -1,9 +1,48 @@
 # Local verbalizer core
 
-🤖 AI author: Codex (OpenAI), conceptual implementation, 2026-12-27.
+A small, deterministic prototype demonstrates how preceding definitions can change a spoken reading of an otherwise identical expression. It returns an explicit transcript suitable for inspection or local synthesis.
 
-`verbalizer.py` defines a token reader, a preceding-context scope function, and a deliberately narrow context-aware rule provider. It does not select rules using corpus case IDs, definitions/claims/reference fields, or later document content. It recognizes simple barred quantities, a kernel/image direct sum, rank-nullity identity, an ordinary subspace sum and one JavaScript idiom. It emits an explicit ambiguity statement for barred quantities without a unique keyword cue. Cases outside recognized patterns return a stored MathSpeak transcript or literal glyph reading, with the decision logged. German prose input is independently supplied by the corpus where present.
+## Try the context resolver
 
-The cue matching is intentionally weak. It does not handle negation, scope shadowing, irrelevant mentions, arbitrary notation or proof interpretation. It was developed against the same corpus on which it is evaluated. The probe performance is a demonstration of contextual responsiveness and should not be generalized.
+From the project root, using Python 3.9+:
 
-Run through `python3 benchmarks/run.py`. The file uses Python 3.9+ standard library only.
+```python
+from core.verbalizer import contextual
+
+case = {
+    "input": {"format": "latex", "text": "|A|=3"},
+    "context": {
+        "prior": {"en": "A is a finite set."},
+        "neighboring": {"en": "We obtain the following value."},
+    },
+}
+
+print(contextual(case, "en", "none"))
+# ('A between vertical bars equals 3. The meaning of the bars is ambiguous.',
+#  'bar-ambiguous')
+
+print(contextual(case, "en", "prior"))
+# ('The cardinality of A is 3.', 'bar-cardinality')
+```
+
+The second return value records which rule or fallback was selected.
+
+## Components
+
+| Function in [verbalizer.py](verbalizer.py) | Purpose |
+| --- | --- |
+| `literal(source, language)` | Speak tokens, delimiters and glyph names. |
+| `scoped_context(item, language, scope)` | Select no text, neighboring text or prior plus neighboring text. |
+| `contextual(item, language, scope, structural=None)` | Resolve a limited set of mathematical and programming expressions from source syntax and context, otherwise use a structural or literal fallback. |
+
+Supported rules include simple barred quantities, kernel/image direct sums, rank-nullity, ordinary subspace sums and the JavaScript Set/spread idiom. German inputs can use a localized source string where the corpus supplies one.
+
+## Limits and evaluation
+
+Keyword cues do not reliably handle negation, scope shadowing or irrelevant mentions. The rule provider was developed against the same corpus used for evaluation. Its controlled results demonstrate context responsiveness within those examples. Arbitrary notation and complete proof interpretation require broader analysis.
+
+Run the [common benchmark](../benchmarks/README.md) using `make benchmark` from the repository root. The core itself uses only the standard library. For cases and reference readings, see the [corpus](../corpus/README.md).
+
+[Back to project overview](../README.md)
+
+🤖 AI author: Codex (OpenAI).

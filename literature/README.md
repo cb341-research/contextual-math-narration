@@ -1,6 +1,19 @@
-# Literature map
+# Literature and related systems
 
-🤖 AI author: Codex (OpenAI), 27 December 2026. Full texts retrieved from publishers or arXiv and inspected at the specified locators. PDF page numbers are one-based. Quantitative results below are author-reported; local execution statuses are recorded in [reproductions](../reproductions/). Bibliographic identifiers are in [references.bib](../references.bib).
+This reading guide connects contextual mathematical narration with formula accessibility, identifier disambiguation, spoken intelligibility, proof informalization and existing document readers.
+
+## Where to start
+
+- **Meaning and context:** Carlisle et al. describe author intent in MathML. MathAlign and intra-document disambiguation research address linking notation to earlier definitions.
+- **Formula narration and accessibility:** Read-Aloud Math compares simple and extended transcriptions. Roychowdhury et al. and ClearSpeak evaluation studies examine listener comprehension and speech clarity.
+- **Document pipelines:** MathReader and Formula-Speech address formula-to-speech generation. Their distinction between extraction, verbalization and audio is important for this project.
+- **Software integration:** Read [Tooling and Zotero](tooling.md) for Speech Rule Engine, Kokoro, native Read Aloud and the existing TTS for Math plugin. See [Reproductions](../reproductions/README.md) for the local experiments and planned replications.
+
+Download the [14-record BibTeX bibliography](../references.bib). The [Zotero status](zotero-status.md) and [import manifest](zotero-manifest.json) document collection access and bibliographic import provenance.
+
+## Source map
+
+Full texts were retrieved from publishers or arXiv and inspected at the specified locators. PDF page numbers are one-based. Quantitative results in the table are reported by the respective authors. Project measurements are listed separately in [Reproductions](../reproductions/README.md).
 
 | Work (consulted version) | Specific locator | Finding and relevance |
 |---|---|---|
@@ -24,10 +37,14 @@
 
 - Dani Bengl, *Exploring notations for proofs*, December 2026, [public PDF](https://cb341.dev/math-writeups/exploring-notations-for-proofs.pdf), local Typst source under /Users/cb341/p/math-writeups. Read definitions D1–D7, rules R1–R14 and proof presentation list; author footnote discloses human and AI contributions. Retain object-language implication, metanotation equivalence and derivability distinctions.
 - Menny Akka Ginosar, *Lineare Algebra I/II*, Begleitskript 2020/2021, dated 21 Aug 2021, [443-page ETH script](https://metaphor.ethz.ch/x/2025/hs/401-1151-00L/sc/Menny-Akka%20-%20Lineare_Algebra_I.pdf). Printed/PDF pages coincide (cover page 1). §2.3.4 pp. 82–83, Proposition 2.3.40/Definition 2.3.42 direct sums, Proposition 2.3.43 finite-dimensional complements; §3.2 pp. 95–96 Proposition 3.2.1 kernel/image and 3.2.3 injectivity/surjectivity; Satz 3.2.9 pp. 98–99 rank-nullity requires finite-dimensional domain; Definition 3.2.15 p. 101 rank.
-- Velleman, *How to Prove It*: local proof source attributes strategy to HTPI. This agent has not verified an authorized edition or pages. No book excerpts copied.
+- Velleman, *How to Prove It*: local proof source attributes strategy to HTPI. An authorized edition and page locators remain unverified. No book excerpts copied.
 
 ## Implications
 
 🤖 Rule-based engines already include some semantic heuristics and structured context. Compare exact formula strings with varied definitions, local context, prior definitions, unknown context and scope changes. Read-Aloud Math uses preceding and following text; our incremental prefix-only conditions differ.
 
 🤖 Small model MathReader does not establish faithful prior-definition resolution. Keep extraction, semantic preservation and synthesis independent. Human listening studies motivate comprehension questions and spoken intelligibility measures. The present review is scoped and has no claim of novelty or independent validation of authors' reported metrics.
+
+[Back to project overview](../README.md)
+
+🤖 AI author: Codex (OpenAI), 27 December 2026.
