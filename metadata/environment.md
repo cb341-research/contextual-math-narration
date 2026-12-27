@@ -10,3 +10,7 @@
 - Zotero UI displayed existing RESEARCH_PROJECTS parent and built-in Read Aloud control; user then explicitly requested MCP-only Zotero operation. No Zotero-named MCP tool or configured server exposed by `codex mcp list` in this session. Initial subcollection creation action was interrupted and final state is unverified.
 - Agent model identifiers are unavailable in the tool context. Actual assigned prompts are retained separately. No private reasoning is logged.
 - No cloud provider receives document content as part of model experiments.
+
+Follow-up: the user authorized the installed helper after the MCP-only clarification. The `enable --restart` helper backed up prefs but returned restarted=false and HTTP 403. `selected-target --json` confirmed the parent collection C61 and absence of the requested project subcollection. No Zotero import or annotation was verified. User requested the Git trailer `Co-Authored-By: GPT-6.2-Sol high <codex@openai.com>`; exact model identity is unavailable, so this label records the requested convention.
+
+After the first Git commit, untracked project artifacts unexpectedly disappeared. No stash, reset or clean command was run. The team restored source artifacts from recorded commands and temporary backups, reran deterministic comparisons and regenerated audio. The current outputs reflect the restored reruns. Full workspace checkpoint archives in /private/tmp were used for recovery; the final repository is authoritative.

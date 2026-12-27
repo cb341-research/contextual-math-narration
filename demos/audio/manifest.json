@@ -1,0 +1,34 @@
+{
+  "attribution": "Codex (OpenAI), AI author and AI-generated speech",
+  "samples": [
+    {
+      "case_id": "c01",
+      "language": "en",
+      "approach": "ref:contextual",
+      "scope": "reference",
+      "voice": "Daniel",
+      "provider": "macOS say",
+      "rate_words_per_minute": 175,
+      "generation_ms": 850.519,
+      "duration_seconds": 4.641587,
+      "bytes": 208790,
+      "path": "audio/c01-en.m4a",
+      "transcript": "The vector space decomposes as the direct sum of the projection's kernel and image."
+    },
+    {
+      "case_id": "c01",
+      "language": "de",
+      "approach": "ref:contextual",
+      "scope": "reference",
+      "voice": "Anna",
+      "provider": "macOS say",
+      "rate_words_per_minute": 175,
+      "generation_ms": 1245.974,
+      "duration_seconds": 4.664762,
+      "bytes": 209812,
+      "path": "audio/c01-de.m4a",
+      "transcript": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion."
+    }
+  ],
+  "errors": []
+}

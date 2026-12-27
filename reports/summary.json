@@ -1,0 +1,151 @@
+{
+  "attribution": "Codex (OpenAI), AI author",
+  "case_count": 22,
+  "run_count": 272,
+  "summary": [
+    {
+      "method": "contextual",
+      "scope": "neighbor",
+      "language": "de",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 55.2,
+      "mean_ms": 0.018
+    },
+    {
+      "method": "contextual",
+      "scope": "neighbor",
+      "language": "en",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 51.5,
+      "mean_ms": 0.018
+    },
+    {
+      "method": "contextual",
+      "scope": "none",
+      "language": "de",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 55.8,
+      "mean_ms": 0.02
+    },
+    {
+      "method": "contextual",
+      "scope": "none",
+      "language": "en",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 52.1,
+      "mean_ms": 0.082
+    },
+    {
+      "method": "contextual",
+      "scope": "prior",
+      "language": "de",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 55.0,
+      "mean_ms": 0.018
+    },
+    {
+      "method": "contextual",
+      "scope": "prior",
+      "language": "en",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 51.4,
+      "mean_ms": 0.018
+    },
+    {
+      "method": "literal",
+      "scope": "none",
+      "language": "de",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 57.7,
+      "mean_ms": 0.014
+    },
+    {
+      "method": "literal",
+      "scope": "none",
+      "language": "en",
+      "outputs": 22,
+      "attempts": 22,
+      "mean_words": 52.4,
+      "mean_ms": 0.016
+    },
+    {
+      "method": "ollama-qwen3-4b",
+      "scope": "none",
+      "language": "de",
+      "outputs": 0,
+      "attempts": 2,
+      "mean_words": null,
+      "mean_ms": 3703.139
+    },
+    {
+      "method": "ollama-qwen3-4b",
+      "scope": "none",
+      "language": "en",
+      "outputs": 0,
+      "attempts": 2,
+      "mean_words": null,
+      "mean_ms": 4479.359
+    },
+    {
+      "method": "ollama-qwen3-4b",
+      "scope": "prior",
+      "language": "de",
+      "outputs": 0,
+      "attempts": 2,
+      "mean_words": null,
+      "mean_ms": 3669.09
+    },
+    {
+      "method": "ollama-qwen3-4b",
+      "scope": "prior",
+      "language": "en",
+      "outputs": 0,
+      "attempts": 2,
+      "mean_words": null,
+      "mean_ms": 3691.374
+    },
+    {
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "language": "de",
+      "outputs": 12,
+      "attempts": 22,
+      "mean_words": 18.8,
+      "mean_ms": 4.449
+    },
+    {
+      "method": "sre-clearspeak",
+      "scope": "none",
+      "language": "en",
+      "outputs": 12,
+      "attempts": 22,
+      "mean_words": 21.1,
+      "mean_ms": 5.011
+    },
+    {
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "language": "de",
+      "outputs": 12,
+      "attempts": 22,
+      "mean_words": 24.2,
+      "mean_ms": 2.974
+    },
+    {
+      "method": "sre-mathspeak",
+      "scope": "none",
+      "language": "en",
+      "outputs": 12,
+      "attempts": 22,
+      "mean_words": 22,
+      "mean_ms": 4.813
+    }
+  ]
+}
