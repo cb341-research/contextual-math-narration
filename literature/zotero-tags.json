@@ -1,0 +1,269 @@
+{
+  "attribution": "🤖 Codex (OpenAI), AI-assigned literature tags, 27 December 2026",
+  "description": "Experiment and reproduction tags indicate relevance, including background literature and consulted tools. They do not imply that every source was executed.",
+  "records": {
+    "volbach2026readaloud": [
+      "experiment: E01 — contextual rules",
+      "experiment: E02 — literal and structural reading",
+      "reproduction: Read-Aloud Math",
+      "topic: contextual narration",
+      "topic: evaluation",
+      "topic: mathematical verbalization",
+      "kind: research"
+    ],
+    "roychowdhury2025intelligibility": [
+      "experiment: E07 — local synthesis",
+      "reproduction: Roychowdhury listening",
+      "topic: speech synthesis",
+      "topic: listening comprehension",
+      "topic: accessibility",
+      "topic: evaluation",
+      "kind: research"
+    ],
+    "hyeon2025mathreader": [
+      "experiment: E02 — literal and structural reading",
+      "experiment: E03 — PDF extraction",
+      "experiment: E07 — local synthesis",
+      "reproduction: MathReader",
+      "topic: PDF extraction",
+      "topic: mathematical verbalization",
+      "topic: speech synthesis",
+      "topic: local models",
+      "kind: research"
+    ],
+    "carlisle2024intent": [
+      "experiment: E01 — contextual rules",
+      "experiment: E02 — literal and structural reading",
+      "reproduction: MathML author intent",
+      "topic: author intent",
+      "topic: symbol disambiguation",
+      "topic: accessibility",
+      "kind: research"
+    ],
+    "alexeeva2020mathalign": [
+      "experiment: E01 — contextual rules",
+      "reproduction: MathAlign",
+      "topic: identifier linking",
+      "topic: symbol disambiguation",
+      "topic: contextual narration",
+      "kind: research"
+    ],
+    "joice2025carmen": [
+      "experiment: E01 — contextual rules",
+      "experiment: E03 — PDF extraction",
+      "reproduction: CARMEN",
+      "topic: contextual narration",
+      "topic: PDF extraction",
+      "topic: mathematical verbalization",
+      "kind: research"
+    ],
+    "li2026formulaspeech": [
+      "experiment: E02 — literal and structural reading",
+      "experiment: E07 — local synthesis",
+      "reproduction: Formula-Speech",
+      "topic: speech synthesis",
+      "topic: mathematical verbalization",
+      "topic: evaluation",
+      "kind: research"
+    ],
+    "frankel2016clearspeak": [
+      "experiment: E02 — literal and structural reading",
+      "experiment: E07 — local synthesis",
+      "reproduction: ClearSpeak evaluation",
+      "topic: accessibility",
+      "topic: listening comprehension",
+      "topic: evaluation",
+      "kind: research"
+    ],
+    "asakura2024disambiguation": [
+      "experiment: E01 — contextual rules",
+      "experiment: E05 — local model",
+      "reproduction: MathAlign",
+      "topic: identifier linking",
+      "topic: symbol disambiguation",
+      "topic: contextual narration",
+      "kind: research"
+    ],
+    "bengl2026proofs": [
+      "experiment: E01 — contextual rules",
+      "experiment: E02 — literal and structural reading",
+      "reproduction: Proof informalization",
+      "topic: proof narration",
+      "topic: scope and binding",
+      "topic: mathematical verbalization",
+      "kind: corpus source"
+    ],
+    "ginosar2021lineare": [
+      "experiment: E01 — contextual rules",
+      "experiment: E02 — literal and structural reading",
+      "topic: linear algebra",
+      "topic: scope and binding",
+      "topic: symbol disambiguation",
+      "kind: corpus source"
+    ],
+    "hattori2025informalization": [
+      "experiment: E01 — contextual rules",
+      "reproduction: Proof informalization",
+      "topic: proof narration",
+      "topic: scope and binding",
+      "topic: evaluation",
+      "kind: research"
+    ],
+    "meadows2023mathnlp": [
+      "experiment: E01 — contextual rules",
+      "experiment: E05 — local model",
+      "topic: mathematical NLP",
+      "topic: identifier linking",
+      "topic: proof narration",
+      "kind: research"
+    ],
+    "stapleton2020codesumm": [
+      "experiment: E01 — contextual rules",
+      "experiment: E07 — local synthesis",
+      "reproduction: ClearSpeak evaluation",
+      "reproduction: Roychowdhury listening",
+      "topic: evaluation",
+      "topic: listening comprehension",
+      "topic: code narration",
+      "kind: research"
+    ],
+    "sre416": [
+      "experiment: E02 — literal and structural reading",
+      "reproduction: Speech Rule Engine",
+      "reproduction: MathML author intent",
+      "topic: mathematical verbalization",
+      "topic: accessibility",
+      "topic: bilingual narration",
+      "kind: software"
+    ],
+    "mathjax322": [
+      "experiment: E02 — literal and structural reading",
+      "reproduction: Speech Rule Engine",
+      "reproduction: MathML author intent",
+      "topic: mathematical verbalization",
+      "topic: author intent",
+      "kind: software"
+    ],
+    "ievlev2026ttsformath": [
+      "experiment: E01 — contextual rules",
+      "experiment: E04 — existing plugin",
+      "reproduction: TTS for Math",
+      "topic: Zotero integration",
+      "topic: contextual narration",
+      "topic: bilingual narration",
+      "kind: software"
+    ],
+    "zotero10011": [
+      "experiment: E03 — PDF extraction",
+      "experiment: E04 — existing plugin",
+      "reproduction: TTS for Math",
+      "topic: Zotero integration",
+      "topic: accessibility",
+      "topic: PDF extraction",
+      "kind: software"
+    ],
+    "kokoro82m2025": [
+      "experiment: E07 — local synthesis",
+      "topic: speech synthesis",
+      "topic: local models",
+      "topic: bilingual narration",
+      "kind: model"
+    ],
+    "kokororeader": [
+      "experiment: E04 — existing plugin",
+      "experiment: E07 — local synthesis",
+      "topic: Zotero integration",
+      "topic: speech synthesis",
+      "topic: local models",
+      "kind: software"
+    ],
+    "zoteroopenreader": [
+      "experiment: E04 — existing plugin",
+      "experiment: E07 — local synthesis",
+      "topic: Zotero integration",
+      "topic: speech synthesis",
+      "kind: software"
+    ],
+    "ollama04014": [
+      "experiment: E05 — local model",
+      "experiment: E06 — raw recovery",
+      "reproduction: Qwen3 via Ollama",
+      "topic: local models",
+      "topic: contextual narration",
+      "kind: software"
+    ],
+    "qwen2025qwen3_4b": [
+      "experiment: E05 — local model",
+      "experiment: E06 — raw recovery",
+      "reproduction: Qwen3 via Ollama",
+      "topic: local models",
+      "topic: symbol disambiguation",
+      "topic: contextual narration",
+      "kind: model"
+    ],
+    "typst0150": [
+      "experiment: E03 — PDF extraction",
+      "reproduction: PDF extraction",
+      "topic: PDF extraction",
+      "topic: mathematical verbalization",
+      "kind: software"
+    ],
+    "poppler26020": [
+      "experiment: E03 — PDF extraction",
+      "reproduction: PDF extraction",
+      "topic: PDF extraction",
+      "topic: Zotero integration",
+      "kind: software"
+    ],
+    "mathcat072": [
+      "experiment: E01 — contextual rules",
+      "experiment: E02 — literal and structural reading",
+      "reproduction: MathML author intent",
+      "topic: author intent",
+      "topic: accessibility",
+      "topic: bilingual narration",
+      "kind: software"
+    ],
+    "volbach2026corpus": [
+      "experiment: E01 — contextual rules",
+      "experiment: E02 — literal and structural reading",
+      "reproduction: Read-Aloud Math",
+      "topic: contextual narration",
+      "topic: evaluation",
+      "topic: mathematical verbalization",
+      "kind: dataset"
+    ],
+    "automates2020evaluator": [
+      "experiment: E01 — contextual rules",
+      "reproduction: MathAlign",
+      "topic: identifier linking",
+      "topic: evaluation",
+      "topic: symbol disambiguation",
+      "kind: source code"
+    ],
+    "faist2021pylatexenc": [
+      "experiment: E02 — literal and structural reading",
+      "experiment: E03 — PDF extraction",
+      "reproduction: CARMEN",
+      "topic: PDF extraction",
+      "topic: mathematical verbalization",
+      "kind: software"
+    ],
+    "mathreader_t5_checkpoint": [
+      "experiment: E02 — literal and structural reading",
+      "experiment: E05 — local model",
+      "reproduction: MathReader",
+      "topic: local models",
+      "topic: mathematical verbalization",
+      "kind: model"
+    ],
+    "formulaspeech_source": [
+      "experiment: E02 — literal and structural reading",
+      "experiment: E07 — local synthesis",
+      "reproduction: Formula-Speech",
+      "topic: speech synthesis",
+      "topic: evaluation",
+      "kind: source code"
+    ]
+  }
+}

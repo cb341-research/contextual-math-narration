@@ -58,6 +58,20 @@ for record in manifest["records"]:
     assert record["annotation_item_key"], record["citation_key"]
 print(f"Validated high-level reading-note coverage for {len(reading_notes)} Zotero records.")
 
+# Zotero tags link every reference to a project experiment and research topic.
+project_tags = json.loads((root / "literature/zotero-tags.json").read_text())["records"]
+assert set(project_tags) == set(citation_keys), "Tag coverage differs from bibliography"
+for record in manifest["records"]:
+    key = record["citation_key"]
+    tags = project_tags[key]
+    assert len(tags) == len(set(tags)), key
+    assert all(any(tag.startswith(prefix) for tag in tags) for prefix in ("experiment: ", "topic: ", "kind: ")), key
+    assert record["project_tag_status"] == "verified project tags", key
+    assert record["project_tag_count"] == len(tags), key
+assert manifest["tag_assignment_count"] == sum(map(len, project_tags.values()))
+assert manifest["unique_project_tag_count"] == len({tag for values in project_tags.values() for tag in values})
+print(f"Validated {manifest['tag_assignment_count']} Zotero tag assignments.")
+
 
 # The author-intent experiment has its own input fixtures and recorded outputs.
 intent_dir = root / "reproductions/mathml-intent"

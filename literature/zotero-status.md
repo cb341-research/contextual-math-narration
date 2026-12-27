@@ -18,6 +18,7 @@ Expand the project hierarchy in Zotero and select **Literature**. The umbrella c
 | Bibliographic records | 31 |
 | AI-marked research child notes | 31 |
 | Structured high-level reading sections | 31 |
+| Project tag assignments (44 distinct labels) | 201 |
 | Public full-text URL attachments | 14 |
 | Locally stored, hash-verified PDFs | 14 |
 | Actual page-positioned AI-marked PDF highlights | 40 |
@@ -29,6 +30,19 @@ All records and attachments were independently checked through Zotero 10.0.11’
 Expand any of the 31 literature items and open its existing research child note. Each note starts with a 🤖 Codex (OpenAI) reading summary containing the central question, approach, findings, relevance to contextual narration, and limitations and local reproduction status. This covers papers, corpus sources, software, models and datasets. The existing source-specific note follows the summary.
 
 All 31 summaries and the original note text were verified by reading the updated Zotero items through the local API. The [structured note source](zotero-high-level-notes.json) contains the same summaries for repository-based access, and the [manifest](zotero-manifest.json) records their verification status.
+
+## Find literature by tags
+
+Select **Literature** and filter with Zotero's tag selector. Each bibliographic item has tags drawn from four groups.
+
+| Tag prefix | Purpose | Example |
+| --- | --- | --- |
+| `experiment:` | Relevance to the numbered [experiment register](../docs/experiments/README.md) | `experiment: E01 — contextual rules` |
+| `reproduction:` | Relevance to one of the [reproduction studies](../reproductions/README.md) | `reproduction: MathReader` |
+| `topic:` | Research concepts and techniques | `topic: symbol disambiguation` |
+| `kind:` | Resource type | `kind: research` |
+
+Tags express relevance, encompassing background literature and consulted tools as well as executed components. All 201 assignments across the 31 bibliographic items were read back and verified via the local API. The [tag mapping](zotero-tags.json) lists all assignments. The reproduction status of individual sources is described in their reading notes.
 
 ## Stored PDFs and annotations
 
