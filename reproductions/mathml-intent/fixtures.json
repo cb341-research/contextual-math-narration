@@ -1,0 +1,30 @@
+{
+  "attribution": "Codex (OpenAI), AI author; original fixtures modeled on paper \u00a72.1 Figure 2 and project cases c04\u2013c07",
+  "cases": [
+    {
+      "id": "unannotated",
+      "expected_meaning": "ambiguous",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math>"
+    },
+    {
+      "id": "cardinality",
+      "expected_meaning": "cardinality",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow intent=\"cardinality($contents)\"><mo>|</mo><mi arg=\"contents\">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math>"
+    },
+    {
+      "id": "determinant",
+      "expected_meaning": "determinant",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow intent=\"determinant($contents)\"><mo>|</mo><mi arg=\"contents\">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math>"
+    },
+    {
+      "id": "absolute-value",
+      "expected_meaning": "absolute-value",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow intent=\"absolute-value($contents)\"><mo>|</mo><mi arg=\"contents\">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math>"
+    },
+    {
+      "id": "invalid-reference",
+      "expected_meaning": "ignore invalid intent",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mrow intent=\"determinant($missing)\"><mo>|</mo><mi arg=\"contents\">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math>"
+    }
+  ]
+}

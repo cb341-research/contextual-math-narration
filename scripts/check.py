@@ -44,3 +44,14 @@ assert len(citation_keys) == len(set(citation_keys)), "Duplicate BibTeX citation
 assert len(manifest_keys) == len(set(manifest_keys)), "Duplicate manifest citation keys"
 assert set(citation_keys) == set(manifest_keys), "BibTeX and Zotero manifest keys differ"
 print(f"Validated {len(citation_keys)} bibliography and Zotero manifest keys.")
+
+
+# The author-intent experiment has its own input fixtures and recorded outputs.
+intent_dir = root / "reproductions/mathml-intent"
+intent_cases = json.loads((intent_dir / "fixtures.json").read_text())["cases"]
+intent_ids = {c["id"] for c in intent_cases}
+for engine, count in (("mathcat", 20), ("sre", 14)):
+    report = json.loads((intent_dir / f"{engine}-results.json").read_text())
+    assert len(report["results"]) == count, engine
+    assert all(r["case_id"] in intent_ids and r["status"] == "ok" and r["transcript"] for r in report["results"]), engine
+print("Validated 34 author-intent and ClearSpeak preference attempts.")

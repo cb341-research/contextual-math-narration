@@ -1,7 +1,7 @@
 # Codex (OpenAI), AI author
 PYTHON ?= python3
 TYPST ?= typst
-.PHONY: all setup check benchmark summary demo audio report figures run
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -10,6 +10,12 @@ benchmark:
 	$(MAKE) summary
 summary:
 	$(PYTHON) scripts/summarize.py
+intent-probe:
+	node reproductions/mathml-intent/run-sre.cjs > reproductions/mathml-intent/sre-results.json
+	cargo build --locked --manifest-path reproductions/mathml-intent/mathcat/Cargo.toml
+	$(PYTHON) reproductions/mathml-intent/run-mathcat.py
+	$(PYTHON) reproductions/mathml-intent/build-demo.py
+
 figures: summary
 	pdftoppm -f 1 -l 1 -r 144 -png -singlefile reproductions/pdf-extraction/sample.pdf reproductions/pdf-extraction/sample-preview
 

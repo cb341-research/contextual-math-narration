@@ -1,0 +1,161 @@
+{
+  "attribution": "Codex (OpenAI), AI author",
+  "runtime": "v25.9.0",
+  "version": "4.1.6",
+  "results": [
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "default",
+      "case_id": "unannotated",
+      "setup_ms": 57.738583000000006,
+      "transcript": "the absolute value of A equals 3",
+      "elapsed_ms": 17.173333999999983,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "default",
+      "case_id": "cardinality",
+      "setup_ms": 57.738583000000006,
+      "transcript": "the absolute value of A equals 3",
+      "elapsed_ms": 3.2442500000000223,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "default",
+      "case_id": "determinant",
+      "setup_ms": 57.738583000000006,
+      "transcript": "the absolute value of A equals 3",
+      "elapsed_ms": 2.401124999999979,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "default",
+      "case_id": "absolute-value",
+      "setup_ms": 57.738583000000006,
+      "transcript": "the absolute value of A equals 3",
+      "elapsed_ms": 1.8860409999999774,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "default",
+      "case_id": "invalid-reference",
+      "setup_ms": 57.738583000000006,
+      "transcript": "the absolute value of A equals 3",
+      "elapsed_ms": 2.1935420000000363,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "AbsoluteValue_Cardinality",
+      "case_id": "unannotated",
+      "setup_ms": 0.11812500000002046,
+      "transcript": "the cardinality of A equals 3",
+      "elapsed_ms": 2.2278330000000324,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "en",
+      "style": "AbsoluteValue_Determinant",
+      "case_id": "unannotated",
+      "setup_ms": 0.125,
+      "transcript": "the determinant of A equals 3",
+      "elapsed_ms": 6.315874999999949,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "default",
+      "case_id": "unannotated",
+      "setup_ms": 28.62620800000002,
+      "transcript": "der Betrag von A ist gleich 3",
+      "elapsed_ms": 3.1007920000000126,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "default",
+      "case_id": "cardinality",
+      "setup_ms": 28.62620800000002,
+      "transcript": "der Betrag von A ist gleich 3",
+      "elapsed_ms": 3.622666000000038,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "default",
+      "case_id": "determinant",
+      "setup_ms": 28.62620800000002,
+      "transcript": "der Betrag von A ist gleich 3",
+      "elapsed_ms": 4.092167000000018,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "default",
+      "case_id": "absolute-value",
+      "setup_ms": 28.62620800000002,
+      "transcript": "der Betrag von A ist gleich 3",
+      "elapsed_ms": 3.2945000000000277,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "default",
+      "case_id": "invalid-reference",
+      "setup_ms": 28.62620800000002,
+      "transcript": "der Betrag von A ist gleich 3",
+      "elapsed_ms": 9.706875000000025,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "AbsoluteValue_Cardinality",
+      "case_id": "unannotated",
+      "setup_ms": 0.12112500000000637,
+      "transcript": "die Mächtigkeit der Menge A ist gleich 3",
+      "elapsed_ms": 1.4799580000000105,
+      "status": "ok"
+    },
+    {
+      "engine": "sre",
+      "version": "4.1.6",
+      "language": "de",
+      "style": "AbsoluteValue_Determinant",
+      "case_id": "unannotated",
+      "setup_ms": 0.049915999999996075,
+      "transcript": "die Determinante von A ist gleich 3",
+      "elapsed_ms": 1.2916250000000105,
+      "status": "ok"
+    }
+  ]
+}

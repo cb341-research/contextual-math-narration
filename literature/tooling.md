@@ -10,6 +10,7 @@ The [project BibTeX bibliography](../references.bib) includes the following soft
 | --- | --- | --- |
 | [Speech Rule Engine](../reproductions/speech-rule-engine/README.md) | `sre416` | Executed 4.1.6 |
 | [MathJax](../reproductions/speech-rule-engine/README.md) | `mathjax322` | Executed 3.2.2 |
+| [MathCAT](../reproductions/mathml-intent/README.md) | `mathcat072` | Executed Rust crate 0.7.2 |
 | [Typst](https://github.com/typst/typst) | `typst0150` | Executed 0.15.0 |
 | [Poppler](https://poppler.freedesktop.org/) | `poppler26020` | Executed 26.02.0 |
 | [Ollama](../reproductions/ollama-qwen3/README.md) | `ollama04014` | Executed 0.40.14 |

@@ -7,6 +7,7 @@ Each subdirectory records a specific system or research method, its relevance to
 | Experiment | Scope | Result |
 | --- | --- | --- |
 | [Speech Rule Engine + MathJax](speech-rule-engine/README.md) | Standalone LaTeX to MathML to spoken transcript, English and German. | 48 completed and 40 unsupported attempts. Context-independent interpretation errors found. |
+| [MathML author intent](mathml-intent/README.md) | Pinned MathCAT 0.7.2 versus SRE 4.1.6, same glyphs with author intent metadata. | 20 MathCAT and 14 SRE outputs. Explicit annotation and preference behavior measured. |
 | [PDF extraction](pdf-extraction/README.md) | Original one-page PDF, three Poppler extraction modes. | Quantifier and direct-sum glyphs survived, nested fraction structure was flattened. |
 | [Qwen3 via Ollama](ollama-qwen3/README.md) | Two ambiguous-bar cases in two languages and context conditions. | Eight initial attempts plus eight separate recovery attempts; no clean playback-ready transcripts. |
 | [TTS for Math](tts-for-math/README.md) | Pinned upstream lexical component, 11 expression probes per language. | Five English outputs, six English deferrals and 11 German deferrals to a later processing stage. |

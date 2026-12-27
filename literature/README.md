@@ -4,12 +4,12 @@ This reading guide connects contextual mathematical narration with formula acces
 
 ## Where to start
 
-- **Meaning and context:** Carlisle et al. describe author intent in MathML. MathAlign and intra-document disambiguation research address linking notation to earlier definitions.
+- **Meaning and context:** Carlisle et al. describe author intent in MathML; see the [local MathCAT and SRE test](../reproductions/mathml-intent/README.md). MathAlign and intra-document disambiguation research address linking notation to earlier definitions.
 - **Formula narration and accessibility:** Read-Aloud Math compares simple and extended transcriptions. Roychowdhury et al. and ClearSpeak evaluation studies examine listener comprehension and speech clarity.
 - **Document pipelines:** MathReader and Formula-Speech address formula-to-speech generation. Their distinction between extraction, verbalization and audio is important for this project.
 - **Software integration:** Read [Tooling and Zotero](tooling.md) for Speech Rule Engine, Kokoro, native Read Aloud and the existing TTS for Math plugin. See [Reproductions](../reproductions/README.md) for the local experiments and planned replications.
 
-Download the [BibTeX bibliography](../references.bib) containing 14 research and corpus-source records and 11 software/model records. The [Zotero status](zotero-status.md) and [import manifest](zotero-manifest.json) document collection access and bibliographic import provenance.
+Download the [BibTeX bibliography](../references.bib) containing 14 research and corpus-source records and 12 software/model records. The [Zotero status](zotero-status.md) and [import manifest](zotero-manifest.json) document collection access and bibliographic import provenance.
 
 ## Source map
 

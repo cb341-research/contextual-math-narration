@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MathML author intent comparison</title><link rel="icon" href="../../demos/favicon.svg">
+<link rel="stylesheet" href="../../demos/style.css"></head><body>
+<header><h1>MathML author intent</h1><p>One visible expression, several explicitly annotated meanings.</p>
+<nav><a href="README.md">Experiment notes</a><a href="../../demos/index.html">Main demo</a></nav></header>
+<p>Both speech engines receive the same glyphs. The annotation changes the intended mathematical reading.</p>
+<section class="panel"><h2>English</h2><div class="table-wrap"><table><thead><tr><th>Intent / visual input</th><th>MathCAT ClearSpeak</th><th>MathCAT SimpleSpeak</th><th>SRE ClearSpeak default</th></tr></thead><tbody>
+<tr><th>unannotated<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>determinant of  cap eigh, is equal to 3</td>
+<td>determinant of  cap eigh, is equal to 3</td>
+<td>the absolute value of A equals 3</td>
+</tr>
+<tr><th>cardinality<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="cardinality($contents)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;cardinality($contents)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>cardinality of  cap eigh, is equal to 3</td>
+<td>cardinality of  cap eigh, is equal to 3</td>
+<td>the absolute value of A equals 3</td>
+</tr>
+<tr><th>determinant<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="determinant($contents)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;determinant($contents)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>determinant of  cap eigh, is equal to 3</td>
+<td>determinant of  cap eigh, is equal to 3</td>
+<td>the absolute value of A equals 3</td>
+</tr>
+<tr><th>absolute-value<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="absolute-value($contents)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;absolute-value($contents)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>the absolute value of  cap eigh; is equal to 3</td>
+<td>the absolute value of  cap eigh, is equal to 3</td>
+<td>the absolute value of A equals 3</td>
+</tr>
+<tr><th>invalid-reference<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="determinant($missing)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;determinant($missing)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>determinant of  cap eigh, is equal to 3</td>
+<td>determinant of  cap eigh, is equal to 3</td>
+<td>the absolute value of A equals 3</td>
+</tr>
+</tbody></table></div><h3>Native ClearSpeak preferences on the unannotated expression</h3><dl>
+<dt>AbsoluteValue_Cardinality</dt><dd>the cardinality of A equals 3</dd>
+<dt>AbsoluteValue_Determinant</dt><dd>the determinant of A equals 3</dd>
+</dl></section>
+<section class="panel"><h2>German</h2><div class="table-wrap"><table><thead><tr><th>Intent / visual input</th><th>MathCAT ClearSpeak</th><th>MathCAT SimpleSpeak</th><th>SRE ClearSpeak default</th></tr></thead><tbody>
+<tr><th>unannotated<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>determinante von  groß a, ist gleich 3</td>
+<td>determinante von  groß a, ist gleich 3</td>
+<td>der Betrag von A ist gleich 3</td>
+</tr>
+<tr><th>cardinality<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="cardinality($contents)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;cardinality($contents)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>cardinality von  groß a, ist gleich 3</td>
+<td>cardinality von  groß a, ist gleich 3</td>
+<td>der Betrag von A ist gleich 3</td>
+</tr>
+<tr><th>determinant<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="determinant($contents)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;determinant($contents)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>determinante von  groß a, ist gleich 3</td>
+<td>determinante von  groß a, ist gleich 3</td>
+<td>der Betrag von A ist gleich 3</td>
+</tr>
+<tr><th>absolute-value<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="absolute-value($contents)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;absolute-value($contents)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>der Betrag von  groß a; ist gleich 3</td>
+<td>der absolute wert von  groß a, ist gleich 3</td>
+<td>der Betrag von A ist gleich 3</td>
+</tr>
+<tr><th>invalid-reference<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow intent="determinant($missing)"><mo>|</mo><mi arg="contents">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></mrow></math></p><details><summary>MathML source</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot;&gt;&lt;mrow&gt;&lt;mrow intent=&quot;determinant($missing)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;contents&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/math&gt;</pre></details></th>
+<td>determinante von  groß a, ist gleich 3</td>
+<td>determinante von  groß a, ist gleich 3</td>
+<td>der Betrag von A ist gleich 3</td>
+</tr>
+</tbody></table></div><h3>Native ClearSpeak preferences on the unannotated expression</h3><dl>
+<dt>AbsoluteValue_Cardinality</dt><dd>die Mächtigkeit der Menge A ist gleich 3</dd>
+<dt>AbsoluteValue_Determinant</dt><dd>die Determinante von A ist gleich 3</dd>
+</dl></section>
+<footer>🤖 AI author: Codex (OpenAI). All transcripts are recorded engine outputs; see the experiment README for provenance, versions and limitations.</footer></body></html>
