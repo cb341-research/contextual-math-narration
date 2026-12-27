@@ -20,6 +20,10 @@ flowchart LR
 
 An extraction error can propagate into a spoken mathematical claim, even if the verbalizer and synthesis are otherwise working. Separating the stages provides evidence about where errors originate.
 
+## Experiment register
+
+The [structured experiment register](experiments/README.md) links each completed investigation to its research question, design, observations, limitations and follow-up decision. The [experiment record template](experiments/template.md) is intended for planning future delegated work and reviewing scientific conclusions.
+
 ## Follow the evidence
 
 - [Corpus](../corpus/README.md) defines the cases, reference reading levels and context conditions.
