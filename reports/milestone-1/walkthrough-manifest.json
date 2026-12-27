@@ -20,48 +20,53 @@
   ],
   "slide_timings": [
     {
-      "title": "Milestone 1 | Contextual mathematical narration",
+      "title": "01 / The question",
       "start_seconds": 0.0,
-      "duration_seconds": 29.1924375
+      "duration_seconds": 13.033333333333333
     },
     {
-      "title": "One expression, four readings",
-      "start_seconds": 29.1924375,
-      "duration_seconds": 23.551666666666666
+      "title": "02 / The experiment",
+      "start_seconds": 13.033333333333333,
+      "duration_seconds": 12.476145833333332
     },
     {
-      "title": "Coverage is different from semantic quality",
-      "start_seconds": 52.744104166666666,
-      "duration_seconds": 21.010395833333327
+      "title": "03 / What the numbers say",
+      "start_seconds": 25.509479166666665,
+      "duration_seconds": 13.99304166666667
     },
     {
-      "title": "Evidence from real components",
-      "start_seconds": 73.7545,
-      "duration_seconds": 21.034750000000003
+      "title": "04 / Where it breaks",
+      "start_seconds": 39.502520833333335,
+      "duration_seconds": 13.421458333333334
     },
     {
-      "title": "What is unresolved",
-      "start_seconds": 94.78925,
-      "duration_seconds": 24.74458333333334
+      "title": "05 / Extraction risk",
+      "start_seconds": 52.92397916666667,
+      "duration_seconds": 13.50910416666666
     },
     {
-      "title": "First software wedge",
-      "start_seconds": 119.53383333333333,
-      "duration_seconds": 23.09352083333333
+      "title": "06 / Reusable building blocks",
+      "start_seconds": 66.43308333333333,
+      "duration_seconds": 14.474395833333332
     },
     {
-      "title": "Real local audio | Corpus case c01",
-      "start_seconds": 142.62735416666666,
-      "duration_seconds": 19.327208333333346
+      "title": "07 / Hear the result",
+      "start_seconds": 80.90747916666666,
+      "duration_seconds": 18.475125000000006
     },
     {
-      "title": "Next milestone | Evidence before expansion",
-      "start_seconds": 161.9545625,
-      "duration_seconds": 24.68845833333333
+      "title": "08 / Software direction",
+      "start_seconds": 99.38260416666667,
+      "duration_seconds": 13.935812499999997
+    },
+    {
+      "title": "09 / The milestone decision",
+      "start_seconds": 113.31841666666666,
+      "duration_seconds": 16.952062499999997
     }
   ],
-  "caption_count": 32,
-  "duration_seconds": 186.643,
+  "caption_count": 29,
+  "duration_seconds": 130.27,
   "resolution": [
     1920,
     1080
@@ -80,6 +85,7 @@
       "codec_name": "mov_text"
     }
   ],
-  "video_sha256": "32f6322a4d8d2f8c12dbc804462811f993daf7e8abf1c7a0e82ef1b3a3835b21",
-  "subtitle_sha256": "373a93628a9895c749d21dafbec78b9f419d692fcff6f1ab7dbbfbf4b31914e0"
+  "video_sha256": "44f4fc9bb9e3750ce8f5a2a83681f3519b1fa97b9a783880675a87f06ccf7395",
+  "subtitle_sha256": "c6bd040c028de677d572404c6be89a2d9844738681565782cb64003ea4149ec3",
+  "slides_pdf_sha256": "eadbbe60251689f436f23462e818d7aca06ab8edd58abcc1d27b47da9b572f66"
 }

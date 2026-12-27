@@ -79,8 +79,9 @@ def main():
     review = json.loads((OUT / "review.json").read_text())
     with tempfile.TemporaryDirectory(prefix="milestone-video-") as tmp:
         folder = Path(tmp)
-        slides = folder / "slides.pdf"
-        run("typst", "compile", "--root", ROOT, OUT / "walkthrough.typ", slides)
+        slides = OUT / "walkthrough.pdf"
+        run("typst", "compile", "--root", ROOT, "--creation-timestamp",
+            review["source_revision_epoch"], OUT / "walkthrough.typ", slides)
         run("pdftoppm", "-r", 160, "-png", slides, folder / "slide")
         frames = sorted(folder.glob("slide-*.png"), key=lambda p: int(p.stem.split("-")[-1]))
         assert len(frames) == len(review["video"]), "Slide count must match the narration storyboard"
@@ -98,7 +99,8 @@ def main():
                 chunk = speech(sentence, folder, f"{i}-{n}", args.voice)
                 begin = seconds(audio_sequence)
                 audio_sequence.extend(chunk)
-                captions.append((begin, seconds(audio_sequence), sentence))
+                caption = f"[AI narration: Codex (OpenAI)] {sentence}" if i == 0 and n == 0 else sentence
+                captions.append((begin, seconds(audio_sequence), caption))
                 audio_sequence.extend(silence(SILENCE))
             for n, example in enumerate(slide.get("audio_examples", [])):
                 path = ROOT / example["path"]
@@ -156,6 +158,7 @@ def main():
             "streams": [{k: stream[k] for k in ("codec_type", "codec_name")} for stream in probe["streams"]],
             "video_sha256": hashlib.sha256(video.read_bytes()).hexdigest(),
             "subtitle_sha256": hashlib.sha256(srt.read_bytes()).hexdigest(),
+            "slides_pdf_sha256": hashlib.sha256(slides.read_bytes()).hexdigest(),
         }
         (OUT / "walkthrough-manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
         print(f"Verified video: {duration:.1f}s, {video.stat().st_size / 1_000_000:.2f} MB, {len(captions)} caption segments")

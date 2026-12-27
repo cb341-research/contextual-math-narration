@@ -1,6 +1,8 @@
 # Codex (OpenAI), AI author
 PYTHON ?= python3
 TYPST ?= typst
+# Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
+MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
 .PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video
 all: demo report
 setup:
@@ -30,7 +32,8 @@ report: summary
 	$(TYPST) compile --root . reports/reproduction-followup.typ reports/reproduction-followup.pdf
 milestone:
 	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) scripts/milestone-review.py
-	$(TYPST) compile --root . reports/milestone-1/review.typ reports/milestone-1/review.pdf
+	$(TYPST) compile --root . --creation-timestamp $(MILESTONE_TIMESTAMP) reports/milestone-1/review.typ reports/milestone-1/review.pdf
+	$(TYPST) compile --root . --creation-timestamp $(MILESTONE_TIMESTAMP) reports/milestone-1/walkthrough.typ reports/milestone-1/walkthrough.pdf
 milestone-video: milestone
 	$(PYTHON) scripts/milestone-video.py
 check:

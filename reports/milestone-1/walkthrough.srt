@@ -1,164 +1,137 @@
 1
-00:00:00,450 --> 00:00:06,636
-This milestone review was authored by Codex, OpenAI,
-with research direction from Dani Bengl.
+00:00:00,450 --> 00:00:05,480
+[AI narration: Codex (OpenAI)] Vertical bar, capital
+A, vertical bar, equal sign, three.
 
 2
-00:00:06,986 --> 00:00:16,207
-Milestone one establishes a useful research
-direction: an inspectable, context-aware
-mathematical transcript, followed by local speech.
+00:00:05,830 --> 00:00:09,316
+Is A a finite set, a matrix, or a real number?
 
 3
-00:00:16,557 --> 00:00:23,920
-We have twenty-two bilingual cases, two hundred and
-seventy-two recorded attempts, and a populated
-literature library.
+00:00:09,666 --> 00:00:12,183
+The earlier definition tells us how to read it.
 
 4
-00:00:24,270 --> 00:00:28,342
-The next decision is a focused prototype with
-independent validation.
+00:00:13,483 --> 00:00:17,317
+Default ClearSpeak says absolute value for all four
+cases.
 
 5
-00:00:29,642 --> 00:00:36,896
-These actual contextual outputs show how identical
-bars can mean cardinality, determinant, or absolute
-value.
+00:00:17,667 --> 00:00:24,659
+Our controlled contextual rules select the three
+intended meanings and explicitly signal uncertainty
+when A is undefined.
 
 6
-00:00:37,246 --> 00:00:40,692
-The missing-context case explicitly retains
-ambiguity.
+00:00:25,959 --> 00:00:30,522
+Prior context improves all thirteen narrow lexical
+probes in each language.
 
 7
-00:00:41,042 --> 00:00:47,460
-The literal baseline reads vertical bar, capital A,
-vertical bar, equal sign, three.
+00:00:30,872 --> 00:00:35,809
+But eighty-eight of one hundred thirty-two outputs
+rely on literal or structural fallback.
 
 8
-00:00:47,810 --> 00:00:51,894
-The controlled comparison demonstrates why earlier
-definitions can matter.
+00:00:36,159 --> 00:00:38,653
+The generalization question is still open.
 
 9
-00:00:53,194 --> 00:00:55,087
-There is an important coverage gap.
+00:00:39,953 --> 00:00:42,219
+Read this actual adversarial result.
 
 10
-00:00:55,437 --> 00:01:00,815
-Eighty-eight of one hundred thirty-two contextual
-attempts used literal or structural fallback.
+00:00:42,569 --> 00:00:45,191
+The earlier text defines something about B.
 
 11
-00:01:01,165 --> 00:01:09,766
-The targeted lexical probes improved with prior
-context, but these were development examples, and
-all sixty proof-group attempts fell back.
+00:00:45,541 --> 00:00:48,168
+Our rule incorrectly says determinant of A.
 
 12
-00:01:10,116 --> 00:01:12,904
-We still need independent semantic evaluation.
+00:00:48,518 --> 00:00:52,074
+A real resolver must attach evidence to the right
+symbol and scope.
 
 13
-00:01:14,204 --> 00:01:18,723
-Math CAT and Speech Rule Engine can render supplied
-intentions or preferences.
+00:00:53,374 --> 00:00:56,483
+The source contains a fraction inside another
+fraction.
 
 14
-00:01:19,073 --> 00:01:23,883
-A real Lean trace gives nineteen proof states with
-twelve successful scope checks.
+00:00:56,833 --> 00:01:01,678
+All three tested text extraction modes lose explicit
+fraction separators.
 
 15
-00:01:24,233 --> 00:01:30,851
-PDF extraction loses grouping in the test fixture,
-and a word error metric can miss removed vertical
-bars.
+00:01:02,028 --> 00:01:05,583
+Retain structured source or flag the loss before
+verbalizing.
 
 16
-00:01:31,201 --> 00:01:33,939
-Preserve structure and check meaning at each stage.
+00:01:06,883 --> 00:01:10,497
+Explicit math intent works in the tested speech
+engines.
 
 17
-00:01:35,239 --> 00:01:39,939
-Five new adversarial probes expose limitations in
-the current context rules.
+00:01:10,847 --> 00:01:13,892
+Lean gives us actual proof states and scope
+evidence.
 
 18
-00:01:40,289 --> 00:01:45,434
-One mentions a determinant of B, but the reader
-incorrectly chooses determinant for A.
+00:01:14,242 --> 00:01:17,019
+Local synthesis produces playable audio.
 
 19
-00:01:45,784 --> 00:01:49,050
-Another introduces an unsupported projection
-assumption.
+00:01:17,369 --> 00:01:20,057
+Each component can be tested independently.
 
 20
-00:01:49,400 --> 00:01:54,245
-A rebinding example correctly signals uncertainty
-but misses the current definition.
+00:01:21,357 --> 00:01:25,757
+Here are the actual local reference recordings for a
+projection's kernel and image.
 
 21
-00:01:54,595 --> 00:01:58,684
-Local-model integration and human understanding are
-also unvalidated.
+00:01:26,107 --> 00:01:28,026
+English first, then German.
 
 22
-00:01:59,984 --> 00:02:05,849
-Use an isolated Zotero developer profile and
-investigate the existing T T S for Math plugin.
-
-23
-00:02:06,199 --> 00:02:09,880
-Start from a selected paragraph and verified earlier
-spans.
-
-24
-00:02:10,230 --> 00:02:14,029
-Make an editable transcript with evidence and
-explicit uncertainty.
-
-25
-00:02:14,379 --> 00:02:21,777
-Reuse established speech components where they fit,
-then verify local playback, cancellation and cache
-invalidation.
-
-26
-00:02:23,077 --> 00:02:30,598
-These two short recorded reference readings
-demonstrate the existing local synthesis path, first
-English, then German.
-
-27
-00:02:30,948 --> 00:02:35,590
+00:01:28,376 --> 00:01:33,018
 The vector space decomposes as the direct sum of the
 projection's kernel and image.
 
-28
-00:02:36,190 --> 00:02:40,855
+23
+00:01:33,618 --> 00:01:38,283
 Der Vektorraum zerfällt in die direkte Summe von
 Kern und Bild der Projektion.
 
+24
+00:01:39,833 --> 00:01:41,282
+This is the proposed reader.
+
+25
+00:01:41,632 --> 00:01:49,098
+Select a formula, resolve its meaning using an
+earlier definition, inspect or edit the transcript,
+then play it locally.
+
+26
+00:01:49,448 --> 00:01:52,468
+When the evidence is unclear, keep the literal
+reading.
+
+27
+00:01:53,768 --> 00:01:57,911
+First, test grounded meanings on unseen bilingual
+examples.
+
+28
+00:01:58,261 --> 00:02:05,971
+Second, verify selection, preceding context,
+transcript editing and playback in an isolated
+Zotero profile.
+
 29
-00:02:42,405 --> 00:02:49,832
-The next milestone has two parallel priorities:
-held-out bilingual semantic tests and a small reader
-feasibility spike.
-
-30
-00:02:50,182 --> 00:02:57,047
-Exit checks cover evidence spans, explicit fallback,
-source-loss warnings, and local playback.
-
-31
-00:02:57,397 --> 00:03:01,289
-We will then measure listener reconstruction and
-actual playback latency.
-
-32
-00:03:01,639 --> 00:03:05,793
-The full milestone review and machine-readable
-evidence are in the repository.
+00:02:06,321 --> 00:02:09,420
+Then measure listener comprehension and playback
+latency.

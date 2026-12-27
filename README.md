@@ -27,7 +27,7 @@ Start with the [interactive demonstration](demos/index.html). Select cases c04â€
 
 For a concise account of the motivation, experiments and findings, read the [first iteration report](reports/iteration-1.pdf) (2 pages). The [experiment notes](reports/experiments.pdf) (2 pages) describe setup, results and limitations. The [reproduction follow-up](reports/reproduction-followup.pdf) (3 pages) documents the subsequent experiments on the previously planned papers.
 
-The [Milestone 1 review](reports/milestone-1/README.md) audits the actual experiment coverage, tests five adversarial context examples, identifies the open questions and proposes a narrow software integration milestone. It includes a compiled Typst report, text and JSON evidence, and a narrated MP4 walkthrough with local reference audio.
+The [Milestone 1 review](reports/milestone-1/README.md) audits the actual experiment coverage, tests five adversarial context examples, identifies the open questions and proposes a narrow software integration milestone. It includes a compiled Typst report, text and JSON evidence, a visual guided presentation, and a narrated MP4 with local reference audio.
 
 ## Findings from the first iteration
 

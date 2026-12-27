@@ -167,6 +167,7 @@ for example in video["audio_examples"]:
     assert hashlib.sha256((root / example["path"]).read_bytes()).hexdigest() == example["sha256"]
 assert hashlib.sha256((milestone / "walkthrough.mp4").read_bytes()).hexdigest() == video["video_sha256"]
 assert hashlib.sha256((milestone / "walkthrough.srt").read_bytes()).hexdigest() == video["subtitle_sha256"]
+assert hashlib.sha256((milestone / "walkthrough.pdf").read_bytes()).hexdigest() == video["slides_pdf_sha256"]
 assert abs(sum(slide["duration_seconds"] for slide in video["slide_timings"]) - video["duration_seconds"]) < 0.15
 assert (milestone / "review.pdf").read_bytes().startswith(b"%PDF-")
 assert (milestone / "review.txt").read_text().startswith(review["title"])

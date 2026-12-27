@@ -9,7 +9,8 @@ The first milestone establishes a contextual narration feasibility result on con
 | [Review PDF](review.pdf) | Nine-page Typst report with experiment ledger, adversarial audit, conclusions, unknowns, architecture and explicit next-milestone exit checks. |
 | [Plain-text review](review.txt) | Portable account of the same evidence, actual probe inputs and outputs, proposed next tasks and source hashes. |
 | [Machine-readable review](review.json) | Structured metrics, 15 experiment entries, five adversarial probes, unresolved questions, proposed architecture, next tasks, evidence SHA-256 hashes and video storyboard. |
-| [Video walkthrough](walkthrough.mp4) | Eight narrated slides, local English/German reference sample playback and selectable subtitles (3:07). |
+| [Guided presentation (PDF)](walkthrough.pdf) | Nine visual widescreen slides. Follow the same expression from ambiguity through measured evidence and failure cases to the proposed reader and next milestone. |
+| [Video walkthrough](walkthrough.mp4) | Narrated version of the guided presentation, local English/German reference playback and selectable captions (2:10). |
 | [Captions](walkthrough.srt) | Timestamped narration and reference clip transcripts. |
 | [Video provenance](walkthrough-manifest.json) | Actual video duration, slide timings, codecs, local voice configuration, clip hashes and verification. |
 | [Typst report source](review.typ) · [Walkthrough slide source](walkthrough.typ) | Editable sources reading the review JSON. |
@@ -42,7 +43,7 @@ From the project root, with Git history, Python 3.9+ and Typst:
 make milestone
 ```
 
-This reads the pinned Git revision, computes the recorded counts, checks the source of the deterministic provider before rerunning the five review probes, exports TXT and JSON, and compiles the report.
+This reads the pinned Git revision, computes the recorded counts, checks the source of the deterministic provider before rerunning the five review probes, exports TXT and JSON, and compiles both the detailed report and the nine-slide presentation. The PDF metadata uses the evidence commit's timestamp for deterministic rebuilds.
 
 To regenerate the video, install Poppler (`pdftoppm`), ffmpeg/ffprobe and use macOS with the Daniel voice available. The video uses the local `say` voice for its commentary and the project's two existing reference recordings.
 

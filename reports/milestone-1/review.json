@@ -3,6 +3,7 @@
   "title": "Milestone 1 review — contextual mathematical narration",
   "date": "2026-12-27",
   "source_revision": "fc01ba8bbeada4e7bcde42e9c90d2543fcd32310",
+  "source_revision_epoch": 1798396094,
   "decision": "Proceed with a bounded transcript-first Zotero feasibility spike in parallel with held-out semantic validation. Continue evaluation before expanding to a full reader.",
   "scope": "Review of committed experimental artifacts plus five explicitly exploratory English audit probes. Data integrity checks and actual component executions are distinct from independent semantic, comprehension and usability evidence.",
   "metrics": {
@@ -724,124 +725,122 @@
   ],
   "video": [
     {
-      "title": "Milestone 1 | Contextual mathematical narration",
-      "headline": "A supported direction: a small transcript-first reader experiment",
-      "bullets": [
-        "22 bilingual cases · 272 common attempts",
-        "13 reproduction directories investigated · 31 Zotero records",
-        "Decision: test a narrow integration alongside held-out semantic evaluation"
-      ],
+      "title": "01 / The question",
+      "headline": "One expression. Three possible meanings.",
       "narration": [
-        "This milestone review was authored by Codex, OpenAI, with research direction from Dani Bengl.",
-        "Milestone one establishes a useful research direction: an inspectable, context-aware mathematical transcript, followed by local speech.",
-        "We have twenty-two bilingual cases, two hundred and seventy-two recorded attempts, and a populated literature library. The next decision is a focused prototype with independent validation."
+        "Vertical bar, capital A, vertical bar, equal sign, three.",
+        "Is A a finite set, a matrix, or a real number? The earlier definition tells us how to read it."
       ]
     },
     {
-      "title": "One expression, four readings",
-      "headline": "|A| = 3",
-      "bullets": [
-        "The cardinality of A is 3.",
-        "The determinant of A is 3.",
-        "The absolute value of A is 3.",
-        "A between vertical bars equals 3. The meaning of the bars is ambiguous."
+      "title": "02 / The experiment",
+      "headline": "Earlier definitions change the reading.",
+      "examples": [
+        {
+          "case_id": "c04",
+          "language": "en",
+          "transcript": "The cardinality of A is 3.",
+          "decision": "bar-cardinality",
+          "context_cue": "A is a finite set"
+        },
+        {
+          "case_id": "c05",
+          "language": "en",
+          "transcript": "The determinant of A is 3.",
+          "decision": "bar-determinant",
+          "context_cue": "A is a real square matrix"
+        },
+        {
+          "case_id": "c06",
+          "language": "en",
+          "transcript": "The absolute value of A is 3.",
+          "decision": "bar-absolute",
+          "context_cue": "A is a real number"
+        },
+        {
+          "case_id": "c07",
+          "language": "en",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+          "decision": "bar-ambiguous",
+          "context_cue": "No definition of A"
+        }
       ],
+      "default_reading": "the absolute value of A equals 3",
       "narration": [
-        "These actual contextual outputs show how identical bars can mean cardinality, determinant, or absolute value. The missing-context case explicitly retains ambiguity.",
-        "The literal baseline reads vertical bar, capital A, vertical bar, equal sign, three. The controlled comparison demonstrates why earlier definitions can matter."
+        "Default ClearSpeak says absolute value for all four cases. Our controlled contextual rules select the three intended meanings and explicitly signal uncertainty when A is undefined."
       ]
     },
     {
-      "title": "Coverage is different from semantic quality",
-      "headline": "88 of 132 contextual outputs are fallbacks",
-      "bullets": [
-        "54 literal fallbacks · 34 structural fallbacks · 44 pattern responses",
-        "Targeted probes: 10/13 none → 12/13 neighboring → 13/13 prior (each language)",
-        "All 60 proof-group attempts fell back · no generalization estimate"
-      ],
+      "title": "03 / What the numbers say",
+      "headline": "Two thirds of contextual outputs fell back.",
       "narration": [
-        "There is an important coverage gap. Eighty-eight of one hundred thirty-two contextual attempts used literal or structural fallback.",
-        "The targeted lexical probes improved with prior context, but these were development examples, and all sixty proof-group attempts fell back. We still need independent semantic evaluation."
+        "Prior context improves all thirteen narrow lexical probes in each language. But eighty-eight of one hundred thirty-two outputs rely on literal or structural fallback.",
+        "The generalization question is still open."
       ]
     },
     {
-      "title": "Evidence from real components",
-      "headline": "Useful modules, distinct failure modes",
-      "bullets": [
-        "34 actual author-intent and preference outputs",
-        "19 Lean states · 12/12 local-scope probes",
-        "PDF fraction grouping lost in 3/3 modes · WER can miss removed bars"
-      ],
+      "title": "04 / Where it breaks",
+      "headline": "A definition must attach to the right symbol.",
+      "audit_id": "unrelated-determinant",
       "narration": [
-        "Math CAT and Speech Rule Engine can render supplied intentions or preferences. A real Lean trace gives nineteen proof states with twelve successful scope checks.",
-        "PDF extraction loses grouping in the test fixture, and a word error metric can miss removed vertical bars. Preserve structure and check meaning at each stage."
+        "Read this actual adversarial result. The earlier text defines something about B. Our rule incorrectly says determinant of A.",
+        "A real resolver must attach evidence to the right symbol and scope."
       ]
     },
     {
-      "title": "What is unresolved",
-      "headline": "Four of five new audit probes add unsupported interpretations",
-      "bullets": [
-        "Unrelated determinant of B → determinant of A",
-        "Unrelated projection cue → calls T a projection",
-        "Scoped rebinding → conservative missed resolution",
-        "0/16 accepted local-model transcripts · 0 listening participants"
-      ],
+      "title": "05 / Extraction risk",
+      "headline": "A PDF can lose the fraction structure.",
+      "source_excerpt": "(𝑥, 𝑦, 𝑧) =\n\n1 + 𝑥𝑦\n𝑧",
       "narration": [
-        "Five new adversarial probes expose limitations in the current context rules. One mentions a determinant of B, but the reader incorrectly chooses determinant for A. Another introduces an unsupported projection assumption.",
-        "A rebinding example correctly signals uncertainty but misses the current definition. Local-model integration and human understanding are also unvalidated."
+        "The source contains a fraction inside another fraction. All three tested text extraction modes lose explicit fraction separators.",
+        "Retain structured source or flag the loss before verbalizing."
       ]
     },
     {
-      "title": "First software wedge",
-      "headline": "Selection → evidence → transcript → local speech",
-      "bullets": [
-        "Zotero selection + preceding spans → structure and scoped definitions",
-        "Resolver emits meaning, evidence, uncertainty and editable transcript",
-        "Local provider → playback, cancellation and context-aware cache"
-      ],
+      "title": "06 / Reusable building blocks",
+      "headline": "Three components we can build on.",
       "narration": [
-        "Use an isolated Zotero developer profile and investigate the existing T T S for Math plugin. Start from a selected paragraph and verified earlier spans.",
-        "Make an editable transcript with evidence and explicit uncertainty. Reuse established speech components where they fit, then verify local playback, cancellation and cache invalidation."
+        "Explicit math intent works in the tested speech engines. Lean gives us actual proof states and scope evidence. Local synthesis produces playable audio.",
+        "Each component can be tested independently."
       ]
     },
     {
-      "title": "Real local audio | Corpus case c01",
-      "headline": "A projection's kernel and image",
-      "bullets": [
-        "Reference candidate, not a model-output claim",
-        "English voice Daniel · German voice Anna",
-        "macOS say · actual recorded project samples"
-      ],
+      "title": "07 / Hear the result",
+      "headline": "One mathematical idea, two languages.",
       "narration": [
-        "These two short recorded reference readings demonstrate the existing local synthesis path, first English, then German."
+        "Here are the actual local reference recordings for a projection's kernel and image. English first, then German."
       ],
       "audio_examples": [
         {
           "path": "demos/audio/c01-en.m4a",
           "transcript": "The vector space decomposes as the direct sum of the projection's kernel and image.",
           "language": "en",
-          "voice": "Daniel"
+          "voice": "Daniel",
+          "duration_seconds": 4.641587
         },
         {
           "path": "demos/audio/c01-de.m4a",
           "transcript": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
           "language": "de",
-          "voice": "Anna"
+          "voice": "Anna",
+          "duration_seconds": 4.664762
         }
       ]
     },
     {
-      "title": "Next milestone | Evidence before expansion",
-      "headline": "Two P0 tasks: grounded semantics and reader feasibility",
-      "bullets": [
-        "Held-out bilingual tests with scope, distractors, negation and abstention",
-        "Isolated Zotero transcript-first selection and playback spike",
-        "Then controlled listening and end-to-end latency",
-        "Artifacts: Typst PDF · TXT · JSON · MP4"
-      ],
+      "title": "08 / Software direction",
+      "headline": "Make the transcript the reader's control point.",
       "narration": [
-        "The next milestone has two parallel priorities: held-out bilingual semantic tests and a small reader feasibility spike. Exit checks cover evidence spans, explicit fallback, source-loss warnings, and local playback.",
-        "We will then measure listener reconstruction and actual playback latency. The full milestone review and machine-readable evidence are in the repository."
+        "This is the proposed reader. Select a formula, resolve its meaning using an earlier definition, inspect or edit the transcript, then play it locally.",
+        "When the evidence is unclear, keep the literal reading."
+      ]
+    },
+    {
+      "title": "09 / The milestone decision",
+      "headline": "Prove two things next.",
+      "narration": [
+        "First, test grounded meanings on unseen bilingual examples. Second, verify selection, preceding context, transcript editing and playback in an isolated Zotero profile.",
+        "Then measure listener comprehension and playback latency."
       ]
     }
   ],
@@ -941,6 +940,10 @@
     {
       "path": "reproductions/pdf-extraction/extraction-results.json",
       "sha256": "3d8b7a9ee74387446eca9759b50ea4c5d25cfac12a42b98ec86f474c0382fd54"
+    },
+    {
+      "path": "reproductions/pdf-extraction/plain.txt",
+      "sha256": "10940cf4d22238e28c673e77c261280bed4811b20377b54c689145b712de5729"
     },
     {
       "path": "reproductions/proof-informalization/output.json",

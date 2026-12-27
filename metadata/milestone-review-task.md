@@ -38,6 +38,7 @@ Confirmed that verified bibliographic API integration cannot establish reader se
 
 - The parent created a reproducible [review builder](../scripts/milestone-review.py) and recomputed coverage, probe counts, component results and literature inventory from the pinned Git evidence. The builder checks the deterministic provider source before executing the five audit probes.
 - Report and walkthrough slides are compiled with Typst. The final pages and slides are rendered locally for visual inspection.
+- The user requested a more direct, guided, visual presentation. The revised nine-slide deck follows the ambiguous bar expression, the actual context comparison, benchmark coverage, a symbol-binding failure, extraction loss, reusable components, two real audio clips, a proposed interface and next-milestone decision. The detailed report remains available for evidence review.
 - [Video builder](../scripts/milestone-video.py) synthesizes review commentary using macOS `say`, includes original project c01 EN/DE reference audio, renders slides to PNG, encodes H.264/AAC with ffmpeg, adds the caption track and verifies streams/duration via ffprobe. The [video manifest](../reports/milestone-1/walkthrough-manifest.json) records actual timing and hashes.
 - The report's M2 exit checks are proposed engineering and research criteria. The specific zero high-severity unsupported-claim gate refers only to the reviewed fixture.
 
