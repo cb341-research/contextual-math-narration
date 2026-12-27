@@ -27,6 +27,8 @@ Start with the [interactive demonstration](demos/index.html). Select cases c04â€
 
 For a concise account of the motivation, experiments and findings, read the [first iteration report](reports/iteration-1.pdf) (2 pages). The [experiment notes](reports/experiments.pdf) (2 pages) describe setup, results and limitations. The [reproduction follow-up](reports/reproduction-followup.pdf) (3 pages) documents the subsequent experiments on the previously planned papers.
 
+The [Milestone 1 review](reports/milestone-1/README.md) audits the actual experiment coverage, tests five adversarial context examples, identifies the open questions and proposes a narrow software integration milestone. It includes a compiled Typst report, text and JSON evidence, and a narrated MP4 walkthrough with local reference audio.
+
 ## Findings from the first iteration
 
 | Experiment | Result |
@@ -85,7 +87,7 @@ For optional local playback and further experiments:
 
 ## Project direction
 
-The first iteration validates the need for contextual reading on controlled examples. The existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin provides a practical starting point for integration. The next experiments should test independent cases, proof-level claim preservation, context boundaries and actual listener comprehension before adapting the reader.
+The first iteration demonstrates the need for contextual reading on controlled examples. The milestone review found that 88 of 132 contextual attempts used a fallback; four of five new adversarial probes made unsupported interpretations. The next step is independently authored, held-out bilingual semantic tests and a bounded transcript-first integration spike using the existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin as a candidate. The milestone's [exit checks](reports/milestone-1/review.pdf) cover grounded definitions, extraction, transcript inspection and playback. Listener comprehension and a full Zotero reader remain open.
 
 The Zotero Literature subcollection is populated with 31 bibliographic records, 31 AI research notes, 14 locally stored PDFs and 40 actual PDF highlights. See the [verified Zotero hierarchy and provenance](literature/zotero-status.md), [bibliography](references.bib) and [import manifest](literature/zotero-manifest.json).
 

@@ -1,0 +1,164 @@
+1
+00:00:00,450 --> 00:00:06,636
+This milestone review was authored by Codex, OpenAI,
+with research direction from Dani Bengl.
+
+2
+00:00:06,986 --> 00:00:16,207
+Milestone one establishes a useful research
+direction: an inspectable, context-aware
+mathematical transcript, followed by local speech.
+
+3
+00:00:16,557 --> 00:00:23,920
+We have twenty-two bilingual cases, two hundred and
+seventy-two recorded attempts, and a populated
+literature library.
+
+4
+00:00:24,270 --> 00:00:28,342
+The next decision is a focused prototype with
+independent validation.
+
+5
+00:00:29,642 --> 00:00:36,896
+These actual contextual outputs show how identical
+bars can mean cardinality, determinant, or absolute
+value.
+
+6
+00:00:37,246 --> 00:00:40,692
+The missing-context case explicitly retains
+ambiguity.
+
+7
+00:00:41,042 --> 00:00:47,460
+The literal baseline reads vertical bar, capital A,
+vertical bar, equal sign, three.
+
+8
+00:00:47,810 --> 00:00:51,894
+The controlled comparison demonstrates why earlier
+definitions can matter.
+
+9
+00:00:53,194 --> 00:00:55,087
+There is an important coverage gap.
+
+10
+00:00:55,437 --> 00:01:00,815
+Eighty-eight of one hundred thirty-two contextual
+attempts used literal or structural fallback.
+
+11
+00:01:01,165 --> 00:01:09,766
+The targeted lexical probes improved with prior
+context, but these were development examples, and
+all sixty proof-group attempts fell back.
+
+12
+00:01:10,116 --> 00:01:12,904
+We still need independent semantic evaluation.
+
+13
+00:01:14,204 --> 00:01:18,723
+Math CAT and Speech Rule Engine can render supplied
+intentions or preferences.
+
+14
+00:01:19,073 --> 00:01:23,883
+A real Lean trace gives nineteen proof states with
+twelve successful scope checks.
+
+15
+00:01:24,233 --> 00:01:30,851
+PDF extraction loses grouping in the test fixture,
+and a word error metric can miss removed vertical
+bars.
+
+16
+00:01:31,201 --> 00:01:33,939
+Preserve structure and check meaning at each stage.
+
+17
+00:01:35,239 --> 00:01:39,939
+Five new adversarial probes expose limitations in
+the current context rules.
+
+18
+00:01:40,289 --> 00:01:45,434
+One mentions a determinant of B, but the reader
+incorrectly chooses determinant for A.
+
+19
+00:01:45,784 --> 00:01:49,050
+Another introduces an unsupported projection
+assumption.
+
+20
+00:01:49,400 --> 00:01:54,245
+A rebinding example correctly signals uncertainty
+but misses the current definition.
+
+21
+00:01:54,595 --> 00:01:58,684
+Local-model integration and human understanding are
+also unvalidated.
+
+22
+00:01:59,984 --> 00:02:05,849
+Use an isolated Zotero developer profile and
+investigate the existing T T S for Math plugin.
+
+23
+00:02:06,199 --> 00:02:09,880
+Start from a selected paragraph and verified earlier
+spans.
+
+24
+00:02:10,230 --> 00:02:14,029
+Make an editable transcript with evidence and
+explicit uncertainty.
+
+25
+00:02:14,379 --> 00:02:21,777
+Reuse established speech components where they fit,
+then verify local playback, cancellation and cache
+invalidation.
+
+26
+00:02:23,077 --> 00:02:30,598
+These two short recorded reference readings
+demonstrate the existing local synthesis path, first
+English, then German.
+
+27
+00:02:30,948 --> 00:02:35,590
+The vector space decomposes as the direct sum of the
+projection's kernel and image.
+
+28
+00:02:36,190 --> 00:02:40,855
+Der Vektorraum zerfällt in die direkte Summe von
+Kern und Bild der Projektion.
+
+29
+00:02:42,405 --> 00:02:49,832
+The next milestone has two parallel priorities:
+held-out bilingual semantic tests and a small reader
+feasibility spike.
+
+30
+00:02:50,182 --> 00:02:57,047
+Exit checks cover evidence spans, explicit fallback,
+source-loss warnings, and local playback.
+
+31
+00:02:57,397 --> 00:03:01,289
+We will then measure listener reconstruction and
+actual playback latency.
+
+32
+00:03:01,639 --> 00:03:05,793
+The full milestone review and machine-readable
+evidence are in the repository.

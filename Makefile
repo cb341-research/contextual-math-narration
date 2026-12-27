@@ -1,7 +1,7 @@
 # Codex (OpenAI), AI author
 PYTHON ?= python3
 TYPST ?= typst
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -28,6 +28,11 @@ report: summary
 	$(TYPST) compile --root . reports/iteration-1.typ reports/iteration-1.pdf
 	$(TYPST) compile --root . reports/experiments.typ reports/experiments.pdf
 	$(TYPST) compile --root . reports/reproduction-followup.typ reports/reproduction-followup.pdf
+milestone:
+	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) scripts/milestone-review.py
+	$(TYPST) compile --root . reports/milestone-1/review.typ reports/milestone-1/review.pdf
+milestone-video: milestone
+	$(PYTHON) scripts/milestone-video.py
 check:
 	$(PYTHON) scripts/check.py
 	node --check demos/demo.js

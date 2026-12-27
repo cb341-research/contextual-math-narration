@@ -13,6 +13,7 @@ This directory records the origin of the project and how the first iteration was
 | [Speech reproductions](speech-reproductions-task.md) | Actual MathReader model and Formula-Speech component experiments. |
 | [Listening and proof reproductions](human-proof-reproductions-task.md) | Record of local stimuli generation and Lean trace verification. |
 | [Literature reproductions](literature-reproductions-task.md) | Read-Aloud Math reaggregation, MathAlign evaluator and CARMEN-inspired normalization. |
+| [Milestone review](milestone-review-task.md) | Actual independent reviewer briefs, audited evidence, adversarial probes, artifact generation and proposed next milestone. |
 
 The separate [literature bibliography](../references.bib) contains citation identifiers. [Zotero provenance](../literature/zotero-status.md) and its [manifest](../literature/zotero-manifest.json) track actual library access and import status.
 

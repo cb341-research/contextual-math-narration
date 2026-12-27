@@ -1,0 +1,262 @@
+Milestone 1 review — contextual mathematical narration
+2026-12-27
+Codex (OpenAI), AI author and reviewer; research direction and original proof: Dani Bengl
+Evidence revision: fc01ba8bbeada4e7bcde42e9c90d2543fcd32310
+
+DECISION
+Proceed with a bounded transcript-first Zotero feasibility spike in parallel with held-out semantic validation. Continue evaluation before expanding to a full reader.
+Review of committed experimental artifacts plus five explicitly exploratory English audit probes. Data integrity checks and actual component executions are distinct from independent semantic, comprehension and usability evidence.
+
+KEY COUNTS
+Corpus: 22 cases; 176 authored candidate transcripts.
+Common benchmark: 272 attempts; 224 emitted; 40 unsupported; 8 errors.
+Contextual: 88/132 fallbacks; 60/60 proof-group fallbacks.
+Human participants: 0; local model accepted: 0/16.
+
+EXPERIMENT REVIEW
+
+E01  Preceding context  [Development-corpus exploratory comparison]
+Observed: 10/13 → 12/13 → 13/13 targeted lexical probes per language (none, neighboring, prior); 88/132 contextual rows use fallbacks.
+Limit: Rules and tests shared the authored corpus; lexical matches do not establish meaning. Five new audit probes reveal symbol-linking failures.
+Software implication: Scope and bind definitions to identifiers; log fallback, explicit uncertainty and evidence span.
+Evidence: benchmarks/results.json, benchmarks/claim-review.md
+
+E02  Literal and structural reading  [Actual SRE/MathJax plus literal baseline]
+Observed: 44/44 literal outputs; SRE 48/88 outputs with 40 unsupported inputs. Identical bars default to absolute value; im(T) and German c17 errors.
+Limit: Standalone LaTeX harness excludes prose/code; successful output is not a fidelity score.
+Software implication: Keep literal and structural fallbacks; validate intent and localized rendering before speaking.
+Evidence: benchmarks/results.json, benchmarks/sre-results.json, benchmarks/claim-review.md
+
+E03  PDF extraction  [One authored PDF, three Poppler modes]
+Observed: Direct-sum and quantifier glyphs survive all three modes; explicit nested-fraction boundaries survive none.
+Limit: Single synthetic page; actual Zotero reading order, math structure and prefix selection untested.
+Software implication: Retain source representation, coordinates and loss flag; defer when extraction is inadequate.
+Evidence: reproductions/pdf-extraction/extraction-results.json
+
+E04  Existing TTS for Math plugin  [Pinned lexical component]
+Observed: 5/11 English transcribed, 6 deferred; 0/11 German transcribed, 11 deferred.
+Limit: Vision stage, native reader hooks, installed plugin compatibility and cache behavior untested.
+Software implication: Investigate reuse of the MIT plugin and existing playback UI; replace or extend the resolver only if feasible.
+Evidence: reproductions/tts-for-math/output.json, literature/tooling.md
+
+E05  Local Qwen3 pilot  [Actual local chat-template requests]
+Observed: 0/8 accepted transcripts, with invalid or truncated responses.
+Limit: Output contract/integration failure; model semantic ability remains unknown.
+Software implication: Fix minimal bounded response contract before semantic benchmarking.
+Evidence: benchmarks/ollama-results.json
+
+E06  Raw ChatML recovery  [Actual local raw-template attempts]
+Observed: 0/8 additional accepted transcripts.
+Limit: No usable model baseline; changing template alone did not recover the interface.
+Software implication: Require reliable structured output on simple controls; retain deterministic fallback.
+Evidence: benchmarks/ollama-raw-results.json
+
+E07  Local speech  [Actual macOS say synthesis]
+Observed: Two local reference samples, EN and DE, about 4.64 and 4.66 seconds.
+Limit: Sample creation proves local audio, not first-audible latency or comprehension.
+Software implication: Use verified local provider for the first wedge; audition Kokoro separately.
+Evidence: demos/audio/manifest.json
+
+R01  Read-Aloud Math  [Released-score reaggregation; approximate independent BLEU]
+Observed: 2,400 scores; all four exported means reproduced; 2,107 within 1e-5 under approximate independent scoring. Simple 69.308→57.853, extended 29.013→40.351.
+Limit: Surrounding context includes future prose; BLEU is lexical; no original LLM runs.
+Software implication: Compare earlier-only windows and judge mathematical claims independently.
+Evidence: reproductions/read-aloud-math/output.json, literature/README.md
+
+R02  MathAlign  [Actual historical scorer on new authored fixture]
+Observed: Seven fixtures, eleven links; joint strict F1 0.182→0.545 from no to prior context. Lenient match can accept nonlinear vs linear.
+Limit: Original dataset and extraction pipeline unavailable; small fixture.
+Software implication: Use identifier/span grounding and exact meaning checks; lexical overlap is supplementary.
+Evidence: reproductions/mathalign/output.json
+
+R03  CARMEN  [Conceptual pipeline with pinned pylatexenc 2.10]
+Observed: 7/15→12/15 transcribed per language with prior context; two deferrals per condition, kernel and nested grouping losses.
+Limit: Original rule implementation unavailable; transcribed count does not measure correctness.
+Software implication: Introduce explicit extraction/normalization loss detection and source-preserving deferral.
+Evidence: reproductions/carmen/output.json
+
+R04  MathReader  [Actual upstream T5 component, local CPU]
+Observed: 13 translations across nine cases; median about 220 ms per formula call; all eight bar inputs read absolute value.
+Limit: Isolated English formula translation; OCR and original VITS unrun.
+Software implication: Candidate structural baseline after source extraction, not a context resolver.
+Evidence: reproductions/mathreader/results.json
+
+R05  Formula-Speech  [Actual token demux and metric functions]
+Observed: 20/20 token streams preserve order, 0/20 word boundaries; 100 transcript comparisons. Missing bars can score WER 0; faithful paraphrase 0.875.
+Limit: Synthetic token streams; full model inference, training and ASR unrun.
+Software implication: Keep text/audio stages inspectable and use claim checks alongside lexical metrics.
+Evidence: reproductions/formula-speech/results.json
+
+R06  MathML author intent  [Actual MathCAT and SRE preference probes]
+Observed: 34 outputs; MathCAT respects supplied bar intents; SRE ClearSpeak explicit preferences work; German cardinality contains English.
+Limit: Intent is provided by the experiment, not inferred. Localization gaps remain.
+Software implication: Use explicit meaning as a typed interface to speech; inspect localized transcript.
+Evidence: reproductions/mathml-intent/mathcat-results.json, reproductions/mathml-intent/sre-results.json
+
+R07  Formal proof states  [Actual Lean proof tracing; authored narration templates]
+Observed: 19 observed tactic states; 12/12 scope probes; successful Lean exit.
+Limit: One source proof, hand-authored templates; all 60 common proof-group contextual rows fall back.
+Software implication: Use structured goals, premises and branch state for proof narration; test an unseen theorem.
+Evidence: reproductions/proof-informalization/output.json, benchmarks/results.json
+
+R08  Listening-study preparation  [Actual 12 style clips + 8 fixed-transcript voice clips]
+Observed: 20 verified audio files; all six paired ClearSpeak clips shorter; zero human participants.
+Limit: No listener comprehension, preference or accessibility conclusion.
+Software implication: Counterbalance style and voice; test reconstruction before ratings; record replays and first-audible latency.
+Evidence: reproductions/clearspeak-evaluation/stimuli.json, reproductions/roychowdhury-listening/stimuli.json
+
+FIVE EXPLORATORY AUDIT PROBES (English, prior context)
+
+unrelated-determinant
+Source: |A|=3
+Earlier text: The determinant of B is 5.
+Local text: The type of A has not been supplied.
+Actual (bar-determinant): The determinant of A is 3.
+Desired behavior: The definition refers to B, not A. A remains unresolved.
+Assessment: unsupported interpretation
+
+local-rebinding
+Source: |A|=3
+Earlier text: In previous chapter A was a finite set.
+Local text: In this example, A is a square matrix and vertical bars denote its determinant.
+Actual (bar-ambiguous): A between vertical bars equals 3. The meaning of the bars is ambiguous.
+Desired behavior: The local explicit determinant definition should govern this occurrence.
+Assessment: conservative missed resolution
+
+unrelated-projection
+Source: V=\ker(T)\oplus\operatorname{im}(T)
+Earlier text: P is a projection. T is a linear automorphism with no projection assumption.
+Local text: The equality follows under the preceding conditions.
+Actual (projection-direct-sum): V is the direct sum of the kernel and image of the projection T.
+Desired behavior: Do not call T a projection; the supplied assertion may itself need a consistency warning.
+Assessment: unsupported interpretation
+
+unrelated-vector-space
+Source: U+W=V
+Earlier text: X is a vector space.
+Local text: U, W and V are integers.
+Actual (ordinary-subspace-sum): The sum of subspaces U and W equals V.
+Desired behavior: Do not reinterpret integer addition as a subspace sum.
+Assessment: unsupported interpretation
+
+shadowed-set
+Source: const unique = [...new Set(values)]
+Earlier text: Set is a custom iterable class that preserves duplicates.
+Local text: Instantiate it with values.
+Actual (js-set-spread): Create unique as an array of the distinct values in values, in first occurrence order.
+Desired behavior: The built-in Set deduplication assumption is invalid under this binding.
+Assessment: unsupported interpretation
+
+WHAT WE KNOW AND SOFTWARE INSIGHTS
+Context must be symbol-linked.
+Prior prose improved narrow probes, but unrelated definitions can trigger false meanings; local rebinding can be missed. Build a scoped definition index with evidence spans and explicit unknowns.
+
+Coverage is not correctness.
+88/132 contextual outputs are fallbacks (67% rounded). The 60 proof-group outputs all fall back. Log distinct resolved, unresolved, fallback, unsupported and invalid statuses.
+
+Existing speech engines have useful intent interfaces.
+MathCAT consumes supplied MathML intent and SRE accepts ClearSpeak preferences. Treat them as renderers after grounded resolution. Maintain inspectable localized speech.
+
+Extraction is a scientific and product boundary.
+PDF text and normalization flatten nested structures. Preserve source or coordinate-linked spans, recover structure when verified, and surface uncertainty before speaking.
+
+Metrics must capture meaning and listening.
+BLEU responds to wording and WER can erase bars. Preserve claim checks and independent reconstruction; audio generation and clip duration alone do not measure comprehension.
+
+A real proof trace is valuable structure.
+Lean scope checks supply reliable premises and goals for one theorem. Document inference dependencies rather than narrating tactic tokens by default.
+
+OPEN QUESTIONS
+Grounded interpretation
+Can a resolver link a term to the right symbol through redefinitions, negations, distractors and scopes?
+Next evidence: Independently authored, held-out bilingual symbol/claim fixtures with correct abstention and forbidden additions.
+
+Extraction and reader access
+What source/position information and earlier prose can an installed Zotero reader deliver reliably?
+Next evidence: Paired source and synthetic/authorized PDFs, actual selection and prefix instrumentation; compare structures and reading order.
+
+Generalization and proof
+Do semantic transcripts preserve hypotheses, quantifiers, local assumptions and equivalent proof presentations?
+Next evidence: Blind claim-unit review on new expressions and an unseen second Lean theorem; isolate fallback coverage.
+
+German and local models
+Can a localized backend and a bounded local model emit usable faithful transcripts on unseen content?
+Next evidence: Separate EN/DE scoring; oracle intent control; output-contract smoke tests before model quality measures.
+
+Human comprehension
+Does contextual speech actually make expressions easier to reconstruct, and which style or voice helps?
+Next evidence: Counterbalanced listening pilot, reconstruction before ratings; report participant count, error types and uncertainty.
+
+Playback and privacy
+Can the reader produce audio quickly enough, respect context invalidation and cancel cleanly without egress?
+Next evidence: Measure cold start, extraction, transcript, first-audible and total audio latency separately; context-key cache and stop tests.
+
+PROPOSED ARCHITECTURE
+Reader adapter
+  Input: Selection, location, earlier text / authored source
+  Output: Source span + ordered prefix + structure-loss status
+Definition registry
+  Input: Prior text and structured math
+  Output: Symbol-specific definitions, scope, provenance, alternatives
+Resolver + renderer
+  Input: Expression, registry, language, style
+  Output: Meaning/unknown, evidence, explicit transcript and fallback
+Transcript review
+  Input: Candidate plus claim/uncertainty flags
+  Output: User-approved or edited speech text
+Local speech + player
+  Input: Text, voice/rate, provider configuration
+  Output: Local audio, play/pause/stop, prefetch, cache and timing
+Cache identity: document revision and selected source span; ordered context and scope; resolver and renderer versions/settings; transcript text and locale; speech provider/model, voice and rate
+
+NEXT MILESTONE (proposed, not executed)
+
+M2.1  P0  Scoped interpretation and held-out evaluation
+Freeze 12–24 independently authored case groups (including identical notation with unrelated or changed definitions), with both languages, gold evidence spans and forbidden additions. Compare literal, structural, oracle intent and automatic resolver; assign independent claim reviewer.
+Exit checks: Every attempted row logged with P/O/D/U claim assessments, output status and fallback. Explicitly unresolved inputs get literal/structural fallback with warning. Zero invented high-severity claims in the reviewed selected fixture is a proposed integration gate; report coverage and failures, not a general safety guarantee.
+Motivating evidence: E01, E02, R02, R06, R07, Audit A1–A5
+
+M2.2  P0  Local Zotero transcript-first spike
+Use an isolated developer profile and one small synthetic PDF with LaTeX/MathML sidecar, plus two authorized technical passages. Inspect pinned MIT TTS for Math integration before selecting reader hooks. Capture selection, location, earlier-only context and source loss; show editable transcript and uncertainty. Use actual local macOS speech first.
+Exit checks: Selection and prefix provenance reproducibly correct; no future-text leakage; lost structure is flagged; both languages produce valid local audio; explicit play/pause/stop and cancellation; no document egress; cache identity changes with context/provider/voice. Record a blocker precisely if reader hook fails.
+Motivating evidence: E03, E04, E07, R03, R06
+
+M2.3  P1  Listener and playback pilot
+Use the held-out, verified transcripts, existing 20 clips and counterbalanced new context-dependent pairs. Ask for reconstruction before giving diagnostic hints; separate voice/style from text quality; measure first audible, total audio time and replay events.
+Exit checks: Record actual participant count and responses, language, controls, claim rubric and uncertain/missing results; no preference conclusion before data. Report cold and warm timing distributions, prefetch behavior and cancellation separately.
+Motivating evidence: E07, R05, R08
+
+M2.4  P2  Model and proof extensions
+After transcript contract is stable, repair the local-model provider on simple known-good requests. Test a second unseen Lean theorem with goal/state-derived narration. Evaluate Kokoro EN and suitable DE provider under the same transcript contract.
+Exit checks: Successful bounded transcript interface, measured accuracy/abstention on held-out cases; logical dependencies verified in new proof; language/provider audio capability and license recorded.
+Motivating evidence: E05, E06, R04, R07
+
+EVIDENCE FILES (SHA-256 at evidence revision)
+e6a90764d9df4eafbddea4997ea9063cb8dae90dd32256bcf7c418947002ee83  benchmarks/claim-review.md
+df95b9e580548437c1ec46cfb1a9057cda235bff0a63b0206b52e7c77293cbc3  benchmarks/ollama-raw-results.json
+30c782450829ad3dd74bc9f6d4670bacd97cc6b2e568ad2a1e24e2e3675f15f3  benchmarks/results.json
+704ee7f974e35d6fb5f057ae0a66a7d158f9de2c9fc9b7dd114853b17eab1826  core/verbalizer.py
+b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01  corpus/cases.json
+0ba84e2097a0faa08e525c4746f773a658163c681511ce60e4529742730c40ec  demos/audio/c01-de.m4a
+2b7fdb0c119490afe5abb784175542483a562739bc56a04a93e11f4acf5ee716  demos/audio/c01-en.m4a
+138d1f3bd359f3cf8520a979b2cb494870946173d7582a9f184a411b3d0c56b0  demos/audio/manifest.json
+07b17112becafa832db5dbf10194920367eb94f5a11eb4c9da79ba1b5ef1de07  docs/experiments/README.md
+a91182fd8db1befd3e8caf123a6e547caed07b1e47117d69f24e962b79d307b2  literature/tooling.md
+06441439ae30f99e665e95fc2d3a60775fc6e8581bd6a102eef5733e7c785888  literature/zotero-manifest.json
+36c364c8419da4a6492e49c827a3b1973b8d36b660504a5f3e2ae8f998dc332a  literature/zotero-pdf-annotations.json
+ff40f3dd4059a6245faa90b9ef622454a22eee1a358751a6b9feb2fb8a35ce0e  literature/zotero-pdfs.json
+a4ccc2cb012a549fe5a9c089e8b4c2eca0b07db5e35a6c3a8bfdb9703bd8a2ca  literature/zotero-status.md
+81d65585fd70cec7f77b9486aede14c7ccdce49a2b6a73ca4778100ada94d41e  references.bib
+785994a329d245976d7ff9353e27e6275f0e93403b5d9cc4a7452af57fe88e95  reproductions/README.md
+f4614916524dec88cf1bf577511a31cbc68d966a9e68a2794395ae2835c676fe  reproductions/carmen/output.json
+ed130586ef0657b1864d535f313a2e75a585694f0239698ca482f0871e3ded41  reproductions/clearspeak-evaluation/stimuli.json
+1b55a2232ede32e19d3bef3a0866a4f71b1674820297a0b0df913f3d17791c36  reproductions/formula-speech/results.json
+17bc55acc81c40cf0842f7d8f594d2ad25406d7047f3a5c1e243016c09db1aba  reproductions/mathalign/output.json
+b5795d084aafc35cbdc7efaec7fa2f5b8e0d0d3eeefc76d95054031eb0fc7607  reproductions/mathml-intent/mathcat-results.json
+d98f480990567f624cc0a1e2e9bf23f98a532b9171517143c89fd5f9c6870f1b  reproductions/mathml-intent/sre-results.json
+566dc7cf33e194f40eb366249e840080292c2903677067ce99c00faccb7d41e5  reproductions/mathreader/results.json
+3d8b7a9ee74387446eca9759b50ea4c5d25cfac12a42b98ec86f474c0382fd54  reproductions/pdf-extraction/extraction-results.json
+d2c7409813e88bed51cc5b2b0ef584e271c35dbf9c02c3081344d4d8657b0f02  reproductions/proof-informalization/output.json
+003708b8fe707db1b632cd9af5d19e0126b418c226a3572c906001c21d348c4b  reproductions/read-aloud-math/output.json
+4a306a20f642db2ad21d632eec9009ec319d0ce3153c0ec475bbcde81b0c4597  reproductions/roychowdhury-listening/stimuli.json
+41227070f042418de0da866a279c02151800768188c4c2ffb7bfc16727a47666  reproductions/tts-for-math/output.json

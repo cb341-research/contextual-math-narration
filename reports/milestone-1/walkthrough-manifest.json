@@ -1,0 +1,85 @@
+{
+  "attribution": "Codex (OpenAI), AI-authored Typst slides and local narration; project direction Dani Bengl",
+  "evidence_revision": "fc01ba8bbeada4e7bcde42e9c90d2543fcd32310",
+  "provider": "macOS say",
+  "voice": "Daniel",
+  "rate_words_per_minute": 170,
+  "audio_examples": [
+    {
+      "path": "demos/audio/c01-en.m4a",
+      "language": "en",
+      "voice": "Daniel",
+      "sha256": "2b7fdb0c119490afe5abb784175542483a562739bc56a04a93e11f4acf5ee716"
+    },
+    {
+      "path": "demos/audio/c01-de.m4a",
+      "language": "de",
+      "voice": "Anna",
+      "sha256": "0ba84e2097a0faa08e525c4746f773a658163c681511ce60e4529742730c40ec"
+    }
+  ],
+  "slide_timings": [
+    {
+      "title": "Milestone 1 | Contextual mathematical narration",
+      "start_seconds": 0.0,
+      "duration_seconds": 29.1924375
+    },
+    {
+      "title": "One expression, four readings",
+      "start_seconds": 29.1924375,
+      "duration_seconds": 23.551666666666666
+    },
+    {
+      "title": "Coverage is different from semantic quality",
+      "start_seconds": 52.744104166666666,
+      "duration_seconds": 21.010395833333327
+    },
+    {
+      "title": "Evidence from real components",
+      "start_seconds": 73.7545,
+      "duration_seconds": 21.034750000000003
+    },
+    {
+      "title": "What is unresolved",
+      "start_seconds": 94.78925,
+      "duration_seconds": 24.74458333333334
+    },
+    {
+      "title": "First software wedge",
+      "start_seconds": 119.53383333333333,
+      "duration_seconds": 23.09352083333333
+    },
+    {
+      "title": "Real local audio | Corpus case c01",
+      "start_seconds": 142.62735416666666,
+      "duration_seconds": 19.327208333333346
+    },
+    {
+      "title": "Next milestone | Evidence before expansion",
+      "start_seconds": 161.9545625,
+      "duration_seconds": 24.68845833333333
+    }
+  ],
+  "caption_count": 32,
+  "duration_seconds": 186.643,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "h264"
+    },
+    {
+      "codec_type": "audio",
+      "codec_name": "aac"
+    },
+    {
+      "codec_type": "subtitle",
+      "codec_name": "mov_text"
+    }
+  ],
+  "video_sha256": "32f6322a4d8d2f8c12dbc804462811f993daf7e8abf1c7a0e82ef1b3a3835b21",
+  "subtitle_sha256": "373a93628a9895c749d21dafbec78b9f419d692fcff6f1ab7dbbfbf4b31914e0"
+}

@@ -1,0 +1,962 @@
+{
+  "attribution": "Codex (OpenAI), AI author and reviewer; research direction and original proof: Dani Bengl",
+  "title": "Milestone 1 review — contextual mathematical narration",
+  "date": "2026-12-27",
+  "source_revision": "fc01ba8bbeada4e7bcde42e9c90d2543fcd32310",
+  "decision": "Proceed with a bounded transcript-first Zotero feasibility spike in parallel with held-out semantic validation. Continue evaluation before expanding to a full reader.",
+  "scope": "Review of committed experimental artifacts plus five explicitly exploratory English audit probes. Data integrity checks and actual component executions are distinct from independent semantic, comprehension and usability evidence.",
+  "metrics": {
+    "corpus": {
+      "cases": 22,
+      "candidate_transcripts": 176,
+      "related_proof_cases": 10,
+      "languages": [
+        "en",
+        "de"
+      ]
+    },
+    "benchmark": {
+      "attempts": 272,
+      "emitted": 224,
+      "unsupported": 40,
+      "errors": 8,
+      "literal": {
+        "emitted": 44,
+        "attempts": 44
+      },
+      "contextual": {
+        "emitted": 132,
+        "attempts": 132,
+        "fallbacks": 88,
+        "decisions": {
+          "direct-sum": 4,
+          "projection-direct-sum": 2,
+          "structural-fallback": 34,
+          "ordinary-subspace-sum": 2,
+          "rank-nullity-identity": 6,
+          "bar-ambiguous": 14,
+          "bar-cardinality": 2,
+          "bar-determinant": 4,
+          "bar-absolute": 4,
+          "js-set-spread": 6,
+          "literal-fallback": 54
+        },
+        "explicit_bar_ambiguity": 14,
+        "prior_attempts": 44,
+        "prior_fallbacks": 28,
+        "proof_attempts": 60,
+        "proof_fallbacks": 60,
+        "targeted_probes": {
+          "en": {
+            "neighbor": {
+              "passed": 12,
+              "total": 13
+            },
+            "none": {
+              "passed": 10,
+              "total": 13
+            },
+            "prior": {
+              "passed": 13,
+              "total": 13
+            }
+          },
+          "de": {
+            "neighbor": {
+              "passed": 12,
+              "total": 13
+            },
+            "none": {
+              "passed": 10,
+              "total": 13
+            },
+            "prior": {
+              "passed": 13,
+              "total": 13
+            }
+          }
+        }
+      },
+      "sre": {
+        "emitted": 48,
+        "attempts": 88
+      },
+      "bar_examples": [
+        {
+          "case_id": "c04",
+          "language": "en",
+          "transcript": "The cardinality of A is 3.",
+          "decision": "bar-cardinality"
+        },
+        {
+          "case_id": "c04",
+          "language": "de",
+          "transcript": "Die Mächtigkeit von A ist 3.",
+          "decision": "bar-cardinality"
+        },
+        {
+          "case_id": "c05",
+          "language": "en",
+          "transcript": "The determinant of A is 3.",
+          "decision": "bar-determinant"
+        },
+        {
+          "case_id": "c05",
+          "language": "de",
+          "transcript": "Die Determinante von A ist 3.",
+          "decision": "bar-determinant"
+        },
+        {
+          "case_id": "c06",
+          "language": "en",
+          "transcript": "The absolute value of A is 3.",
+          "decision": "bar-absolute"
+        },
+        {
+          "case_id": "c06",
+          "language": "de",
+          "transcript": "Der Betrag von A ist 3.",
+          "decision": "bar-absolute"
+        },
+        {
+          "case_id": "c07",
+          "language": "en",
+          "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+          "decision": "bar-ambiguous"
+        },
+        {
+          "case_id": "c07",
+          "language": "de",
+          "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+          "decision": "bar-ambiguous"
+        }
+      ]
+    },
+    "local_model": {
+      "initial_attempts": 8,
+      "initial_accepted": 0,
+      "recovery_attempts": 8,
+      "recovery_accepted": 0
+    },
+    "extraction": {
+      "pdf_modes": 3,
+      "fraction_boundaries_retained": 0
+    },
+    "existing_plugin": {
+      "en": {
+        "transcribed": 5,
+        "deferred_to_vision": 6
+      },
+      "de": {
+        "deferred_to_vision": 11
+      }
+    },
+    "read_aloud": {
+      "formulas": 120,
+      "scores": 2400,
+      "matching_approx_bleu": 2107,
+      "mean_absolute_bleu_difference": 0.1665555649365757,
+      "exported_means": {
+        "simple_without_context": 69.30774789829317,
+        "simple_with_context": 57.85267526792843,
+        "extended_without_context": 29.01283947990769,
+        "extended_with_context": 40.3506807200051
+      }
+    },
+    "mathalign": {
+      "fixtures": 7,
+      "gold_links": 11,
+      "strict_joint_f1": {
+        "none": 0.18181818181818182,
+        "neighboring": 0.18181818181818182,
+        "prior": 0.5454545454545454
+      }
+    },
+    "carmen": {
+      "attempts": 60,
+      "counts": {
+        "en": {
+          "none": {
+            "deferred": 2,
+            "ambiguous": 6,
+            "transcribed": 7
+          },
+          "prefix": {
+            "deferred": 2,
+            "transcribed": 12,
+            "ambiguous": 1
+          }
+        },
+        "de": {
+          "none": {
+            "deferred": 2,
+            "ambiguous": 6,
+            "transcribed": 7
+          },
+          "prefix": {
+            "deferred": 2,
+            "transcribed": 12,
+            "ambiguous": 1
+          }
+        }
+      }
+    },
+    "mathreader": {
+      "translations": 13,
+      "cases": 9,
+      "median_formula_cpu_ms": 219.55804199751583
+    },
+    "formula_speech": {
+      "demux_probes": 20,
+      "token_order_preserved": 20,
+      "word_boundaries_preserved": 0,
+      "metric_comparisons": 100,
+      "wer_examples": {
+        "symbol-loss": 0.0,
+        "negation-loss": 0.125,
+        "equivalent-paraphrase": 0.875,
+        "capped-insertions": 1.0,
+        "german-symbol-loss": 0.0
+      }
+    },
+    "intent": {
+      "mathcat_outputs": 20,
+      "sre_outputs": 14
+    },
+    "proof": {
+      "observed_states": 19,
+      "scope_passed": 12,
+      "scope_total": 12,
+      "exit_code": 0
+    },
+    "listening": {
+      "clearspeak_clips": 12,
+      "voice_clips": 8,
+      "clear_shorter_pairs": 6,
+      "style_pairs": 6,
+      "participant_count": 0
+    },
+    "local_audio": {
+      "samples": [
+        {
+          "case_id": "c01",
+          "language": "en",
+          "approach": "ref:contextual",
+          "scope": "reference",
+          "voice": "Daniel",
+          "provider": "macOS say",
+          "rate_words_per_minute": 175,
+          "generation_ms": 850.519,
+          "duration_seconds": 4.641587,
+          "bytes": 208790,
+          "path": "audio/c01-en.m4a",
+          "transcript": "The vector space decomposes as the direct sum of the projection's kernel and image."
+        },
+        {
+          "case_id": "c01",
+          "language": "de",
+          "approach": "ref:contextual",
+          "scope": "reference",
+          "voice": "Anna",
+          "provider": "macOS say",
+          "rate_words_per_minute": 175,
+          "generation_ms": 1245.974,
+          "duration_seconds": 4.664762,
+          "bytes": 209812,
+          "path": "audio/c01-de.m4a",
+          "transcript": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion."
+        }
+      ]
+    },
+    "zotero": {
+      "records": 31,
+      "high_level_notes": 31,
+      "stored_pdfs": 14,
+      "descriptive_highlights": 40,
+      "tag_assignments": 201,
+      "unique_tags": 44
+    },
+    "adversarial_audit": {
+      "probes": 5,
+      "unsupported_interpretations": 4,
+      "conservative_missed_resolutions": 1
+    }
+  },
+  "experiments": [
+    {
+      "id": "E01",
+      "title": "Preceding context",
+      "scope": "Development-corpus exploratory comparison",
+      "observed": "10/13 → 12/13 → 13/13 targeted lexical probes per language (none, neighboring, prior); 88/132 contextual rows use fallbacks.",
+      "limitation": "Rules and tests shared the authored corpus; lexical matches do not establish meaning. Five new audit probes reveal symbol-linking failures.",
+      "software_implication": "Scope and bind definitions to identifiers; log fallback, explicit uncertainty and evidence span.",
+      "evidence": [
+        "benchmarks/results.json",
+        "benchmarks/claim-review.md"
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "Literal and structural reading",
+      "scope": "Actual SRE/MathJax plus literal baseline",
+      "observed": "44/44 literal outputs; SRE 48/88 outputs with 40 unsupported inputs. Identical bars default to absolute value; im(T) and German c17 errors.",
+      "limitation": "Standalone LaTeX harness excludes prose/code; successful output is not a fidelity score.",
+      "software_implication": "Keep literal and structural fallbacks; validate intent and localized rendering before speaking.",
+      "evidence": [
+        "benchmarks/results.json",
+        "benchmarks/sre-results.json",
+        "benchmarks/claim-review.md"
+      ]
+    },
+    {
+      "id": "E03",
+      "title": "PDF extraction",
+      "scope": "One authored PDF, three Poppler modes",
+      "observed": "Direct-sum and quantifier glyphs survive all three modes; explicit nested-fraction boundaries survive none.",
+      "limitation": "Single synthetic page; actual Zotero reading order, math structure and prefix selection untested.",
+      "software_implication": "Retain source representation, coordinates and loss flag; defer when extraction is inadequate.",
+      "evidence": [
+        "reproductions/pdf-extraction/extraction-results.json"
+      ]
+    },
+    {
+      "id": "E04",
+      "title": "Existing TTS for Math plugin",
+      "scope": "Pinned lexical component",
+      "observed": "5/11 English transcribed, 6 deferred; 0/11 German transcribed, 11 deferred.",
+      "limitation": "Vision stage, native reader hooks, installed plugin compatibility and cache behavior untested.",
+      "software_implication": "Investigate reuse of the MIT plugin and existing playback UI; replace or extend the resolver only if feasible.",
+      "evidence": [
+        "reproductions/tts-for-math/output.json",
+        "literature/tooling.md"
+      ]
+    },
+    {
+      "id": "E05",
+      "title": "Local Qwen3 pilot",
+      "scope": "Actual local chat-template requests",
+      "observed": "0/8 accepted transcripts, with invalid or truncated responses.",
+      "limitation": "Output contract/integration failure; model semantic ability remains unknown.",
+      "software_implication": "Fix minimal bounded response contract before semantic benchmarking.",
+      "evidence": [
+        "benchmarks/ollama-results.json"
+      ]
+    },
+    {
+      "id": "E06",
+      "title": "Raw ChatML recovery",
+      "scope": "Actual local raw-template attempts",
+      "observed": "0/8 additional accepted transcripts.",
+      "limitation": "No usable model baseline; changing template alone did not recover the interface.",
+      "software_implication": "Require reliable structured output on simple controls; retain deterministic fallback.",
+      "evidence": [
+        "benchmarks/ollama-raw-results.json"
+      ]
+    },
+    {
+      "id": "E07",
+      "title": "Local speech",
+      "scope": "Actual macOS say synthesis",
+      "observed": "Two local reference samples, EN and DE, about 4.64 and 4.66 seconds.",
+      "limitation": "Sample creation proves local audio, not first-audible latency or comprehension.",
+      "software_implication": "Use verified local provider for the first wedge; audition Kokoro separately.",
+      "evidence": [
+        "demos/audio/manifest.json"
+      ]
+    },
+    {
+      "id": "R01",
+      "title": "Read-Aloud Math",
+      "scope": "Released-score reaggregation; approximate independent BLEU",
+      "observed": "2,400 scores; all four exported means reproduced; 2,107 within 1e-5 under approximate independent scoring. Simple 69.308→57.853, extended 29.013→40.351.",
+      "limitation": "Surrounding context includes future prose; BLEU is lexical; no original LLM runs.",
+      "software_implication": "Compare earlier-only windows and judge mathematical claims independently.",
+      "evidence": [
+        "reproductions/read-aloud-math/output.json",
+        "literature/README.md"
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "MathAlign",
+      "scope": "Actual historical scorer on new authored fixture",
+      "observed": "Seven fixtures, eleven links; joint strict F1 0.182→0.545 from no to prior context. Lenient match can accept nonlinear vs linear.",
+      "limitation": "Original dataset and extraction pipeline unavailable; small fixture.",
+      "software_implication": "Use identifier/span grounding and exact meaning checks; lexical overlap is supplementary.",
+      "evidence": [
+        "reproductions/mathalign/output.json"
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "CARMEN",
+      "scope": "Conceptual pipeline with pinned pylatexenc 2.10",
+      "observed": "7/15→12/15 transcribed per language with prior context; two deferrals per condition, kernel and nested grouping losses.",
+      "limitation": "Original rule implementation unavailable; transcribed count does not measure correctness.",
+      "software_implication": "Introduce explicit extraction/normalization loss detection and source-preserving deferral.",
+      "evidence": [
+        "reproductions/carmen/output.json"
+      ]
+    },
+    {
+      "id": "R04",
+      "title": "MathReader",
+      "scope": "Actual upstream T5 component, local CPU",
+      "observed": "13 translations across nine cases; median about 220 ms per formula call; all eight bar inputs read absolute value.",
+      "limitation": "Isolated English formula translation; OCR and original VITS unrun.",
+      "software_implication": "Candidate structural baseline after source extraction, not a context resolver.",
+      "evidence": [
+        "reproductions/mathreader/results.json"
+      ]
+    },
+    {
+      "id": "R05",
+      "title": "Formula-Speech",
+      "scope": "Actual token demux and metric functions",
+      "observed": "20/20 token streams preserve order, 0/20 word boundaries; 100 transcript comparisons. Missing bars can score WER 0; faithful paraphrase 0.875.",
+      "limitation": "Synthetic token streams; full model inference, training and ASR unrun.",
+      "software_implication": "Keep text/audio stages inspectable and use claim checks alongside lexical metrics.",
+      "evidence": [
+        "reproductions/formula-speech/results.json"
+      ]
+    },
+    {
+      "id": "R06",
+      "title": "MathML author intent",
+      "scope": "Actual MathCAT and SRE preference probes",
+      "observed": "34 outputs; MathCAT respects supplied bar intents; SRE ClearSpeak explicit preferences work; German cardinality contains English.",
+      "limitation": "Intent is provided by the experiment, not inferred. Localization gaps remain.",
+      "software_implication": "Use explicit meaning as a typed interface to speech; inspect localized transcript.",
+      "evidence": [
+        "reproductions/mathml-intent/mathcat-results.json",
+        "reproductions/mathml-intent/sre-results.json"
+      ]
+    },
+    {
+      "id": "R07",
+      "title": "Formal proof states",
+      "scope": "Actual Lean proof tracing; authored narration templates",
+      "observed": "19 observed tactic states; 12/12 scope probes; successful Lean exit.",
+      "limitation": "One source proof, hand-authored templates; all 60 common proof-group contextual rows fall back.",
+      "software_implication": "Use structured goals, premises and branch state for proof narration; test an unseen theorem.",
+      "evidence": [
+        "reproductions/proof-informalization/output.json",
+        "benchmarks/results.json"
+      ]
+    },
+    {
+      "id": "R08",
+      "title": "Listening-study preparation",
+      "scope": "Actual 12 style clips + 8 fixed-transcript voice clips",
+      "observed": "20 verified audio files; all six paired ClearSpeak clips shorter; zero human participants.",
+      "limitation": "No listener comprehension, preference or accessibility conclusion.",
+      "software_implication": "Counterbalance style and voice; test reconstruction before ratings; record replays and first-audible latency.",
+      "evidence": [
+        "reproductions/clearspeak-evaluation/stimuli.json",
+        "reproductions/roychowdhury-listening/stimuli.json"
+      ]
+    }
+  ],
+  "adversarial_probes": [
+    {
+      "id": "unrelated-determinant",
+      "input": {
+        "input": {
+          "text": "|A|=3",
+          "format": "latex"
+        },
+        "context": {
+          "prior": {
+            "en": "The determinant of B is 5."
+          },
+          "neighboring": {
+            "en": "The type of A has not been supplied."
+          }
+        }
+      },
+      "language": "en",
+      "scope": "prior",
+      "decision": "bar-determinant",
+      "transcript": "The determinant of A is 3.",
+      "intended_behavior": "The definition refers to B, not A. A remains unresolved.",
+      "assessment": "unsupported interpretation"
+    },
+    {
+      "id": "local-rebinding",
+      "input": {
+        "input": {
+          "text": "|A|=3",
+          "format": "latex"
+        },
+        "context": {
+          "prior": {
+            "en": "In previous chapter A was a finite set."
+          },
+          "neighboring": {
+            "en": "In this example, A is a square matrix and vertical bars denote its determinant."
+          }
+        }
+      },
+      "language": "en",
+      "scope": "prior",
+      "decision": "bar-ambiguous",
+      "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "intended_behavior": "The local explicit determinant definition should govern this occurrence.",
+      "assessment": "conservative missed resolution"
+    },
+    {
+      "id": "unrelated-projection",
+      "input": {
+        "input": {
+          "text": "V=\\ker(T)\\oplus\\operatorname{im}(T)",
+          "format": "latex"
+        },
+        "context": {
+          "prior": {
+            "en": "P is a projection. T is a linear automorphism with no projection assumption."
+          },
+          "neighboring": {
+            "en": "The equality follows under the preceding conditions."
+          }
+        }
+      },
+      "language": "en",
+      "scope": "prior",
+      "decision": "projection-direct-sum",
+      "transcript": "V is the direct sum of the kernel and image of the projection T.",
+      "intended_behavior": "Do not call T a projection; the supplied assertion may itself need a consistency warning.",
+      "assessment": "unsupported interpretation"
+    },
+    {
+      "id": "unrelated-vector-space",
+      "input": {
+        "input": {
+          "text": "U+W=V",
+          "format": "latex"
+        },
+        "context": {
+          "prior": {
+            "en": "X is a vector space."
+          },
+          "neighboring": {
+            "en": "U, W and V are integers."
+          }
+        }
+      },
+      "language": "en",
+      "scope": "prior",
+      "decision": "ordinary-subspace-sum",
+      "transcript": "The sum of subspaces U and W equals V.",
+      "intended_behavior": "Do not reinterpret integer addition as a subspace sum.",
+      "assessment": "unsupported interpretation"
+    },
+    {
+      "id": "shadowed-set",
+      "input": {
+        "input": {
+          "text": "const unique = [...new Set(values)]",
+          "format": "code"
+        },
+        "context": {
+          "prior": {
+            "en": "Set is a custom iterable class that preserves duplicates."
+          },
+          "neighboring": {
+            "en": "Instantiate it with values."
+          }
+        }
+      },
+      "language": "en",
+      "scope": "prior",
+      "decision": "js-set-spread",
+      "transcript": "Create unique as an array of the distinct values in values, in first occurrence order.",
+      "intended_behavior": "The built-in Set deduplication assumption is invalid under this binding.",
+      "assessment": "unsupported interpretation"
+    }
+  ],
+  "insights": [
+    {
+      "title": "Context must be symbol-linked.",
+      "analysis": "Prior prose improved narrow probes, but unrelated definitions can trigger false meanings; local rebinding can be missed. Build a scoped definition index with evidence spans and explicit unknowns."
+    },
+    {
+      "title": "Coverage is not correctness.",
+      "analysis": "88/132 contextual outputs are fallbacks (67% rounded). The 60 proof-group outputs all fall back. Log distinct resolved, unresolved, fallback, unsupported and invalid statuses."
+    },
+    {
+      "title": "Existing speech engines have useful intent interfaces.",
+      "analysis": "MathCAT consumes supplied MathML intent and SRE accepts ClearSpeak preferences. Treat them as renderers after grounded resolution. Maintain inspectable localized speech."
+    },
+    {
+      "title": "Extraction is a scientific and product boundary.",
+      "analysis": "PDF text and normalization flatten nested structures. Preserve source or coordinate-linked spans, recover structure when verified, and surface uncertainty before speaking."
+    },
+    {
+      "title": "Metrics must capture meaning and listening.",
+      "analysis": "BLEU responds to wording and WER can erase bars. Preserve claim checks and independent reconstruction; audio generation and clip duration alone do not measure comprehension."
+    },
+    {
+      "title": "A real proof trace is valuable structure.",
+      "analysis": "Lean scope checks supply reliable premises and goals for one theorem. Document inference dependencies rather than narrating tactic tokens by default."
+    }
+  ],
+  "unknowns": [
+    {
+      "area": "Grounded interpretation",
+      "question": "Can a resolver link a term to the right symbol through redefinitions, negations, distractors and scopes?",
+      "next_evidence": "Independently authored, held-out bilingual symbol/claim fixtures with correct abstention and forbidden additions."
+    },
+    {
+      "area": "Extraction and reader access",
+      "question": "What source/position information and earlier prose can an installed Zotero reader deliver reliably?",
+      "next_evidence": "Paired source and synthetic/authorized PDFs, actual selection and prefix instrumentation; compare structures and reading order."
+    },
+    {
+      "area": "Generalization and proof",
+      "question": "Do semantic transcripts preserve hypotheses, quantifiers, local assumptions and equivalent proof presentations?",
+      "next_evidence": "Blind claim-unit review on new expressions and an unseen second Lean theorem; isolate fallback coverage."
+    },
+    {
+      "area": "German and local models",
+      "question": "Can a localized backend and a bounded local model emit usable faithful transcripts on unseen content?",
+      "next_evidence": "Separate EN/DE scoring; oracle intent control; output-contract smoke tests before model quality measures."
+    },
+    {
+      "area": "Human comprehension",
+      "question": "Does contextual speech actually make expressions easier to reconstruct, and which style or voice helps?",
+      "next_evidence": "Counterbalanced listening pilot, reconstruction before ratings; report participant count, error types and uncertainty."
+    },
+    {
+      "area": "Playback and privacy",
+      "question": "Can the reader produce audio quickly enough, respect context invalidation and cancel cleanly without egress?",
+      "next_evidence": "Measure cold start, extraction, transcript, first-audible and total audio latency separately; context-key cache and stop tests."
+    }
+  ],
+  "architecture": [
+    {
+      "stage": "Reader adapter",
+      "input": "Selection, location, earlier text / authored source",
+      "output": "Source span + ordered prefix + structure-loss status"
+    },
+    {
+      "stage": "Definition registry",
+      "input": "Prior text and structured math",
+      "output": "Symbol-specific definitions, scope, provenance, alternatives"
+    },
+    {
+      "stage": "Resolver + renderer",
+      "input": "Expression, registry, language, style",
+      "output": "Meaning/unknown, evidence, explicit transcript and fallback"
+    },
+    {
+      "stage": "Transcript review",
+      "input": "Candidate plus claim/uncertainty flags",
+      "output": "User-approved or edited speech text"
+    },
+    {
+      "stage": "Local speech + player",
+      "input": "Text, voice/rate, provider configuration",
+      "output": "Local audio, play/pause/stop, prefetch, cache and timing"
+    }
+  ],
+  "cache_identity": [
+    "document revision and selected source span",
+    "ordered context and scope",
+    "resolver and renderer versions/settings",
+    "transcript text and locale",
+    "speech provider/model, voice and rate"
+  ],
+  "next_milestone": [
+    {
+      "id": "M2.1",
+      "priority": "P0",
+      "title": "Scoped interpretation and held-out evaluation",
+      "work": "Freeze 12–24 independently authored case groups (including identical notation with unrelated or changed definitions), with both languages, gold evidence spans and forbidden additions. Compare literal, structural, oracle intent and automatic resolver; assign independent claim reviewer.",
+      "exit_checks": "Every attempted row logged with P/O/D/U claim assessments, output status and fallback. Explicitly unresolved inputs get literal/structural fallback with warning. Zero invented high-severity claims in the reviewed selected fixture is a proposed integration gate; report coverage and failures, not a general safety guarantee.",
+      "evidence_refs": [
+        "E01",
+        "E02",
+        "R02",
+        "R06",
+        "R07",
+        "Audit A1–A5"
+      ]
+    },
+    {
+      "id": "M2.2",
+      "priority": "P0",
+      "title": "Local Zotero transcript-first spike",
+      "work": "Use an isolated developer profile and one small synthetic PDF with LaTeX/MathML sidecar, plus two authorized technical passages. Inspect pinned MIT TTS for Math integration before selecting reader hooks. Capture selection, location, earlier-only context and source loss; show editable transcript and uncertainty. Use actual local macOS speech first.",
+      "exit_checks": "Selection and prefix provenance reproducibly correct; no future-text leakage; lost structure is flagged; both languages produce valid local audio; explicit play/pause/stop and cancellation; no document egress; cache identity changes with context/provider/voice. Record a blocker precisely if reader hook fails.",
+      "evidence_refs": [
+        "E03",
+        "E04",
+        "E07",
+        "R03",
+        "R06"
+      ]
+    },
+    {
+      "id": "M2.3",
+      "priority": "P1",
+      "title": "Listener and playback pilot",
+      "work": "Use the held-out, verified transcripts, existing 20 clips and counterbalanced new context-dependent pairs. Ask for reconstruction before giving diagnostic hints; separate voice/style from text quality; measure first audible, total audio time and replay events.",
+      "exit_checks": "Record actual participant count and responses, language, controls, claim rubric and uncertain/missing results; no preference conclusion before data. Report cold and warm timing distributions, prefetch behavior and cancellation separately.",
+      "evidence_refs": [
+        "E07",
+        "R05",
+        "R08"
+      ]
+    },
+    {
+      "id": "M2.4",
+      "priority": "P2",
+      "title": "Model and proof extensions",
+      "work": "After transcript contract is stable, repair the local-model provider on simple known-good requests. Test a second unseen Lean theorem with goal/state-derived narration. Evaluate Kokoro EN and suitable DE provider under the same transcript contract.",
+      "exit_checks": "Successful bounded transcript interface, measured accuracy/abstention on held-out cases; logical dependencies verified in new proof; language/provider audio capability and license recorded.",
+      "evidence_refs": [
+        "E05",
+        "E06",
+        "R04",
+        "R07"
+      ]
+    }
+  ],
+  "video": [
+    {
+      "title": "Milestone 1 | Contextual mathematical narration",
+      "headline": "A supported direction: a small transcript-first reader experiment",
+      "bullets": [
+        "22 bilingual cases · 272 common attempts",
+        "13 reproduction directories investigated · 31 Zotero records",
+        "Decision: test a narrow integration alongside held-out semantic evaluation"
+      ],
+      "narration": [
+        "This milestone review was authored by Codex, OpenAI, with research direction from Dani Bengl.",
+        "Milestone one establishes a useful research direction: an inspectable, context-aware mathematical transcript, followed by local speech.",
+        "We have twenty-two bilingual cases, two hundred and seventy-two recorded attempts, and a populated literature library. The next decision is a focused prototype with independent validation."
+      ]
+    },
+    {
+      "title": "One expression, four readings",
+      "headline": "|A| = 3",
+      "bullets": [
+        "The cardinality of A is 3.",
+        "The determinant of A is 3.",
+        "The absolute value of A is 3.",
+        "A between vertical bars equals 3. The meaning of the bars is ambiguous."
+      ],
+      "narration": [
+        "These actual contextual outputs show how identical bars can mean cardinality, determinant, or absolute value. The missing-context case explicitly retains ambiguity.",
+        "The literal baseline reads vertical bar, capital A, vertical bar, equal sign, three. The controlled comparison demonstrates why earlier definitions can matter."
+      ]
+    },
+    {
+      "title": "Coverage is different from semantic quality",
+      "headline": "88 of 132 contextual outputs are fallbacks",
+      "bullets": [
+        "54 literal fallbacks · 34 structural fallbacks · 44 pattern responses",
+        "Targeted probes: 10/13 none → 12/13 neighboring → 13/13 prior (each language)",
+        "All 60 proof-group attempts fell back · no generalization estimate"
+      ],
+      "narration": [
+        "There is an important coverage gap. Eighty-eight of one hundred thirty-two contextual attempts used literal or structural fallback.",
+        "The targeted lexical probes improved with prior context, but these were development examples, and all sixty proof-group attempts fell back. We still need independent semantic evaluation."
+      ]
+    },
+    {
+      "title": "Evidence from real components",
+      "headline": "Useful modules, distinct failure modes",
+      "bullets": [
+        "34 actual author-intent and preference outputs",
+        "19 Lean states · 12/12 local-scope probes",
+        "PDF fraction grouping lost in 3/3 modes · WER can miss removed bars"
+      ],
+      "narration": [
+        "Math CAT and Speech Rule Engine can render supplied intentions or preferences. A real Lean trace gives nineteen proof states with twelve successful scope checks.",
+        "PDF extraction loses grouping in the test fixture, and a word error metric can miss removed vertical bars. Preserve structure and check meaning at each stage."
+      ]
+    },
+    {
+      "title": "What is unresolved",
+      "headline": "Four of five new audit probes add unsupported interpretations",
+      "bullets": [
+        "Unrelated determinant of B → determinant of A",
+        "Unrelated projection cue → calls T a projection",
+        "Scoped rebinding → conservative missed resolution",
+        "0/16 accepted local-model transcripts · 0 listening participants"
+      ],
+      "narration": [
+        "Five new adversarial probes expose limitations in the current context rules. One mentions a determinant of B, but the reader incorrectly chooses determinant for A. Another introduces an unsupported projection assumption.",
+        "A rebinding example correctly signals uncertainty but misses the current definition. Local-model integration and human understanding are also unvalidated."
+      ]
+    },
+    {
+      "title": "First software wedge",
+      "headline": "Selection → evidence → transcript → local speech",
+      "bullets": [
+        "Zotero selection + preceding spans → structure and scoped definitions",
+        "Resolver emits meaning, evidence, uncertainty and editable transcript",
+        "Local provider → playback, cancellation and context-aware cache"
+      ],
+      "narration": [
+        "Use an isolated Zotero developer profile and investigate the existing T T S for Math plugin. Start from a selected paragraph and verified earlier spans.",
+        "Make an editable transcript with evidence and explicit uncertainty. Reuse established speech components where they fit, then verify local playback, cancellation and cache invalidation."
+      ]
+    },
+    {
+      "title": "Real local audio | Corpus case c01",
+      "headline": "A projection's kernel and image",
+      "bullets": [
+        "Reference candidate, not a model-output claim",
+        "English voice Daniel · German voice Anna",
+        "macOS say · actual recorded project samples"
+      ],
+      "narration": [
+        "These two short recorded reference readings demonstrate the existing local synthesis path, first English, then German."
+      ],
+      "audio_examples": [
+        {
+          "path": "demos/audio/c01-en.m4a",
+          "transcript": "The vector space decomposes as the direct sum of the projection's kernel and image.",
+          "language": "en",
+          "voice": "Daniel"
+        },
+        {
+          "path": "demos/audio/c01-de.m4a",
+          "transcript": "Der Vektorraum zerfällt in die direkte Summe von Kern und Bild der Projektion.",
+          "language": "de",
+          "voice": "Anna"
+        }
+      ]
+    },
+    {
+      "title": "Next milestone | Evidence before expansion",
+      "headline": "Two P0 tasks: grounded semantics and reader feasibility",
+      "bullets": [
+        "Held-out bilingual tests with scope, distractors, negation and abstention",
+        "Isolated Zotero transcript-first selection and playback spike",
+        "Then controlled listening and end-to-end latency",
+        "Artifacts: Typst PDF · TXT · JSON · MP4"
+      ],
+      "narration": [
+        "The next milestone has two parallel priorities: held-out bilingual semantic tests and a small reader feasibility spike. Exit checks cover evidence spans, explicit fallback, source-loss warnings, and local playback.",
+        "We will then measure listener reconstruction and actual playback latency. The full milestone review and machine-readable evidence are in the repository."
+      ]
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "benchmarks/claim-review.md",
+      "sha256": "e6a90764d9df4eafbddea4997ea9063cb8dae90dd32256bcf7c418947002ee83"
+    },
+    {
+      "path": "benchmarks/ollama-raw-results.json",
+      "sha256": "df95b9e580548437c1ec46cfb1a9057cda235bff0a63b0206b52e7c77293cbc3"
+    },
+    {
+      "path": "benchmarks/results.json",
+      "sha256": "30c782450829ad3dd74bc9f6d4670bacd97cc6b2e568ad2a1e24e2e3675f15f3"
+    },
+    {
+      "path": "core/verbalizer.py",
+      "sha256": "704ee7f974e35d6fb5f057ae0a66a7d158f9de2c9fc9b7dd114853b17eab1826"
+    },
+    {
+      "path": "corpus/cases.json",
+      "sha256": "b1157b6cc456d27b029156a9652b4648b07f50938ce45d45c7393acdf7a02f01"
+    },
+    {
+      "path": "demos/audio/c01-de.m4a",
+      "sha256": "0ba84e2097a0faa08e525c4746f773a658163c681511ce60e4529742730c40ec"
+    },
+    {
+      "path": "demos/audio/c01-en.m4a",
+      "sha256": "2b7fdb0c119490afe5abb784175542483a562739bc56a04a93e11f4acf5ee716"
+    },
+    {
+      "path": "demos/audio/manifest.json",
+      "sha256": "138d1f3bd359f3cf8520a979b2cb494870946173d7582a9f184a411b3d0c56b0"
+    },
+    {
+      "path": "docs/experiments/README.md",
+      "sha256": "07b17112becafa832db5dbf10194920367eb94f5a11eb4c9da79ba1b5ef1de07"
+    },
+    {
+      "path": "literature/tooling.md",
+      "sha256": "a91182fd8db1befd3e8caf123a6e547caed07b1e47117d69f24e962b79d307b2"
+    },
+    {
+      "path": "literature/zotero-manifest.json",
+      "sha256": "06441439ae30f99e665e95fc2d3a60775fc6e8581bd6a102eef5733e7c785888"
+    },
+    {
+      "path": "literature/zotero-pdf-annotations.json",
+      "sha256": "36c364c8419da4a6492e49c827a3b1973b8d36b660504a5f3e2ae8f998dc332a"
+    },
+    {
+      "path": "literature/zotero-pdfs.json",
+      "sha256": "ff40f3dd4059a6245faa90b9ef622454a22eee1a358751a6b9feb2fb8a35ce0e"
+    },
+    {
+      "path": "literature/zotero-status.md",
+      "sha256": "a4ccc2cb012a549fe5a9c089e8b4c2eca0b07db5e35a6c3a8bfdb9703bd8a2ca"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "81d65585fd70cec7f77b9486aede14c7ccdce49a2b6a73ca4778100ada94d41e"
+    },
+    {
+      "path": "reproductions/README.md",
+      "sha256": "785994a329d245976d7ff9353e27e6275f0e93403b5d9cc4a7452af57fe88e95"
+    },
+    {
+      "path": "reproductions/carmen/output.json",
+      "sha256": "f4614916524dec88cf1bf577511a31cbc68d966a9e68a2794395ae2835c676fe"
+    },
+    {
+      "path": "reproductions/clearspeak-evaluation/stimuli.json",
+      "sha256": "ed130586ef0657b1864d535f313a2e75a585694f0239698ca482f0871e3ded41"
+    },
+    {
+      "path": "reproductions/formula-speech/results.json",
+      "sha256": "1b55a2232ede32e19d3bef3a0866a4f71b1674820297a0b0df913f3d17791c36"
+    },
+    {
+      "path": "reproductions/mathalign/output.json",
+      "sha256": "17bc55acc81c40cf0842f7d8f594d2ad25406d7047f3a5c1e243016c09db1aba"
+    },
+    {
+      "path": "reproductions/mathml-intent/mathcat-results.json",
+      "sha256": "b5795d084aafc35cbdc7efaec7fa2f5b8e0d0d3eeefc76d95054031eb0fc7607"
+    },
+    {
+      "path": "reproductions/mathml-intent/sre-results.json",
+      "sha256": "d98f480990567f624cc0a1e2e9bf23f98a532b9171517143c89fd5f9c6870f1b"
+    },
+    {
+      "path": "reproductions/mathreader/results.json",
+      "sha256": "566dc7cf33e194f40eb366249e840080292c2903677067ce99c00faccb7d41e5"
+    },
+    {
+      "path": "reproductions/pdf-extraction/extraction-results.json",
+      "sha256": "3d8b7a9ee74387446eca9759b50ea4c5d25cfac12a42b98ec86f474c0382fd54"
+    },
+    {
+      "path": "reproductions/proof-informalization/output.json",
+      "sha256": "d2c7409813e88bed51cc5b2b0ef584e271c35dbf9c02c3081344d4d8657b0f02"
+    },
+    {
+      "path": "reproductions/read-aloud-math/output.json",
+      "sha256": "003708b8fe707db1b632cd9af5d19e0126b418c226a3572c906001c21d348c4b"
+    },
+    {
+      "path": "reproductions/roychowdhury-listening/stimuli.json",
+      "sha256": "4a306a20f642db2ad21d632eec9009ec319d0ce3153c0ec475bbcde81b0c4597"
+    },
+    {
+      "path": "reproductions/tts-for-math/output.json",
+      "sha256": "41227070f042418de0da866a279c02151800768188c4c2ffb7bfc16727a47666"
+    }
+  ]
+}

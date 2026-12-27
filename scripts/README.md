@@ -12,6 +12,8 @@ These Python scripts turn the recorded experiments into the static demo, figures
 | `make demo` | [build-demo.py](build-demo.py) | [data.js](../demos/data.js) containing current corpus, results, summary and speech samples. |
 | `make audio` | [generate-audio.py](generate-audio.py) | Two local macOS samples and their [manifest](../demos/audio/manifest.json). |
 | `make report` | Summary generation and Typst compilation | Three compiled [reports](../reports/README.md). |
+| `make milestone` | [milestone-review.py](milestone-review.py), Typst | Revision-pinned [milestone review](../reports/milestone-1/README.md) in JSON, plain text and PDF. |
+| `make milestone-video` | [milestone-video.py](milestone-video.py), Typst, Poppler, macOS say, ffmpeg | Narrated MP4 with captions and recorded EN/DE reference audio. |
 | `make check` | [check.py](check.py), `node --check demos/demo.js` | Case and result consistency, bibliography/manifest key consistency and JavaScript syntax validation. |
 | `make run` | Demo generation and Python HTTP server | Local browser access at `127.0.0.1:8765`. |
 
