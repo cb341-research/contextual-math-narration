@@ -18,14 +18,22 @@
 #set par(leading: .42em, spacing: 4pt)
 #set block(spacing: 2pt)
 
-#let panel(body, fill: white, inset: 14pt, stroke: none) = block(
-  width: 100%, fill: fill, inset: inset, radius: 8pt, stroke: stroke, body
+#let panel(body, fill: white, inset: 14pt, stroke: none, height: auto) = block(
+  width: 100%, height: height, fill: fill, inset: inset, radius: 8pt, stroke: stroke,
+  breakable: false, body
 )
 #let label(body, color: slate) = text(size: 13pt, weight: "bold", fill: color, body)
 #let annotation(body, color: slate) = text(size: 12pt, fill: color, body)
 #let number(value, color: teal, size: 50pt) = text(size: size, weight: "bold", fill: color, value)
 #let arrow(color: teal) = align(center, text(size: 29pt, weight: "bold", fill: color)[→])
 #let chip(body, fill: soft, color: teal) = box(fill: fill, radius: 3pt, inset: (x: 8pt, y: 4pt), text(size: 12pt, weight: "bold", fill: color, body))
+// Reserve the full mathematical glyph height. Tall vertical bars must clear
+// dividers, captions and card borders even when the surrounding text uses
+// a compact line height.
+#let formula-box(formula, height: 64pt, size: 38pt, color: ink) = block(
+  width: 100%, height: height, breakable: false,
+  align(center + horizon, text(size: size, fill: color, formula))
+)
 #let slide(i, body, dark: false) = {
   let s = r.video.at(i)
   let fg = if dark { white } else { ink }
@@ -61,11 +69,11 @@
   #grid(columns: (1.1fr, 46pt, 1fr), gutter: 12pt, align: horizon,
     panel(fill: rgb("#1d4148"), inset: 16pt)[
       #label(color: mint)[VISIBLE FORMULA]
-      #v(9pt)
-      #align(center, text(size: 65pt, weight: "bold", fill: white)[|A| = 3])
       #v(5pt)
-      #line(length: 100%, stroke: .5pt + rgb("#52726f"))
+      #formula-box(height: 104pt, size: 59pt, color: white)[$ abs(A) = 3 $]
       #v(8pt)
+      #line(length: 100%, stroke: .5pt + rgb("#52726f"))
+      #v(9pt)
       #text(size: 15pt, fill: rgb("#d0e1dd"))[Literal reading]
       #linebreak()
       #text(size: 21pt, fill: white)[vertical bar capital A vertical bar equal sign 3]
@@ -158,7 +166,7 @@
     rect(width: 100%, height: 36pt, fill: teal, stroke: none, align(center, text(size: 24pt, weight: "bold", fill: white)[30])))
   #grid(columns: (54fr, 34fr, 14fr, 30fr), gutter: 0pt,
     annotation[Literal fallback], annotation[Structural fallback], annotation[Explicit ambiguity], annotation[Other patterns])
-  #v(8pt)
+  #v(12pt)
   #text(size: 18pt, weight: "bold", fill: teal)[All 60 common proof-group attempts used fallback. Coverage matters.]
 ]
 
@@ -175,9 +183,9 @@
       #v(8pt)
       #panel(fill: white, inset: 13pt)[
         #label[SELECTED FORMULA]
-        #v(5pt)
-        #align(center, text(size: 38pt, weight: "bold")[|#text(fill: teal)[A]| = 3])
-      #v(5pt)
+      #v(2pt)
+      #formula-box(height: 63pt, size: 36pt, color: teal)[$ abs(A) = 3 $]
+      #v(7pt)
         #annotation[The type of A has not been supplied.]
       ]
     ],
@@ -238,7 +246,7 @@
 // Distinct verified components, and the boundary of their evidence.
 #slide(5)[
   #grid(columns: (1fr, 1fr, 1fr), gutter: 12pt,
-    panel(inset: 15pt)[
+    panel(inset: 15pt, height: 251pt)[
       #label(color: teal)[MATH ENGINES]
       #v(7pt)
       #number(str(m.intent.mathcat_outputs + m.intent.sre_outputs), size: 52pt)
@@ -251,7 +259,7 @@
       #v(10pt)
       #annotation[MathCAT and SRE. Automatic meaning inference still needs testing.]
     ],
-    panel(inset: 15pt)[
+    panel(inset: 15pt, height: 251pt)[
       #label(color: teal)[FORMAL PROOFS]
       #v(7pt)
       #number(str(m.proof.observed_states), size: 52pt)
@@ -264,7 +272,7 @@
       #v(10pt)
       #annotation[One source proof. A second unseen proof is needed.]
     ],
-    panel(inset: 15pt)[
+    panel(inset: 15pt, height: 251pt)[
       #label(color: teal)[LOCAL AUDIO]
       #v(7pt)
       #number(str(m.listening.clearspeak_clips + m.listening.voice_clips), size: 52pt)
@@ -299,7 +307,7 @@
         chip[#str(calc.round(e.duration_seconds, digits: 2)) s])
       #v(9pt)
       #text(size: 24pt, weight: "medium")[“#e.transcript”]
-      #v(10pt)
+      #v(14pt)
       #line(length: 100%, stroke: 1pt + border)
       #v(6pt)
       #annotation[Recorded reference audio · macOS say]
@@ -325,8 +333,8 @@
       #v(13pt)
       #label[SELECTION]
       #v(5pt)
-      #block(width: 100%, fill: soft, stroke: 1.6pt + teal, inset: 12pt, radius: 5pt)[
-        #align(center, text(size: 38pt, weight: "bold")[|A| = 3])
+      #block(width: 100%, fill: soft, stroke: 1.6pt + teal, inset: 8pt, radius: 5pt, breakable: false)[
+        #formula-box(height: 58pt, size: 35pt)[$ abs(A) = 3 $]
       ]
     ],
     align(center)[
@@ -360,7 +368,7 @@
 #slide(8, dark: true)[
   #v(4pt)
   #grid(columns: (1fr, 1fr), gutter: 15pt,
-    panel(fill: soft, inset: 17pt)[
+    panel(fill: soft, inset: 17pt, height: 194pt)[
       #label(color: teal)[01 · GROUND THE MEANING]
       #v(9pt)
       #text(size: 32pt, weight: "bold", fill: ink)[12–24 unseen case groups]
@@ -369,7 +377,7 @@
       #linebreak()
       #text(size: 20pt, fill: ink)[Correct evidence or explicit uncertainty]
     ],
-    panel(fill: blue, inset: 17pt)[
+    panel(fill: blue, inset: 17pt, height: 194pt)[
       #label(color: ink)[02 · MAKE THE READER WORK]
       #v(9pt)
       #text(size: 32pt, weight: "bold", fill: ink)[One selection-to-audio path]

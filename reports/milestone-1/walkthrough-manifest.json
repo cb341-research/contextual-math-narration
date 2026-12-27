@@ -85,7 +85,7 @@
       "codec_name": "mov_text"
     }
   ],
-  "video_sha256": "44f4fc9bb9e3750ce8f5a2a83681f3519b1fa97b9a783880675a87f06ccf7395",
+  "video_sha256": "cad15588fdcfa7bffd4dae524d92195c39ff6f49950c5d90c35af6c31805fa96",
   "subtitle_sha256": "c6bd040c028de677d572404c6be89a2d9844738681565782cb64003ea4149ec3",
-  "slides_pdf_sha256": "eadbbe60251689f436f23462e818d7aca06ab8edd58abcc1d27b47da9b572f66"
+  "slides_pdf_sha256": "b3beca78c5f71bc85fb08e2c2d7bac566322e15b81e89e355d7ecc6a288ae4c9"
 }
