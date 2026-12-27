@@ -16,7 +16,7 @@ These notes accompany the benchmark and recorded artifacts. The project brief an
 
 The common input harness wraps MathJax 3.2.2 and Speech Rule Engine 4.1.6 (MathSpeak and ClearSpeak, default styles). The corpus contains 12 LaTeX cases and 10 other inputs. The harness produced 48 structural transcripts and marked 40 out-of-format attempts unsupported. Both MathML conversion and speech-generation time are recorded. In c01, the image operator is rendered as an imaginary part by English ClearSpeak. German structural results must be reviewed independently.
 
-For comparison, a literal token reader and small contextual pattern provider process all 22 cases in both languages. The rule provider's 13 lexical probes per language yield 10, 12 and 13 passes with no, neighboring and prior-plus-neighboring context, respectively. The cases were available during rule development. No held-out generalization estimate is possible.
+For comparison, a literal token reader and small contextual pattern provider process all 22 cases in both languages. The literal reader names glyphs explicitly, including letter case and the equality sign. For the four identical barred expressions it produces “vertical bar capital A vertical bar equal sign 3” in English and the corresponding German reading. The rule provider's 13 lexical probes per language yield 10, 12 and 13 passes with no, neighboring and prior-plus-neighboring context, respectively. The cases were available during rule development. No held-out generalization estimate is possible.
 
 🤖 A plausible improvement is to map resolved mathematical meanings to existing ClearSpeak preferences. Its absolute-value style includes cardinality and determinant variants. The configured baseline uses default rules.
 

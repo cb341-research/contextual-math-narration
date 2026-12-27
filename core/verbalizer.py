@@ -2,13 +2,14 @@
 import re
 
 NAMES = {
-    '=': ('equals', 'gleich'), '+': ('plus', 'plus'), '-': ('minus', 'minus'),
+    '=': ('equal sign', 'Gleichheitszeichen'), '+': ('plus sign', 'Pluszeichen'),
+    '-': ('minus sign', 'Minuszeichen'),
     '*': ('asterisk', 'Stern'), '/': ('slash', 'Schrägstrich'),
     '(': ('open parenthesis', 'runde Klammer auf'), ')': ('close parenthesis', 'runde Klammer zu'),
     '[': ('open bracket', 'eckige Klammer auf'), ']': ('close bracket', 'eckige Klammer zu'),
     '{': ('open brace', 'geschweifte Klammer auf'), '}': ('close brace', 'geschweifte Klammer zu'),
-    '|': ('vertical bar', 'senkrechter Strich'), '<': ('less than', 'kleiner als'),
-    '>': ('greater than', 'grösser als'), ':': ('colon', 'Doppelpunkt'),
+    '|': ('vertical bar', 'senkrechter Strich'), '<': ('less-than sign', 'Kleinerzeichen'),
+    '>': ('greater-than sign', 'Grösserzeichen'), ':': ('colon', 'Doppelpunkt'),
     ',': ('comma', 'Komma'), ';': ('semicolon', 'Strichpunkt'), '.': ('dot', 'Punkt'),
     '...': ('ellipsis', 'Auslassungspunkte'), '^': ('caret', 'Dach'), '_': ('underscore', 'Unterstrich'),
     r'\ker': ('kernel', 'Kern'), r'\operatorname': ('operator name', 'Operatorname'),
@@ -31,6 +32,7 @@ SPACING = {r'\,', r'\;', r'\!', r'\ ', r'\quad', r'\qquad', r'\left', r'\right'}
 
 
 def literal(source, language):
+    """Read token names and explicitly distinguish isolated upper/lowercase letters."""
     index = 0 if language == 'en' else 1
     words = []
     for token in TOKEN.findall(source):
@@ -40,6 +42,9 @@ def literal(source, language):
             words.append(NAMES[token][index])
         elif token.startswith('\\'):
             words.extend(['backslash' if index == 0 else 'Rückstrich', token[1:]])
+        elif re.fullmatch(r'[A-Za-z]', token):
+            case_name = ('capital', 'grosses') if token.isupper() else ('lowercase', 'kleines')
+            words.append(f'{case_name[index]} {token}')
         else:
             words.append(token)
     return ' '.join(words)

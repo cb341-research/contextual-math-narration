@@ -2,6 +2,22 @@
 
 A small, deterministic prototype demonstrates how preceding definitions can change a spoken reading of an otherwise identical expression. It returns an explicit transcript suitable for inspection or local synthesis.
 
+## Try the literal reader
+
+From the repository root, the same source always gives the same reading in a given language:
+
+```python
+from core.verbalizer import literal
+
+print(literal("|A|=3", "en"))
+# vertical bar capital A vertical bar equal sign 3
+
+print(literal("|A|=3", "de"))
+# senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3
+```
+
+The baseline names glyphs and marks isolated upper- and lowercase ASCII letters. Word tokens and numbers remain in their written form for speech synthesis. It uses no document context.
+
 ## Try the context resolver
 
 From the project root, using Python 3.9+:
@@ -31,7 +47,7 @@ The second return value records which rule or fallback was selected.
 
 | Function in [verbalizer.py](verbalizer.py) | Purpose |
 | --- | --- |
-| `literal(source, language)` | Speak tokens, delimiters and glyph names. |
+| `literal(source, language)` | Speak tokens and explicit glyph names, including letter case. |
 | `scoped_context(item, language, scope)` | Select no text, neighboring text or prior plus neighboring text. |
 | `contextual(item, language, scope, structural=None)` | Resolve a limited set of mathematical and programming expressions from source syntax and context, otherwise use a structural or literal fallback. |
 

@@ -17,7 +17,7 @@ Visit [localhost:8765/demos/](http://127.0.0.1:8765/demos/).
 | Case | What to compare |
 | --- | --- |
 | c01 — Projection decomposition | The contextual reference preserves the kernel, image and direct-sum relationship. Compare with the generated ClearSpeak transcript and the two recorded contextual samples. |
-| c04–c07 — Vertical bars | Choose contextual generation and change context scope. The source expression stays identical while its meaning changes. |
+| c04–c07 — Vertical bars | Choose Actual · literal to hear explicit glyph and letter-case names, then compare contextual generation at different context scopes. The source expression stays identical while its meaning changes. |
 | c08–c10 — Quantifiers and nested fractions | Compare literal reading and structural speech to see how quantifier order and fraction boundaries affect comprehension. |
 | c11 — JavaScript deduplication | Compare speaking punctuation with an explanation of the array's resulting values and first-occurrence order. |
 | c13–c22 — Set distributivity | Explore different presentations of a related mathematical argument. |

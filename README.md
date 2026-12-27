@@ -15,6 +15,12 @@ flowchart LR
 
 *Conceptual illustration of cases c04–c07; AI author: Codex (OpenAI).*
 
+The literal baseline deliberately reads the visible symbols, regardless of which interpretation applies:
+
+> Vertical bar capital A vertical bar equal sign 3.
+
+The structural baseline and contextual reading can then be compared against this explicit glyph-name reading.
+
 ## Explore the project
 
 Start with the [interactive demonstration](demos/index.html). Select cases c04–c07 to compare the same expression under different contexts. Switch between English and German, compare reference readings with generated transcripts, and optionally listen to the result. The demo includes recorded speech samples and works directly from the checked-in files.

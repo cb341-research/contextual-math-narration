@@ -27,6 +27,17 @@ Word counts measure length, and generation timings are conditioned on the invoca
 
 This figure uses the recorded counts for both languages. The probes target specific lexical cues and were designed on the development corpus. They are a limited measure of contextual responsiveness.
 
+## Literal glyph reading
+
+For all four identical vertical-bar cases, the literal baseline produces:
+
+| Language | Actual transcript |
+| --- | --- |
+| English | vertical bar capital A vertical bar equal sign 3 |
+| German | senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3 |
+
+It uses explicit names for the bars, isolated letter case and equality sign, without choosing a mathematical interpretation. In the [demo](../demos/index.html), select **Actual · literal** and compare c04–c07 against MathSpeak, ClearSpeak and the contextual approach. The corpus reference candidates are separate authored alternative readings.
+
 ## Selected findings
 
 - The four identical vertical-bar inputs receive the same absolute-value interpretation from the default SRE baseline. Contextual rules select determinant or absolute value from neighboring prose, cardinality from an earlier definition, and explicitly mark ambiguity where context is insufficient.
@@ -63,7 +74,7 @@ make check
 ## Evaluation protocol
 
 - `none` supplies no preceding text, `neighbor` immediately preceding prose, and `prior` earlier definitions plus neighboring prose. Later text is withheld.
-- `literal` reads token names. `sre-mathspeak` and `sre-clearspeak` use default formula-level rules. `contextual` uses a small rule provider with a MathSpeak or literal fallback.
+- `literal` reads token and operator-sign names and distinguishes isolated uppercase and lowercase letters. `sre-mathspeak` and `sre-clearspeak` use default formula-level rules. `contextual` uses a small rule provider with a MathSpeak or literal fallback.
 - The `checks` field records narrow lexical probes for kernel, image, direct sum, bar interpretation, quantifier order and deduplication terms. These can pass despite wrong meaning or fail despite a faithful paraphrase.
 - Status `ok` means a transcript was emitted at the interface. `unsupported` denotes an out-of-format input, and `error` includes output truncation or invalid transcript format.
 - `elapsed_ms` measures invocation wall-clock time. SRE initialization and MathML conversion are recorded separately. Contextual fallback uses an existing MathSpeak result, while Ollama timing includes HTTP and text generation. These measurements cover different computational stages.

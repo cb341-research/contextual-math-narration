@@ -17,6 +17,20 @@ results = json.loads((root / "benchmarks/results.json").read_text())["results"]
 assert results
 for r in results:
     assert r["case_id"] in case_ids and r["language"] in {"en","de"} and r.get("status"),r
+# The literal baseline must speak the identical glyphs in all four bar cases.
+literal_bar_readings = {
+    "en": "vertical bar capital A vertical bar equal sign 3",
+    "de": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+}
+bar_rows = [
+    r for r in results
+    if r["method"] == "literal" and r["case_id"] in {"c04", "c05", "c06", "c07"}
+]
+assert len(bar_rows) == 8, "Expected four literal bar cases in both languages"
+assert all(
+    r["scope"] == "none" and r["transcript"] == literal_bar_readings[r["language"]]
+    for r in bar_rows
+), "Literal narration must preserve glyph names and letter case"
 print(f"Validated {len(cases)} bilingual cases and {len(results)} benchmark rows.")
 
 

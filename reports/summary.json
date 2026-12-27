@@ -9,8 +9,8 @@
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 55.2,
-      "mean_ms": 0.018
+      "mean_words": 63.7,
+      "mean_ms": 0.029
     },
     {
       "method": "contextual",
@@ -18,8 +18,8 @@
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 51.5,
-      "mean_ms": 0.018
+      "mean_words": 60.4,
+      "mean_ms": 0.028
     },
     {
       "method": "contextual",
@@ -27,8 +27,8 @@
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 55.8,
-      "mean_ms": 0.02
+      "mean_words": 64.3,
+      "mean_ms": 0.026
     },
     {
       "method": "contextual",
@@ -36,8 +36,8 @@
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 52.1,
-      "mean_ms": 0.082
+      "mean_words": 61,
+      "mean_ms": 0.087
     },
     {
       "method": "contextual",
@@ -45,8 +45,8 @@
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 55.0,
-      "mean_ms": 0.018
+      "mean_words": 63.5,
+      "mean_ms": 0.027
     },
     {
       "method": "contextual",
@@ -54,8 +54,8 @@
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 51.4,
-      "mean_ms": 0.018
+      "mean_words": 60.2,
+      "mean_ms": 0.028
     },
     {
       "method": "literal",
@@ -63,8 +63,8 @@
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 57.7,
-      "mean_ms": 0.014
+      "mean_words": 68.6,
+      "mean_ms": 0.024
     },
     {
       "method": "literal",
@@ -72,8 +72,8 @@
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 52.4,
-      "mean_ms": 0.016
+      "mean_words": 64.3,
+      "mean_ms": 0.034
     },
     {
       "method": "ollama-qwen3-4b",
@@ -118,7 +118,7 @@
       "outputs": 12,
       "attempts": 22,
       "mean_words": 18.8,
-      "mean_ms": 4.449
+      "mean_ms": 3.932
     },
     {
       "method": "sre-clearspeak",
@@ -127,7 +127,7 @@
       "outputs": 12,
       "attempts": 22,
       "mean_words": 21.1,
-      "mean_ms": 5.011
+      "mean_ms": 5.129
     },
     {
       "method": "sre-mathspeak",
@@ -136,7 +136,7 @@
       "outputs": 12,
       "attempts": 22,
       "mean_words": 24.2,
-      "mean_ms": 2.974
+      "mean_ms": 2.064
     },
     {
       "method": "sre-mathspeak",
@@ -145,7 +145,7 @@
       "outputs": 12,
       "attempts": 22,
       "mean_words": 22,
-      "mean_ms": 4.813
+      "mean_ms": 4.755
     }
   ]
 }

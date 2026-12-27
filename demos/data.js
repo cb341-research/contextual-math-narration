@@ -2147,9 +2147,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "V equals kernel open parenthesis T close parenthesis circled plus operator name open brace im close brace open parenthesis T close parenthesis",
-      "elapsed_ms": 0.035,
-      "words": 22,
+      "transcript": "capital V equal sign kernel open parenthesis capital T close parenthesis circled plus operator name open brace im close brace open parenthesis capital T close parenthesis",
+      "elapsed_ms": 0.164458,
+      "words": 26,
       "checks": [
         {
           "probe": "explicit kernel",
@@ -2176,7 +2176,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "V is the direct sum of the kernel and image of T.",
       "decision": "direct-sum",
-      "elapsed_ms": 0.43075,
+      "elapsed_ms": 0.330333,
       "words": 12,
       "checks": [
         {
@@ -2204,7 +2204,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "V is the direct sum of the kernel and image of T.",
       "decision": "direct-sum",
-      "elapsed_ms": 0.008167,
+      "elapsed_ms": 0.00775,
       "words": 12,
       "checks": [
         {
@@ -2232,7 +2232,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "V is the direct sum of the kernel and image of the projection T.",
       "decision": "projection-direct-sum",
-      "elapsed_ms": 0.007167,
+      "elapsed_ms": 0.006917,
       "words": 14,
       "checks": [
         {
@@ -2258,9 +2258,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "V gleich Kern runde Klammer auf T runde Klammer zu eingekreistes Plus Operatorname geschweifte Klammer auf im geschweifte Klammer zu runde Klammer auf T runde Klammer zu",
-      "elapsed_ms": 0.006833,
-      "words": 27,
+      "transcript": "grosses V Gleichheitszeichen Kern runde Klammer auf grosses T runde Klammer zu eingekreistes Plus Operatorname geschweifte Klammer auf im geschweifte Klammer zu runde Klammer auf grosses T runde Klammer zu",
+      "elapsed_ms": 0.009708,
+      "words": 30,
       "checks": [
         {
           "probe": "explicit kernel",
@@ -2287,7 +2287,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "V ist die direkte Summe aus Kern und Bild von T.",
       "decision": "direct-sum",
-      "elapsed_ms": 0.004292,
+      "elapsed_ms": 0.004209,
       "words": 11,
       "checks": [
         {
@@ -2315,7 +2315,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "V ist die direkte Summe aus Kern und Bild von T.",
       "decision": "direct-sum",
-      "elapsed_ms": 0.004791,
+      "elapsed_ms": 0.004916,
       "words": 11,
       "checks": [
         {
@@ -2369,9 +2369,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "U plus W equals V",
-      "elapsed_ms": 0.002625,
-      "words": 5,
+      "transcript": "capital U plus sign capital W equal sign capital V",
+      "elapsed_ms": 0.004584,
+      "words": 10,
       "checks": []
     },
     {
@@ -2382,7 +2382,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "upper U plus upper W equals upper V",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.500208,
+      "elapsed_ms": 0.504958,
       "words": 8,
       "checks": []
     },
@@ -2394,7 +2394,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "upper U plus upper W equals upper V",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.010584,
+      "elapsed_ms": 0.010709,
       "words": 8,
       "checks": []
     },
@@ -2406,7 +2406,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "The sum of subspaces U and W equals V.",
       "decision": "ordinary-subspace-sum",
-      "elapsed_ms": 0.006792,
+      "elapsed_ms": 0.006584,
       "words": 9,
       "checks": []
     },
@@ -2416,9 +2416,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "U plus W gleich V",
-      "elapsed_ms": 0.002958,
-      "words": 5,
+      "transcript": "grosses U Pluszeichen grosses W Gleichheitszeichen grosses V",
+      "elapsed_ms": 0.005458,
+      "words": 8,
       "checks": []
     },
     {
@@ -2429,7 +2429,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "großes U plus großes W ist gleich großes V",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.004916,
+      "elapsed_ms": 0.004666,
       "words": 9,
       "checks": []
     },
@@ -2441,7 +2441,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "großes U plus großes W ist gleich großes V",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.009041,
+      "elapsed_ms": 0.008625,
       "words": 9,
       "checks": []
     },
@@ -2453,7 +2453,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Die Summe der Unterräume U und W ist gleich V.",
       "decision": "ordinary-subspace-sum",
-      "elapsed_ms": 0.00625,
+      "elapsed_ms": 0.006167,
       "words": 10,
       "checks": []
     },
@@ -2463,9 +2463,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "dimension V equals dimension kernel open parenthesis T close parenthesis plus dimension operator name open brace im close brace open parenthesis T close parenthesis",
-      "elapsed_ms": 0.006584,
-      "words": 24,
+      "transcript": "dimension capital V equal sign dimension kernel open parenthesis capital T close parenthesis plus sign dimension operator name open brace im close brace open parenthesis capital T close parenthesis",
+      "elapsed_ms": 0.009708,
+      "words": 29,
       "checks": [
         {
           "probe": "explicit kernel",
@@ -2487,7 +2487,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "The dimension of V equals the sum of the dimensions of the kernel and image of T.",
       "decision": "rank-nullity-identity",
-      "elapsed_ms": 0.004916,
+      "elapsed_ms": 0.005167,
       "words": 17,
       "checks": [
         {
@@ -2510,7 +2510,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "The dimension of V equals the sum of the dimensions of the kernel and image of T.",
       "decision": "rank-nullity-identity",
-      "elapsed_ms": 0.004208,
+      "elapsed_ms": 0.004083,
       "words": 17,
       "checks": [
         {
@@ -2554,9 +2554,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Dimension V gleich Dimension Kern runde Klammer auf T runde Klammer zu plus Dimension Operatorname geschweifte Klammer auf im geschweifte Klammer zu runde Klammer auf T runde Klammer zu",
-      "elapsed_ms": 0.00575,
-      "words": 29,
+      "transcript": "Dimension grosses V Gleichheitszeichen Dimension Kern runde Klammer auf grosses T runde Klammer zu Pluszeichen Dimension Operatorname geschweifte Klammer auf im geschweifte Klammer zu runde Klammer auf grosses T runde Klammer zu",
+      "elapsed_ms": 0.008625,
+      "words": 32,
       "checks": [
         {
           "probe": "explicit kernel",
@@ -2578,7 +2578,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Die Dimension von V ist die Summe der Dimensionen von Kern und Bild von T.",
       "decision": "rank-nullity-identity",
-      "elapsed_ms": 0.004125,
+      "elapsed_ms": 0.004083,
       "words": 15,
       "checks": [
         {
@@ -2601,7 +2601,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Die Dimension von V ist die Summe der Dimensionen von Kern und Bild von T.",
       "decision": "rank-nullity-identity",
-      "elapsed_ms": 0.003833,
+      "elapsed_ms": 0.003792,
       "words": 15,
       "checks": [
         {
@@ -2624,7 +2624,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Die Dimension von V ist die Summe der Dimensionen von Kern und Bild von T.",
       "decision": "rank-nullity-identity",
-      "elapsed_ms": 0.004125,
+      "elapsed_ms": 0.004042,
       "words": 15,
       "checks": [
         {
@@ -2645,9 +2645,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "vertical bar A vertical bar equals 3",
-      "elapsed_ms": 0.002375,
-      "words": 7,
+      "transcript": "vertical bar capital A vertical bar equal sign 3",
+      "elapsed_ms": 0.003459,
+      "words": 9,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
@@ -2664,7 +2664,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.491125,
+      "elapsed_ms": 0.495542,
       "words": 13,
       "checks": [
         {
@@ -2682,7 +2682,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.0095,
+      "elapsed_ms": 0.009291,
       "words": 13,
       "checks": [
         {
@@ -2700,7 +2700,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "The cardinality of A is 3.",
       "decision": "bar-cardinality",
-      "elapsed_ms": 0.014625,
+      "elapsed_ms": 0.014667,
       "words": 6,
       "checks": [
         {
@@ -2716,9 +2716,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "senkrechter Strich A senkrechter Strich gleich 3",
-      "elapsed_ms": 0.002625,
-      "words": 7,
+      "transcript": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "elapsed_ms": 0.004334,
+      "words": 8,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
@@ -2735,7 +2735,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.004916,
+      "elapsed_ms": 0.004958,
       "words": 13,
       "checks": [
         {
@@ -2753,7 +2753,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.006666,
+      "elapsed_ms": 0.006625,
       "words": 13,
       "checks": [
         {
@@ -2771,7 +2771,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Die Mächtigkeit von A ist 3.",
       "decision": "bar-cardinality",
-      "elapsed_ms": 0.013458,
+      "elapsed_ms": 0.013292,
       "words": 6,
       "checks": [
         {
@@ -2787,9 +2787,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "vertical bar A vertical bar equals 3",
-      "elapsed_ms": 0.002167,
-      "words": 7,
+      "transcript": "vertical bar capital A vertical bar equal sign 3",
+      "elapsed_ms": 0.003542,
+      "words": 9,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
@@ -2800,148 +2800,6 @@ window.NARRATION = {
     },
     {
       "case_id": "c05",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
-      "decision": "bar-ambiguous",
-      "elapsed_ms": 0.004791,
-      "words": 13,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "fail",
-          "pattern": "\\bdeterminant\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c05",
-      "language": "en",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "The determinant of A is 3.",
-      "decision": "bar-determinant",
-      "elapsed_ms": 0.010875,
-      "words": 6,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "pass",
-          "pattern": "\\bdeterminant\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c05",
-      "language": "en",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "The determinant of A is 3.",
-      "decision": "bar-determinant",
-      "elapsed_ms": 0.013417,
-      "words": 6,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "pass",
-          "pattern": "\\bdeterminant\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c05",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "senkrechter Strich A senkrechter Strich gleich 3",
-      "elapsed_ms": 0.001958,
-      "words": 7,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "fail",
-          "pattern": "\\bdeterminante\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c05",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
-      "decision": "bar-ambiguous",
-      "elapsed_ms": 0.004625,
-      "words": 13,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "fail",
-          "pattern": "\\bdeterminante\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c05",
-      "language": "de",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "Die Determinante von A ist 3.",
-      "decision": "bar-determinant",
-      "elapsed_ms": 0.011,
-      "words": 6,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "pass",
-          "pattern": "\\bdeterminante\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c05",
-      "language": "de",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "Die Determinante von A ist 3.",
-      "decision": "bar-determinant",
-      "elapsed_ms": 0.013959,
-      "words": 6,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "pass",
-          "pattern": "\\bdeterminante\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c06",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "vertical bar A vertical bar equals 3",
-      "elapsed_ms": 0.001959,
-      "words": 7,
-      "checks": [
-        {
-          "probe": "document-appropriate bar interpretation or explicit ambiguity",
-          "outcome": "fail",
-          "pattern": "\\babsolute ?value\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c06",
       "language": "en",
       "status": "ok",
       "scope": "none",
@@ -2954,65 +2812,65 @@ window.NARRATION = {
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
           "outcome": "fail",
-          "pattern": "\\babsolute ?value\\b"
+          "pattern": "\\bdeterminant\\b"
         }
       ]
     },
     {
-      "case_id": "c06",
+      "case_id": "c05",
       "language": "en",
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "The absolute value of A is 3.",
-      "decision": "bar-absolute",
-      "elapsed_ms": 0.015334,
-      "words": 7,
+      "transcript": "The determinant of A is 3.",
+      "decision": "bar-determinant",
+      "elapsed_ms": 0.013458,
+      "words": 6,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
           "outcome": "pass",
-          "pattern": "\\babsolute ?value\\b"
+          "pattern": "\\bdeterminant\\b"
         }
       ]
     },
     {
-      "case_id": "c06",
+      "case_id": "c05",
       "language": "en",
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "The absolute value of A is 3.",
-      "decision": "bar-absolute",
-      "elapsed_ms": 0.015416,
-      "words": 7,
+      "transcript": "The determinant of A is 3.",
+      "decision": "bar-determinant",
+      "elapsed_ms": 0.013792,
+      "words": 6,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
           "outcome": "pass",
-          "pattern": "\\babsolute ?value\\b"
+          "pattern": "\\bdeterminant\\b"
         }
       ]
     },
     {
-      "case_id": "c06",
+      "case_id": "c05",
       "language": "de",
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "senkrechter Strich A senkrechter Strich gleich 3",
-      "elapsed_ms": 0.002,
-      "words": 7,
+      "transcript": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "elapsed_ms": 0.003416,
+      "words": 8,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
           "outcome": "fail",
-          "pattern": "\\b(?:absolutbetrag|betrag)\\b"
+          "pattern": "\\bdeterminante\\b"
         }
       ]
     },
     {
-      "case_id": "c06",
+      "case_id": "c05",
       "language": "de",
       "status": "ok",
       "scope": "none",
@@ -3025,6 +2883,148 @@ window.NARRATION = {
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
           "outcome": "fail",
+          "pattern": "\\bdeterminante\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "Die Determinante von A ist 3.",
+      "decision": "bar-determinant",
+      "elapsed_ms": 0.01075,
+      "words": 6,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "pass",
+          "pattern": "\\bdeterminante\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c05",
+      "language": "de",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "Die Determinante von A ist 3.",
+      "decision": "bar-determinant",
+      "elapsed_ms": 0.013459,
+      "words": 6,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "pass",
+          "pattern": "\\bdeterminante\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "vertical bar capital A vertical bar equal sign 3",
+      "elapsed_ms": 0.003208,
+      "words": 9,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "fail",
+          "pattern": "\\babsolute ?value\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
+      "decision": "bar-ambiguous",
+      "elapsed_ms": 0.004458,
+      "words": 13,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "fail",
+          "pattern": "\\babsolute ?value\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "The absolute value of A is 3.",
+      "decision": "bar-absolute",
+      "elapsed_ms": 0.010708,
+      "words": 7,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "pass",
+          "pattern": "\\babsolute ?value\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c06",
+      "language": "en",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "The absolute value of A is 3.",
+      "decision": "bar-absolute",
+      "elapsed_ms": 0.014875,
+      "words": 7,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "pass",
+          "pattern": "\\babsolute ?value\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "elapsed_ms": 0.003041,
+      "words": 8,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "fail",
+          "pattern": "\\b(?:absolutbetrag|betrag)\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c06",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
+      "decision": "bar-ambiguous",
+      "elapsed_ms": 0.004625,
+      "words": 13,
+      "checks": [
+        {
+          "probe": "document-appropriate bar interpretation or explicit ambiguity",
+          "outcome": "fail",
           "pattern": "\\b(?:absolutbetrag|betrag)\\b"
         }
       ]
@@ -3037,7 +3037,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Der Betrag von A ist 3.",
       "decision": "bar-absolute",
-      "elapsed_ms": 0.01025,
+      "elapsed_ms": 0.010125,
       "words": 6,
       "checks": [
         {
@@ -3055,7 +3055,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Der Betrag von A ist 3.",
       "decision": "bar-absolute",
-      "elapsed_ms": 0.014208,
+      "elapsed_ms": 0.013791,
       "words": 6,
       "checks": [
         {
@@ -3071,9 +3071,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "vertical bar A vertical bar equals 3",
-      "elapsed_ms": 0.001791,
-      "words": 7,
+      "transcript": "vertical bar capital A vertical bar equal sign 3",
+      "elapsed_ms": 0.003125,
+      "words": 9,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
@@ -3090,7 +3090,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.004709,
+      "elapsed_ms": 0.004666,
       "words": 13,
       "checks": [
         {
@@ -3108,7 +3108,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.007833,
+      "elapsed_ms": 0.00775,
       "words": 13,
       "checks": [
         {
@@ -3126,7 +3126,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A between vertical bars equals 3. The meaning of the bars is ambiguous.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.007708,
+      "elapsed_ms": 0.007792,
       "words": 13,
       "checks": [
         {
@@ -3142,9 +3142,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "senkrechter Strich A senkrechter Strich gleich 3",
-      "elapsed_ms": 0.001916,
-      "words": 7,
+      "transcript": "senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3",
+      "elapsed_ms": 0.003166,
+      "words": 8,
       "checks": [
         {
           "probe": "document-appropriate bar interpretation or explicit ambiguity",
@@ -3161,7 +3161,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.004833,
+      "elapsed_ms": 0.004625,
       "words": 13,
       "checks": [
         {
@@ -3179,7 +3179,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.007333,
+      "elapsed_ms": 0.007083,
       "words": 13,
       "checks": [
         {
@@ -3197,7 +3197,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "A zwischen senkrechten Strichen ist gleich 3. Die Bedeutung der Striche ist mehrdeutig.",
       "decision": "bar-ambiguous",
-      "elapsed_ms": 0.007292,
+      "elapsed_ms": 0.007125,
       "words": 13,
       "checks": [
         {
@@ -3213,9 +3213,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "for all x element of blackboard bold open brace R close brace there exists y element of blackboard bold open brace R close brace open parenthesis y greater than x close parenthesis",
-      "elapsed_ms": 0.008042,
-      "words": 32,
+      "transcript": "for all lowercase x element of blackboard bold open brace capital R close brace there exists lowercase y element of blackboard bold open brace capital R close brace open parenthesis lowercase y greater-than sign lowercase x close parenthesis",
+      "elapsed_ms": 0.013166,
+      "words": 38,
       "checks": [
         {
           "probe": "universal before existential",
@@ -3232,7 +3232,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "for all x element of double struck upper R there exists y element of double struck upper R left parenthesis y greater than x right parenthesis",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.005625,
+      "elapsed_ms": 0.00575,
       "words": 26,
       "checks": [
         {
@@ -3268,7 +3268,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "for all x element of double struck upper R there exists y element of double struck upper R left parenthesis y greater than x right parenthesis",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.004958,
+      "elapsed_ms": 0.004834,
       "words": 26,
       "checks": [
         {
@@ -3284,9 +3284,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "für alle x Element von Doppelstrich geschweifte Klammer auf R geschweifte Klammer zu es existiert y Element von Doppelstrich geschweifte Klammer auf R geschweifte Klammer zu runde Klammer auf y grösser als x runde Klammer zu",
-      "elapsed_ms": 0.007,
-      "words": 36,
+      "transcript": "für alle kleines x Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu es existiert kleines y Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu runde Klammer auf kleines y Grösserzeichen kleines x runde Klammer zu",
+      "elapsed_ms": 0.011458,
+      "words": 41,
       "checks": [
         {
           "probe": "universal before existential",
@@ -3303,7 +3303,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.004583,
+      "elapsed_ms": 0.004792,
       "words": 26,
       "checks": [
         {
@@ -3320,240 +3320,264 @@ window.NARRATION = {
       "scope": "neighbor",
       "method": "contextual",
       "transcript": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004417,
+      "words": 26,
+      "checks": [
+        {
+          "probe": "universal before existential",
+          "outcome": "pass",
+          "pattern": "(?:für alle|für jedes|jedes).*(?:es (?:gibt|existiert)|mindestens ein)"
+        }
+      ]
+    },
+    {
+      "case_id": "c08",
+      "language": "de",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004708,
+      "words": 26,
+      "checks": [
+        {
+          "probe": "universal before existential",
+          "outcome": "pass",
+          "pattern": "(?:für alle|für jedes|jedes).*(?:es (?:gibt|existiert)|mindestens ein)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "not there exists lowercase y element of blackboard bold open brace capital R close brace for all lowercase x element of blackboard bold open brace capital R close brace open parenthesis lowercase y greater-than sign lowercase x close parenthesis",
+      "elapsed_ms": 0.013916,
+      "words": 39,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.005042,
+      "words": 28,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004667,
+      "words": 28,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "en",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004875,
+      "words": 28,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "nicht es existiert kleines y Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu für alle kleines x Element von Doppelstrich geschweifte Klammer auf grosses R geschweifte Klammer zu runde Klammer auf kleines y Grösserzeichen kleines x runde Klammer zu",
+      "elapsed_ms": 0.011209,
+      "words": 42,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004625,
+      "words": 27,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004708,
+      "words": 27,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
+        }
+      ]
+    },
+    {
+      "case_id": "c09",
+      "language": "de",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
       "decision": "structural-fallback",
       "elapsed_ms": 0.004666,
+      "words": 27,
+      "checks": [
+        {
+          "probe": "negation, existential, universal order",
+          "outcome": "pass",
+          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
+        }
+      ]
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "lowercase f open parenthesis lowercase x close parenthesis equal sign fraction open brace 1 close brace open brace 1 plus sign fraction open brace lowercase x close brace open brace 2 close brace close brace",
+      "elapsed_ms": 0.010208,
+      "words": 35,
+      "checks": []
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004041,
+      "words": 18,
+      "checks": []
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.003958,
+      "words": 18,
+      "checks": []
+    },
+    {
+      "case_id": "c10",
+      "language": "en",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004041,
+      "words": 18,
+      "checks": []
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "kleines f runde Klammer auf kleines x runde Klammer zu Gleichheitszeichen Bruch geschweifte Klammer auf 1 geschweifte Klammer zu geschweifte Klammer auf 1 Pluszeichen Bruch geschweifte Klammer auf kleines x geschweifte Klammer zu geschweifte Klammer auf 2 geschweifte Klammer zu geschweifte Klammer zu",
+      "elapsed_ms": 0.00975,
+      "words": 43,
+      "checks": []
+    },
+    {
+      "case_id": "c10",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.003875,
       "words": 26,
-      "checks": [
-        {
-          "probe": "universal before existential",
-          "outcome": "pass",
-          "pattern": "(?:für alle|für jedes|jedes).*(?:es (?:gibt|existiert)|mindestens ein)"
-        }
-      ]
+      "checks": []
     },
     {
-      "case_id": "c08",
+      "case_id": "c10",
       "language": "de",
       "status": "ok",
-      "scope": "prior",
+      "scope": "neighbor",
       "method": "contextual",
-      "transcript": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
+      "transcript": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.004833,
+      "elapsed_ms": 0.003875,
       "words": 26,
-      "checks": [
-        {
-          "probe": "universal before existential",
-          "outcome": "pass",
-          "pattern": "(?:für alle|für jedes|jedes).*(?:es (?:gibt|existiert)|mindestens ein)"
-        }
-      ]
+      "checks": []
     },
     {
-      "case_id": "c09",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "not there exists y element of blackboard bold open brace R close brace for all x element of blackboard bold open brace R close brace open parenthesis y greater than x close parenthesis",
-      "elapsed_ms": 0.0075,
-      "words": 33,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.00475,
-      "words": 28,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
-      "language": "en",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004625,
-      "words": 28,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
-      "language": "en",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004792,
-      "words": 28,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:not|no).*(?:there (?:exists|is)|some).*(?:for all|for every|every)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "nicht es existiert y Element von Doppelstrich geschweifte Klammer auf R geschweifte Klammer zu für alle x Element von Doppelstrich geschweifte Klammer auf R geschweifte Klammer zu runde Klammer auf y grösser als x runde Klammer zu",
-      "elapsed_ms": 0.006834,
-      "words": 37,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.0045,
-      "words": 27,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
-      "language": "de",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004625,
-      "words": 27,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
-        }
-      ]
-    },
-    {
-      "case_id": "c09",
+      "case_id": "c10",
       "language": "de",
       "status": "ok",
       "scope": "prior",
-      "method": "contextual",
-      "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004792,
-      "words": 27,
-      "checks": [
-        {
-          "probe": "negation, existential, universal order",
-          "outcome": "pass",
-          "pattern": "(?:nicht|kein).*(?:es (?:gibt|existiert)|mindestens ein).*(?:für alle|für jedes|jedes)"
-        }
-      ]
-    },
-    {
-      "case_id": "c10",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "f open parenthesis x close parenthesis equals fraction open brace 1 close brace open brace 1 plus fraction open brace x close brace open brace 2 close brace close brace",
-      "elapsed_ms": 0.006291,
-      "words": 30,
-      "checks": []
-    },
-    {
-      "case_id": "c10",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004125,
-      "words": 18,
-      "checks": []
-    },
-    {
-      "case_id": "c10",
-      "language": "en",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.003959,
-      "words": 18,
-      "checks": []
-    },
-    {
-      "case_id": "c10",
-      "language": "en",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004125,
-      "words": 18,
-      "checks": []
-    },
-    {
-      "case_id": "c10",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "f runde Klammer auf x runde Klammer zu gleich Bruch geschweifte Klammer auf 1 geschweifte Klammer zu geschweifte Klammer auf 1 plus Bruch geschweifte Klammer auf x geschweifte Klammer zu geschweifte Klammer auf 2 geschweifte Klammer zu geschweifte Klammer zu",
-      "elapsed_ms": 0.006125,
-      "words": 40,
-      "checks": []
-    },
-    {
-      "case_id": "c10",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
       "method": "contextual",
       "transcript": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
       "decision": "structural-fallback",
@@ -3562,38 +3586,14 @@ window.NARRATION = {
       "checks": []
     },
     {
-      "case_id": "c10",
-      "language": "de",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004,
-      "words": 26,
-      "checks": []
-    },
-    {
-      "case_id": "c10",
-      "language": "de",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.003958,
-      "words": 26,
-      "checks": []
-    },
-    {
       "case_id": "c11",
       "language": "en",
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "const unique equals open bracket ellipsis new Set open parenthesis values close parenthesis close bracket",
-      "elapsed_ms": 0.00475,
-      "words": 15,
+      "transcript": "const unique equal sign open bracket ellipsis new Set open parenthesis values close parenthesis close bracket",
+      "elapsed_ms": 0.007666,
+      "words": 16,
       "checks": [
         {
           "probe": "distinct values",
@@ -3615,7 +3615,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Create unique as an array of the distinct values in values, in first occurrence order.",
       "decision": "js-set-spread",
-      "elapsed_ms": 0.006209,
+      "elapsed_ms": 0.006292,
       "words": 15,
       "checks": [
         {
@@ -3638,7 +3638,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Create unique as an array of the distinct values in values, in first occurrence order.",
       "decision": "js-set-spread",
-      "elapsed_ms": 0.005209,
+      "elapsed_ms": 0.005166,
       "words": 15,
       "checks": [
         {
@@ -3661,7 +3661,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "Create unique as an array of the distinct values in values, in first occurrence order.",
       "decision": "js-set-spread",
-      "elapsed_ms": 0.00525,
+      "elapsed_ms": 0.005375,
       "words": 15,
       "checks": [
         {
@@ -3682,124 +3682,124 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "const unique gleich eckige Klammer auf Auslassungspunkte new Set runde Klammer auf values runde Klammer zu eckige Klammer zu",
+      "transcript": "const unique Gleichheitszeichen eckige Klammer auf Auslassungspunkte new Set runde Klammer auf values runde Klammer zu eckige Klammer zu",
+      "elapsed_ms": 0.006959,
+      "words": 19,
+      "checks": [
+        {
+          "probe": "distinct values",
+          "outcome": "fail",
+          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
+        },
+        {
+          "probe": "first occurrence order",
+          "outcome": "fail",
+          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c11",
+      "language": "de",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "Erzeuge unique als Array der unterschiedlichen Werte aus values in der Reihenfolge ihres ersten Auftretens.",
+      "decision": "js-set-spread",
+      "elapsed_ms": 0.005083,
+      "words": 15,
+      "checks": [
+        {
+          "probe": "distinct values",
+          "outcome": "pass",
+          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
+        },
+        {
+          "probe": "first occurrence order",
+          "outcome": "pass",
+          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c11",
+      "language": "de",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "Erzeuge unique als Array der unterschiedlichen Werte aus values in der Reihenfolge ihres ersten Auftretens.",
+      "decision": "js-set-spread",
+      "elapsed_ms": 0.005125,
+      "words": 15,
+      "checks": [
+        {
+          "probe": "distinct values",
+          "outcome": "pass",
+          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
+        },
+        {
+          "probe": "first occurrence order",
+          "outcome": "pass",
+          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c11",
+      "language": "de",
+      "status": "ok",
+      "scope": "prior",
+      "method": "contextual",
+      "transcript": "Erzeuge unique als Array der unterschiedlichen Werte aus values in der Reihenfolge ihres ersten Auftretens.",
+      "decision": "js-set-spread",
+      "elapsed_ms": 0.005334,
+      "words": 15,
+      "checks": [
+        {
+          "probe": "distinct values",
+          "outcome": "pass",
+          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
+        },
+        {
+          "probe": "first occurrence order",
+          "outcome": "pass",
+          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
+        }
+      ]
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "literal",
+      "transcript": "lowercase n element of 4 blackboard bold open brace capital Z close brace double right arrow lowercase n element of 2 blackboard bold open brace capital Z close brace",
+      "elapsed_ms": 0.010042,
+      "words": 29,
+      "checks": []
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
+      "method": "contextual",
+      "transcript": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.00475,
+      "words": 19,
+      "checks": []
+    },
+    {
+      "case_id": "c12",
+      "language": "en",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
+      "decision": "structural-fallback",
       "elapsed_ms": 0.0045,
       "words": 19,
-      "checks": [
-        {
-          "probe": "distinct values",
-          "outcome": "fail",
-          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
-        },
-        {
-          "probe": "first occurrence order",
-          "outcome": "fail",
-          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c11",
-      "language": "de",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "Erzeuge unique als Array der unterschiedlichen Werte aus values in der Reihenfolge ihres ersten Auftretens.",
-      "decision": "js-set-spread",
-      "elapsed_ms": 0.005208,
-      "words": 15,
-      "checks": [
-        {
-          "probe": "distinct values",
-          "outcome": "pass",
-          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
-        },
-        {
-          "probe": "first occurrence order",
-          "outcome": "pass",
-          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c11",
-      "language": "de",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "Erzeuge unique als Array der unterschiedlichen Werte aus values in der Reihenfolge ihres ersten Auftretens.",
-      "decision": "js-set-spread",
-      "elapsed_ms": 0.004875,
-      "words": 15,
-      "checks": [
-        {
-          "probe": "distinct values",
-          "outcome": "pass",
-          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
-        },
-        {
-          "probe": "first occurrence order",
-          "outcome": "pass",
-          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c11",
-      "language": "de",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "Erzeuge unique als Array der unterschiedlichen Werte aus values in der Reihenfolge ihres ersten Auftretens.",
-      "decision": "js-set-spread",
-      "elapsed_ms": 0.005583,
-      "words": 15,
-      "checks": [
-        {
-          "probe": "distinct values",
-          "outcome": "pass",
-          "pattern": "\\b(?:unterschiedlichen?|einzigartig\\w*|duplikate)\\b"
-        },
-        {
-          "probe": "first occurrence order",
-          "outcome": "pass",
-          "pattern": "\\b(?:ersten auftretens|ursprünglichen reihenfolge|einfügereihenfolge)\\b"
-        }
-      ]
-    },
-    {
-      "case_id": "c12",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "n element of 4 blackboard bold open brace Z close brace double right arrow n element of 2 blackboard bold open brace Z close brace",
-      "elapsed_ms": 0.006416,
-      "words": 25,
-      "checks": []
-    },
-    {
-      "case_id": "c12",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "contextual",
-      "transcript": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004833,
-      "words": 19,
-      "checks": []
-    },
-    {
-      "case_id": "c12",
-      "language": "en",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004667,
-      "words": 19,
       "checks": []
     },
     {
@@ -3810,7 +3810,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.004625,
+      "elapsed_ms": 0.004708,
       "words": 19,
       "checks": []
     },
@@ -3820,9 +3820,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "n Element von 4 Doppelstrich geschweifte Klammer auf Z geschweifte Klammer zu doppelter Rechtspfeil n Element von 2 Doppelstrich geschweifte Klammer auf Z geschweifte Klammer zu",
-      "elapsed_ms": 0.005542,
-      "words": 26,
+      "transcript": "kleines n Element von 4 Doppelstrich geschweifte Klammer auf grosses Z geschweifte Klammer zu doppelter Rechtspfeil kleines n Element von 2 Doppelstrich geschweifte Klammer auf grosses Z geschweifte Klammer zu",
+      "elapsed_ms": 0.0095,
+      "words": 30,
       "checks": []
     },
     {
@@ -3830,6 +3830,30 @@ window.NARRATION = {
       "language": "de",
       "status": "ok",
       "scope": "none",
+      "method": "contextual",
+      "transcript": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004417,
+      "words": 19,
+      "checks": []
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "status": "ok",
+      "scope": "neighbor",
+      "method": "contextual",
+      "transcript": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
+      "decision": "structural-fallback",
+      "elapsed_ms": 0.004417,
+      "words": 19,
+      "checks": []
+    },
+    {
+      "case_id": "c12",
+      "language": "de",
+      "status": "ok",
+      "scope": "prior",
       "method": "contextual",
       "transcript": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
       "decision": "structural-fallback",
@@ -3838,38 +3862,14 @@ window.NARRATION = {
       "checks": []
     },
     {
-      "case_id": "c12",
-      "language": "de",
-      "status": "ok",
-      "scope": "neighbor",
-      "method": "contextual",
-      "transcript": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004333,
-      "words": 19,
-      "checks": []
-    },
-    {
-      "case_id": "c12",
-      "language": "de",
-      "status": "ok",
-      "scope": "prior",
-      "method": "contextual",
-      "transcript": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
-      "decision": "structural-fallback",
-      "elapsed_ms": 0.004541,
-      "words": 19,
-      "checks": []
-    },
-    {
       "case_id": "c13",
       "language": "en",
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Given colon x element of A intersection open parenthesis B union C close parenthesis dot Goal colon x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot D5 comma D6 colon x element of A and open parenthesis x element of B or x element of C close parenthesis dot ① Assume x element of B right arrow x element of A intersection B right arrow goal dot ② Assume x element of C right arrow x element of A intersection C right arrow goal dot R6 comma R3 colon A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
-      "elapsed_ms": 0.044083,
-      "words": 127,
+      "transcript": "Given colon lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis dot Goal colon lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot D5 comma D6 colon lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot ① Assume lowercase x element of capital B right arrow lowercase x element of capital A intersection capital B right arrow goal dot ② Assume lowercase x element of capital C right arrow lowercase x element of capital A intersection capital C right arrow goal dot R6 comma R3 colon capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
+      "elapsed_ms": 0.073125,
+      "words": 159,
       "checks": []
     },
     {
@@ -3878,10 +3878,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "Given colon x element of A intersection open parenthesis B union C close parenthesis dot Goal colon x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot D5 comma D6 colon x element of A and open parenthesis x element of B or x element of C close parenthesis dot ① Assume x element of B right arrow x element of A intersection B right arrow goal dot ② Assume x element of C right arrow x element of A intersection C right arrow goal dot R6 comma R3 colon A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
+      "transcript": "Given colon lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis dot Goal colon lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot D5 comma D6 colon lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot ① Assume lowercase x element of capital B right arrow lowercase x element of capital A intersection capital B right arrow goal dot ② Assume lowercase x element of capital C right arrow lowercase x element of capital A intersection capital C right arrow goal dot R6 comma R3 colon capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.049459,
-      "words": 127,
+      "elapsed_ms": 0.074625,
+      "words": 159,
       "checks": []
     },
     {
@@ -3890,10 +3890,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "Given colon x element of A intersection open parenthesis B union C close parenthesis dot Goal colon x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot D5 comma D6 colon x element of A and open parenthesis x element of B or x element of C close parenthesis dot ① Assume x element of B right arrow x element of A intersection B right arrow goal dot ② Assume x element of C right arrow x element of A intersection C right arrow goal dot R6 comma R3 colon A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
+      "transcript": "Given colon lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis dot Goal colon lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot D5 comma D6 colon lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot ① Assume lowercase x element of capital B right arrow lowercase x element of capital A intersection capital B right arrow goal dot ② Assume lowercase x element of capital C right arrow lowercase x element of capital A intersection capital C right arrow goal dot R6 comma R3 colon capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.044917,
-      "words": 127,
+      "elapsed_ms": 0.071583,
+      "words": 159,
       "checks": []
     },
     {
@@ -3902,10 +3902,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "Given colon x element of A intersection open parenthesis B union C close parenthesis dot Goal colon x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot D5 comma D6 colon x element of A and open parenthesis x element of B or x element of C close parenthesis dot ① Assume x element of B right arrow x element of A intersection B right arrow goal dot ② Assume x element of C right arrow x element of A intersection C right arrow goal dot R6 comma R3 colon A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
+      "transcript": "Given colon lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis dot Goal colon lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot D5 comma D6 colon lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot ① Assume lowercase x element of capital B right arrow lowercase x element of capital A intersection capital B right arrow goal dot ② Assume lowercase x element of capital C right arrow lowercase x element of capital A intersection capital C right arrow goal dot R6 comma R3 colon capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.045083,
-      "words": 127,
+      "elapsed_ms": 0.073417,
+      "words": 159,
       "checks": []
     },
     {
@@ -3914,9 +3914,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Gegeben Doppelpunkt x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Ziel Doppelpunkt x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt ① Annahme x Element von B Rechtspfeil x Element von A Schnitt B Rechtspfeil Ziel Punkt ② Annahme x Element von C Rechtspfeil x Element von A Schnitt C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
-      "elapsed_ms": 0.033875,
-      "words": 137,
+      "transcript": "Gegeben Doppelpunkt kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Ziel Doppelpunkt kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt ① Annahme kleines x Element von grosses B Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil Ziel Punkt ② Annahme kleines x Element von grosses C Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
+      "elapsed_ms": 0.058583,
+      "words": 169,
       "checks": []
     },
     {
@@ -3925,10 +3925,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "Gegeben Doppelpunkt x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Ziel Doppelpunkt x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt ① Annahme x Element von B Rechtspfeil x Element von A Schnitt B Rechtspfeil Ziel Punkt ② Annahme x Element von C Rechtspfeil x Element von A Schnitt C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
+      "transcript": "Gegeben Doppelpunkt kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Ziel Doppelpunkt kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt ① Annahme kleines x Element von grosses B Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil Ziel Punkt ② Annahme kleines x Element von grosses C Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.124167,
-      "words": 137,
+      "elapsed_ms": 0.071542,
+      "words": 169,
       "checks": []
     },
     {
@@ -3937,10 +3937,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "Gegeben Doppelpunkt x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Ziel Doppelpunkt x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt ① Annahme x Element von B Rechtspfeil x Element von A Schnitt B Rechtspfeil Ziel Punkt ② Annahme x Element von C Rechtspfeil x Element von A Schnitt C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
+      "transcript": "Gegeben Doppelpunkt kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Ziel Doppelpunkt kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt ① Annahme kleines x Element von grosses B Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil Ziel Punkt ② Annahme kleines x Element von grosses C Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.049416,
-      "words": 137,
+      "elapsed_ms": 0.109833,
+      "words": 169,
       "checks": []
     },
     {
@@ -3949,10 +3949,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "Gegeben Doppelpunkt x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Ziel Doppelpunkt x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt ① Annahme x Element von B Rechtspfeil x Element von A Schnitt B Rechtspfeil Ziel Punkt ② Annahme x Element von C Rechtspfeil x Element von A Schnitt C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
+      "transcript": "Gegeben Doppelpunkt kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Ziel Doppelpunkt kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt D5 Komma D6 Doppelpunkt kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt ① Annahme kleines x Element von grosses B Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil Ziel Punkt ② Annahme kleines x Element von grosses C Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil Ziel Punkt R6 Komma R3 Doppelpunkt grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.047458,
-      "words": 137,
+      "elapsed_ms": 0.071834,
+      "words": 169,
       "checks": []
     },
     {
@@ -3961,9 +3961,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Choose arbitrary x in A intersection open parenthesis B union C close parenthesis dot Then x is in A and in B or C dot If x belongs to B comma it lies in A intersection B semicolon if it belongs to C comma it lies in A intersection C dot Thus x belongs to open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot Hence the forward inclusion dot",
-      "elapsed_ms": 0.02675,
-      "words": 76,
+      "transcript": "Choose arbitrary lowercase x in capital A intersection open parenthesis capital B union capital C close parenthesis dot Then lowercase x is in capital A and in capital B or capital C dot If lowercase x belongs to capital B comma it lies in capital A intersection capital B semicolon if it belongs to capital C comma it lies in capital A intersection capital C dot Thus lowercase x belongs to open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot Hence the forward inclusion dot",
+      "elapsed_ms": 0.053125,
+      "words": 96,
       "checks": []
     },
     {
@@ -3972,10 +3972,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "Choose arbitrary x in A intersection open parenthesis B union C close parenthesis dot Then x is in A and in B or C dot If x belongs to B comma it lies in A intersection B semicolon if it belongs to C comma it lies in A intersection C dot Thus x belongs to open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot Hence the forward inclusion dot",
+      "transcript": "Choose arbitrary lowercase x in capital A intersection open parenthesis capital B union capital C close parenthesis dot Then lowercase x is in capital A and in capital B or capital C dot If lowercase x belongs to capital B comma it lies in capital A intersection capital B semicolon if it belongs to capital C comma it lies in capital A intersection capital C dot Thus lowercase x belongs to open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot Hence the forward inclusion dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.037833,
-      "words": 76,
+      "elapsed_ms": 0.06475,
+      "words": 96,
       "checks": []
     },
     {
@@ -3984,10 +3984,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "Choose arbitrary x in A intersection open parenthesis B union C close parenthesis dot Then x is in A and in B or C dot If x belongs to B comma it lies in A intersection B semicolon if it belongs to C comma it lies in A intersection C dot Thus x belongs to open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot Hence the forward inclusion dot",
+      "transcript": "Choose arbitrary lowercase x in capital A intersection open parenthesis capital B union capital C close parenthesis dot Then lowercase x is in capital A and in capital B or capital C dot If lowercase x belongs to capital B comma it lies in capital A intersection capital B semicolon if it belongs to capital C comma it lies in capital A intersection capital C dot Thus lowercase x belongs to open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot Hence the forward inclusion dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036208,
-      "words": 76,
+      "elapsed_ms": 0.0635,
+      "words": 96,
       "checks": []
     },
     {
@@ -3996,10 +3996,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "Choose arbitrary x in A intersection open parenthesis B union C close parenthesis dot Then x is in A and in B or C dot If x belongs to B comma it lies in A intersection B semicolon if it belongs to C comma it lies in A intersection C dot Thus x belongs to open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot Hence the forward inclusion dot",
+      "transcript": "Choose arbitrary lowercase x in capital A intersection open parenthesis capital B union capital C close parenthesis dot Then lowercase x is in capital A and in capital B or capital C dot If lowercase x belongs to capital B comma it lies in capital A intersection capital B semicolon if it belongs to capital C comma it lies in capital A intersection capital C dot Thus lowercase x belongs to open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot Hence the forward inclusion dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.035875,
-      "words": 76,
+      "elapsed_ms": 0.061459,
+      "words": 96,
       "checks": []
     },
     {
@@ -4008,9 +4008,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Wähle ein beliebiges x aus A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Dann gehört x zu A und zu B oder C Punkt Gehört x zu B Komma liegt es in A Schnitt B Strichpunkt gehört es zu C Komma liegt es in A Schnitt C Punkt Somit gehört x zu runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
-      "elapsed_ms": 0.02525,
-      "words": 81,
+      "transcript": "Wähle ein beliebiges kleines x aus grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Dann gehört kleines x zu grosses A und zu grosses B oder grosses C Punkt Gehört kleines x zu grosses B Komma liegt es in grosses A Schnitt grosses B Strichpunkt gehört es zu grosses C Komma liegt es in grosses A Schnitt grosses C Punkt Somit gehört kleines x zu runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
+      "elapsed_ms": 0.050042,
+      "words": 101,
       "checks": []
     },
     {
@@ -4019,10 +4019,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "Wähle ein beliebiges x aus A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Dann gehört x zu A und zu B oder C Punkt Gehört x zu B Komma liegt es in A Schnitt B Strichpunkt gehört es zu C Komma liegt es in A Schnitt C Punkt Somit gehört x zu runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
+      "transcript": "Wähle ein beliebiges kleines x aus grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Dann gehört kleines x zu grosses A und zu grosses B oder grosses C Punkt Gehört kleines x zu grosses B Komma liegt es in grosses A Schnitt grosses B Strichpunkt gehört es zu grosses C Komma liegt es in grosses A Schnitt grosses C Punkt Somit gehört kleines x zu runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036875,
-      "words": 81,
+      "elapsed_ms": 0.061792,
+      "words": 101,
       "checks": []
     },
     {
@@ -4031,10 +4031,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "Wähle ein beliebiges x aus A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Dann gehört x zu A und zu B oder C Punkt Gehört x zu B Komma liegt es in A Schnitt B Strichpunkt gehört es zu C Komma liegt es in A Schnitt C Punkt Somit gehört x zu runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
+      "transcript": "Wähle ein beliebiges kleines x aus grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Dann gehört kleines x zu grosses A und zu grosses B oder grosses C Punkt Gehört kleines x zu grosses B Komma liegt es in grosses A Schnitt grosses B Strichpunkt gehört es zu grosses C Komma liegt es in grosses A Schnitt grosses C Punkt Somit gehört kleines x zu runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.035958,
-      "words": 81,
+      "elapsed_ms": 0.073083,
+      "words": 101,
       "checks": []
     },
     {
@@ -4043,10 +4043,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "Wähle ein beliebiges x aus A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Punkt Dann gehört x zu A und zu B oder C Punkt Gehört x zu B Komma liegt es in A Schnitt B Strichpunkt gehört es zu C Komma liegt es in A Schnitt C Punkt Somit gehört x zu runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
+      "transcript": "Wähle ein beliebiges kleines x aus grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Punkt Dann gehört kleines x zu grosses A und zu grosses B oder grosses C Punkt Gehört kleines x zu grosses B Komma liegt es in grosses A Schnitt grosses B Strichpunkt gehört es zu grosses C Komma liegt es in grosses A Schnitt grosses C Punkt Somit gehört kleines x zu runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt Daher gilt die Vorwärtsinklusion Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.035666,
-      "words": 81,
+      "elapsed_ms": 0.060125,
+      "words": 101,
       "checks": []
     },
     {
@@ -4055,9 +4055,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Three labelled circles A comma B comma C dot Region of A within B or C is shaded dot The two shaded regions labelled A intersection B and A intersection C together cover that region dot The triple overlap belongs to both dot",
-      "elapsed_ms": 0.016791,
-      "words": 43,
+      "transcript": "Three labelled circles capital A comma capital B comma capital C dot Region of capital A within capital B or capital C is shaded dot The two shaded regions labelled capital A intersection capital B and capital A intersection capital C together cover that region dot The triple overlap belongs to both dot",
+      "elapsed_ms": 0.033917,
+      "words": 53,
       "checks": []
     },
     {
@@ -4066,10 +4066,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "Three labelled circles A comma B comma C dot Region of A within B or C is shaded dot The two shaded regions labelled A intersection B and A intersection C together cover that region dot The triple overlap belongs to both dot",
+      "transcript": "Three labelled circles capital A comma capital B comma capital C dot Region of capital A within capital B or capital C is shaded dot The two shaded regions labelled capital A intersection capital B and capital A intersection capital C together cover that region dot The triple overlap belongs to both dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.0265,
-      "words": 43,
+      "elapsed_ms": 0.04325,
+      "words": 53,
       "checks": []
     },
     {
@@ -4078,10 +4078,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "Three labelled circles A comma B comma C dot Region of A within B or C is shaded dot The two shaded regions labelled A intersection B and A intersection C together cover that region dot The triple overlap belongs to both dot",
+      "transcript": "Three labelled circles capital A comma capital B comma capital C dot Region of capital A within capital B or capital C is shaded dot The two shaded regions labelled capital A intersection capital B and capital A intersection capital C together cover that region dot The triple overlap belongs to both dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.025417,
-      "words": 43,
+      "elapsed_ms": 0.064,
+      "words": 53,
       "checks": []
     },
     {
@@ -4090,10 +4090,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "Three labelled circles A comma B comma C dot Region of A within B or C is shaded dot The two shaded regions labelled A intersection B and A intersection C together cover that region dot The triple overlap belongs to both dot",
+      "transcript": "Three labelled circles capital A comma capital B comma capital C dot Region of capital A within capital B or capital C is shaded dot The two shaded regions labelled capital A intersection capital B and capital A intersection capital C together cover that region dot The triple overlap belongs to both dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.025292,
-      "words": 43,
+      "elapsed_ms": 0.043167,
+      "words": 53,
       "checks": []
     },
     {
@@ -4102,9 +4102,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "Drei beschriftete Kreise A Komma B Komma C Punkt Der Bereich von A innerhalb B oder C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen A Schnitt B und A Schnitt C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
-      "elapsed_ms": 0.018417,
-      "words": 46,
+      "transcript": "Drei beschriftete Kreise grosses A Komma grosses B Komma grosses C Punkt Der Bereich von grosses A innerhalb grosses B oder grosses C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen grosses A Schnitt grosses B und grosses A Schnitt grosses C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
+      "elapsed_ms": 0.036792,
+      "words": 56,
       "checks": []
     },
     {
@@ -4113,10 +4113,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "Drei beschriftete Kreise A Komma B Komma C Punkt Der Bereich von A innerhalb B oder C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen A Schnitt B und A Schnitt C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
+      "transcript": "Drei beschriftete Kreise grosses A Komma grosses B Komma grosses C Punkt Der Bereich von grosses A innerhalb grosses B oder grosses C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen grosses A Schnitt grosses B und grosses A Schnitt grosses C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.028875,
-      "words": 46,
+      "elapsed_ms": 0.047625,
+      "words": 56,
       "checks": []
     },
     {
@@ -4125,10 +4125,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "Drei beschriftete Kreise A Komma B Komma C Punkt Der Bereich von A innerhalb B oder C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen A Schnitt B und A Schnitt C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
+      "transcript": "Drei beschriftete Kreise grosses A Komma grosses B Komma grosses C Punkt Der Bereich von grosses A innerhalb grosses B oder grosses C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen grosses A Schnitt grosses B und grosses A Schnitt grosses C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.027833,
-      "words": 46,
+      "elapsed_ms": 0.046958,
+      "words": 56,
       "checks": []
     },
     {
@@ -4137,10 +4137,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "Drei beschriftete Kreise A Komma B Komma C Punkt Der Bereich von A innerhalb B oder C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen A Schnitt B und A Schnitt C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
+      "transcript": "Drei beschriftete Kreise grosses A Komma grosses B Komma grosses C Punkt Der Bereich von grosses A innerhalb grosses B oder grosses C ist schattiert Punkt Die beiden schattierten Bereiche mit den Beschriftungen grosses A Schnitt grosses B und grosses A Schnitt grosses C decken diesen Bereich gemeinsam ab Punkt Der Dreifachschnitt gehört zu beiden Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.027917,
-      "words": 46,
+      "elapsed_ms": 0.046666,
+      "words": 56,
       "checks": []
     },
     {
@@ -4149,9 +4149,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "x element of A intersection open parenthesis B union C close parenthesis double left right arrow x element of A and open parenthesis x element of B or x element of C close parenthesis dot open bracket Two alternative labelled regions colon A intersection B semicolon A intersection C dot Their common part is included dot close bracket double right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
-      "elapsed_ms": 0.021042,
-      "words": 80,
+      "transcript": "lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis double left right arrow lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot open bracket Two alternative labelled regions colon capital A intersection capital B semicolon capital A intersection capital C dot Their common part is included dot close bracket double right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
+      "elapsed_ms": 0.057708,
+      "words": 99,
       "checks": []
     },
     {
@@ -4160,10 +4160,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "x element of A intersection open parenthesis B union C close parenthesis double left right arrow x element of A and open parenthesis x element of B or x element of C close parenthesis dot open bracket Two alternative labelled regions colon A intersection B semicolon A intersection C dot Their common part is included dot close bracket double right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
+      "transcript": "lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis double left right arrow lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot open bracket Two alternative labelled regions colon capital A intersection capital B semicolon capital A intersection capital C dot Their common part is included dot close bracket double right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.030583,
-      "words": 80,
+      "elapsed_ms": 0.054584,
+      "words": 99,
       "checks": []
     },
     {
@@ -4172,10 +4172,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "x element of A intersection open parenthesis B union C close parenthesis double left right arrow x element of A and open parenthesis x element of B or x element of C close parenthesis dot open bracket Two alternative labelled regions colon A intersection B semicolon A intersection C dot Their common part is included dot close bracket double right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
+      "transcript": "lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis double left right arrow lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot open bracket Two alternative labelled regions colon capital A intersection capital B semicolon capital A intersection capital C dot Their common part is included dot close bracket double right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.029458,
-      "words": 80,
+      "elapsed_ms": 0.046625,
+      "words": 99,
       "checks": []
     },
     {
@@ -4184,10 +4184,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "x element of A intersection open parenthesis B union C close parenthesis double left right arrow x element of A and open parenthesis x element of B or x element of C close parenthesis dot open bracket Two alternative labelled regions colon A intersection B semicolon A intersection C dot Their common part is included dot close bracket double right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis dot",
+      "transcript": "lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis double left right arrow lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis dot open bracket Two alternative labelled regions colon capital A intersection capital B semicolon capital A intersection capital C dot Their common part is included dot close bracket double right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis dot",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.029333,
-      "words": 80,
+      "elapsed_ms": 0.04575,
+      "words": 99,
       "checks": []
     },
     {
@@ -4196,9 +4196,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu doppelter Links-Rechts-Pfeil x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt A Schnitt B Strichpunkt A Schnitt C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
-      "elapsed_ms": 0.019792,
-      "words": 87,
+      "transcript": "kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt grosses A Schnitt grosses B Strichpunkt grosses A Schnitt grosses C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
+      "elapsed_ms": 0.036584,
+      "words": 106,
       "checks": []
     },
     {
@@ -4207,10 +4207,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu doppelter Links-Rechts-Pfeil x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt A Schnitt B Strichpunkt A Schnitt C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
+      "transcript": "kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt grosses A Schnitt grosses B Strichpunkt grosses A Schnitt grosses C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.030041,
-      "words": 87,
+      "elapsed_ms": 0.045958,
+      "words": 106,
       "checks": []
     },
     {
@@ -4219,10 +4219,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu doppelter Links-Rechts-Pfeil x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt A Schnitt B Strichpunkt A Schnitt C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
+      "transcript": "kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt grosses A Schnitt grosses B Strichpunkt grosses A Schnitt grosses C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.029,
-      "words": 87,
+      "elapsed_ms": 0.045084,
+      "words": 106,
       "checks": []
     },
     {
@@ -4231,10 +4231,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu doppelter Links-Rechts-Pfeil x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt A Schnitt B Strichpunkt A Schnitt C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Punkt",
+      "transcript": "kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu Punkt eckige Klammer auf Zwei alternativ beschriftete Bereiche Doppelpunkt grosses A Schnitt grosses B Strichpunkt grosses A Schnitt grosses C Punkt Ihr gemeinsamer Teil ist eingeschlossen Punkt eckige Klammer zu doppelter Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Punkt",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.029375,
-      "words": 87,
+      "elapsed_ms": 0.045625,
+      "words": 106,
       "checks": []
     },
     {
@@ -4243,9 +4243,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "x element of A intersection open parenthesis B union C close parenthesis double left right arrow x element of A and open parenthesis x element of B or x element of C close parenthesis double left right arrow open parenthesis x element of A and x element of B close parenthesis or open parenthesis x element of A and x element of C close parenthesis double left right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis",
-      "elapsed_ms": 0.020416,
-      "words": 87,
+      "transcript": "lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis double left right arrow lowercase x element of capital A and open parenthesis lowercase x element of capital B or lowercase x element of capital C close parenthesis double left right arrow open parenthesis lowercase x element of capital A and lowercase x element of capital B close parenthesis or open parenthesis lowercase x element of capital A and lowercase x element of capital C close parenthesis double left right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis",
+      "elapsed_ms": 0.034625,
+      "words": 110,
       "checks": []
     },
     {
@@ -4256,7 +4256,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.009708,
+      "elapsed_ms": 0.009583,
       "words": 101,
       "checks": []
     },
@@ -4268,7 +4268,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.008125,
+      "elapsed_ms": 0.008084,
       "words": 101,
       "checks": []
     },
@@ -4280,7 +4280,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.007916,
+      "elapsed_ms": 0.007709,
       "words": 101,
       "checks": []
     },
@@ -4290,9 +4290,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu doppelter Links-Rechts-Pfeil x Element von A und runde Klammer auf x Element von B oder x Element von C runde Klammer zu doppelter Links-Rechts-Pfeil runde Klammer auf x Element von A und x Element von B runde Klammer zu oder runde Klammer auf x Element von A und x Element von C runde Klammer zu doppelter Links-Rechts-Pfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu",
-      "elapsed_ms": 0.018208,
-      "words": 93,
+      "transcript": "kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von grosses A und runde Klammer auf kleines x Element von grosses B oder kleines x Element von grosses C runde Klammer zu doppelter Links-Rechts-Pfeil runde Klammer auf kleines x Element von grosses A und kleines x Element von grosses B runde Klammer zu oder runde Klammer auf kleines x Element von grosses A und kleines x Element von grosses C runde Klammer zu doppelter Links-Rechts-Pfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu",
+      "elapsed_ms": 0.032208,
+      "words": 116,
       "checks": []
     },
     {
@@ -4303,7 +4303,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.007875,
+      "elapsed_ms": 0.007667,
       "words": 98,
       "checks": []
     },
@@ -4315,7 +4315,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.007834,
+      "elapsed_ms": 0.007458,
       "words": 98,
       "checks": []
     },
@@ -4327,7 +4327,7 @@ window.NARRATION = {
       "method": "contextual",
       "transcript": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
       "decision": "structural-fallback",
-      "elapsed_ms": 0.008125,
+      "elapsed_ms": 0.007958,
       "words": 98,
       "checks": []
     },
@@ -4337,9 +4337,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "open bracket x element of A comma x element of B or x element of C turnstile x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis close bracket ① open bracket x element of A comma x element of B turnstile x element of A intersection B close bracket right arrow open bracket close bracket ② open bracket x element of A comma x element of C turnstile x element of A intersection C close bracket right arrow open bracket close bracket □ forward inclusion",
-      "elapsed_ms": 0.022084,
-      "words": 94,
+      "transcript": "open bracket lowercase x element of capital A comma lowercase x element of capital B or lowercase x element of capital C turnstile lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis close bracket ① open bracket lowercase x element of capital A comma lowercase x element of capital B turnstile lowercase x element of capital A intersection capital B close bracket right arrow open bracket close bracket ② open bracket lowercase x element of capital A comma lowercase x element of capital C turnstile lowercase x element of capital A intersection capital C close bracket right arrow open bracket close bracket □ forward inclusion",
+      "elapsed_ms": 0.040167,
+      "words": 119,
       "checks": []
     },
     {
@@ -4348,10 +4348,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "open bracket x element of A comma x element of B or x element of C turnstile x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis close bracket ① open bracket x element of A comma x element of B turnstile x element of A intersection B close bracket right arrow open bracket close bracket ② open bracket x element of A comma x element of C turnstile x element of A intersection C close bracket right arrow open bracket close bracket □ forward inclusion",
+      "transcript": "open bracket lowercase x element of capital A comma lowercase x element of capital B or lowercase x element of capital C turnstile lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis close bracket ① open bracket lowercase x element of capital A comma lowercase x element of capital B turnstile lowercase x element of capital A intersection capital B close bracket right arrow open bracket close bracket ② open bracket lowercase x element of capital A comma lowercase x element of capital C turnstile lowercase x element of capital A intersection capital C close bracket right arrow open bracket close bracket □ forward inclusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.028917,
-      "words": 94,
+      "elapsed_ms": 0.046708,
+      "words": 119,
       "checks": []
     },
     {
@@ -4360,10 +4360,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "open bracket x element of A comma x element of B or x element of C turnstile x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis close bracket ① open bracket x element of A comma x element of B turnstile x element of A intersection B close bracket right arrow open bracket close bracket ② open bracket x element of A comma x element of C turnstile x element of A intersection C close bracket right arrow open bracket close bracket □ forward inclusion",
+      "transcript": "open bracket lowercase x element of capital A comma lowercase x element of capital B or lowercase x element of capital C turnstile lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis close bracket ① open bracket lowercase x element of capital A comma lowercase x element of capital B turnstile lowercase x element of capital A intersection capital B close bracket right arrow open bracket close bracket ② open bracket lowercase x element of capital A comma lowercase x element of capital C turnstile lowercase x element of capital A intersection capital C close bracket right arrow open bracket close bracket □ forward inclusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.027417,
-      "words": 94,
+      "elapsed_ms": 0.044959,
+      "words": 119,
       "checks": []
     },
     {
@@ -4372,10 +4372,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "open bracket x element of A comma x element of B or x element of C turnstile x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis close bracket ① open bracket x element of A comma x element of B turnstile x element of A intersection B close bracket right arrow open bracket close bracket ② open bracket x element of A comma x element of C turnstile x element of A intersection C close bracket right arrow open bracket close bracket □ forward inclusion",
+      "transcript": "open bracket lowercase x element of capital A comma lowercase x element of capital B or lowercase x element of capital C turnstile lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis close bracket ① open bracket lowercase x element of capital A comma lowercase x element of capital B turnstile lowercase x element of capital A intersection capital B close bracket right arrow open bracket close bracket ② open bracket lowercase x element of capital A comma lowercase x element of capital C turnstile lowercase x element of capital A intersection capital C close bracket right arrow open bracket close bracket □ forward inclusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.027417,
-      "words": 94,
+      "elapsed_ms": 0.04475,
+      "words": 119,
       "checks": []
     },
     {
@@ -4384,9 +4384,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "eckige Klammer auf x Element von A Komma x Element von B oder x Element von C Ableitungszeichen x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer zu ① eckige Klammer auf x Element von A Komma x Element von B Ableitungszeichen x Element von A Schnitt B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf x Element von A Komma x Element von C Ableitungszeichen x Element von A Schnitt C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
-      "elapsed_ms": 0.02425,
-      "words": 105,
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B oder kleines x Element von grosses C Ableitungszeichen kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer zu ① eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B Ableitungszeichen kleines x Element von grosses A Schnitt grosses B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses C Ableitungszeichen kleines x Element von grosses A Schnitt grosses C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
+      "elapsed_ms": 0.037166,
+      "words": 130,
       "checks": []
     },
     {
@@ -4395,10 +4395,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "eckige Klammer auf x Element von A Komma x Element von B oder x Element von C Ableitungszeichen x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer zu ① eckige Klammer auf x Element von A Komma x Element von B Ableitungszeichen x Element von A Schnitt B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf x Element von A Komma x Element von C Ableitungszeichen x Element von A Schnitt C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B oder kleines x Element von grosses C Ableitungszeichen kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer zu ① eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B Ableitungszeichen kleines x Element von grosses A Schnitt grosses B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses C Ableitungszeichen kleines x Element von grosses A Schnitt grosses C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.027292,
-      "words": 105,
+      "elapsed_ms": 0.043792,
+      "words": 130,
       "checks": []
     },
     {
@@ -4407,10 +4407,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "eckige Klammer auf x Element von A Komma x Element von B oder x Element von C Ableitungszeichen x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer zu ① eckige Klammer auf x Element von A Komma x Element von B Ableitungszeichen x Element von A Schnitt B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf x Element von A Komma x Element von C Ableitungszeichen x Element von A Schnitt C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B oder kleines x Element von grosses C Ableitungszeichen kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer zu ① eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B Ableitungszeichen kleines x Element von grosses A Schnitt grosses B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses C Ableitungszeichen kleines x Element von grosses A Schnitt grosses C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.026792,
-      "words": 105,
+      "elapsed_ms": 0.043375,
+      "words": 130,
       "checks": []
     },
     {
@@ -4419,20 +4419,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "eckige Klammer auf x Element von A Komma x Element von B oder x Element von C Ableitungszeichen x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer zu ① eckige Klammer auf x Element von A Komma x Element von B Ableitungszeichen x Element von A Schnitt B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf x Element von A Komma x Element von C Ableitungszeichen x Element von A Schnitt C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B oder kleines x Element von grosses C Ableitungszeichen kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer zu ① eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses B Ableitungszeichen kleines x Element von grosses A Schnitt grosses B eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu ② eckige Klammer auf kleines x Element von grosses A Komma kleines x Element von grosses C Ableitungszeichen kleines x Element von grosses A Schnitt grosses C eckige Klammer zu Rechtspfeil eckige Klammer auf eckige Klammer zu □ Vorwärtsinklusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.026875,
-      "words": 105,
-      "checks": []
-    },
-    {
-      "case_id": "c19",
-      "language": "en",
-      "status": "ok",
-      "scope": "none",
-      "method": "literal",
-      "transcript": "open bracket x element of A intersection open parenthesis B union C close parenthesis close bracket ¹ right arrow x element of A comma x element of B union C open bracket x element of B close bracket ² plus x element of A right arrow x element of A intersection B right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open bracket x element of C close bracket ³ plus x element of A right arrow x element of A intersection C right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
-      "elapsed_ms": 0.029709,
+      "elapsed_ms": 0.043459,
       "words": 130,
       "checks": []
     },
@@ -4441,11 +4430,22 @@ window.NARRATION = {
       "language": "en",
       "status": "ok",
       "scope": "none",
+      "method": "literal",
+      "transcript": "open bracket lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis close bracket ¹ right arrow lowercase x element of capital A comma lowercase x element of capital B union capital C open bracket lowercase x element of capital B close bracket ² plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital B right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open bracket lowercase x element of capital C close bracket ³ plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital C right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
+      "elapsed_ms": 0.0545,
+      "words": 165,
+      "checks": []
+    },
+    {
+      "case_id": "c19",
+      "language": "en",
+      "status": "ok",
+      "scope": "none",
       "method": "contextual",
-      "transcript": "open bracket x element of A intersection open parenthesis B union C close parenthesis close bracket ¹ right arrow x element of A comma x element of B union C open bracket x element of B close bracket ² plus x element of A right arrow x element of A intersection B right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open bracket x element of C close bracket ³ plus x element of A right arrow x element of A intersection C right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
+      "transcript": "open bracket lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis close bracket ¹ right arrow lowercase x element of capital A comma lowercase x element of capital B union capital C open bracket lowercase x element of capital B close bracket ² plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital B right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open bracket lowercase x element of capital C close bracket ³ plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital C right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.037167,
-      "words": 130,
+      "elapsed_ms": 0.060916,
+      "words": 165,
       "checks": []
     },
     {
@@ -4454,10 +4454,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "open bracket x element of A intersection open parenthesis B union C close parenthesis close bracket ¹ right arrow x element of A comma x element of B union C open bracket x element of B close bracket ² plus x element of A right arrow x element of A intersection B right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open bracket x element of C close bracket ³ plus x element of A right arrow x element of A intersection C right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
+      "transcript": "open bracket lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis close bracket ¹ right arrow lowercase x element of capital A comma lowercase x element of capital B union capital C open bracket lowercase x element of capital B close bracket ² plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital B right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open bracket lowercase x element of capital C close bracket ³ plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital C right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036167,
-      "words": 130,
+      "elapsed_ms": 0.060208,
+      "words": 165,
       "checks": []
     },
     {
@@ -4466,10 +4466,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "open bracket x element of A intersection open parenthesis B union C close parenthesis close bracket ¹ right arrow x element of A comma x element of B union C open bracket x element of B close bracket ² plus x element of A right arrow x element of A intersection B right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open bracket x element of C close bracket ³ plus x element of A right arrow x element of A intersection C right arrow x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
+      "transcript": "open bracket lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis close bracket ¹ right arrow lowercase x element of capital A comma lowercase x element of capital B union capital C open bracket lowercase x element of capital B close bracket ² plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital B right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open bracket lowercase x element of capital C close bracket ³ plus sign lowercase x element of capital A right arrow lowercase x element of capital A intersection capital C right arrow lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis union E² comma ³ right arrow common goal semicolon subset or equal I¹ right arrow inclusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036334,
-      "words": 130,
+      "elapsed_ms": 0.064916,
+      "words": 165,
       "checks": []
     },
     {
@@ -4478,9 +4478,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "eckige Klammer auf x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil x Element von A Komma x Element von B Vereinigung C eckige Klammer auf x Element von B eckige Klammer zu ² plus x Element von A Rechtspfeil x Element von A Schnitt B Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer auf x Element von C eckige Klammer zu ³ plus x Element von A Rechtspfeil x Element von A Schnitt C Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
-      "elapsed_ms": 0.027875,
-      "words": 139,
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil kleines x Element von grosses A Komma kleines x Element von grosses B Vereinigung grosses C eckige Klammer auf kleines x Element von grosses B eckige Klammer zu ² Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer auf kleines x Element von grosses C eckige Klammer zu ³ Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
+      "elapsed_ms": 0.052208,
+      "words": 172,
       "checks": []
     },
     {
@@ -4489,10 +4489,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "eckige Klammer auf x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil x Element von A Komma x Element von B Vereinigung C eckige Klammer auf x Element von B eckige Klammer zu ² plus x Element von A Rechtspfeil x Element von A Schnitt B Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer auf x Element von C eckige Klammer zu ³ plus x Element von A Rechtspfeil x Element von A Schnitt C Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil kleines x Element von grosses A Komma kleines x Element von grosses B Vereinigung grosses C eckige Klammer auf kleines x Element von grosses B eckige Klammer zu ² Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer auf kleines x Element von grosses C eckige Klammer zu ³ Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036042,
-      "words": 139,
+      "elapsed_ms": 0.060208,
+      "words": 172,
       "checks": []
     },
     {
@@ -4501,10 +4501,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "eckige Klammer auf x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil x Element von A Komma x Element von B Vereinigung C eckige Klammer auf x Element von B eckige Klammer zu ² plus x Element von A Rechtspfeil x Element von A Schnitt B Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer auf x Element von C eckige Klammer zu ³ plus x Element von A Rechtspfeil x Element von A Schnitt C Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil kleines x Element von grosses A Komma kleines x Element von grosses B Vereinigung grosses C eckige Klammer auf kleines x Element von grosses B eckige Klammer zu ² Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer auf kleines x Element von grosses C eckige Klammer zu ³ Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.035667,
-      "words": 139,
+      "elapsed_ms": 0.059917,
+      "words": 172,
       "checks": []
     },
     {
@@ -4513,10 +4513,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "eckige Klammer auf x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil x Element von A Komma x Element von B Vereinigung C eckige Klammer auf x Element von B eckige Klammer zu ² plus x Element von A Rechtspfeil x Element von A Schnitt B Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu eckige Klammer auf x Element von C eckige Klammer zu ³ plus x Element von A Rechtspfeil x Element von A Schnitt C Rechtspfeil x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
+      "transcript": "eckige Klammer auf kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu eckige Klammer zu ¹ Rechtspfeil kleines x Element von grosses A Komma kleines x Element von grosses B Vereinigung grosses C eckige Klammer auf kleines x Element von grosses B eckige Klammer zu ² Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses B Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu eckige Klammer auf kleines x Element von grosses C eckige Klammer zu ³ Pluszeichen kleines x Element von grosses A Rechtspfeil kleines x Element von grosses A Schnitt grosses C Rechtspfeil kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu Vereinigung E² Komma ³ Rechtspfeil gemeinsames Ziel Strichpunkt Teilmenge oder gleich I¹ Rechtspfeil Inklusion",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036042,
-      "words": 139,
+      "elapsed_ms": 0.059584,
+      "words": 172,
       "checks": []
     },
     {
@@ -4525,9 +4525,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "2 vertical bar x element of A intersection open parenthesis B union C close parenthesis AS 4 vertical bar x element of A 5 vertical bar x element of B or x element of C 6 vertical bar vertical bar x element of B AS 8 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 9 vertical bar vertical bar x element of C AS 11 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 12 vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
-      "elapsed_ms": 0.042709,
-      "words": 174,
+      "transcript": "2 vertical bar lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis AS 4 vertical bar lowercase x element of capital A 5 vertical bar lowercase x element of capital B or lowercase x element of capital C 6 vertical bar vertical bar lowercase x element of capital B AS 8 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 9 vertical bar vertical bar lowercase x element of capital C AS 11 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 12 vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
+      "elapsed_ms": 0.072916,
+      "words": 210,
       "checks": []
     },
     {
@@ -4536,10 +4536,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "2 vertical bar x element of A intersection open parenthesis B union C close parenthesis AS 4 vertical bar x element of A 5 vertical bar x element of B or x element of C 6 vertical bar vertical bar x element of B AS 8 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 9 vertical bar vertical bar x element of C AS 11 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 12 vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
+      "transcript": "2 vertical bar lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis AS 4 vertical bar lowercase x element of capital A 5 vertical bar lowercase x element of capital B or lowercase x element of capital C 6 vertical bar vertical bar lowercase x element of capital B AS 8 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 9 vertical bar vertical bar lowercase x element of capital C AS 11 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 12 vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.048667,
-      "words": 174,
+      "elapsed_ms": 0.080583,
+      "words": 210,
       "checks": []
     },
     {
@@ -4548,10 +4548,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "2 vertical bar x element of A intersection open parenthesis B union C close parenthesis AS 4 vertical bar x element of A 5 vertical bar x element of B or x element of C 6 vertical bar vertical bar x element of B AS 8 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 9 vertical bar vertical bar x element of C AS 11 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 12 vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
+      "transcript": "2 vertical bar lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis AS 4 vertical bar lowercase x element of capital A 5 vertical bar lowercase x element of capital B or lowercase x element of capital C 6 vertical bar vertical bar lowercase x element of capital B AS 8 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 9 vertical bar vertical bar lowercase x element of capital C AS 11 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 12 vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.048625,
-      "words": 174,
+      "elapsed_ms": 0.079042,
+      "words": 210,
       "checks": []
     },
     {
@@ -4560,10 +4560,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "2 vertical bar x element of A intersection open parenthesis B union C close parenthesis AS 4 vertical bar x element of A 5 vertical bar x element of B or x element of C 6 vertical bar vertical bar x element of B AS 8 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 9 vertical bar vertical bar x element of C AS 11 vertical bar vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis 12 vertical bar x element of open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 A intersection open parenthesis B union C close parenthesis subset or equal open parenthesis A intersection B close parenthesis union open parenthesis A intersection C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
+      "transcript": "2 vertical bar lowercase x element of capital A intersection open parenthesis capital B union capital C close parenthesis AS 4 vertical bar lowercase x element of capital A 5 vertical bar lowercase x element of capital B or lowercase x element of capital C 6 vertical bar vertical bar lowercase x element of capital B AS 8 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 9 vertical bar vertical bar lowercase x element of capital C AS 11 vertical bar vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis 12 vertical bar lowercase x element of open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 5 comma 6 – 8 comma 9 – 11 comma R6 close parenthesis 13 capital A intersection open parenthesis capital B union capital C close parenthesis subset or equal open parenthesis capital A intersection capital B close parenthesis union open parenthesis capital A intersection capital C close parenthesis open parenthesis 2 – 12 comma R3 close parenthesis",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.047,
-      "words": 174,
+      "elapsed_ms": 0.078709,
+      "words": 210,
       "checks": []
     },
     {
@@ -4572,9 +4572,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "2 senkrechter Strich x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu AS 4 senkrechter Strich x Element von A 5 senkrechter Strich x Element von B oder x Element von C 6 senkrechter Strich senkrechter Strich x Element von B AS 8 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 9 senkrechter Strich senkrechter Strich x Element von C AS 11 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 12 senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
-      "elapsed_ms": 0.037417,
-      "words": 198,
+      "transcript": "2 senkrechter Strich kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu AS 4 senkrechter Strich kleines x Element von grosses A 5 senkrechter Strich kleines x Element von grosses B oder kleines x Element von grosses C 6 senkrechter Strich senkrechter Strich kleines x Element von grosses B AS 8 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 9 senkrechter Strich senkrechter Strich kleines x Element von grosses C AS 11 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 12 senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
+      "elapsed_ms": 0.07075,
+      "words": 234,
       "checks": []
     },
     {
@@ -4583,10 +4583,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "2 senkrechter Strich x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu AS 4 senkrechter Strich x Element von A 5 senkrechter Strich x Element von B oder x Element von C 6 senkrechter Strich senkrechter Strich x Element von B AS 8 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 9 senkrechter Strich senkrechter Strich x Element von C AS 11 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 12 senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
+      "transcript": "2 senkrechter Strich kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu AS 4 senkrechter Strich kleines x Element von grosses A 5 senkrechter Strich kleines x Element von grosses B oder kleines x Element von grosses C 6 senkrechter Strich senkrechter Strich kleines x Element von grosses B AS 8 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 9 senkrechter Strich senkrechter Strich kleines x Element von grosses C AS 11 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 12 senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.046542,
-      "words": 198,
+      "elapsed_ms": 0.080625,
+      "words": 234,
       "checks": []
     },
     {
@@ -4595,10 +4595,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "2 senkrechter Strich x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu AS 4 senkrechter Strich x Element von A 5 senkrechter Strich x Element von B oder x Element von C 6 senkrechter Strich senkrechter Strich x Element von B AS 8 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 9 senkrechter Strich senkrechter Strich x Element von C AS 11 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 12 senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
+      "transcript": "2 senkrechter Strich kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu AS 4 senkrechter Strich kleines x Element von grosses A 5 senkrechter Strich kleines x Element von grosses B oder kleines x Element von grosses C 6 senkrechter Strich senkrechter Strich kleines x Element von grosses B AS 8 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 9 senkrechter Strich senkrechter Strich kleines x Element von grosses C AS 11 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 12 senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.045917,
-      "words": 198,
+      "elapsed_ms": 0.078916,
+      "words": 234,
       "checks": []
     },
     {
@@ -4607,10 +4607,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "2 senkrechter Strich x Element von A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu AS 4 senkrechter Strich x Element von A 5 senkrechter Strich x Element von B oder x Element von C 6 senkrechter Strich senkrechter Strich x Element von B AS 8 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 9 senkrechter Strich senkrechter Strich x Element von C AS 11 senkrechter Strich senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu 12 senkrechter Strich x Element von runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 A Schnitt runde Klammer auf B Vereinigung C runde Klammer zu Teilmenge oder gleich runde Klammer auf A Schnitt B runde Klammer zu Vereinigung runde Klammer auf A Schnitt C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
+      "transcript": "2 senkrechter Strich kleines x Element von grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu AS 4 senkrechter Strich kleines x Element von grosses A 5 senkrechter Strich kleines x Element von grosses B oder kleines x Element von grosses C 6 senkrechter Strich senkrechter Strich kleines x Element von grosses B AS 8 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 9 senkrechter Strich senkrechter Strich kleines x Element von grosses C AS 11 senkrechter Strich senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu 12 senkrechter Strich kleines x Element von runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 5 Komma 6 – 8 Komma 9 – 11 Komma R6 runde Klammer zu 13 grosses A Schnitt runde Klammer auf grosses B Vereinigung grosses C runde Klammer zu Teilmenge oder gleich runde Klammer auf grosses A Schnitt grosses B runde Klammer zu Vereinigung runde Klammer auf grosses A Schnitt grosses C runde Klammer zu runde Klammer auf 2 – 12 Komma R3 runde Klammer zu",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.046084,
-      "words": 198,
+      "elapsed_ms": 0.0785,
+      "words": 234,
       "checks": []
     },
     {
@@ -4619,9 +4619,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "intro x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
-      "elapsed_ms": 0.014583,
-      "words": 36,
+      "transcript": "intro lowercase x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
+      "elapsed_ms": 0.028,
+      "words": 37,
       "checks": []
     },
     {
@@ -4630,10 +4630,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "intro x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
+      "transcript": "intro lowercase x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.02275,
-      "words": 36,
+      "elapsed_ms": 0.03575,
+      "words": 37,
       "checks": []
     },
     {
@@ -4642,10 +4642,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "intro x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
+      "transcript": "intro lowercase x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.021667,
-      "words": 36,
+      "elapsed_ms": 0.034708,
+      "words": 37,
       "checks": []
     },
     {
@@ -4654,10 +4654,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "intro x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
+      "transcript": "intro lowercase x hx obtain hA comma hBC from hx cases hBC with ① hB choose left semicolon split semicolon exact hA semicolon exact hB ② hC choose right semicolon split semicolon exact hA semicolon exact hC",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.021584,
-      "words": 36,
+      "elapsed_ms": 0.03475,
+      "words": 37,
       "checks": []
     },
     {
@@ -4666,9 +4666,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "intro x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
-      "elapsed_ms": 0.013125,
-      "words": 36,
+      "transcript": "intro kleines x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
+      "elapsed_ms": 0.02625,
+      "words": 37,
       "checks": []
     },
     {
@@ -4677,10 +4677,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "intro x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
+      "transcript": "intro kleines x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.02125,
-      "words": 36,
+      "elapsed_ms": 0.03425,
+      "words": 37,
       "checks": []
     },
     {
@@ -4689,10 +4689,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "intro x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
+      "transcript": "intro kleines x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.021334,
-      "words": 36,
+      "elapsed_ms": 0.034208,
+      "words": 37,
       "checks": []
     },
     {
@@ -4701,10 +4701,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "intro x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
+      "transcript": "intro kleines x hx obtain hA Komma hBC from hx cases hBC with ① hB choose left Strichpunkt split Strichpunkt exact hA Strichpunkt exact hB ② hC choose right Strichpunkt split Strichpunkt exact hA Strichpunkt exact hC",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.021334,
-      "words": 36,
+      "elapsed_ms": 0.034375,
+      "words": 37,
       "checks": []
     },
     {
@@ -4713,9 +4713,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "intro hx change A x and open parenthesis B x or C x close parenthesis at hx change open parenthesis A x and B x close parenthesis or open parenthesis A x and C x close parenthesis cases hx with vertical bar intro hA hBC equals greater than cases hBC with vertical bar inl hB equals greater than exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equals greater than exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
-      "elapsed_ms": 0.026292,
-      "words": 91,
+      "transcript": "intro hx change capital A lowercase x and open parenthesis capital B lowercase x or capital C lowercase x close parenthesis at hx change open parenthesis capital A lowercase x and capital B lowercase x close parenthesis or open parenthesis capital A lowercase x and capital C lowercase x close parenthesis cases hx with vertical bar intro hA hBC equal sign greater-than sign cases hBC with vertical bar inl hB equal sign greater-than sign exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equal sign greater-than sign exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
+      "elapsed_ms": 0.050625,
+      "words": 108,
       "checks": []
     },
     {
@@ -4724,10 +4724,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "intro hx change A x and open parenthesis B x or C x close parenthesis at hx change open parenthesis A x and B x close parenthesis or open parenthesis A x and C x close parenthesis cases hx with vertical bar intro hA hBC equals greater than cases hBC with vertical bar inl hB equals greater than exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equals greater than exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
+      "transcript": "intro hx change capital A lowercase x and open parenthesis capital B lowercase x or capital C lowercase x close parenthesis at hx change open parenthesis capital A lowercase x and capital B lowercase x close parenthesis or open parenthesis capital A lowercase x and capital C lowercase x close parenthesis cases hx with vertical bar intro hA hBC equal sign greater-than sign cases hBC with vertical bar inl hB equal sign greater-than sign exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equal sign greater-than sign exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.038125,
-      "words": 91,
+      "elapsed_ms": 0.061875,
+      "words": 108,
       "checks": []
     },
     {
@@ -4736,10 +4736,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "intro hx change A x and open parenthesis B x or C x close parenthesis at hx change open parenthesis A x and B x close parenthesis or open parenthesis A x and C x close parenthesis cases hx with vertical bar intro hA hBC equals greater than cases hBC with vertical bar inl hB equals greater than exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equals greater than exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
+      "transcript": "intro hx change capital A lowercase x and open parenthesis capital B lowercase x or capital C lowercase x close parenthesis at hx change open parenthesis capital A lowercase x and capital B lowercase x close parenthesis or open parenthesis capital A lowercase x and capital C lowercase x close parenthesis cases hx with vertical bar intro hA hBC equal sign greater-than sign cases hBC with vertical bar inl hB equal sign greater-than sign exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equal sign greater-than sign exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036917,
-      "words": 91,
+      "elapsed_ms": 0.060916,
+      "words": 108,
       "checks": []
     },
     {
@@ -4748,10 +4748,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "intro hx change A x and open parenthesis B x or C x close parenthesis at hx change open parenthesis A x and B x close parenthesis or open parenthesis A x and C x close parenthesis cases hx with vertical bar intro hA hBC equals greater than cases hBC with vertical bar inl hB equals greater than exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equals greater than exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
+      "transcript": "intro hx change capital A lowercase x and open parenthesis capital B lowercase x or capital C lowercase x close parenthesis at hx change open parenthesis capital A lowercase x and capital B lowercase x close parenthesis or open parenthesis capital A lowercase x and capital C lowercase x close parenthesis cases hx with vertical bar intro hA hBC equal sign greater-than sign cases hBC with vertical bar inl hB equal sign greater-than sign exact Or dot inl open parenthesis And dot intro hA hB close parenthesis vertical bar inr hC equal sign greater-than sign exact Or dot inr open parenthesis And dot intro hA hC close parenthesis",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.037041,
-      "words": 91,
+      "elapsed_ms": 0.060625,
+      "words": 108,
       "checks": []
     },
     {
@@ -4760,9 +4760,9 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "literal",
-      "transcript": "intro hx change A x und runde Klammer auf B x oder C x runde Klammer zu at hx change runde Klammer auf A x und B x runde Klammer zu oder runde Klammer auf A x und C x runde Klammer zu cases hx with senkrechter Strich intro hA hBC gleich grösser als cases hBC with senkrechter Strich inl hB gleich grösser als exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC gleich grösser als exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
-      "elapsed_ms": 0.025,
-      "words": 101,
+      "transcript": "intro hx change grosses A kleines x und runde Klammer auf grosses B kleines x oder grosses C kleines x runde Klammer zu at hx change runde Klammer auf grosses A kleines x und grosses B kleines x runde Klammer zu oder runde Klammer auf grosses A kleines x und grosses C kleines x runde Klammer zu cases hx with senkrechter Strich intro hA hBC Gleichheitszeichen Grösserzeichen cases hBC with senkrechter Strich inl hB Gleichheitszeichen Grösserzeichen exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC Gleichheitszeichen Grösserzeichen exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
+      "elapsed_ms": 0.049041,
+      "words": 112,
       "checks": []
     },
     {
@@ -4771,10 +4771,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "none",
       "method": "contextual",
-      "transcript": "intro hx change A x und runde Klammer auf B x oder C x runde Klammer zu at hx change runde Klammer auf A x und B x runde Klammer zu oder runde Klammer auf A x und C x runde Klammer zu cases hx with senkrechter Strich intro hA hBC gleich grösser als cases hBC with senkrechter Strich inl hB gleich grösser als exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC gleich grösser als exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
+      "transcript": "intro hx change grosses A kleines x und runde Klammer auf grosses B kleines x oder grosses C kleines x runde Klammer zu at hx change runde Klammer auf grosses A kleines x und grosses B kleines x runde Klammer zu oder runde Klammer auf grosses A kleines x und grosses C kleines x runde Klammer zu cases hx with senkrechter Strich intro hA hBC Gleichheitszeichen Grösserzeichen cases hBC with senkrechter Strich inl hB Gleichheitszeichen Grösserzeichen exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC Gleichheitszeichen Grösserzeichen exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036833,
-      "words": 101,
+      "elapsed_ms": 0.06075,
+      "words": 112,
       "checks": []
     },
     {
@@ -4783,10 +4783,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "neighbor",
       "method": "contextual",
-      "transcript": "intro hx change A x und runde Klammer auf B x oder C x runde Klammer zu at hx change runde Klammer auf A x und B x runde Klammer zu oder runde Klammer auf A x und C x runde Klammer zu cases hx with senkrechter Strich intro hA hBC gleich grösser als cases hBC with senkrechter Strich inl hB gleich grösser als exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC gleich grösser als exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
+      "transcript": "intro hx change grosses A kleines x und runde Klammer auf grosses B kleines x oder grosses C kleines x runde Klammer zu at hx change runde Klammer auf grosses A kleines x und grosses B kleines x runde Klammer zu oder runde Klammer auf grosses A kleines x und grosses C kleines x runde Klammer zu cases hx with senkrechter Strich intro hA hBC Gleichheitszeichen Grösserzeichen cases hBC with senkrechter Strich inl hB Gleichheitszeichen Grösserzeichen exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC Gleichheitszeichen Grösserzeichen exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036458,
-      "words": 101,
+      "elapsed_ms": 0.060084,
+      "words": 112,
       "checks": []
     },
     {
@@ -4795,10 +4795,10 @@ window.NARRATION = {
       "status": "ok",
       "scope": "prior",
       "method": "contextual",
-      "transcript": "intro hx change A x und runde Klammer auf B x oder C x runde Klammer zu at hx change runde Klammer auf A x und B x runde Klammer zu oder runde Klammer auf A x und C x runde Klammer zu cases hx with senkrechter Strich intro hA hBC gleich grösser als cases hBC with senkrechter Strich inl hB gleich grösser als exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC gleich grösser als exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
+      "transcript": "intro hx change grosses A kleines x und runde Klammer auf grosses B kleines x oder grosses C kleines x runde Klammer zu at hx change runde Klammer auf grosses A kleines x und grosses B kleines x runde Klammer zu oder runde Klammer auf grosses A kleines x und grosses C kleines x runde Klammer zu cases hx with senkrechter Strich intro hA hBC Gleichheitszeichen Grösserzeichen cases hBC with senkrechter Strich inl hB Gleichheitszeichen Grösserzeichen exact Or Punkt inl runde Klammer auf And Punkt intro hA hB runde Klammer zu senkrechter Strich inr hC Gleichheitszeichen Grösserzeichen exact Or Punkt inr runde Klammer auf And Punkt intro hA hC runde Klammer zu",
       "decision": "literal-fallback",
-      "elapsed_ms": 0.036625,
-      "words": 101,
+      "elapsed_ms": 0.063334,
+      "words": 112,
       "checks": []
     },
     {
@@ -4806,13 +4806,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "upper V equals kernel left parenthesis upper T right parenthesis circled plus im left parenthesis upper T right parenthesis",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2295;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 5.550333000000023,
-      "elapsed_ms": 17.714083000000016,
+      "extraction_ms": 5.6127500000000055,
+      "elapsed_ms": 17.90145799999999,
       "words": 19,
       "checks": [
         {
@@ -4837,13 +4837,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "upper U plus upper W equals upper V",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>U</mi>\n  <mo>+</mo>\n  <mi>W</mi>\n  <mo>=</mo>\n  <mi>V</mi>\n</math>",
-      "extraction_ms": 0.576625000000007,
-      "elapsed_ms": 2.020040999999992,
+      "extraction_ms": 0.5649589999999876,
+      "elapsed_ms": 1.9838330000000042,
       "words": 8,
       "checks": []
     },
@@ -4852,13 +4852,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "dimension upper V equals dimension kernel left parenthesis upper T right parenthesis plus dimension im left parenthesis upper T right parenthesis",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 1.2952919999999892,
-      "elapsed_ms": 4.419749999999993,
+      "extraction_ms": 1.269375000000025,
+      "elapsed_ms": 4.263832999999977,
       "words": 21,
       "checks": [
         {
@@ -4878,13 +4878,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.9965829999999869,
-      "elapsed_ms": 4.280875000000009,
+      "extraction_ms": 1.016999999999996,
+      "elapsed_ms": 4.525791999999967,
       "words": 6,
       "checks": [
         {
@@ -4899,13 +4899,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.8234170000000063,
-      "elapsed_ms": 4.70037499999998,
+      "extraction_ms": 0.6854590000000371,
+      "elapsed_ms": 1.7415830000000483,
       "words": 6,
       "checks": [
         {
@@ -4920,13 +4920,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.4923750000000098,
-      "elapsed_ms": 1.3007089999999835,
+      "extraction_ms": 0.435374999999965,
+      "elapsed_ms": 3.9701670000000036,
       "words": 6,
       "checks": [
         {
@@ -4941,13 +4941,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "StartAbsoluteValue upper A EndAbsoluteValue equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.37512499999999704,
-      "elapsed_ms": 0.9339999999999975,
+      "extraction_ms": 0.4749999999999659,
+      "elapsed_ms": 1.166582999999946,
       "words": 6,
       "checks": [
         {
@@ -4962,13 +4962,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "for all x element of double struck upper R there exists y element of double struck upper R left parenthesis y greater than x right parenthesis",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 1.288499999999999,
-      "elapsed_ms": 3.5452499999999816,
+      "extraction_ms": 1.343417000000045,
+      "elapsed_ms": 3.612957999999992,
       "words": 26,
       "checks": [
         {
@@ -4983,13 +4983,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "not sign there exists y element of double struck upper R for all x element of double struck upper R left parenthesis y greater than x right parenthesis",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#xAC;</mi>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.8301670000000172,
-      "elapsed_ms": 2.906749999999988,
+      "extraction_ms": 0.8367080000000442,
+      "elapsed_ms": 2.851916000000017,
       "words": 28,
       "checks": [
         {
@@ -5004,13 +5004,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "f left parenthesis x right parenthesis equals StartStartFraction 1 OverOver 1 plus StartFraction x Over 2 EndFraction EndEndFraction",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mfrac>\n        <mi>x</mi>\n        <mn>2</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>",
-      "extraction_ms": 0.8414590000000146,
-      "elapsed_ms": 3.058041000000003,
+      "extraction_ms": 0.8654999999999973,
+      "elapsed_ms": 3.0283749999999827,
       "words": 18,
       "checks": []
     },
@@ -5019,7 +5019,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5032,13 +5032,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "n element of 4 double struck upper Z right double arrow n element of 2 double struck upper Z",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>4</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">&#x21D2;</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>2</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n</math>",
-      "extraction_ms": 0.6547920000000147,
-      "elapsed_ms": 2.3527919999999938,
+      "extraction_ms": 0.6800829999999678,
+      "elapsed_ms": 2.054790999999966,
       "words": 19,
       "checks": []
     },
@@ -5047,7 +5047,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5060,7 +5060,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5073,7 +5073,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5086,7 +5086,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5099,13 +5099,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "ok",
       "transcript": "x element of upper A intersection left parenthesis upper B union upper C right parenthesis left right double arrow x element of upper A and left parenthesis x element of upper B or x element of upper C right parenthesis left right double arrow left parenthesis x element of upper A and x element of upper B right parenthesis or left parenthesis x element of upper A and x element of upper C right parenthesis left right double arrow x element of left parenthesis upper A intersection upper B right parenthesis union left parenthesis upper A intersection upper C right parenthesis",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>B</mi>\n  <mo>&#x222A;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo>&#x2228;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2228;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x222A;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 2.2069999999999936,
-      "elapsed_ms": 10.525333999999987,
+      "extraction_ms": 2.410083000000043,
+      "elapsed_ms": 9.962416000000019,
       "words": 101,
       "checks": []
     },
@@ -5114,7 +5114,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5127,7 +5127,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5140,7 +5140,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5153,7 +5153,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5166,7 +5166,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 49.838583,
+      "setup_ms": 50.28662499999999,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5179,13 +5179,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "V equals kernel T circled plus imaginary T",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2295;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.8562919999999963,
-      "elapsed_ms": 5.291917000000012,
+      "extraction_ms": 0.7705000000000268,
+      "elapsed_ms": 5.4408750000000055,
       "words": 8,
       "checks": [
         {
@@ -5210,13 +5210,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "U plus W equals V",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>U</mi>\n  <mo>+</mo>\n  <mi>W</mi>\n  <mo>=</mo>\n  <mi>V</mi>\n</math>",
-      "extraction_ms": 0.39187499999997044,
-      "elapsed_ms": 2.484042000000045,
+      "extraction_ms": 0.403583000000026,
+      "elapsed_ms": 2.475416999999993,
       "words": 5,
       "checks": []
     },
@@ -5225,13 +5225,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "dimension V equals dimension kernel T plus dimension imaginary T",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.9469589999999926,
-      "elapsed_ms": 6.404083000000014,
+      "extraction_ms": 0.9035000000000082,
+      "elapsed_ms": 6.770250000000033,
       "words": 10,
       "checks": [
         {
@@ -5251,13 +5251,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "the absolute value of A equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.547458000000006,
-      "elapsed_ms": 2.061833999999976,
+      "extraction_ms": 0.5194589999999835,
+      "elapsed_ms": 1.7223339999999894,
       "words": 7,
       "checks": [
         {
@@ -5272,13 +5272,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "the absolute value of A equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.4452079999999796,
-      "elapsed_ms": 1.6799589999999966,
+      "extraction_ms": 0.3695830000000342,
+      "elapsed_ms": 1.4690420000000017,
       "words": 7,
       "checks": [
         {
@@ -5293,13 +5293,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "the absolute value of A equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.4311670000000163,
-      "elapsed_ms": 1.743750000000034,
+      "extraction_ms": 0.3618329999999901,
+      "elapsed_ms": 2.0626249999999686,
       "words": 7,
       "checks": [
         {
@@ -5314,13 +5314,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "the absolute value of A equals 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.418042000000014,
-      "elapsed_ms": 1.7067499999999995,
+      "extraction_ms": 0.5899580000000242,
+      "elapsed_ms": 1.7635000000000218,
       "words": 7,
       "checks": [
         {
@@ -5335,13 +5335,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "for all x is a member of double struck R there exists y is a member of double struck R of open paren y is greater than x close paren",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.9564169999999876,
-      "elapsed_ms": 7.354624999999999,
+      "extraction_ms": 0.8341250000000286,
+      "elapsed_ms": 8.074207999999999,
       "words": 30,
       "checks": [
         {
@@ -5356,13 +5356,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "not sign there exists y is a member of double struck R for all x is a member of double struck R of open paren y is greater than x close paren",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#xAC;</mi>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.7811250000000314,
-      "elapsed_ms": 4.742875000000026,
+      "extraction_ms": 0.8065420000000358,
+      "elapsed_ms": 4.623958000000016,
       "words": 32,
       "checks": [
         {
@@ -5377,13 +5377,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "f of x equals the fraction with numerator 1 and denominator 1 plus x over 2",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mfrac>\n        <mi>x</mi>\n        <mn>2</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>",
-      "extraction_ms": 0.5929580000000101,
-      "elapsed_ms": 3.836584000000016,
+      "extraction_ms": 0.6025000000000205,
+      "elapsed_ms": 4.179041000000041,
       "words": 16,
       "checks": []
     },
@@ -5392,7 +5392,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5405,13 +5405,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "n is a member of 4 the integers right double arrow n is a member of 2 the integers",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>4</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">&#x21D2;</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>2</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n</math>",
-      "extraction_ms": 0.7267499999999814,
-      "elapsed_ms": 3.81495799999999,
+      "extraction_ms": 0.6129169999999817,
+      "elapsed_ms": 3.6330839999999966,
       "words": 19,
       "checks": []
     },
@@ -5420,7 +5420,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5433,7 +5433,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5446,7 +5446,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5459,7 +5459,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5472,13 +5472,13 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "ok",
       "transcript": "x is a member of A intersection open paren B union C close paren left right double arrow x is a member of A and open paren x is a member of B or x is a member of C close paren left right double arrow open paren x is a member of A and x is a member of B close paren or open paren x is a member of A and x is a member of C close paren left right double arrow x is a member of open paren A intersection B close paren union open paren A intersection C close paren",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>B</mi>\n  <mo>&#x222A;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo>&#x2228;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2228;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x222A;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 2.3030840000000126,
-      "elapsed_ms": 19.00962499999997,
+      "extraction_ms": 2.031499999999994,
+      "elapsed_ms": 19.329416999999978,
       "words": 105,
       "checks": []
     },
@@ -5487,7 +5487,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5500,7 +5500,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5513,7 +5513,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5526,7 +5526,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5539,7 +5539,7 @@ window.NARRATION = {
       "language": "en",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16108399999995981,
+      "setup_ms": 0.15508299999999053,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5552,13 +5552,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "großes V ist gleich Kern Klammer auf großes T Klammer zu eingekreistes Plus der Imaginärteil der komplexen Zahl Klammer auf großes T Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2295;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.6752089999999953,
-      "elapsed_ms": 2.3672919999999635,
+      "extraction_ms": 0.8069160000000011,
+      "elapsed_ms": 2.078790999999967,
       "words": 24,
       "checks": [
         {
@@ -5583,13 +5583,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "großes U plus großes W ist gleich großes V",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>U</mi>\n  <mo>+</mo>\n  <mi>W</mi>\n  <mo>=</mo>\n  <mi>V</mi>\n</math>",
-      "extraction_ms": 0.3149999999999977,
-      "elapsed_ms": 1.0626659999999788,
+      "extraction_ms": 0.24037500000002865,
+      "elapsed_ms": 0.8972909999999956,
       "words": 9,
       "checks": []
     },
@@ -5598,13 +5598,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "Dimension großes V ist gleich Dimension Kern Klammer auf großes T Klammer zu plus Dimension der Imaginärteil der komplexen Zahl Klammer auf großes T Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.6589159999999765,
-      "elapsed_ms": 2.124500000000012,
+      "extraction_ms": 0.6386249999999905,
+      "elapsed_ms": 1.970957999999996,
       "words": 26,
       "checks": [
         {
@@ -5624,13 +5624,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "Anfang Betrag großes A Ende Betrag ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.3312090000000012,
-      "elapsed_ms": 0.7217500000000427,
+      "extraction_ms": 0.4124580000000151,
+      "elapsed_ms": 0.9635000000000105,
       "words": 9,
       "checks": [
         {
@@ -5645,13 +5645,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "Anfang Betrag großes A Ende Betrag ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.30808300000001054,
-      "elapsed_ms": 0.787666999999999,
+      "extraction_ms": 0.37879099999997834,
+      "elapsed_ms": 0.64975000000004,
       "words": 9,
       "checks": [
         {
@@ -5666,13 +5666,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "Anfang Betrag großes A Ende Betrag ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.5055830000000014,
-      "elapsed_ms": 0.7059169999999995,
+      "extraction_ms": 0.27087499999998954,
+      "elapsed_ms": 0.5625420000000076,
       "words": 9,
       "checks": [
         {
@@ -5687,13 +5687,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "Anfang Betrag großes A Ende Betrag ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.280083999999988,
-      "elapsed_ms": 0.6448330000000055,
+      "extraction_ms": 0.24008299999997007,
+      "elapsed_ms": 0.5517090000000167,
       "words": 9,
       "checks": [
         {
@@ -5708,13 +5708,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "für alle x Element von großes R mit Doppelstrich es gibt y Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.6589999999999918,
-      "elapsed_ms": 5.770667000000003,
+      "extraction_ms": 0.5902080000000183,
+      "elapsed_ms": 2.387207999999987,
       "words": 26,
       "checks": [
         {
@@ -5729,13 +5729,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "nicht es gibt y Element von großes R mit Doppelstrich für alle x Element von großes R mit Doppelstrich Klammer auf y größer als x Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#xAC;</mi>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 3.0893330000000105,
-      "elapsed_ms": 6.491624999999999,
+      "extraction_ms": 0.6752080000000547,
+      "elapsed_ms": 2.453374999999994,
       "words": 27,
       "checks": [
         {
@@ -5750,13 +5750,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "f Klammer auf x Klammer zu ist gleich Anfang Anfang Bruch 1 durch durch 1 plus Anfang Bruch x durch 2 Ende Bruch Ende Ende Bruch",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mfrac>\n        <mi>x</mi>\n        <mn>2</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>",
-      "extraction_ms": 2.5207909999999742,
-      "elapsed_ms": 3.0647919999999544,
+      "extraction_ms": 0.6375419999999963,
+      "elapsed_ms": 1.953958,
       "words": 26,
       "checks": []
     },
@@ -5765,7 +5765,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5778,13 +5778,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "n Element von 4 großes Z mit Doppelstrich Doppelpfeil nach rechts n Element von 2 großes Z mit Doppelstrich",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>4</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">&#x21D2;</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>2</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n</math>",
-      "extraction_ms": 1.2329579999999964,
-      "elapsed_ms": 2.1856670000000236,
+      "extraction_ms": 0.5370000000000346,
+      "elapsed_ms": 1.7040829999999687,
       "words": 19,
       "checks": []
     },
@@ -5793,7 +5793,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5806,7 +5806,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5819,7 +5819,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5832,7 +5832,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5845,13 +5845,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "ok",
       "transcript": "x Element von großes A Durchschnitt Klammer auf großes B Vereinigung großes C Klammer zu Linker rechter Doppelpfeil x Element von großes A und Klammer auf x Element von großes B oder x Element von großes C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von großes A und x Element von großes B Klammer zu oder Klammer auf x Element von großes A und x Element von großes C Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf großes A Durchschnitt großes B Klammer zu Vereinigung Klammer auf großes A Durchschnitt großes C Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>B</mi>\n  <mo>&#x222A;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo>&#x2228;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2228;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x222A;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 2.3951660000000174,
-      "elapsed_ms": 9.759042000000022,
+      "extraction_ms": 2.1042909999999893,
+      "elapsed_ms": 8.592291999999986,
       "words": 98,
       "checks": []
     },
@@ -5860,7 +5860,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5873,7 +5873,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5886,7 +5886,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5899,7 +5899,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5912,7 +5912,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-mathspeak",
       "scope": "none",
-      "setup_ms": 21.004209000000003,
+      "setup_ms": 22.26204100000001,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -5925,13 +5925,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "V ist gleich Kern T eingekreistes Plus der Imaginärteil der komplexen Zahl T",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2295;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.9414589999999521,
-      "elapsed_ms": 3.872624999999971,
+      "extraction_ms": 0.6487500000000068,
+      "elapsed_ms": 3.412458000000015,
       "words": 13,
       "checks": [
         {
@@ -5956,13 +5956,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "U plus W ist gleich V",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>U</mi>\n  <mo>+</mo>\n  <mi>W</mi>\n  <mo>=</mo>\n  <mi>V</mi>\n</math>",
-      "extraction_ms": 0.30937499999998863,
-      "elapsed_ms": 2.525041999999985,
+      "extraction_ms": 0.24158399999998892,
+      "elapsed_ms": 1.7042079999999942,
       "words": 6,
       "checks": []
     },
@@ -5971,13 +5971,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "Dimension V ist gleich Dimension Kern T plus Dimension der Imaginärteil der komplexen Zahl T",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>V</mi>\n  <mo>=</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>ker</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mi>dim</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>im</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 1.2709580000000074,
-      "elapsed_ms": 6.321542000000022,
+      "extraction_ms": 0.619624999999985,
+      "elapsed_ms": 4.511042000000032,
       "words": 15,
       "checks": [
         {
@@ -5997,13 +5997,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "der Betrag von A ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.6480410000000347,
-      "elapsed_ms": 1.6081669999999804,
+      "extraction_ms": 0.36462499999998954,
+      "elapsed_ms": 1.192124999999976,
       "words": 7,
       "checks": [
         {
@@ -6018,13 +6018,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "der Betrag von A ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.35550000000000637,
-      "elapsed_ms": 1.2517909999999688,
+      "extraction_ms": 0.2717920000000049,
+      "elapsed_ms": 1.062791999999945,
       "words": 7,
       "checks": [
         {
@@ -6039,13 +6039,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "der Betrag von A ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.4361250000000041,
-      "elapsed_ms": 1.3601249999999823,
+      "extraction_ms": 0.27779200000003357,
+      "elapsed_ms": 1.5393750000000068,
       "words": 7,
       "checks": [
         {
@@ -6060,13 +6060,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "der Betrag von A ist gleich 3",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mo stretchy=\"false\">|</mo>\n  <mi>A</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo>=</mo>\n  <mn>3</mn>\n</math>",
-      "extraction_ms": 0.3251250000000141,
-      "elapsed_ms": 1.273916999999983,
+      "extraction_ms": 0.45741600000002336,
+      "elapsed_ms": 1.3947499999999877,
       "words": 7,
       "checks": [
         {
@@ -6081,13 +6081,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "für alle x Element von R mit Doppelstrich es gibt y Element von R mit Doppelstrich von Klammer auf y größer als x Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.6515420000000063,
-      "elapsed_ms": 9.751500000000021,
+      "extraction_ms": 0.6624999999999659,
+      "elapsed_ms": 8.782332999999994,
       "words": 25,
       "checks": [
         {
@@ -6102,13 +6102,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "nicht es gibt y Element von R mit Doppelstrich für alle x Element von R mit Doppelstrich von Klammer auf y größer als x Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi mathvariant=\"normal\">&#xAC;</mi>\n  <mi mathvariant=\"normal\">&#x2203;</mi>\n  <mi>y</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x2200;</mi>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">R</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">(</mo>\n  <mi>y</mi>\n  <mo>&gt;</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 0.6942080000000033,
-      "elapsed_ms": 3.6284580000000233,
+      "extraction_ms": 0.6735000000000468,
+      "elapsed_ms": 3.606749999999977,
       "words": 26,
       "checks": [
         {
@@ -6123,13 +6123,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "f von x ist gleich Bruch mit Zähler 1 und Nenner 1 plus x geteilt durch 2",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>f</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mfrac>\n        <mi>x</mi>\n        <mn>2</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>",
-      "extraction_ms": 0.44320899999996755,
-      "elapsed_ms": 2.5194999999999936,
+      "extraction_ms": 0.4887090000000285,
+      "elapsed_ms": 2.4856249999999704,
       "words": 17,
       "checks": []
     },
@@ -6138,7 +6138,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6151,13 +6151,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "n Element von 4 den ganzen Zahlen Doppelpfeil nach rechts n Element von 2 den ganzen Zahlen",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>4</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mo stretchy=\"false\">&#x21D2;</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.278em\"></mspace>\n  </mstyle>\n  <mi>n</mi>\n  <mo>&#x2208;</mo>\n  <mn>2</mn>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">Z</mi>\n  </mrow>\n</math>",
-      "extraction_ms": 0.6678329999999733,
-      "elapsed_ms": 3.0248750000000086,
+      "extraction_ms": 0.45695899999998346,
+      "elapsed_ms": 2.651458000000048,
       "words": 17,
       "checks": []
     },
@@ -6166,7 +6166,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6179,7 +6179,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6192,7 +6192,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6205,7 +6205,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6218,13 +6218,13 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "ok",
       "transcript": "x Element von A Durchschnitt Klammer auf B Vereinigung C Klammer zu Linker rechter Doppelpfeil x Element von A und Klammer auf x Element von B oder x Element von C Klammer zu Linker rechter Doppelpfeil Klammer auf x Element von A und x Klammer zu oder Klammer auf x Element von A und x Klammer zu Linker rechter Doppelpfeil x Element von Klammer auf A Durchschnitt B Klammer zu Vereinigung Klammer auf A Durchschnitt C Klammer zu",
       "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>B</mi>\n  <mo>&#x222A;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo>&#x2228;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2228;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>A</mi>\n  <mo>&#x2227;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">&#x21D4;</mo>\n  <mi>x</mi>\n  <mo>&#x2208;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>B</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x222A;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>A</mi>\n  <mo>&#x2229;</mo>\n  <mi>C</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
-      "extraction_ms": 1.3876670000000217,
-      "elapsed_ms": 16.250042000000008,
+      "extraction_ms": 1.351709000000028,
+      "elapsed_ms": 14.841833000000008,
       "words": 78,
       "checks": []
     },
@@ -6233,7 +6233,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6246,7 +6246,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6259,7 +6259,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6272,7 +6272,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6285,7 +6285,7 @@ window.NARRATION = {
       "language": "de",
       "method": "sre-clearspeak",
       "scope": "none",
-      "setup_ms": 0.16837500000002592,
+      "setup_ms": 0.1722080000000119,
       "style": "default",
       "status": "unsupported",
       "transcript": "",
@@ -6507,8 +6507,8 @@ window.NARRATION = {
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 55.2,
-      "mean_ms": 0.018
+      "mean_words": 63.7,
+      "mean_ms": 0.029
     },
     {
       "method": "contextual",
@@ -6516,8 +6516,8 @@ window.NARRATION = {
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 51.5,
-      "mean_ms": 0.018
+      "mean_words": 60.4,
+      "mean_ms": 0.028
     },
     {
       "method": "contextual",
@@ -6525,8 +6525,8 @@ window.NARRATION = {
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 55.8,
-      "mean_ms": 0.02
+      "mean_words": 64.3,
+      "mean_ms": 0.026
     },
     {
       "method": "contextual",
@@ -6534,8 +6534,8 @@ window.NARRATION = {
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 52.1,
-      "mean_ms": 0.082
+      "mean_words": 61,
+      "mean_ms": 0.087
     },
     {
       "method": "contextual",
@@ -6543,8 +6543,8 @@ window.NARRATION = {
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 55.0,
-      "mean_ms": 0.018
+      "mean_words": 63.5,
+      "mean_ms": 0.027
     },
     {
       "method": "contextual",
@@ -6552,8 +6552,8 @@ window.NARRATION = {
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 51.4,
-      "mean_ms": 0.018
+      "mean_words": 60.2,
+      "mean_ms": 0.028
     },
     {
       "method": "literal",
@@ -6561,8 +6561,8 @@ window.NARRATION = {
       "language": "de",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 57.7,
-      "mean_ms": 0.014
+      "mean_words": 68.6,
+      "mean_ms": 0.024
     },
     {
       "method": "literal",
@@ -6570,8 +6570,8 @@ window.NARRATION = {
       "language": "en",
       "outputs": 22,
       "attempts": 22,
-      "mean_words": 52.4,
-      "mean_ms": 0.016
+      "mean_words": 64.3,
+      "mean_ms": 0.034
     },
     {
       "method": "ollama-qwen3-4b",
@@ -6616,7 +6616,7 @@ window.NARRATION = {
       "outputs": 12,
       "attempts": 22,
       "mean_words": 18.8,
-      "mean_ms": 4.449
+      "mean_ms": 3.932
     },
     {
       "method": "sre-clearspeak",
@@ -6625,7 +6625,7 @@ window.NARRATION = {
       "outputs": 12,
       "attempts": 22,
       "mean_words": 21.1,
-      "mean_ms": 5.011
+      "mean_ms": 5.129
     },
     {
       "method": "sre-mathspeak",
@@ -6634,7 +6634,7 @@ window.NARRATION = {
       "outputs": 12,
       "attempts": 22,
       "mean_words": 24.2,
-      "mean_ms": 2.974
+      "mean_ms": 2.064
     },
     {
       "method": "sre-mathspeak",
@@ -6643,7 +6643,7 @@ window.NARRATION = {
       "outputs": 12,
       "attempts": 22,
       "mean_words": 22,
-      "mean_ms": 4.813
+      "mean_ms": 4.755
     }
   ]
 };

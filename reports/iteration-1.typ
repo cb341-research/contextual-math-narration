@@ -17,7 +17,7 @@
 
 = Experimental separation
 
-For a projection $T$, the identity $V = ker(T) ⊕ im(T)$ expresses decomposition of the vector space into the kernel and image as a direct sum. Choosing the term projection requires the preceding definition of $T$. A bare occurrence of vertical bars can denote cardinality, absolute value, or determinant. When context is insufficient the reading must retain notation or mark ambiguity.
+For a projection $T$, the identity $V = ker(T) ⊕ im(T)$ expresses decomposition of the vector space into the kernel and image as a direct sum. Choosing the term projection requires the preceding definition of $T$. A bare occurrence of vertical bars can denote cardinality, absolute value, or determinant. When context is insufficient the reading must retain notation or mark ambiguity. The literal baseline says “vertical bar capital A vertical bar equal sign 3”, preserving the visible notation independently of meaning.
 
 #align(center)[#box(stroke: .5pt, inset: 7pt)[Extraction → Context window → Verbalizer → Transcript → Speech]]
 🤖 Each stage is independently inspectable. Incremental context excludes later passages.

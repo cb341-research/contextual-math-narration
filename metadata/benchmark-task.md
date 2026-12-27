@@ -32,3 +32,8 @@ Exact delegated task:
 > One final timeboxed local-model recovery attempt, if feasible within 2 minutes: use raw ChatML prompt with Qwen3 prefilled closed empty think block to bypass broken template (or validated native raw completion). Run small identical c04/c06 EN/DE none/prior pilot, preserve separate actual raw outputs/params and limit, record success/failure honestly. Keep existing failed artifacts unchanged; only merge valid new rows after checking statuses and corpus SHA, distinguish method id. If blocked or too expensive, stop with exact reason. Back up before syncing. No commits.
 
 Eight requests completed. Five hit the length limit and three had invalid format. No clean outputs were accepted or merged. Corpus SHA-256 matches original common benchmark and original model pilot. Exact prompts, timing, response text, options and reproduction command are in the separate raw-pilot artifacts.
+
+
+## Explicit letter-case and sign-name baseline refinement
+
+At Dani Bengl's request, the existing deterministic literal reader now distinguishes isolated uppercase and lowercase ASCII letter tokens and speaks explicit names for equality, plus, minus, and comparison signs. In case c04–c07 the resulting English reading is `vertical bar capital A vertical bar equal sign 3`, and German is `senkrechter Strich grosses A senkrechter Strich Gleichheitszeichen 3`. The 272-row common benchmark was regenerated using `make benchmark`, then the demo and both PDFs were rebuilt using `make all`. Existing model responses and corpus bytes were preserved, and `make check` asserts the eight exact recorded literal-bar outputs.

@@ -1,0 +1,5 @@
+# Codex (OpenAI), AI assistant
+# Generated documents and audio/images are binary artifacts.
+*.pdf binary
+*.png binary
+*.m4a binary
