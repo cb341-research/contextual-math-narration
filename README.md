@@ -25,7 +25,7 @@ The structural baseline and contextual reading can then be compared against this
 
 Start with the [interactive demonstration](demos/index.html). Select cases c04–c07 to compare the same expression under different contexts. Switch between English and German, compare reference readings with generated transcripts, and optionally listen to the result. The demo includes recorded speech samples and works directly from the checked-in files.
 
-For a concise account of the motivation, experiments and findings, read the [first iteration report](reports/iteration-1.pdf) (2 pages). The [experiment notes](reports/experiments.pdf) (2 pages) describe setup, results and limitations.
+For a concise account of the motivation, experiments and findings, read the [first iteration report](reports/iteration-1.pdf) (2 pages). The [experiment notes](reports/experiments.pdf) (2 pages) describe setup, results and limitations. The [reproduction follow-up](reports/reproduction-followup.pdf) (3 pages) documents the subsequent experiments on the previously planned papers.
 
 ## Findings from the first iteration
 
@@ -38,6 +38,10 @@ For a concise account of the motivation, experiments and findings, read the [fir
 | Speech synthesis | Two local macOS voices generated verifiable English and German audio samples. Listener comprehension and first-audible latency remain unmeasured. |
 
 The evaluation is exploratory. The 22 cases were available during rule development, and the 176 reference transcripts are AI-authored candidates awaiting independent validation.
+
+## Follow-up reproductions
+
+The [reproduction index](reproductions/README.md) now records executable work or prepared study materials for each previously planned method. Highlights include the actual MathReader T5 checkpoint, Read-Aloud Math's released score aggregation, MathAlign's historical evaluator, MathCAT's author-intent support, and a real Lean proof-state trace. Two local listening instruments contain 20 verified audio clips; human measurements remain pending.
 
 ## Repository guide
 
@@ -63,7 +67,7 @@ From the repository root:
 ```sh
 make setup       # Install pinned Node dependencies
 make benchmark   # Run deterministic baselines and include recorded model attempts
-make             # Regenerate the HTML demo data and PDF reports
+make             # Regenerate the HTML demo data and all three PDF reports
 make check       # Validate data, bibliography keys and JavaScript syntax
 ```
 

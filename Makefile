@@ -27,6 +27,7 @@ audio:
 report: summary
 	$(TYPST) compile --root . reports/iteration-1.typ reports/iteration-1.pdf
 	$(TYPST) compile --root . reports/experiments.typ reports/experiments.pdf
+	$(TYPST) compile --root . reports/reproduction-followup.typ reports/reproduction-followup.pdf
 check:
 	$(PYTHON) scripts/check.py
 	node --check demos/demo.js

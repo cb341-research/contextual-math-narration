@@ -24,6 +24,13 @@ Visit [localhost:8765/demos/](http://127.0.0.1:8765/demos/).
 
 Reference readings are authored candidates. Choosing an **Actual** approach displays the recorded benchmark output, including unsupported and failed attempts. The summary table reports completed outputs, word counts and elapsed times.
 
+## Reproduction-specific demonstrations
+
+- [MathML author intent comparison](../reproductions/mathml-intent/index.html) displays the same formula with different semantic annotations and the actual MathCAT/SRE transcripts.
+- [ClearSpeak listening preparation](../reproductions/clearspeak-evaluation/index.html) compares recorded structural speech styles at a fixed voice.
+- [Same-transcript listening preparation](../reproductions/roychowdhury-listening/index.html) compares local voices on identical candidate transcripts.
+- [MathReader](../reproductions/mathreader/README.md) includes three playable samples derived from model-generated formula transcripts, including a wrong interpretation.
+
 ## Audio
 
 Select a local-service browser voice and press **Play**. The available voices depend on the operating system and browser. Case c01 also offers [pregenerated English and German samples](audio/README.md) when its contextual reference is selected.

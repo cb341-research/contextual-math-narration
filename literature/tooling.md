@@ -11,6 +11,11 @@ The [project BibTeX bibliography](../references.bib) includes the following soft
 | [Speech Rule Engine](../reproductions/speech-rule-engine/README.md) | `sre416` | Executed 4.1.6 |
 | [MathJax](../reproductions/speech-rule-engine/README.md) | `mathjax322` | Executed 3.2.2 |
 | [MathCAT](../reproductions/mathml-intent/README.md) | `mathcat072` | Executed Rust crate 0.7.2 |
+| [MathReader checkpoint](../reproductions/mathreader/README.md) | `mathreader_t5_checkpoint` | Executed model revision 49d71c2d |
+| [Formula-Speech code](../reproductions/formula-speech/README.md) | `formulaspeech_source` | Executed token and WER functions at 8d6d9aac |
+| [pylatexenc](../reproductions/carmen/README.md) | `faist2021pylatexenc` | Executed v2.10 |
+| [MathAlign evaluator](../reproductions/mathalign/README.md) | `automates2020evaluator` | Executed scorer at 8de5be30 |
+| [Read-Aloud Math dataset](../reproductions/read-aloud-math/README.md) | `volbach2026corpus` | Reaggregated export at 6a95064b |
 | [Typst](https://github.com/typst/typst) | `typst0150` | Executed 0.15.0 |
 | [Poppler](https://poppler.freedesktop.org/) | `poppler26020` | Executed 26.02.0 |
 | [Ollama](../reproductions/ollama-qwen3/README.md) | `ollama04014` | Executed 0.40.14 |

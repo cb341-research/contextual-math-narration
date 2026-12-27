@@ -9,6 +9,10 @@ This directory records the origin of the project and how the first iteration was
 | [Corpus task](corpus-task.md) | Actual delegated assignment, source provenance, candidate transcript construction and validation. |
 | [Literature task](literature-task.md) | Actual delegated assignment, source retrieval and literature reproducibility record. |
 | [Benchmark task](benchmark-task.md) | Actual delegated assignment, hardware, reproduction commands, local configurations and observed outcomes. |
+| [Author-intent reproduction](intent-reproduction-task.md) | Local MathCAT/SRE setup, pinned versions, commands and actual results. |
+| [Speech reproductions](speech-reproductions-task.md) | Actual MathReader model and Formula-Speech component experiments. |
+| [Listening and proof reproductions](human-proof-reproductions-task.md) | Record of local stimuli generation and Lean trace verification. |
+| [Literature reproductions](literature-reproductions-task.md) | Read-Aloud Math reaggregation, MathAlign evaluator and CARMEN-inspired normalization. |
 
 The separate [literature bibliography](../references.bib) contains citation identifiers. [Zotero provenance](../literature/zotero-status.md) and its [manifest](../literature/zotero-manifest.json) track actual library access and import status.
 

@@ -11,7 +11,7 @@ These Python scripts turn the recorded experiments into the static demo, figures
 | `make figures` | Summary generation and Poppler `pdftoppm` | Benchmark figures and [PDF fixture preview](../reproductions/pdf-extraction/sample-preview.png). |
 | `make demo` | [build-demo.py](build-demo.py) | [data.js](../demos/data.js) containing current corpus, results, summary and speech samples. |
 | `make audio` | [generate-audio.py](generate-audio.py) | Two local macOS samples and their [manifest](../demos/audio/manifest.json). |
-| `make report` | Summary generation and Typst compilation | Compiled [reports](../reports/README.md). |
+| `make report` | Summary generation and Typst compilation | Three compiled [reports](../reports/README.md). |
 | `make check` | [check.py](check.py), `node --check demos/demo.js` | Case and result consistency, bibliography/manifest key consistency and JavaScript syntax validation. |
 | `make run` | Demo generation and Python HTTP server | Local browser access at `127.0.0.1:8765`. |
 

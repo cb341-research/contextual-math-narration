@@ -43,7 +43,7 @@ This suggests a practical integration route: a validated context resolver can su
 
 ## Source and versions
 
-Carlisle et al., *Author Intent: Eliminating Ambiguity in MathML*, [arXiv:2407.06720v2](https://arxiv.org/pdf/2407.06720v2), PDF pp. 4–6, §2.1 and Figure 2 (absolute-value intent example), consulted 27 December 2026. The experiment's [fixtures](fixtures.json) independently adapt that syntax to corpus cases c04–c07.
+Carlisle et al., *Author Intent: Eliminating Ambiguity in MathML*, [arXiv:2407.06720v2](https://arxiv.org/pdf/2407.06720v2), PDF pp. 4–6, §2.1 and Figure 2 (absolute-value intent example), consulted 27 December 2026. The [W3C core concept list](https://w3c.github.io/mathml-docs/intent-core-concepts/) includes cardinality and determinant. The experiment's [fixtures](fixtures.json) independently adapt that syntax to corpus cases c04–c07, with the [reproduction log](../../metadata/intent-reproduction-task.md) recording commands.
 
 - MathCAT by Neil Soiffer and contributors, [MIT-licensed crate release 0.7.2](https://crates.io/crates/mathcat/0.7.2), [API documentation](https://docs.rs/mathcat/0.7.2/libmathcat/). The crate's VCS metadata records commit `cb6747be747bf2ac234d6ca42fb17130e57d7889` and dirty=true; the packaged crate and checksum in [Cargo.lock](mathcat/Cargo.lock) are the authoritative pin.
 - Speech Rule Engine 4.1.6, [baseline dependency lock](../speech-rule-engine/package-lock.json).

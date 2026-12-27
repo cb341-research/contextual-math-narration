@@ -164,6 +164,36 @@
       "zotero_item_key": null,
       "import_status": "pending exact destination/deduplication",
       "annotation_status": "pending"
+    },
+    {
+      "citation_key": "volbach2026corpus",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "automates2020evaluator",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "faist2021pylatexenc",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "mathreader_t5_checkpoint",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
+    },
+    {
+      "citation_key": "formulaspeech_source",
+      "zotero_item_key": null,
+      "import_status": "pending exact destination/deduplication",
+      "annotation_status": "pending"
     }
   ]
 }

@@ -63,6 +63,6 @@ python3 reproductions/mathreader/generate_audio.py --results reproductions/mathr
 
 `ffmpeg`/`ffprobe` and native macOS speech-service access are needed. The local speech substitute took about 0.81–0.87 s per sample, producing 2.27–3.27 s of audio. It is an executed conceptual local substitute for the upstream VITS stage. Native speech does not repair a wrongly resolved formula. No human listening or ASR scoring is claimed. See the separate [PDF extraction experiment](../pdf-extraction/README.md) for real PDF text extraction behavior. The original CUDA H100 page-time results were not reproduced.
 
-Bibliography: `hyeon2025mathreader` in [references.bib](../../references.bib).
+Bibliography: `hyeon2025mathreader`, `mathreader_t5_checkpoint` in [references.bib](../../references.bib).
 
 [Back to reproduction studies](../README.md)
