@@ -22,6 +22,7 @@ Expand the project hierarchy in Zotero and select **Literature**. The umbrella c
 | Public full-text URL attachments | 14 |
 | Locally stored, hash-verified PDFs | 14 |
 | Actual page-positioned AI-marked PDF highlights | 40 |
+| Descriptive highlight comments | 40 |
 
 All records and attachments were independently checked through Zotero 10.0.11’s local API. A second reconciliation matched all 31 existing items and verified the same stored PDFs and highlights without writing duplicates. The 14 public PDFs are stored in Zotero’s local data directory. Temporary download copies are outside Git.
 
@@ -65,7 +66,9 @@ The source PDF, SHA-256, actual Zotero attachment key and file verification are 
 | `meadows2023mathnlp` | 23 | `NY5AXXIU` | 2 |
 | `stapleton2020codesumm` | 12 | `NBRF99SJ` | 2 |
 
-Each annotation is an actual Zotero PDF highlight with a 🤖 Codex (OpenAI) comment, source context and page locator. Poppler word boxes were matched to exact short text spans on the specified actual PDF page; coordinates were converted to the PDF bottom-left coordinate system. Sort character offsets approximate the reader’s text order. The local item API was used to verify each resulting rectangle and annotation key.
+Each annotation is an actual Zotero PDF highlight with a 🤖 Codex (OpenAI) comment and page locator. Open the stored PDF in Zotero and click a highlight in the reader to see its comment. Every comment explains the **research question**, **why the passage is highlighted**, **project relevance and a concrete check**, and **evidence and limitations**. For example, the highlighted aggregate results in Read-Aloud Math identify the question of how context affects simple versus extended narration and motivate a preceding-context experiment with semantic claim checks. The highlight plan links the individual passages to the relevant project experiments.
+
+Poppler word boxes were matched to exact short text spans on the specified actual PDF page. Coordinates were converted to the PDF bottom-left coordinate system, and sort character offsets approximate the reader’s text order. The local item API was used to verify each resulting rectangle, annotation key and descriptive comment.
 
 ## Reconciliation and access
 

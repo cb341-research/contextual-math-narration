@@ -125,7 +125,15 @@ pdf_annotations = json.loads((root / "literature/zotero-pdf-annotations.json").r
 verified = [a for a in pdf_annotations if a["status"] == "verified PDF highlight"]
 annotation_keys = [a["zotero_annotation_key"] for a in verified]
 assert len(annotation_keys) == len(set(annotation_keys))
+annotation_plan = json.loads((root / "literature/zotero-pdf-annotation-plan.json").read_text())["annotations"]
+plan_by_id = {a["id"]: a for a in annotation_plan}
+assert len(plan_by_id) == len(annotation_plan) == len(verified)
+assert set(plan_by_id) == {a["id"] for a in verified}
+assert zotero_manifest["pdf_descriptive_annotation_count"] == len(verified)
 for annotation in verified:
+    assert annotation["comment_status"] == "verified descriptive PDF comment", annotation["id"]
+    for field in ("research_question", "why_highlighted", "project_relevance"):
+        assert annotation[field].strip() and annotation[field] == plan_by_id[annotation["id"]][field]
     pdf = pdf_by_citation[annotation["citation_key"]]
     item = manifest_by_citation[annotation["citation_key"]]
     assert annotation["attachment_key"] == pdf["attachment_key"]

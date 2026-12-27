@@ -7,7 +7,10 @@
       "pdf_page": 3,
       "printed_label": "3",
       "anchor": "corpus of 120 formulas",
-      "comment": "Corpus design: 120 formulas across six domains enables stratified comparison. The project uses a smaller bilingual corpus and tests prefix context separately."
+      "comment": "Corpus design: 120 formulas across six domains enables stratified comparison. The project uses a smaller bilingual corpus and tests prefix context separately.",
+      "research_question": "How should we select formulas to test whether context improves narration across different kinds of notation?",
+      "why_highlighted": "This corpus design specifies a balanced sample of 20 formulas per domain across six scientific disciplines. It is concrete evidence of how the authors controlled domain representation, giving their context comparison a defined population.",
+      "project_relevance": "E01 (contextual rules) and E02 (literal and structural reading): stratify new held-out examples by notation feature and domain, including bars, nested fractions and quantifiers. Report results by category; the current 22-case bilingual development corpus is much smaller."
     },
     {
       "citation_key": "volbach2026readaloud",
@@ -15,7 +18,10 @@
       "pdf_page": 5,
       "printed_label": "5",
       "anchor": "average formula-level BLEU scores",
-      "comment": "The reported metric averages formula-level lexical similarity. Independent rescoring remains approximate because the original normalization was not fully specified. Evaluate preservation of hypotheses and semantics independently."
+      "comment": "The reported metric averages formula-level lexical similarity. Independent rescoring remains approximate because the original normalization was not fully specified. Evaluate preservation of hypotheses and semantics independently.",
+      "research_question": "How can we measure whether particular notation features are difficult to narrate, and what does that metric actually measure?",
+      "why_highlighted": "This passage describes grouping formula-level BLEU scores by notation feature and collecting token-confusion pairs. The approach localizes lexical errors, such as changed digits or omitted grouping cues, that a single aggregate score might hide.",
+      "project_relevance": "Read-Aloud Math reproduction: retain per-feature analysis, but also score whether numerator/denominator grouping, operator meaning and hypotheses survive. An accurate paraphrase and a materially wrong reading can receive misleading overlap scores."
     },
     {
       "citation_key": "volbach2026readaloud",
@@ -23,7 +29,10 @@
       "pdf_page": 7,
       "printed_label": "7",
       "anchor": "All formulas",
-      "comment": "The aggregate results reproduce 69.3/57.9 for simple and 29.0/40.4 for extended transcription without/with context. The published context includes following prose, whereas our incremental narration uses only earlier text."
+      "comment": "The aggregate results reproduce 69.3/57.9 for simple and 29.0/40.4 for extended transcription without/with context. The published context includes following prose, whereas our incremental narration uses only earlier text.",
+      "research_question": "Does additional context help equally for concise and explanatory formula speech?",
+      "why_highlighted": "The highlighted aggregate row in Table VI contains the four condition means. It reveals a measurable difference in how simple and extended narration respond to surrounding prose, establishing the comparison that we can independently reaggregate.",
+      "project_relevance": "E01 and the Read-Aloud Math reproduction: compare fixed literal, structural and explanatory targets under no context and earlier-only context. Explicitly log when a shorter correct reading is penalized by an extended reference. The reproduced means are author-reported BLEU aggregates, not comprehension measurements."
     },
     {
       "citation_key": "roychowdhury2025intelligibility",
@@ -31,7 +40,10 @@
       "pdf_page": 2,
       "printed_label": "2281",
       "anchor": "Use of LLM for pronunciation",
-      "comment": "The LLM pronunciation stage can introduce semantic errors before speech. Our transcript-first architecture makes that intermediate representation inspectable."
+      "comment": "The LLM pronunciation stage can introduce semantic errors before speech. Our transcript-first architecture makes that intermediate representation inspectable.",
+      "research_question": "Where in the speech pipeline do errors originate, and can we isolate pronunciation from synthesis?",
+      "why_highlighted": "The section identifies the LLM as a separate stage that converts a mathematical expression to pronunciation text before TTS. Its output is a testable intermediate artifact even when an audio sample sounds fluent.",
+      "project_relevance": "E07 and Roychowdhury listening: save the transcript alongside synthesized audio; compare correctness of mathematical claims before comparing voices. Keep one input transcript fixed across voice conditions to control verbalization."
     },
     {
       "citation_key": "roychowdhury2025intelligibility",
@@ -39,7 +51,10 @@
       "pdf_page": 3,
       "printed_label": "2282",
       "anchor": "clarity and intelligibility",
-      "comment": "The listening study separates reconstruction and subjective judgments. In our prepared fixed-transcript instrument, assess mathematical reconstruction and perceived clarity separately."
+      "comment": "The listening study separates reconstruction and subjective judgments. In our prepared fixed-transcript instrument, assess mathematical reconstruction and perceived clarity separately.",
+      "research_question": "Should listener understanding and perceived speech quality be evaluated as separate outcomes?",
+      "why_highlighted": "This passage gives the subjective rating procedure, with blinded system identities and ratings of clarity and intelligibility. The broader experiment also evaluates reconstruction, giving listeners an objective task in addition to ratings.",
+      "project_relevance": "Roychowdhury listening: retain two distinct questions after each clip—what expression was spoken, and how clear was the speech? Counterbalance voices and conceal provider labels where feasible. The prepared local instrument still needs participants."
     },
     {
       "citation_key": "roychowdhury2025intelligibility",
@@ -47,7 +62,10 @@
       "pdf_page": 4,
       "printed_label": "2283",
       "anchor": "Representative pronunciation errors",
-      "comment": "Table 4 exposes structural and matrix-dimension errors. A better voice cannot correct a mistranslated mathematical claim. Use claim preservation before evaluating TTS provider differences."
+      "comment": "Table 4 exposes structural and matrix-dimension errors. A better voice cannot correct a mistranslated mathematical claim. Use claim preservation before evaluating TTS provider differences.",
+      "research_question": "Which mathematical errors can a listener hear even if an LLM-generated pronunciation sounds natural?",
+      "why_highlighted": "Table 4 directly contrasts problematic pronunciations with expected ones, including an exponent grouping distinction and a matrix described without its dimensions. The examples identify semantic failures attributable to the pronunciation stage.",
+      "project_relevance": "E02, E07 and Roychowdhury listening: add targeted reconstruction questions about exponent scope and matrix size. Require correct semantic transcript before voice comparison, and record grouping/dimension loss as separate error categories."
     },
     {
       "citation_key": "hyeon2025mathreader",
@@ -56,7 +74,10 @@
       "printed_label": "3",
       "anchor": "Fine-tuned T5",
       "comment": "This is the executed component: the pinned T5 formula model ran 13 local translations. Its isolated formula prompt cannot distinguish earlier definitions of the same barred expression.",
-      "occurrence": 2
+      "occurrence": 2,
+      "research_question": "How well can an actual learned formula-only translator handle structural speech and ambiguous notation?",
+      "why_highlighted": "This section identifies the trained T5 translation component, the one part of MathReader we can run locally on controlled inputs. It receives the formula as an independent translation task, so earlier definitions are absent.",
+      "project_relevance": "MathReader reproduction and E02: use the pinned checkpoint as a learned formula-only baseline. Compare identical bar expressions under cardinality, determinant and absolute-value definitions and nested fractions. Repeated wording across context cases is the expected diagnostic for an isolated model."
     },
     {
       "citation_key": "hyeon2025mathreader",
@@ -64,7 +85,10 @@
       "pdf_page": 4,
       "printed_label": "4",
       "anchor": "Translate and Replace",
-      "comment": "The published pipeline separates OCR, formula translation and waveform generation. The local reproduction isolates T5 and uses separate local speech synthesis. This preserves attribution of errors to the correct stage."
+      "comment": "The published pipeline separates OCR, formula translation and waveform generation. The local reproduction isolates T5 and uses separate local speech synthesis. This preserves attribution of errors to the correct stage.",
+      "research_question": "Can we attribute latency and errors to extraction, translation, or synthesis?",
+      "why_highlighted": "This row in Table IV identifies the translation/replacement stage independently of OCR and VITS. The timing breakdown supports modular testing and prevents a full-page runtime from obscuring the behavior of the formula translator.",
+      "project_relevance": "E03, E07 and MathReader: record extracted source, isolated formula output, reintegrated transcript and audio as separate artifacts, with per-stage time. The local checkpoint experiment is a component comparison; the original OCR and VITS stages need independent evaluation."
     },
     {
       "citation_key": "hyeon2025mathreader",
@@ -72,7 +96,10 @@
       "pdf_page": 4,
       "printed_label": "4",
       "anchor": "23.62 seconds",
-      "comment": "The reported end-to-end page time includes multiple stages and hardware assumptions. Our measured CPU formula generation median of 220 ms is a different computational scope."
+      "comment": "The reported end-to-end page time includes multiple stages and hardware assumptions. Our measured CPU formula generation median of 220 ms is a different computational scope.",
+      "research_question": "What latency would matter for an interactive scientific document reader?",
+      "why_highlighted": "The reported average of 23.62 seconds per page gives an end-to-end reference point with named Intel Xeon and H100 hardware. The source also notes variation with text volume, which matters for page-level prefetch.",
+      "project_relevance": "MathReader and E07: measure time to first speech, formula translation latency, and total page time separately on local hardware. Do not use CPU single-formula timing to claim a speedup against the published multi-stage page measurement."
     },
     {
       "citation_key": "carlisle2024intent",
@@ -80,7 +107,10 @@
       "pdf_page": 2,
       "printed_label": "2",
       "anchor": "speak the expression syntactically",
-      "comment": "The explicit glyph-name baseline is a useful meaning-neutral comparison. Compare 'vertical bar capital A vertical bar equal sign 3' with contextual options while preserving ambiguity."
+      "comment": "The explicit glyph-name baseline is a useful meaning-neutral comparison. Compare 'vertical bar capital A vertical bar equal sign 3' with contextual options while preserving ambiguity.",
+      "research_question": "What is a faithful baseline when there is no trustworthy evidence of a symbol's intended meaning?",
+      "why_highlighted": "The passage explicitly proposes syntactic speech for ambiguous visible notation. It establishes a concrete baseline that can preserve observable glyphs without inventing a mathematical interpretation.",
+      "project_relevance": "E02: retain the same glyph-level transcript for all four identical bar cases, including capital-letter information. Compare its reconstruction fidelity and listener comprehension with structured and context-resolved speech; use it as a safe fallback."
     },
     {
       "citation_key": "carlisle2024intent",
@@ -88,7 +118,10 @@
       "pdf_page": 5,
       "printed_label": "5",
       "anchor": "Simple intent example",
-      "comment": "The intent/arg annotation transfers author-supplied meaning to the engine. In our pinned experiment MathCAT uses the three valid annotations; SRE uses native ClearSpeak preferences. Context inference and speech rendering can be separate."
+      "comment": "The intent/arg annotation transfers author-supplied meaning to the engine. In our pinned experiment MathCAT uses the three valid annotations; SRE uses native ClearSpeak preferences. Context inference and speech rendering can be separate.",
+      "research_question": "Can an author-supplied semantic annotation produce different speech for identical formula presentation?",
+      "why_highlighted": "Figure 2 shows how an intent function refers to a named argument inside a MathML row. The annotation is independent of the visual glyphs, making it a controlled interface for testing the effect of resolved meaning.",
+      "project_relevance": "MathML author intent reproduction and E01: hold presentation constant and change only the semantic concept for cardinality, determinant and absolute value. Test whether the backend speaks each intent correctly; a separate resolver must justify and supply the annotation."
     },
     {
       "citation_key": "carlisle2024intent",
@@ -96,7 +129,10 @@
       "pdf_page": 6,
       "printed_label": "6",
       "anchor": "intent concepts",
-      "comment": "Concept names allow language-specific speech. The pinned German MathCAT run retained the English word cardinality, illustrating a localization issue even with correct semantic metadata."
+      "comment": "Concept names allow language-specific speech. The pinned German MathCAT run retained the English word cardinality, illustrating a localization issue even with correct semantic metadata.",
+      "research_question": "How does an accessibility engine translate a semantic concept into speech in different languages?",
+      "why_highlighted": "The concept-name discussion defines the interface between semantic metadata and localized rendering, including a fallback for unfamiliar concepts. A correct concept may still produce an unfamiliar or untranslated spoken term.",
+      "project_relevance": "MathML author intent reproduction: compare the same annotated formulas in German and English, verify translated terminology, and record unknown-concept fallbacks. The German cardinality output illustrates why semantic correctness and linguistic localization are separate checks."
     },
     {
       "citation_key": "alexeeva2020mathalign",
@@ -104,7 +140,10 @@
       "pdf_page": 3,
       "printed_label": "2206",
       "anchor": "Extracting Identifier Descriptions",
-      "comment": "Identifier-description extraction is directly relevant to resolving earlier symbol definitions. Separate correct identifier detection from correct semantic linkage."
+      "comment": "Identifier-description extraction is directly relevant to resolving earlier symbol definitions. Separate correct identifier detection from correct semantic linkage.",
+      "research_question": "How can a narration system discover that an identifier has already been defined in prose?",
+      "why_highlighted": "The section isolates extracting descriptions for formula identifiers, with limited labeled training data motivating approaches without direct supervision. It is a precise task definition for building the context-resolver's symbol index.",
+      "project_relevance": "E01 and MathAlign: record identifier, description, source span and position as distinct evidence. Evaluate extraction of the identifier and the link to the correct definition, including competing definitions and scope changes."
     },
     {
       "citation_key": "alexeeva2020mathalign",
@@ -112,7 +151,10 @@
       "pdf_page": 7,
       "printed_label": "2210",
       "anchor": "Segmentation and Full Description",
-      "comment": "Table 3 reports lower joint performance than segmentation. The original historical evaluator ran on our small fixture; its lenient matching accepts a meaning-changing nonlinear/linear distinction. Span overlap is insufficient evidence of semantic correctness."
+      "comment": "Table 3 reports lower joint performance than segmentation. The original historical evaluator ran on our small fixture; its lenient matching accepts a meaning-changing nonlinear/linear distinction. Span overlap is insufficient evidence of semantic correctness.",
+      "research_question": "Does recognizing an identifier's boundaries mean that its meaning has been recovered?",
+      "why_highlighted": "Table 3 reports segmentation-only and joint segmentation/description F1 separately, with joint strict F1 0.19 versus segmentation-only 0.62. The discrepancy quantifies the challenge of linking identifiers to the correct descriptions.",
+      "project_relevance": "MathAlign reproduction: report segmentation and linking separately; require meaning-sensitive matches in addition to the upstream strict/lenient score. A description that changes linear into nonlinear is wrong even if lexical overlap passes. The local fixture is independent of the original dataset."
     },
     {
       "citation_key": "joice2025carmen",
@@ -120,7 +162,10 @@
       "pdf_page": 4,
       "printed_label": "921",
       "anchor": "Expression to verbalisation",
-      "comment": "The normalization table motivates the local CARMEN-inspired rules. Actual pinned pylatexenc 2.10 removes the kernel operator and flattens nested fraction grouping in selected examples; detect those losses and defer."
+      "comment": "The normalization table motivates the local CARMEN-inspired rules. Actual pinned pylatexenc 2.10 removes the kernel operator and flattens nested fraction grouping in selected examples; detect those losses and defer.",
+      "research_question": "Which mathematical structures can a text-normalization rule verbalize, and where can that conversion lose information?",
+      "why_highlighted": "Table 2 provides concrete transformation patterns for fractions, powers, roots, integrals, sums, limits and derivatives. It gives the design a testable interface between LaTeX syntax and narration, including cases with nested arguments.",
+      "project_relevance": "CARMEN and E02/E03: test representative patterns and nested variants; retain original LaTeX, compare extracted structure, and flag lost operators or boundaries. Detecting normalization loss before contextual narration is a prerequisite for reliable speech."
     },
     {
       "citation_key": "joice2025carmen",
@@ -128,7 +173,10 @@
       "pdf_page": 5,
       "printed_label": "922",
       "anchor": "contextual information in the surrounding sentence",
-      "comment": "Use preceding, rather than future, discourse to disambiguate the formula. The local conceptual implementation transcribes 12/15 cases per language with prefix context versus 7/15 without; the exact original CARMEN rules remain unavailable."
+      "comment": "Use preceding, rather than future, discourse to disambiguate the formula. The local conceptual implementation transcribes 12/15 cases per language with prefix context versus 7/15 without; the exact original CARMEN rules remain unavailable.",
+      "research_question": "At which transformation stage should contextual evidence affect the meaning of a formula?",
+      "why_highlighted": "The highlighted definition of contextual information accompanies the sequential detection, normalization and context-verbalization functions. It identifies the point where surrounding prose influences the final reading.",
+      "project_relevance": "E01 and the CARMEN conceptual reproduction: compare the same expression with no context, preceding context and wider context, holding normalized input fixed. Retain evidence of the definition used and defer when normalization or interpretation is ambiguous."
     },
     {
       "citation_key": "joice2025carmen",
@@ -136,7 +184,10 @@
       "pdf_page": 6,
       "printed_label": "923",
       "anchor": "Evaluation (ROUGE) scores",
-      "comment": "ROUGE evaluates surface overlap. For an equation, evaluate preservation of the operation, quantifier scope, assumptions and equivalence independently."
+      "comment": "ROUGE evaluates surface overlap. For an equation, evaluate preservation of the operation, quantifier scope, assumptions and equivalence independently.",
+      "research_question": "Can overlap between generated and reference summaries establish that mathematical claims survived verbalization?",
+      "why_highlighted": "The metric section explicitly evaluates summaries with ROUGE-1, ROUGE-2 and ROUGE-L. This identifies the reported optimization and evaluation target, which is lexical rather than mathematical.",
+      "project_relevance": "CARMEN: use ROUGE only as a supplementary wording measure. Check each fixture for required operations, grouping, quantifiers, and hypotheses, and mark omissions that alter the claim. The original evaluation provides no direct semantic-fidelity score."
     },
     {
       "citation_key": "li2026formulaspeech",
@@ -145,7 +196,10 @@
       "printed_label": "7304",
       "anchor": "Formula Semantic Adaptor",
       "comment": "The model aligns symbolic inputs with speech generation, but our verified local component experiment covers token demultiplexing and text metrics only; heavyweight model inference and training were timeboxed.",
-      "occurrence": 1
+      "occurrence": 1,
+      "research_question": "How does an end-to-end speech model represent mathematical symbols in its speech pipeline?",
+      "why_highlighted": "The Formula Semantic Adaptor is the named mechanism integrating symbolic information into a frozen speech-language model's attention layers. It identifies what would need to be reproduced to test the model's mathematical alignment itself.",
+      "project_relevance": "Formula-Speech reproduction: distinguish tests of the released demultiplexer and metrics from tests of semantic-adaptor inference, which require model resources. Keep an intermediate transcript or suitable claim-check representation to make end-to-end errors inspectable."
     },
     {
       "citation_key": "li2026formulaspeech",
@@ -153,7 +207,10 @@
       "pdf_page": 5,
       "printed_label": "7305",
       "anchor": "WER (Word Error Rate)",
-      "comment": "The upstream WER normalization removes vertical bars, yielding zero error for a changed mathematical expression in our probe. Word error rate must be paired with a mathematical claim rubric."
+      "comment": "The upstream WER normalization removes vertical bars, yielding zero error for a changed mathematical expression in our probe. Word error rate must be paired with a mathematical claim rubric.",
+      "research_question": "How much can an audio transcription error metric tell us about the mathematical content of speech?",
+      "why_highlighted": "The metric description specifies WER via an ASR transcript, so errors can reflect both speech and recognition; preprocessing can also erase mathematical tokens. It is a concrete place to audit scoring assumptions.",
+      "project_relevance": "Formula-Speech reproduction and E07: compare original and changed formulas using the actual upstream normalization and a claim checklist. Treat a zero WER after removed bars as a metric failure, and measure listener reconstruction separately from ASR success."
     },
     {
       "citation_key": "li2026formulaspeech",
@@ -161,7 +218,10 @@
       "pdf_page": 6,
       "printed_label": "7306",
       "anchor": "Evaluation criteria for accuracy and fluency scoring",
-      "comment": "The paper records qualitative accuracy and fluency separately. Retain separate semantic and listening evaluation dimensions in our bilingual study."
+      "comment": "The paper records qualitative accuracy and fluency separately. Retain separate semantic and listening evaluation dimensions in our bilingual study.",
+      "research_question": "How should fluent speech that conveys an incorrect formula be evaluated?",
+      "why_highlighted": "Table 1 gives separate accuracy and fluency scoring criteria. This supports reporting two outcomes when a naturally spoken utterance misstates a mathematical expression, rather than reducing both judgments to a single score.",
+      "project_relevance": "E07 and Formula-Speech: score semantic claim preservation and audio fluency as separate axes, then test listener reconstruction. Apply the same rubric across English and German and retain the specific error explanation."
     },
     {
       "citation_key": "frankel2016clearspeak",
@@ -169,7 +229,10 @@
       "pdf_page": 10,
       "printed_label": "8",
       "anchor": "use of speech preferences",
-      "comment": "ClearSpeak exposes alternate conventional readings. The project can map validated context to explicit preferences rather than writing a new structural speech engine."
+      "comment": "ClearSpeak exposes alternate conventional readings. The project can map validated context to explicit preferences rather than writing a new structural speech engine.",
+      "research_question": "Can conventional spoken variants be selected without replacing the existing structural speech engine?",
+      "why_highlighted": "The discussion specifies speech preferences as alternate customary readings and also allows exact speech overrides. It identifies a practical mechanism for expressing user or author intent within an established accessibility system.",
+      "project_relevance": "E02 and ClearSpeak evaluation: compare supported preference variants on identical mathematical input. Map a resolved interpretation into available preferences, with a validated transcript override where the engine lacks the relevant concept."
     },
     {
       "citation_key": "frankel2016clearspeak",
@@ -177,7 +240,10 @@
       "pdf_page": 20,
       "printed_label": "18",
       "anchor": "slower speed and/or more",
-      "comment": "Listener playback and repetition can affect comprehension. Our local study records replay events and holds the requested rate fixed within a voice/style comparison."
+      "comment": "Listener playback and repetition can affect comprehension. Our local study records replay events and holds the requested rate fixed within a voice/style comparison.",
+      "research_question": "Which listening controls could influence comprehension independently of the narration wording?",
+      "why_highlighted": "The discussion connects speed and pace control with learners' ability to record a mathematical expression and mentions navigation benefits. The source identifies a confound in experiments that compare speech styles using different playback behavior.",
+      "project_relevance": "E07 and ClearSpeak evaluation: hold the requested rate and voice fixed in matched style comparisons; allow repeat playback and record replay count. Separate duration, replay behavior and comprehension results."
     },
     {
       "citation_key": "frankel2016clearspeak",
@@ -185,7 +251,10 @@
       "pdf_page": 21,
       "printed_label": "19",
       "anchor": "decode the math statements",
-      "comment": "This is a human comprehension question. Our 12 verified style-comparison clips and prepared instrument do not constitute a participant study."
+      "comment": "This is a human comprehension question. Our 12 verified style-comparison clips and prepared instrument do not constitute a participant study.",
+      "research_question": "Does a spoken math style help learners decode expressions, and do learners prefer that style?",
+      "why_highlighted": "The authors frame both actual decoding and subjective reactions in their study discussion and report favorable ClearSpeak results. This establishes separate outcomes that an accessibility evaluation should measure.",
+      "project_relevance": "ClearSpeak evaluation: use matched clips and reconstruction questions alongside style preference. The local 12 clips prepare such an instrument; participant recruitment and evaluation are pending. Interpret the original comparison in light of the authors' reported MathSpeak implementation bug."
     },
     {
       "citation_key": "asakura2024disambiguation",
@@ -193,7 +262,10 @@
       "pdf_page": 1,
       "printed_label": "17500",
       "anchor": "position data and local formula structure",
-      "comment": "The paper's evaluated features highlight the importance of both position and structure; test earlier definitions, occurrence position and scoped symbol reuse."
+      "comment": "The paper's evaluated features highlight the importance of both position and structure; test earlier definitions, occurrence position and scoped symbol reuse.",
+      "research_question": "Which evidence is most useful for resolving a symbol consistently within one document?",
+      "why_highlighted": "The abstract identifies occurrence position and local formula structure, including modifiers, as particularly informative in the authors' mathematical identifier coreference task. These features can help distinguish similarly written identifiers with different roles.",
+      "project_relevance": "E01 and MathAlign: record occurrence positions, subscript/affix structure, and definition scope along with prose. Test same-token reuse after a redefinition and compare a proximity-based resolver with a structure-aware one."
     },
     {
       "citation_key": "asakura2024disambiguation",
@@ -201,7 +273,10 @@
       "pdf_page": 1,
       "printed_label": "17500",
       "anchor": "85% accuracy",
-      "comment": "The reported accuracy is conditioned on the paper's task and candidate meanings. A contextual narration system needs independent claim checks and ambiguity handling."
+      "comment": "The reported accuracy is conditioned on the paper's task and candidate meanings. A contextual narration system needs independent claim checks and ambiguity handling.",
+      "research_question": "What accuracy reference exists for identifier disambiguation when candidate meanings are supplied?",
+      "why_highlighted": "The abstract reports 85% accuracy and kappa 0.73 from the trained model. These measure the paper's candidate-based coreference task and provide a specific reference for assessing ambiguity resolution.",
+      "project_relevance": "E01: build held-out disambiguation cases with known candidate definitions and an explicit unresolved option; report accuracy and deferral separately. The published result is not an end-to-end target for discovery, narration or audio."
     },
     {
       "citation_key": "asakura2024disambiguation",
@@ -209,7 +284,10 @@
       "pdf_page": 9,
       "printed_label": "17508",
       "anchor": "rank highest, followed by context",
-      "comment": "Compare position and affix/structure cues against surrounding prose rather than assuming longer context is always helpful."
+      "comment": "Compare position and affix/structure cues against surrounding prose rather than assuming longer context is always helpful.",
+      "research_question": "Does expanding the natural-language context necessarily improve mathematical identifier disambiguation?",
+      "why_highlighted": "The feature-importance discussion ranks position and affix type highest, followed by context, and reports limited additional effect from context in a particular feature combination. This offers a concrete motivation for an ablation.",
+      "project_relevance": "E01: compare symbol position alone, position plus structural affixes, and these features plus preceding definition text using identical held-out examples. Measure correct grounding and false confident interpretations; do not assume a larger context window improves performance."
     },
     {
       "citation_key": "bengl2026proofs",
@@ -217,7 +295,10 @@
       "pdf_page": 2,
       "printed_label": "2",
       "anchor": "The turnstile",
-      "comment": "The local proof glossary distinguishes derivability from object-language implication and metanotation equivalence. Preserve this distinction in any spoken proof."
+      "comment": "The local proof glossary distinguishes derivability from object-language implication and metanotation equivalence. Preserve this distinction in any spoken proof.",
+      "research_question": "How should a proof narrator speak a sequent while preserving the distinction between derivability and implication?",
+      "why_highlighted": "Definition D1 assigns a precise meaning to the turnstile and explains the assumptions represented by its context. This is a locally authored semantic definition on which subsequent proof readings depend.",
+      "project_relevance": "Proof informalization: add separate claims for the current assumptions, derived conclusion and discharged hypotheses. When reading a sequent, preserve the derivability relation and use object-language implication only where the formula contains it."
     },
     {
       "citation_key": "bengl2026proofs",
@@ -225,7 +306,10 @@
       "pdf_page": 11,
       "printed_label": "11",
       "anchor": "subproofs cannot use each other’s local assumptions",
-      "comment": "Sibling Fitch branches must not inherit one another's local hypotheses. The actual Lean trace reproduction verified 12 branch-scope checks."
+      "comment": "Sibling Fitch branches must not inherit one another's local hypotheses. The actual Lean trace reproduction verified 12 branch-scope checks.",
+      "research_question": "How do we ensure that a narrated proof step uses only assumptions available in its current branch?",
+      "why_highlighted": "The source explicitly specifies that sibling subproofs cannot use each other's local assumptions and that discharge changes availability. It defines a scope constraint whose violation could make a spoken proof logically invalid.",
+      "project_relevance": "Proof informalization and E01: inspect active hypotheses for each Lean state, test branch entry/exit, and reject cross-branch leakage. Check narrated statements against the actual state and validate discharge before summarizing the completed proof."
     },
     {
       "citation_key": "bengl2026proofs",
@@ -233,7 +317,10 @@
       "pdf_page": 13,
       "printed_label": "13",
       "anchor": "core-only Lean proof",
-      "comment": "The source proof is by Dani Bengl. Our trace-state instrumentation runs the actual proof and records 19 states without modifying its original tactics; bilingual narration candidates remain independently unvalidated."
+      "comment": "The source proof is by Dani Bengl. Our trace-state instrumentation runs the actual proof and records 19 states without modifying its original tactics; bilingual narration candidates remain independently unvalidated.",
+      "research_question": "Can we use the author's executable Lean proof as ground truth for step-by-step narration?",
+      "why_highlighted": "Definition D15 and the accompanying core-only proof specify how set membership is represented as predicates in Lean. This provides a concrete bridge from formal goals to the mathematical prose in the other proof presentations.",
+      "project_relevance": "Proof informalization: extract before/after tactic states from Dani Bengl's actual proof, map predicates and branch-local hypotheses to readable language, and verify every narrated claim against the extracted states. Keep provenance to the original source."
     },
     {
       "citation_key": "ginosar2021lineare",
@@ -241,7 +328,10 @@
       "pdf_page": 82,
       "printed_label": "82",
       "anchor": "Direkte Summen",
-      "comment": "For a direct-sum assertion, retain directness and the relevant uniqueness/intersection condition. Ordinary vector-space sums are distinct."
+      "comment": "For a direct-sum assertion, retain directness and the relevant uniqueness/intersection condition. Ordinary vector-space sums are distinct.",
+      "research_question": "What extra mathematical condition distinguishes a direct sum from an ordinary sum of subspaces?",
+      "why_highlighted": "Proposition 2.3.40 supplies equivalent criteria in its finite-dimensional setting, starting with dimension additivity and trivial intersection. This anchors which assertions about the structure must survive narration.",
+      "project_relevance": "E01 and the linear-algebra corpus: when reading a direct-sum statement, preserve the subspaces and the condition of directness. Ask whether decomposition is unique or intersection trivial; verify dimension claims respect the theorem's finite-dimensional setting."
     },
     {
       "citation_key": "ginosar2021lineare",
@@ -250,7 +340,10 @@
       "printed_label": "83",
       "anchor": "Definition 2.3.42",
       "comment": "This formal definition grounds corpus c02. Use the previously established subspace and sum terminology when narrating.",
-      "occurrence": 2
+      "occurrence": 2,
+      "research_question": "Which previous definition resolves the meaning of the direct-sum glyph in a later expression?",
+      "why_highlighted": "Definition 2.3.42 connects the notation U ⊕ W to the preceding equivalent conditions, while the preceding remark clarifies which criteria survive in infinite dimensions. This is explicit evidence for interpreting a later glyph within its mathematical discourse.",
+      "project_relevance": "E01 and corpus c02: retain the fact that the symbol denotes the direct sum of these subspaces. Compare formula-only speech with narration informed by the definition and test whether the spoken statement communicates uniqueness/directness without adding an unjustified dimension condition."
     },
     {
       "citation_key": "ginosar2021lineare",
@@ -258,7 +351,10 @@
       "pdf_page": 95,
       "printed_label": "95",
       "anchor": "Das Bild von T",
-      "comment": "For linear maps, im(T) denotes the image. A formula-only reader can confuse im with the imaginary-part operator; preceding definitions resolve it."
+      "comment": "For linear maps, im(T) denotes the image. A formula-only reader can confuse im with the imaginary-part operator; preceding definitions resolve it.",
+      "research_question": "How can context distinguish the image of a linear map from the imaginary-part interpretation of Im?",
+      "why_highlighted": "The statement explicitly defines Im(T) as the set of outputs of T and says it is a subspace of the codomain. This supplies authoritative local evidence for the meaning of the identifier.",
+      "project_relevance": "E01 and E02: compare the reading of Im(T) with and without the preceding linear-map definition. Require the image/range meaning and its relation to the codomain; record the imaginary-part interpretation as a semantic error."
     },
     {
       "citation_key": "ginosar2021lineare",
@@ -266,7 +362,10 @@
       "pdf_page": 98,
       "printed_label": "98",
       "anchor": "Satz 3.2.9",
-      "comment": "Rank-nullity requires the finite-dimensional domain specified by the theorem. Preserve this hypothesis when interpreting the dimension equation."
+      "comment": "Rank-nullity requires the finite-dimensional domain specified by the theorem. Preserve this hypothesis when interpreting the dimension equation.",
+      "research_question": "Which hypotheses must remain audible when the rank-nullity identity is introduced or recalled?",
+      "why_highlighted": "The theorem explicitly requires T to be a linear map between vector spaces with finite-dimensional domain V. The identity depends on that setting, so the qualifier is evidence for accurate narration of the equation.",
+      "project_relevance": "E01 and the linear-algebra corpus: test readings that preserve both kernel and image dimensions and the domain dimension. In contextual explanations, carry the finite-dimensional-domain and linearity hypotheses; avoid claiming the theorem applies unrestrictedly."
     },
     {
       "citation_key": "hattori2025informalization",
@@ -275,7 +374,10 @@
       "printed_label": "379",
       "anchor": "Tactic Information",
       "comment": "The proposed proof pipeline uses tactic evidence. Our local proof-state acquisition executes the original Lean proof, obtaining real branch-local hypotheses and goals.",
-      "occurrence": 1
+      "occurrence": 1,
+      "research_question": "What structured information is needed to describe a formal proof step reliably?",
+      "why_highlighted": "The tactic-information list records tactic type, arguments and the state changes before and after application. It defines an evidence-based input representation for natural-language explanation of proof steps.",
+      "project_relevance": "Proof informalization: capture the actual Lean transition and available hypotheses as structured data and use them to populate a narration template. Test whether the output faithfully explains each transition including introduced variables and discharged assumptions."
     },
     {
       "citation_key": "hattori2025informalization",
@@ -283,7 +385,10 @@
       "pdf_page": 5,
       "printed_label": "380",
       "anchor": "the proof goal before tactic application",
-      "comment": "Spoken proof steps should describe checked goal transitions and assumption scope, including branch completion and discharge."
+      "comment": "Spoken proof steps should describe checked goal transitions and assumption scope, including branch completion and discharge.",
+      "research_question": "How can a narration template avoid inventing a proof goal or omitting the reason for a tactic?",
+      "why_highlighted": "The passage explicitly names separate template slots for used theorems, used assumptions and goals before and after the tactic. Each slot corresponds to an independently verifiable part of the proof trace.",
+      "project_relevance": "Proof informalization: require a template or generated step to cite the relevant premise and describe actual before/after goals. Verify references against branch-local assumptions and reject content that appears in another branch only."
     },
     {
       "citation_key": "hattori2025informalization",
@@ -291,7 +396,10 @@
       "pdf_page": 9,
       "printed_label": "384",
       "anchor": "86% of the key points",
-      "comment": "The paper's reported preservation measure belongs to its original evaluation. Our 19 observed states and 12 scope checks establish an independent narrow feasibility result."
+      "comment": "The paper's reported preservation measure belongs to its original evaluation. Our 19 observed states and 12 scope checks establish an independent narrow feasibility result.",
+      "research_question": "How well did the authors' informalization system preserve the substantive points of formal proofs?",
+      "why_highlighted": "The concluding 86% key-point retention claim identifies the authors' content-preservation outcome. It is a more task-specific metric than wording overlap, but relates to their own annotation and evaluation procedure.",
+      "project_relevance": "Proof informalization: construct an explicit key-point checklist for the local proof, score verified claim retention and scope errors independently, and report uncertainty. The 19 recorded states and 12 scope probes are infrastructure evidence, not a reproduction of that 86% metric."
     },
     {
       "citation_key": "meadows2023mathnlp",
@@ -299,7 +407,10 @@
       "pdf_page": 4,
       "printed_label": "1165",
       "anchor": "Identifier-Definition Extr.",
-      "comment": "Identifier-definition extraction provides a relevant research vocabulary for context resolution. It complements speech-rule approaches."
+      "comment": "Identifier-definition extraction provides a relevant research vocabulary for context resolution. It complements speech-rule approaches.",
+      "research_question": "What established mathematical NLP task most directly relates to resolving symbols from earlier definitions?",
+      "why_highlighted": "Table 1 groups identifier-definition extraction as a named task and lists its research lineage. It supplies terminology and starting references for finding methods and datasets beyond speech-engine papers.",
+      "project_relevance": "E01 and MathAlign: frame definition gathering as an independently evaluated linking problem. Use the cited task vocabulary to compare methods for detecting candidate descriptions, grounding occurrences and recovering contextual meaning."
     },
     {
       "citation_key": "meadows2023mathnlp",
@@ -307,7 +418,10 @@
       "pdf_page": 4,
       "printed_label": "1165",
       "anchor": "Premise Selection",
-      "comment": "Premise selection and proof structure relate to discourse-level fidelity. A spoken proof should retain the logical dependencies needed to reconstruct the argument."
+      "comment": "Premise selection and proof structure relate to discourse-level fidelity. A spoken proof should retain the logical dependencies needed to reconstruct the argument.",
+      "research_question": "Which established proof-processing problem helps decide what supporting facts a spoken proof needs to mention?",
+      "why_highlighted": "Table 1 identifies premise selection as a separate mathematical NLP task with its own methods. It provides a useful conceptual boundary between selecting logically relevant facts and expressing them in natural language.",
+      "project_relevance": "Proof informalization: use the premise/hypothesis evidence from each tactic state to decide which dependencies belong in a concise narrated step. Check that omitted premises do not make the reasoning impossible to reconstruct."
     },
     {
       "citation_key": "stapleton2020codesumm",
@@ -315,7 +429,10 @@
       "pdf_page": 1,
       "printed_label": "1",
       "anchor": "metrics such as BLEU scores",
-      "comment": "Surface-matching metrics have limited validity for technical discourse. Our JavaScript deduplication case evaluates behavior, including order preservation."
+      "comment": "Surface-matching metrics have limited validity for technical discourse. Our JavaScript deduplication case evaluates behavior, including order preservation.",
+      "research_question": "Why should technical narration be evaluated through listener understanding in addition to lexical similarity?",
+      "why_highlighted": "The introduction contrasts translation and text-overlap metrics with actual developer comprehension of code. This directly motivates evaluating the information a recipient learns from a generated description.",
+      "project_relevance": "E01 and E07: ask a concrete behavioral or mathematical question after each narration. For the deduplication case, ask which occurrence is retained and whether order changes; for formulas, ask the reader to reconstruct the operation and grouping."
     },
     {
       "citation_key": "stapleton2020codesumm",
@@ -323,7 +440,10 @@
       "pdf_page": 10,
       "printed_label": "10",
       "anchor": "very weak correlation using Spearman’s",
-      "comment": "The reported correlation motivates direct comprehension testing instead of lexical summary similarity. Ask listeners to reconstruct behavior and mathematical claims."
+      "comment": "The reported correlation motivates direct comprehension testing instead of lexical summary similarity. Ask listeners to reconstruct behavior and mathematical claims.",
+      "research_question": "How strongly does a reference-summary overlap score correlate with human comprehension in the reported study?",
+      "why_highlighted": "The highlighted passage reports a weak Spearman correlation (rho = 0.151, p = 0.0004) between ROUGE and assessed correctness. This is quantitative evidence that lexical overlap provides limited information about comprehension in the studied code tasks.",
+      "project_relevance": "E07 and the listening studies: measure reconstruction correctness and claim preservation directly, and report overlap as a secondary metric. The cited result motivates this design for mathematics; it does not establish the same correlation for math speech."
     }
   ]
 }

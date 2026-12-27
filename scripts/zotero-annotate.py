@@ -117,8 +117,38 @@ def verified_plan(pdf_dir):
     return results
 
 
+def comment_header(result):
+    return f"🤖 Codex (OpenAI) — {result['id']}"
+
+
+def comment_details(result):
+    return "\n".join((
+        f"Research question: {result['research_question']}",
+        f"Why highlighted: {result['why_highlighted']}",
+        f"Project relevance and check: {result['project_relevance']}",
+    ))
+
+
+def source_locator(result):
+    return f"Source PDF page {result['pdf_page']} (page label {result['printed_label']})."
+
+
 def comment(result):
-    return f"🤖 Codex (OpenAI) — {result['id']}\n{result['comment']}\nSource PDF page {result['pdf_page']} (page label {result['printed_label']})."
+    return "\n\n".join((
+        comment_header(result), comment_details(result),
+        f"Evidence and limitations: {result['comment']}", source_locator(result),
+    ))
+
+
+def enrich_comment(result, current):
+    details = comment_details(result)
+    if details in current:
+        return current
+    original = "\n".join((comment_header(result), result["comment"], source_locator(result)))
+    if current == original:
+        return comment(result)
+    # Preserve any reader edits to the previous AI-authored comment.
+    return current + "\n\n" + details
 
 
 def annotation_payload(result):
@@ -148,10 +178,13 @@ def save(results):
 def apply(results, only=None):
     api = sync.LocalAPI()
     manifest = json.loads(ZOTERO_MANIFEST.read_text())
-    filed = api.get(f"{LIBRARY}/collections/{manifest['literature_collection_key']}/items/top")
+    route = f"{LIBRARY}/collections/{manifest['literature_collection_key']}/items/top"
+    filed, headers = api.request("GET", route)
+    version = headers.get("Last-Modified-Version")
     filed_keys = {item["key"] for item in filed}
     entries = {r["citation_key"]: r for r in manifest["records"]}
     changes = []
+    expected_comments = {}
     tag_query = urllib.parse.urlencode({"itemType": "annotation", "tag": "AI annotation: Codex (OpenAI)"})
     tagged_path = LIBRARY + "/items?" + tag_query
     existing_by_attachment = {}
@@ -167,13 +200,32 @@ def apply(results, only=None):
             if attachment.get("parentItem") != entries[result["citation_key"]]["zotero_item_key"] or attachment.get("parentItem") not in filed_keys:
                 raise RuntimeError("Annotation target outside verified project collection")
             checked_attachments.add(key)
-        if (not only or result["id"] == only) and not any(
-            result["id"] in c["data"].get("annotationComment", "") for c in existing_by_attachment.get(key, [])
-        ):
+        if only and result["id"] != only:
+            continue
+        matches = [c for c in existing_by_attachment.get(key, [])
+                   if comment_header(result) in c["data"].get("annotationComment", "")]
+        if len(matches) > 1:
+            raise RuntimeError(f"Duplicate annotations for {result['id']}")
+        if not matches:
             changes.append(annotation_payload(result))
+            expected_comments[result["id"]] = comment(result)
+            continue
+        existing = matches[0]
+        data = existing["data"]
+        if data["annotationType"] != "highlight" or json.loads(data["annotationPosition"]) != result["position"]:
+            raise RuntimeError(f"Annotation position or type mismatch for {result['id']}")
+        current = data["annotationComment"]
+        updated = enrich_comment(result, current)
+        expected_comments[result["id"]] = updated
+        if updated != current:
+            changes.append({"key": existing["key"], "version": existing["version"], "annotationComment": updated})
+    print(f"{len(changes)} highlights or comments require updates.", flush=True)
     if changes:
         for offset in range(0, len(changes), 50):
-            api.write(LIBRARY + "/items", changes[offset:offset + 50])
+            api.write(LIBRARY + "/items", changes[offset:offset + 50], version)
+            if offset + 50 < len(changes):
+                _, headers = api.request("GET", route)
+                version = headers.get("Last-Modified-Version")
     verified_by_attachment = {}
     for item in api.get(tagged_path):
         if item["data"].get("parentItem") in checked_attachments:
@@ -183,11 +235,16 @@ def apply(results, only=None):
             continue
         for child in verified_by_attachment.get(result["attachment_key"], []):
             data = child["data"]
-            if result["id"] in data.get("annotationComment", ""):
+            if comment_header(result) in data.get("annotationComment", ""):
                 if json.loads(data["annotationPosition"]) != result["position"]:
                     raise RuntimeError(f"Annotation position mismatch for {result['id']}")
+                actual_comment = data["annotationComment"]
+                if result["id"] in expected_comments and actual_comment != expected_comments[result["id"]]:
+                    raise RuntimeError(f"Annotation comment verification failed for {result['id']}")
                 result["zotero_annotation_key"] = child["key"]
                 result["status"] = "verified PDF highlight"
+                if comment_details(result) in actual_comment:
+                    result["comment_status"] = "verified descriptive PDF comment"
                 break
     save(results)
     by_citation = {}
@@ -198,6 +255,9 @@ def apply(results, only=None):
         if entry["citation_key"] in by_citation:
             entry["pdf_annotation_item_keys"] = by_citation[entry["citation_key"]]
             entry["pdf_annotation_status"] = "verified AI-marked PDF highlights"
+    manifest["pdf_descriptive_annotation_count"] = sum(
+        r.get("comment_status") == "verified descriptive PDF comment" for r in results
+    )
     sync.save_manifest(manifest)
 
 
@@ -217,12 +277,13 @@ def main():
             raise RuntimeError("Resolve every ambiguous or missing anchor before writing")
         apply(results, args.only)
         found = sum(r["status"] == "verified PDF highlight" for r in results)
-        print(f"Verified {found} PDF highlights.", flush=True)
+        described = sum(r.get("comment_status") == "verified descriptive PDF comment" for r in results)
+        print(f"Verified {found} PDF highlights and {described} descriptive comments.", flush=True)
         if args.only:
-            if not any(r["id"] == args.only and r["status"] == "verified PDF highlight" for r in results):
+            if not any(r["id"] == args.only and r.get("comment_status") == "verified descriptive PDF comment" for r in results):
                 raise RuntimeError("Requested PDF annotation remains unverified")
-        elif found != len(results):
-            raise RuntimeError("Some PDF annotations remain unverified")
+        elif found != len(results) or described != len(results):
+            raise RuntimeError("Some PDF annotations or comments remain unverified")
 
 
 if __name__ == "__main__":

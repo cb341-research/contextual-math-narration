@@ -30,7 +30,7 @@ python3 scripts/zotero-tags.py                         # Inspect project tag cov
 python3 scripts/zotero-tags.py --apply                 # Add and verify missing tags on bibliography items
 python3 scripts/zotero-pdfs.py --attach                # Download public PDFs and verify Zotero storage
 python3 scripts/zotero-annotate.py                    # Validate actual PDF word anchors
-python3 scripts/zotero-annotate.py --apply             # Create/reconcile AI-marked PDF highlights
+python3 scripts/zotero-annotate.py --apply             # Create/reconcile highlights and descriptive comments
 ```
 
 The PDF download directory defaults to `/private/tmp/narration-zotero-pdfs`; both PDF scripts accept `--pdf-dir` to use another local staging directory. Existing project items, stored files and highlights are reconciled by Zotero item keys, source hashes and stable annotation identifiers. The source files remain local to Zotero and the staging directory. [Zotero status](../literature/zotero-status.md) documents the verified collection and all records.
@@ -38,6 +38,8 @@ The PDF download directory defaults to `/private/tmp/narration-zotero-pdfs`; bot
 The high-level note script uses the existing child-note keys and adds the structured summaries from [zotero-high-level-notes.json](../literature/zotero-high-level-notes.json). It reads back every updated note, verifies the original text and the new section, and checks for duplicates on reruns.
 
 The tagging script reads [zotero-tags.json](../literature/zotero-tags.json) and adds missing labels while preserving existing tags and tag types. It verifies each item's tags through the local API.
+
+The PDF annotation script updates existing AI-authored highlights with the descriptive sections in [the annotation plan](../literature/zotero-pdf-annotation-plan.json). It preserves existing highlight coordinates and reader edits to comments, then reads the comments back for verification.
 
 [Back to project overview](../README.md)
 

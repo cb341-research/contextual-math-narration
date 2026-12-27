@@ -13,6 +13,8 @@ Download the [BibTeX bibliography](../references.bib) containing research, corpu
 
 Use Zotero's tag selector to find references relevant to an experiment, a reproduction study or a research topic. For example, `experiment: E01 — contextual rules` groups work on preceding context, `reproduction: MathAlign` groups the identifier-linking study and its evaluator, and `topic: author intent` groups the relevant MathML research and tooling. The [tag mapping](zotero-tags.json) records all assignments.
 
+The 40 PDF highlights each have a descriptive comment explaining why the passage matters, the research question it addresses, and a concrete experiment or check it informs. Open a stored PDF in Zotero to read the comments alongside the evidence. The [annotation plan](zotero-pdf-annotation-plan.json) records their questions, rationale and project relevance.
+
 ## Source map
 
 Full texts were retrieved from publishers or arXiv and inspected at the specified locators. PDF page numbers are one-based. Quantitative results in the table are reported by the respective authors. Project measurements are listed separately in [Reproductions](../reproductions/README.md).
