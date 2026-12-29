@@ -200,6 +200,7 @@ def find_existing(record, items, target):
 def item_type(record):
     return {
         "article": "journalArticle",
+        "book": "book",
         "inproceedings": "conferencePaper",
         "techreport": "report",
     }.get(record["type"], (
@@ -227,6 +228,8 @@ def new_item(api, record, target, schemas):
         "DOI": plain(record.get("doi", "")),
         "citationKey": record["citation_key"],
         "publicationTitle": plain(record.get("journal", "")),
+        "publisher": plain(record.get("publisher", "")),
+        "ISBN": plain(record.get("isbn", "")),
         "proceedingsTitle": plain(record.get("booktitle", "")),
         "pages": plain(record.get("pages", "")),
         "volume": plain(record.get("volume", "")),

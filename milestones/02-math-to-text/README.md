@@ -22,7 +22,7 @@ A mathematical representation can carry information in three distinct ways. Iden
 | [Change-of-basis diagram](examples/sources/change-of-basis-user.png), $M'=P^{-1}MP$ | Reconstruct arrows, explain the computation, or describe the equivalence of the paths. | Identify the relationships that matter for a requested explanation. |
 | [Set-distributivity proof tree](examples/sources/proof-tree-user.png), $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$ | List inferences, explain the parallel branch pattern, or state the proof strategy. | Preserve dependencies while studying which visual patterns can be communicated efficiently in linear text. |
 
-The [full comparison tables](examples/README.md#compare-interpretations-at-a-glance) and visual atlas make these differences explicit. They supply concrete research examples rather than a single canonical reading for each representation.
+The [full comparison tables](examples/catalogue.md#compare-interpretations-at-a-glance) and [task-oriented article](examples/examples.pdf) make these differences explicit. They supply concrete research examples rather than a single canonical reading for each representation.
 
 The author's communicative intention is a separate question from the mathematical meaning supported by the source. A previous definition may determine what `f⁻¹` means. The purpose of a proof tree or diagram may remain open even when its mathematical content is completely interpretable. An author statement, explicit annotation, surrounding discourse or a user-selected reading goal provides evidence for the intended focus. If that evidence is unavailable, several transcripts may be equally faithful at different levels of detail.
 
@@ -32,7 +32,11 @@ This motivates studying both **grounding** (which meaning is licensed by the sou
 
 Dani Bengl suggested that algorithms provide a parallel example. The same code can be read as literal statements, an execution procedure, an input-output contract, or an invariant that explains correctness. An overloaded `+` requires operand-type context, Python indentation carries scope, and a brief summary of an in-place operation can omit mutation of the caller's state. These parallel contextual notation, spatial structure and information selection in mathematical narration.
 
-The [eight programming cases in the atlas](examples/README.md#analogy-with-algorithmic-programming) use these differences to sharpen the reading-goal and fidelity distinctions of M02. Selected input-output observations provide a way to test behavioural descriptions. The existing research on [code summarization and task comprehension](../../literature/README.md#adjacent-research) supplies an adjacent evaluation perspective.
+The [eight programming cases in the catalogue](examples/catalogue.md#analogy-with-algorithmic-programming) use these differences to sharpen the reading-goal and fidelity distinctions of M02. Selected input-output observations provide a way to test behavioural descriptions. The existing research on [code summarization and task comprehension](../../literature/README.md#adjacent-research) supplies an adjacent evaluation perspective.
+
+### Reading objectives and pedagogy
+
+The [research article on transcription as a tool for reading mathematics](examples/examples.pdf) develops 56 proposed readings and prompts across nine worked cases. A reader can use a transcript to orient, decode, reconstruct, navigate, understand, execute, justify, illustrate, organize, transfer or retrieve mathematical information. The [pedagogical literature map](../../literature/pedagogy.md) grounds this in representation research, proof comprehension, self-explanation, multimedia instruction, and practical study guides. M02 can compare transcript outputs for declared objectives and separately assess semantic fidelity. The benefit to learners is a further empirical question requiring task-specific comprehension measures.
 
 ## What counts as mathematical document content?
 
@@ -62,24 +66,25 @@ flowchart LR
 
 M02 studies the transformation from the document's representation and earlier discourse to a faithful transcript. TTS is an existing infrastructure component. Reader-specific playback, caching, voice selection and speech generation belong to [M04](../04-reader-application/README.md).
 
-## Three initial investigations
+## Initial investigations
 
 | Experiment | Research question |
 | --- | --- |
 | [M02-E01 · Structural linearization](experiments/README.md#m02-e01--structural-linearization) | Which information encoded in spatial or symbolic structure must surface in a linear transcript? |
 | [M02-E02 · Contextual grounding](experiments/README.md#m02-e02--contextual-grounding) | Can the transcript bind the correct meaning to an occurrence using earlier definitions, redefinitions and scope? |
 | [M02-E03 · Equivalent presentations](experiments/README.md#m02-e03--equivalent-presentations) | Can different representations of a mathematical claim or argument yield equally faithful transcripts? |
+| [M02-E04 · Task-conditioned usefulness](experiments/README.md#m02-e04--task-conditioned-usefulness) | Can a faithful transcript serve a specified mathematical reading objective, with an appropriate task assessment? |
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 
 The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
 
-Start with the [mathematical interpretation atlas](examples/README.md). It contains 43 example families and 152 bilingual candidate contrasts, including the two user-supplied diagrams and eight programming analogies. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus across symbols, formulas, graphs, geometry, tables and other visual representations. It is a development resource for the three investigations.
+Start with the [task-oriented research article and interpretation catalogue](examples/README.md). The catalogue contains 43 example families and 152 bilingual candidate contrasts, including the two user-supplied diagrams and eight programming analogies. The article develops the learning objectives and purposeful readings. Both are development resources for the investigations.
 
 ## Exit criteria
 
 - Define a transcript interface with linear language, source and context provenance, decision status and explicit ambiguity or structure-loss warnings.
-- Execute the three focused comparisons on small documented fixtures. Retain inputs, actual text outputs, provider decisions and claim-level assessments.
+- Execute the focused comparisons on small documented fixtures. Retain inputs, actual text outputs, provider decisions and claim-level assessments.
 - Identify which classes of information survive, which require contextual interpretation, and where the present representation or method fails.
 - Distinguish mathematical ambiguity from multiple faithful explanatory focuses. Record what is established by explicit source evidence, what is inferred, and what remains uncertain about the author's purpose.
 - Select the most promising method and prepare separate, unseen bilingual cases for M03. Preserve remaining uncertainty in the milestone review.

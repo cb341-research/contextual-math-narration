@@ -26,6 +26,8 @@ Expand the project hierarchy in Zotero and select **Literature**. The umbrella c
 
 All records and attachments were independently checked through Zotero 10.0.11’s local API. A second reconciliation matched all 31 existing items and verified the same stored PDFs and highlights without writing duplicates. The 14 public PDFs are stored in Zotero’s local data directory. Temporary download copies are outside Git.
 
+The 29 December 2026 [pedagogy literature extension](pedagogy.md) adds 16 bibliography records, local reading notes and intended tags to the repository. Their Zotero item keys are explicitly pending in the [manifest](zotero-manifest.json). The local API read attempt in this session encountered a sandbox permission error; the verified counts above apply to the earlier 31 items.
+
 ## High-level reading notes
 
 Expand any of the 31 literature items and open its existing research child note. Each note starts with a 🤖 Codex (OpenAI) reading summary containing the central question, approach, findings, relevance to contextual narration, and limitations and local reproduction status. This covers papers, corpus sources, software, models and datasets. The existing source-specific note follows the summary.

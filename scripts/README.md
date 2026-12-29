@@ -14,7 +14,8 @@ These Python scripts turn the recorded experiments into the static demo, figures
 | `make report` | Summary generation and Typst compilation | Three compiled [reports](../reports/README.md). |
 | `make milestone` | [milestone-review.py](milestone-review.py), Typst | Revision-pinned [milestone review](../reports/milestone-1/README.md) in JSON, plain text, report PDF and guided presentation PDF. |
 | `make milestone-video` | [milestone-video.py](milestone-video.py), Typst, Poppler, macOS say, ffmpeg | Narrated MP4 with captions and recorded EN/DE reference audio. |
-| `make m02-examples` | [m02-examples.py](m02-examples.py), Typst | [M02 interpretation atlas](../milestones/02-math-to-text/examples/README.md), generated mathematical graph and plot, and PDF. |
+| `make m02-examples` | [m02-examples.py](m02-examples.py), Typst | [M02 task-oriented research article](../milestones/02-math-to-text/examples/README.md) and generated mathematical figures. |
+| `make m02-catalogue` | [m02-examples.py](m02-examples.py), Typst | Optional detailed [development catalogue](../milestones/02-math-to-text/examples/catalogue.md). |
 | `make check` | [check.py](check.py), JSON Schema validator, `node --check demos/demo.js` | Schema validation, case and result consistency, bibliography/manifest key consistency and JavaScript syntax validation. |
 | `make run` | Demo generation and Python HTTP server | Local browser access at `127.0.0.1:8765`. |
 

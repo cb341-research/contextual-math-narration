@@ -2,7 +2,7 @@
 
 These are proposed experiments for the mathematical document-to-text research question. Record the detailed design using the [project experiment template](../../../docs/experiments/template.md) before executing each experiment. Preserve any subsequent changes to the design in the record.
 
-The [M02 mathematical interpretation atlas](../examples/README.md) supplies 43 development example families and 152 contrasting bilingual transcript candidates, including eight programming analogies. These designed comparisons are preliminary artifacts. Provider runs and human assessments are still proposed.
+The [M02 interpretation catalogue](../examples/catalogue.md) supplies 43 development example families and 152 contrasting bilingual transcript candidates, including eight programming analogies. The [task-oriented research article](../examples/examples.pdf) develops 56 purposeful reading examples and prompts across nine cases. These designed comparisons are preliminary artifacts. Provider runs and human assessments are still proposed.
 
 ## M02-E01 — Structural linearization
 
@@ -35,6 +35,16 @@ Use two equivalent formula presentations and the author's proof examples, plus a
 An additional matched condition fixes one diagram or proof tree and varies the requested reading goal. Compare structural reconstruction, explanation of the relationship, and description of the visual pattern. This addresses the motivation that more than one transcript can be faithful to a single representation, while author intention can remain uncertain.
 
 Motivation: [proof source and corpus](../../../corpus/README.md), [Lean trace](../../../reproductions/proof-informalization/README.md) and [M01 claim review](../../../benchmarks/claim-review.md).
+
+## M02-E04 — Task-conditioned usefulness
+
+**Status: proposed.**
+
+**Question.** Can an explicit reading objective induce a faithful transcript that supports the associated mathematical task?
+
+Fix the mathematical passage and permitted preceding context. Vary the reading objective (reconstruction, semantic interpretation, guided visual navigation, computation, proof justification, or transfer) while holding the underlying source fixed. Record whether the reading assumes visual access and whether it introduces a labelled example or learner prompt. Predefine the corresponding task, necessary claims, expected answer and forbidden additions; compare a source-equivalent reading with goal-conditioned candidate outputs. Assess mathematical fidelity and task fit separately. A later learner study can investigate whether those readings improve comprehension under controlled presentation conditions.
+
+Development examples and literature: [task-oriented article](../examples/examples.pdf), [pedagogical sources](../../../literature/pedagogy.md). The 56 article examples and prompts are authored illustrations. No M02-E04 comparison or learner study has been executed.
 
 ## Record the results
 

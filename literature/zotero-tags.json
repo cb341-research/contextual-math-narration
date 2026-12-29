@@ -264,6 +264,132 @@
       "topic: speech synthesis",
       "topic: evaluation",
       "kind: source code"
+    ],
+    "duval2006registers": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: representation conversion",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "ainsworth2006deft": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: multiple representations",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "weber2011proofreading": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: proof comprehension",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "mejiaramos2012proofcomprehension": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: proof comprehension",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "leron1983structuredproofs": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: proof exposition",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "hodds2014selfexplanation": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: self-explanation",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "schwer2026readingmath": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "alcock2012mathdegree": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "kind: book",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "pimm1987speaking": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: mathematical communication",
+      "kind: book",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "ncam2026mathdescriptions": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: diagram description",
+      "kind: pedagogical resource",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "etsmathreading": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: mathematical verbalization",
+      "kind: pedagogical resource",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "clintonlisell2023readinglistening": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: listening comprehension",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "jeung1997visualindicators": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: visual guidance",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "leung1997equationswords": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: equation comprehension",
+      "kind: research",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "aalto2026programreading": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: code comprehension",
+      "kind: pedagogical resource",
+      "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "hermans2021programmersbrain": [
+      "experiment: M02-E01 — structural linearization",
+      "experiment: M02-E03 — equivalent presentations",
+      "topic: mathematical reading",
+      "topic: code comprehension",
+      "kind: book",
+      "experiment: M02-E04 — task-conditioned usefulness"
     ]
   }
 }

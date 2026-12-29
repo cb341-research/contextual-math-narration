@@ -70,6 +70,77 @@
       "locator": "Author-hosted paper PDF pp. 1–2, 9–10",
       "note": "The code comprehension study motivates evaluating behavior and comprehension separately from summary overlap. The project uses ordered JavaScript deduplication as an original technical-narration case.",
       "pdf": "https://dijkstra.eecs.umich.edu/kleach/icpc2020-code-summarization.pdf"
+    },
+    "duval2006registers": {
+      "locator": "Publisher abstract and bibliographic metadata; accessed 29 December 2026.",
+      "note": "A symbol-to-language transformation is a representation conversion; test whether readers can recover meaning and move between forms. Publisher abstract consulted, not full article. No local replication."
+    },
+    "ainsworth2006deft": {
+      "locator": "Published PDF, sections 3–5, especially pp. 187–190; accessed 29 December 2026.",
+      "note": "Design narration to serve a specific function such as highlighting structure, mapping symbols, or supporting an alternative problem-solving strategy. Conceptual review, no direct tests of math document narration. No local replication.",
+      "pdf": "https://www.inf.ufpr.br/alexd/REPRESENTACOES_EXTERNAS/Ainsworth_2006.pdf"
+    },
+    "weber2011proofreading": {
+      "locator": "Author manuscript, sections 3.2 and 4; accessed 29 December 2026.",
+      "note": "Motivates alternative transcripts for verification, proof architecture, example-guided understanding and technique transfer. Small qualitative interview study, based partly on reported practice. No local replication.",
+      "pdf": "https://sites.math.rutgers.edu/~jpmejia/files/Weber_Mejia_%282011ESM%29.pdf"
+    },
+    "mejiaramos2012proofcomprehension": {
+      "locator": "Author manuscript, assessment model and number theory illustration; accessed 29 December 2026.",
+      "note": "Use these facets as task objectives and answer-key categories for purpose-specific narration. Assessment framework does not establish efficacy of listening or AI explanations. No local replication.",
+      "pdf": "https://sites.math.rutgers.edu/~jpmejia/files/Mejia%20et%20al%20%282012%29.pdf"
+    },
+    "leron1983structuredproofs": {
+      "locator": "Published pages 174–185, especially introduction p. 174; accessed 29 December 2026.",
+      "note": "Use overview narration first and allow optional descent into proof details; directly connects the programming analogy to mathematics pedagogy. Expository proposal with examples; no evidence here that narration is more effective.",
+      "pdf": "https://edu.technion.ac.il/wp-content/uploads/2017/10/1.-Leron-1983-AMM-Structuring-mathematical-proofs.pdf"
+    },
+    "hodds2014selfexplanation": {
+      "locator": "Author manuscript general discussion and abstract; free instructional booklet at Lancaster University MATH111 Appendix C; accessed 29 December 2026.",
+      "note": "Include learner-generated explanations, pause-and-justify prompts, and measure comprehension instead of transcript ratings alone. The intervention trained students to explain proofs themselves. Receiving generated explanations is a different intervention. No local replication.",
+      "pdf": "https://mjinglis.github.io/files/JRME_SelfExpl_Paper.pdf"
+    },
+    "schwer2026readingmath": {
+      "locator": "arXiv v1, six pages, particularly the staged reading guide on pp. 2–5; accessed 29 December 2026.",
+      "note": "Support overview, definition lookup, reconstruction, examples and review as separate reader goals. Practical guide, preprint; no controlled trial of generated narration reported.",
+      "pdf": "https://arxiv.org/pdf/2607.24136v1"
+    },
+    "alcock2012mathdegree": {
+      "locator": "Author’s Oxford University Press blog, 16 January 2013; book bibliographic metadata and LMS Newsletter review, November 2014 p. 30; accessed 29 December 2026.",
+      "note": "Use narration to teach how to study, for example prompting examples or locating which definition is involved. Book itself not read; publisher-hosted author discussion and bibliographic sources consulted."
+    },
+    "pimm1987speaking": {
+      "locator": "Publisher description and contents, chapters 4, 6–8; accessed 29 December 2026.",
+      "note": "Useful foundational textbook for research on speaking and reading mathematical notation. Publisher description and table of contents consulted, not full book."
+    },
+    "ncam2026mathdescriptions": {
+      "locator": "Guidelines sections 1–4 (graphs, math diagrams, geometry, expressions); accessed 29 December 2026.",
+      "note": "Use as an explicit structural-description handbook and starting point for visual guidance. Accessibility guidance, primarily for readers with visual impairments; transfer to sighted learners needs evaluation."
+    },
+    "etsmathreading": {
+      "locator": "Mathematics reading section, items a–g; accessed 29 December 2026.",
+      "note": "Practical training for faithful structural narration, especially when exact reconstruction is important. Assessment accommodation guidance, designed to avoid coaching; educational explanation has a different goal."
+    },
+    "clintonlisell2023readinglistening": {
+      "locator": "Published PDF abstract and discussion p. 147; accessed 29 December 2026.",
+      "note": "Control pacing and allow replay; compare targeted guidance with ordinary read-aloud and reading alone. Primarily ordinary text; no specific estimate for mathematical narration. No local replication.",
+      "pdf": "https://files.eric.ed.gov/fulltext/EJ1403866.pdf"
+    },
+    "jeung1997visualindicators": {
+      "locator": "Publisher abstract and metadata; accessed 29 December 2026.",
+      "note": "Test source-linked highlighting and spoken orientation cues; avoid assuming that speech alone guides attention correctly. Publisher abstract only; geometry task results do not generalize automatically to advanced mathematics."
+    },
+    "leung1997equationswords": {
+      "locator": "Indexed author abstract and bibliographic metadata; publisher full text unavailable during review; accessed 29 December 2026.",
+      "note": "Adapt narration detail to expertise and learning goal; include a no-extra-narration condition. Abstract-level evidence only; no direct audio comparison or local reproduction."
+    },
+    "aalto2026programreading": {
+      "locator": "Learning objectives, Explanation Rubric and practice exercises; accessed 29 December 2026.",
+      "note": "Use the parallel between explaining algorithms and explaining structured mathematical representations, with trace and contract readings. Teaching resource, not an experimental result; no local replication."
+    },
+    "hermans2021programmersbrain": {
+      "locator": "Publisher description and contents, especially reading complex code and thinking about code; accessed 29 December 2026.",
+      "note": "Provides an adjacent textbook for instructional strategies transferable as hypotheses to mathematics reading. Publisher description and contents only; no direct math narration evidence."
     }
   }
 }

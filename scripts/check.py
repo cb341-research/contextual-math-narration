@@ -68,25 +68,33 @@ assert set(reading_notes) == set(citation_keys), "Reading-note coverage differs 
 required_sections = {"question", "approach", "findings", "relevance", "limitations_and_local_status"}
 for key, note in reading_notes.items():
     assert set(note) == required_sections and all(value.strip() for value in note.values()), key
-assert manifest["high_level_note_count"] == len(reading_notes)
+verified_reading_notes = []
 for record in manifest["records"]:
-    assert record["high_level_note_status"] == "verified high-level reading section", record["citation_key"]
-    assert record["annotation_item_key"], record["citation_key"]
-print(f"Validated high-level reading-note coverage for {len(reading_notes)} Zotero records.")
+    if record.get("high_level_note_status") == "verified high-level reading section":
+        assert record["annotation_item_key"] and record["zotero_item_key"], record["citation_key"]
+        verified_reading_notes.append(record["citation_key"])
+    elif record["zotero_item_key"] is None:
+        assert "pending" in record["import_status"] and "pending" in record.get("high_level_note_status", "pending"), record["citation_key"]
+assert manifest["high_level_note_count"] == len(verified_reading_notes)
+print(f"Validated {len(reading_notes)} local reading notes, including {len(verified_reading_notes)} verified in Zotero.")
 
 # Zotero tags link every reference to a project experiment and research topic.
 project_tags = json.loads((root / "literature/zotero-tags.json").read_text())["records"]
 assert set(project_tags) == set(citation_keys), "Tag coverage differs from bibliography"
+verified_tags = []
 for record in manifest["records"]:
     key = record["citation_key"]
     tags = project_tags[key]
     assert len(tags) == len(set(tags)), key
     assert all(any(tag.startswith(prefix) for tag in tags) for prefix in ("experiment: ", "topic: ", "kind: ")), key
-    assert record["project_tag_status"] == "verified project tags", key
-    assert record["project_tag_count"] == len(tags), key
-assert manifest["tag_assignment_count"] == sum(map(len, project_tags.values()))
-assert manifest["unique_project_tag_count"] == len({tag for values in project_tags.values() for tag in values})
-print(f"Validated {manifest['tag_assignment_count']} Zotero tag assignments.")
+    if record.get("project_tag_status") == "verified project tags":
+        assert record["zotero_item_key"] and record["project_tag_count"] == len(tags), key
+        verified_tags.extend(tags)
+    elif record["zotero_item_key"] is None:
+        assert "pending" in record.get("project_tag_status", "pending"), key
+assert manifest["tag_assignment_count"] == len(verified_tags)
+assert manifest["unique_project_tag_count"] == len(set(verified_tags))
+print(f"Validated tags for {len(project_tags)} bibliography records, including {len(verified_tags)} verified Zotero assignments.")
 
 
 # The author-intent experiment has its own input fixtures and recorded outputs.

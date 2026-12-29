@@ -217,6 +217,118 @@
       "findings": "The demultiplexer preserved expected ordering across 20 synthetic probes but removed spaces. The 100 transcript comparisons show that normalizing away vertical bars can give WER zero for a meaningful omission.",
       "relevance": "Test upstream metrics alongside an explicit semantic claim checklist and preserve transcript boundaries in a speech pipeline.",
       "limitations_and_local_status": "This component reproduction executes the upstream code. Large-model inference, training and ASR-based audio evaluation were not executed, and source was not vendored."
+    },
+    "duval2006registers": {
+      "question": "How does transforming mathematical representations affect understanding?",
+      "approach": "Distinguishes processing within a representational register from conversion across registers.",
+      "findings": "Conversion is a distinct cognitive activity important for learning mathematical concepts.",
+      "relevance": "A symbol-to-language transformation is a representation conversion; test whether readers can recover meaning and move between forms.",
+      "limitations_and_local_status": "Publisher abstract consulted, not full article. No local replication."
+    },
+    "ainsworth2006deft": {
+      "question": "When do different representations jointly help learning?",
+      "approach": "Synthesizes evidence in a framework connecting representational design, functions and learner tasks.",
+      "findings": "Representations can supply complementary information, limit ambiguity, or support more integrated understanding; coordination requires learner effort.",
+      "relevance": "Design narration to serve a specific function such as highlighting structure, mapping symbols, or supporting an alternative problem-solving strategy.",
+      "limitations_and_local_status": "Conceptual review, no direct tests of math document narration. No local replication."
+    },
+    "weber2011proofreading": {
+      "question": "What do professional mathematicians seek from reading proofs?",
+      "approach": "Interviews nine research mathematicians and relates results to an earlier study.",
+      "findings": "Participants describe reading for methods and insight; strategies include detailed inference reading and modular reading, sometimes using examples.",
+      "relevance": "Motivates alternative transcripts for verification, proof architecture, example-guided understanding and technique transfer.",
+      "limitations_and_local_status": "Small qualitative interview study, based partly on reported practice. No local replication."
+    },
+    "mejiaramos2012proofcomprehension": {
+      "question": "What does it mean to understand an undergraduate mathematical proof?",
+      "approach": "Develops a multidimensional assessment model with local and holistic facets and illustrates it using a number theory proof.",
+      "findings": "Understanding includes terminology, logical roles, connections, proof ideas, modules, methods and links to examples.",
+      "relevance": "Use these facets as task objectives and answer-key categories for purpose-specific narration.",
+      "limitations_and_local_status": "Assessment framework does not establish efficacy of listening or AI explanations. No local replication."
+    },
+    "leron1983structuredproofs": {
+      "question": "Can proofs be presented in layers that expose underlying ideas?",
+      "approach": "Proposes top-down proof presentations made of modules, motivated by structured programming.",
+      "findings": "The technique supplies a high-level outline and progressively detailed justifications while retaining mathematical content.",
+      "relevance": "Use overview narration first and allow optional descent into proof details; directly connects the programming analogy to mathematics pedagogy.",
+      "limitations_and_local_status": "Expository proposal with examples; no evidence here that narration is more effective."
+    },
+    "hodds2014selfexplanation": {
+      "question": "Can explicit training in proof self-explanation improve comprehension?",
+      "approach": "Three experiments with a short training booklet directing students to justify proof steps and connect statements.",
+      "findings": "Training improved proof-comprehension outcomes and changed reading behaviour; the first experiment reports d = 0.950.",
+      "relevance": "Include learner-generated explanations, pause-and-justify prompts, and measure comprehension instead of transcript ratings alone.",
+      "limitations_and_local_status": "The intervention trained students to explain proofs themselves. Receiving generated explanations is a different intervention. No local replication."
+    },
+    "schwer2026readingmath": {
+      "question": "What practical steps can students use when reading mathematical material?",
+      "approach": "Guide developed for a flipped first-year mathematics course, with overview, checking vocabulary, detailed working and reflection.",
+      "findings": "Encourages switching between levels of reading, recording examples and reasoning, and revisiting unclear passages.",
+      "relevance": "Support overview, definition lookup, reconstruction, examples and review as separate reader goals.",
+      "limitations_and_local_status": "Practical guide, preprint; no controlled trial of generated narration reported."
+    },
+    "alcock2012mathdegree": {
+      "question": "How can students learn to study abstract undergraduate mathematics?",
+      "approach": "Practical guide to mathematical thinking and independent study.",
+      "findings": "The author emphasizes definitions, examples, rigorous logical language and connections within proofs.",
+      "relevance": "Use narration to teach how to study, for example prompting examples or locating which definition is involved.",
+      "limitations_and_local_status": "Book itself not read; publisher-hosted author discussion and bibliographic sources consulted."
+    },
+    "pimm1987speaking": {
+      "question": "How does mathematical language shape classroom communication?",
+      "approach": "Studies spoken and written communication, mathematical register and syntax in school classrooms.",
+      "findings": "Provides a pedagogical perspective on the different conventions of mathematical discourse and ordinary language.",
+      "relevance": "Useful foundational textbook for research on speaking and reading mathematical notation.",
+      "limitations_and_local_status": "Publisher description and table of contents consulted, not full book."
+    },
+    "ncam2026mathdescriptions": {
+      "question": "How should mathematical visuals be described in accessible educational material?",
+      "approach": "Practical description guidelines and examples developed in accessibility projects.",
+      "findings": "Describe diagram type, axes, labels, relevant relationships and details aligned with the instructional point.",
+      "relevance": "Use as an explicit structural-description handbook and starting point for visual guidance.",
+      "limitations_and_local_status": "Accessibility guidance, primarily for readers with visual impairments; transfer to sighted learners needs evaluation."
+    },
+    "etsmathreading": {
+      "question": "How can a human reader speak mathematical notation unambiguously?",
+      "approach": "Provides procedural human read-aloud rules for assessments, including grouping, fractions, letter case and equation labels.",
+      "findings": "Complex expressions benefit from explicit verbal grouping; defined symbols may be introduced before the rest of an equation.",
+      "relevance": "Practical training for faithful structural narration, especially when exact reconstruction is important.",
+      "limitations_and_local_status": "Assessment accommodation guidance, designed to avoid coaching; educational explanation has a different goal."
+    },
+    "clintonlisell2023readinglistening": {
+      "question": "Does combining reading and listening improve comprehension?",
+      "approach": "Synthesizes 30 eligible studies (1,945 participants) with 62 effect sizes; examines pacing moderators.",
+      "findings": "Overall effect g = 0.18; in self-paced studies g = 0.06 with 95% CI [-0.07, 0.19]. Experimenter-paced reading showed larger benefit.",
+      "relevance": "Control pacing and allow replay; compare targeted guidance with ordinary read-aloud and reading alone.",
+      "limitations_and_local_status": "Primarily ordinary text; no specific estimate for mathematical narration. No local replication."
+    },
+    "jeung1997visualindicators": {
+      "question": "When is combined auditory and visual geometry instruction useful?",
+      "approach": "Three experiments investigate the interaction between visual search and dual-mode instruction.",
+      "findings": "For high visual-search geometry materials, benefits appeared with visual indicators that coordinated the spoken and visual information.",
+      "relevance": "Test source-linked highlighting and spoken orientation cues; avoid assuming that speech alone guides attention correctly.",
+      "limitations_and_local_status": "Publisher abstract only; geometry task results do not generalize automatically to advanced mathematics."
+    },
+    "leung1997equationswords": {
+      "question": "When does verbal versus equation-based instruction reduce cognitive demands?",
+      "approach": "Four experiments comparing formats and familiarity with notation.",
+      "findings": "The indexed abstract reports that unfamiliar notation can require integration effort, while compact familiar equations may be more effective than lengthy redundant words.",
+      "relevance": "Adapt narration detail to expertise and learning goal; include a no-extra-narration condition.",
+      "limitations_and_local_status": "Abstract-level evidence only; no direct audio comparison or local reproduction."
+    },
+    "aalto2026programreading": {
+      "question": "How do beginners learn to explain code and predict behaviour?",
+      "approach": "University programming course material with prediction, state tracing, explanations, execution and reflection tasks.",
+      "findings": "The explanation rubric identifies purpose, inputs, state, control flow, output and boundaries.",
+      "relevance": "Use the parallel between explaining algorithms and explaining structured mathematical representations, with trace and contract readings.",
+      "limitations_and_local_status": "Teaching resource, not an experimental result; no local replication."
+    },
+    "hermans2021programmersbrain": {
+      "question": "What cognitive processes underpin learning to read code?",
+      "approach": "Practical textbook for programmers connecting cognition, code-reading exercises, mental models and program understanding.",
+      "findings": "Introduces deliberate practice of reading, tracing and understanding code.",
+      "relevance": "Provides an adjacent textbook for instructional strategies transferable as hypotheses to mathematics reading.",
+      "limitations_and_local_status": "Publisher description and contents only; no direct math narration evidence."
     }
   }
 }

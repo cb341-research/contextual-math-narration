@@ -7,8 +7,8 @@
   },
   "project": "Contextual mathematical narration",
   "literature_subcollection": "Literature",
-  "status": "31/31 bibliographic records, 31 AI notes, 14 public full-text links, 14 stored PDFs, 40 PDF highlights verified",
-  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately.",
+  "status": "31/47 bibliographic records verified; 16 new pedagogy sources catalogued locally, pending Zotero import. 31 AI notes, 14 stored PDFs and 40 PDF highlights verified previously.",
+  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately. The 29 December pedagogy extension has null item keys pending local reconciliation; no new Zotero writes were made.",
   "records": [
     {
       "citation_key": "volbach2026readaloud",
@@ -471,6 +471,134 @@
       "high_level_note_status": "verified high-level reading section",
       "project_tag_status": "verified project tags",
       "project_tag_count": 6
+    },
+    {
+      "citation_key": "duval2006registers",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "ainsworth2006deft",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "weber2011proofreading",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "mejiaramos2012proofcomprehension",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "leron1983structuredproofs",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "hodds2014selfexplanation",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "schwer2026readingmath",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "alcock2012mathdegree",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "pimm1987speaking",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "ncam2026mathdescriptions",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "etsmathreading",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "clintonlisell2023readinglistening",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "jeung1997visualindicators",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "leung1997equationswords",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "aalto2026programreading",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "hermans2021programmersbrain",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
     }
   ],
   "project_collection_key": "KVFKCB3Y",
