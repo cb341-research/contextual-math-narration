@@ -7,13 +7,13 @@
 <marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#777777"/></marker>
 </defs>
 <rect x="140" y="12" width="320" height="208" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none" fill-opacity="0.28"/>
-<text x="440" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">U</text>
+<text x="440" y="32" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">U</text>
 <ellipse cx="250" cy="115" rx="88" ry="74" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="0.18"/>
 <ellipse cx="350" cy="115" rx="88" ry="74" stroke="#555555" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#555555" fill-opacity="0.18"/>
-<text x="199" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">A</text>
-<text x="400" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">B</text>
-<text x="238" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">1</text>
-<text x="300" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">2</text>
-<text x="361" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">3</text>
-<text x="405" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">4</text>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="199" y="78" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">A</text>
+<text x="400" y="78" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">B</text>
+<text x="238" y="122" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">1</text>
+<text x="300" y="122" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">2</text>
+<text x="361" y="122" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">3</text>
+<text x="405" y="200" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">4</text>
+<text x="590" y="235" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>

@@ -229,6 +229,24 @@ for case in atlas["cases"]:
 assert (atlas_dir / "examples.pdf").read_bytes().startswith(b"%PDF-")
 assert all((atlas_dir / "figures" / name).exists() for name in ("diamond.svg", "square-plot.svg"))
 
+# The presentation-only math markup is keyed to the exact plain-language fields.
+atlas_texts = set()
+for case in atlas["cases"]:
+    atlas_texts.update(case[key] for key in ("title", "visible_or_established", "ambiguity", "author_question"))
+    atlas_texts.update(case["source"].get("input_assumptions", []))
+    for candidate in case["candidates"]:
+        atlas_texts.update((candidate["label"], candidate["condition"]["description"],
+                            candidate["transcript"]["en"], candidate["difference"]))
+inline_keys = []
+for line in (atlas_dir / "inline-format.typ").read_text().splitlines():
+    if line.startswith('  "'):
+        key, _ = json.JSONDecoder().raw_decode(line.lstrip())
+        inline_keys.append(key)
+assert inline_keys and len(inline_keys) == len(set(inline_keys))
+assert set(inline_keys) <= atlas_texts, "Update typesetting annotations with the corresponding atlas text."
+explicit_math = re.compile(r"[\^ℕΔ∩∪⊇⊂≤→∀∃×·~]|\b\w+_\w+\b")
+assert {value for value in atlas_texts if explicit_math.search(value)} <= set(inline_keys), "Typeset explicit mathematical notation in the atlas."
+
 # Resolve the shared representation schema locally. JSON Schema validation
 # checks data shape; cross-record links and context order need these checks.
 result_dir = atlas_dir.parent

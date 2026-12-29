@@ -13,8 +13,8 @@
 <line x1="437" y1="110" x2="437" y2="130" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <ellipse cx="163" cy="120" rx="7" ry="7" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
 <ellipse cx="437" cy="120" rx="7" ry="7" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
-<text x="163" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">−1</text>
-<text x="254.333" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">0</text>
-<text x="437" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">2</text>
-<text x="300" y="87" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">Highlighted interval</text>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="163" y="153" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">−1</text>
+<text x="254.333" y="153" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">0</text>
+<text x="437" y="153" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">2</text>
+<text x="300" y="87" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">Highlighted interval</text>
+<text x="590" y="235" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>

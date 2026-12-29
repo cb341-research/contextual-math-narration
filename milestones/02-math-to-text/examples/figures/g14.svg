@@ -13,14 +13,14 @@
 <line x1="112" y1="120" x2="120" y2="120" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="112" y1="80" x2="120" y2="80" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="112" y1="40" x2="120" y2="40" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="95" y="204" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">0</text>
-<text x="95" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">2</text>
-<text x="95" y="124" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">4</text>
-<text x="95" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">6</text>
-<text x="95" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">8</text>
+<text x="95" y="204" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">0</text>
+<text x="95" y="164" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">2</text>
+<text x="95" y="124" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">4</text>
+<text x="95" y="84" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">6</text>
+<text x="95" y="44" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">8</text>
 <rect x="180" y="120" width="75" height="80" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="0.28"/>
 <rect x="330" y="40" width="75" height="160" stroke="#555555" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#555555" fill-opacity="0.28"/>
-<text x="218" y="219" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">A</text>
-<text x="368" y="219" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">B</text>
-<text x="65" y="25" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">Count</text>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="218" y="219" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">A</text>
+<text x="368" y="219" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">B</text>
+<text x="65" y="25" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">Count</text>
+<text x="590" y="235" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>

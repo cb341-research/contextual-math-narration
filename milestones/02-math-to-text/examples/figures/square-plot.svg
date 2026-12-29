@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270">
 <rect width="600" height="270" fill="white"/>
 <line x1="75.0" x2="75.0" y1="18" y2="225" stroke="#dddddd" stroke-width="1"/>
-<text x="75.0" y="244" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#111111">-2</text>
+<text x="75.0" y="244" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">-2</text>
 <line x1="193.75" x2="193.75" y1="18" y2="225" stroke="#dddddd" stroke-width="1"/>
-<text x="193.75" y="244" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#111111">-1</text>
+<text x="193.75" y="244" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">-1</text>
 <line x1="312.5" x2="312.5" y1="18" y2="225" stroke="#dddddd" stroke-width="1"/>
-<text x="312.5" y="244" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#111111">0</text>
+<text x="312.5" y="244" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">0</text>
 <line x1="431.25" x2="431.25" y1="18" y2="225" stroke="#dddddd" stroke-width="1"/>
-<text x="431.25" y="244" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#111111">1</text>
+<text x="431.25" y="244" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">1</text>
 <line x1="550.0" x2="550.0" y1="18" y2="225" stroke="#dddddd" stroke-width="1"/>
-<text x="550.0" y="244" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#111111">2</text>
+<text x="550.0" y="244" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" fill="#000000">2</text>
 <line x1="75" x2="550" y1="225.0" y2="225.0" stroke="#dddddd" stroke-width="1"/>
-<text x="63" y="230.0" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#111111">0</text>
+<text x="63" y="230.0" text-anchor="end" font-family="New Computer Modern" font-size="17.9103" fill="#000000">0</text>
 <line x1="75" x2="550" y1="173.25" y2="173.25" stroke="#dddddd" stroke-width="1"/>
-<text x="63" y="178.25" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#111111">1</text>
+<text x="63" y="178.25" text-anchor="end" font-family="New Computer Modern" font-size="17.9103" fill="#000000">1</text>
 <line x1="75" x2="550" y1="121.5" y2="121.5" stroke="#dddddd" stroke-width="1"/>
-<text x="63" y="126.5" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#111111">2</text>
+<text x="63" y="126.5" text-anchor="end" font-family="New Computer Modern" font-size="17.9103" fill="#000000">2</text>
 <line x1="75" x2="550" y1="69.75" y2="69.75" stroke="#dddddd" stroke-width="1"/>
-<text x="63" y="74.75" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#111111">3</text>
+<text x="63" y="74.75" text-anchor="end" font-family="New Computer Modern" font-size="17.9103" fill="#000000">3</text>
 <line x1="75" x2="550" y1="18.0" y2="18.0" stroke="#dddddd" stroke-width="1"/>
-<text x="63" y="23.0" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#111111">4</text>
+<text x="63" y="23.0" text-anchor="end" font-family="New Computer Modern" font-size="17.9103" fill="#000000">4</text>
 <line x1="75" x2="565" y1="225.0" y2="225.0" stroke="#111111" stroke-width="2"/>
 <line x1="312.5" x2="312.5" y1="10" y2="225" stroke="#111111" stroke-width="2"/>
 <polyline points="75.00,18.00 79.75,26.20 84.50,34.23 89.25,42.09 94.00,49.80 98.75,57.33 103.50,64.70 108.25,71.90 113.00,78.94 117.75,85.81 122.50,92.52 127.25,99.06 132.00,105.44 136.75,111.65 141.50,117.69 146.25,123.57 151.00,129.28 155.75,134.83 160.50,140.21 165.25,145.43 170.00,150.48 174.75,155.37 179.50,160.08 184.25,164.64 189.00,169.03 193.75,173.25 198.50,177.31 203.25,181.20 208.00,184.92 212.75,188.49 217.50,191.88 222.25,195.11 227.00,198.17 231.75,201.07 236.50,203.80 241.25,206.37 246.00,208.77 250.75,211.01 255.50,213.08 260.25,214.98 265.00,216.72 269.75,218.29 274.50,219.70 279.25,220.94 284.00,222.02 288.75,222.93 293.50,223.68 298.25,224.25 303.00,224.67 307.75,224.92 312.50,225.00 317.25,224.92 322.00,224.67 326.75,224.25 331.50,223.68 336.25,222.93 341.00,222.02 345.75,220.94 350.50,219.70 355.25,218.29 360.00,216.72 364.75,214.98 369.50,213.08 374.25,211.01 379.00,208.77 383.75,206.37 388.50,203.80 393.25,201.07 398.00,198.17 402.75,195.11 407.50,191.88 412.25,188.49 417.00,184.92 421.75,181.20 426.50,177.31 431.25,173.25 436.00,169.03 440.75,164.64 445.50,160.08 450.25,155.37 455.00,150.48 459.75,145.43 464.50,140.21 469.25,134.83 474.00,129.28 478.75,123.57 483.50,117.69 488.25,111.65 493.00,105.44 497.75,99.06 502.50,92.52 507.25,85.81 512.00,78.94 516.75,71.90 521.50,64.70 526.25,57.33 531.00,49.80 535.75,42.09 540.50,34.23 545.25,26.20 550.00,18.00" fill="none" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
-<text x="570" y="230" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111111">x</text>
-<text x="322.5" y="24" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111111">y</text>
-<text x="590" y="260" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="570" y="230" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">x</text>
+<text x="322.5" y="24" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">y</text>
+<text x="590" y="260" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>

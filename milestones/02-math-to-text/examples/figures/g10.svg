@@ -8,8 +8,8 @@
 </defs>
 <line x1="100" y1="210" x2="510" y2="210" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
 <line x1="100" y1="210" x2="100" y2="22" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
-<text x="520" y="211" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">x</text>
-<text x="100" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">y</text>
+<text x="520" y="211" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">x</text>
+<text x="100" y="16" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">y</text>
 <ellipse cx="138" cy="186" rx="5" ry="5" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
 <ellipse cx="175" cy="168" rx="5" ry="5" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
 <ellipse cx="220" cy="169" rx="5" ry="5" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
@@ -20,4 +20,4 @@
 <ellipse cx="410" cy="72" rx="5" ry="5" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
 <ellipse cx="455" cy="59" rx="5" ry="5" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
 <ellipse cx="480" cy="76" rx="5" ry="5" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#222222" fill-opacity="1"/>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="590" y="235" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>

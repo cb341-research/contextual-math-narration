@@ -11,8 +11,8 @@
 <line x1="350" y1="190" x2="435" y2="63" stroke="#555555" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
 <line x1="235" y1="63" x2="435" y2="63" stroke="#222222" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
 <line x1="150" y1="190" x2="435" y2="63" stroke="#777777" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-rose)"/>
-<text x="250" y="208" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">u</text>
-<text x="177" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">v</text>
-<text x="324" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">w</text>
-<text x="132" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">O</text>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="250" y="208" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">u</text>
+<text x="177" y="108" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">v</text>
+<text x="324" y="104" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">w</text>
+<text x="132" y="205" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">O</text>
+<text x="590" y="235" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>

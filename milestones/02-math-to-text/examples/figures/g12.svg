@@ -8,10 +8,10 @@
 </defs>
 <polygon points="160,190 160,50 440,190" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none" fill-opacity="0.18"/>
 <polyline points="160,169 181,169 181,190" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none" fill-opacity="0.18"/>
-<text x="148" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">A</text>
-<text x="145" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">B</text>
-<text x="455" y="204" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">C</text>
-<text x="137" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">b</text>
-<text x="300" y="211" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">a</text>
-<text x="316" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">c</text>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>
+<text x="148" y="205" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">A</text>
+<text x="145" y="38" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">B</text>
+<text x="455" y="204" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">C</text>
+<text x="137" y="120" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">b</text>
+<text x="300" y="211" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">a</text>
+<text x="316" y="105" text-anchor="middle" font-family="New Computer Modern" font-size="17.9103" font-style="italic" fill="#000000">c</text>
+<text x="590" y="235" text-anchor="end" font-family="New Computer Modern" font-size="14.6538" fill="#000000">AI-authored figure · Codex (OpenAI)</text></svg>
