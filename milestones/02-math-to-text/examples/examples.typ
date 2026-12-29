@@ -21,22 +21,36 @@
   (id: id, speech: lines.join(" "))
 })
 #let response(id) = comparison.find(r => r.id == id).speech
-#let spoken(id) = block(breakable: false, above: 0.6em, below: 0.6em)[
-  #set par(first-line-indent: 0pt)
-  *#id.* #response(id)
+#let transcript(label, speech) = block(
+  width: 100%,
+  breakable: false,
+  fill: luma(96%),
+  stroke: (left: 0.7pt + black),
+  inset: (x: 7pt, y: 4.5pt),
+  above: 0.5em,
+  below: 0.5em,
+)[
+  #set par(justify: false, first-line-indent: 0pt)
+  #strong(label). #speech
 ]
+#let spoken(id, label) = transcript(label, response(id))
 #let comparisons(target) = {
-  for condition in ("C0", "C1", "C2") {
-    spoken(target + " " + condition)
-  }
+  spoken(target + " C0", [#target · C0 · Target alone])
+  spoken(target + " C1", [#target · C1 · Local context])
+  spoken(target + " C2", [#target · C2 · Full preceding context])
 }
 #let script(file) = read(experiment + file).trim().split("\n\n").slice(1).map(p => {
   let (id, ..words) = p.split(" ")
-  block(above: 0.5em, below: 0.5em)[
-    #set par(first-line-indent: 0pt)
-    *#id* #words.join(" ")
-  ]
+  (id: id.trim("."), speech: words.join(" "))
 })
+#let formula-led = script("formula-led.txt")
+#let context-led = script("context-led.txt")
+#let source-block(body, keep-with-transcript: true) = block(
+  sticky: keep-with-transcript, above: 1em, below: 0.5em,
+)[
+  #set par(first-line-indent: 0pt)
+  #body
+]
 #let citation(n, url) = link(url)[[#n]]
 #let refs = (
   (1, "Mejía-Ramos, Fuller, Weber, Rhoads and Samkoff (2012)", "An assessment model for proof comprehension in undergraduate mathematics. Educational Studies in Mathematics 79, 3–18.", "https://doi.org/10.1007/s10649-011-9349-7", "DOI: 10.1007/s10649-011-9349-7"),
@@ -76,44 +90,53 @@ Duval (2006) and Ainsworth (2006) investigate conversion and coordination betwee
 
 The source in Section 3 is an original short chapter. It follows an actual mathematical problem across several changes of representation: a minimization, normal equations, a map, a proof of its properties, a numerical calculation and a basis transformation. The selected targets T1 through T4 are successive points in this discourse.
 
-For each target, the instruction and the displayed source are held fixed. C0 supplies the target alone, C1 supplies the immediately preceding block, and C2 supplies every preceding block. For T3 we also supply a different C2 prefix in Section 5. The narration should help a sighted undergraduate follow the target in at most 100 words. The full instruction and the exact textual responses are retained in the experiment record. All inputs and outputs are authored development material. A local Ollama check returned an empty model list; independent provider trials remain pending.
+For each target, the instruction and the displayed source are held fixed. C0 supplies the target alone, C1 supplies the immediately preceding block, and C2 supplies every preceding block. For T3 we also supply a different C2 prefix in @alternative-context. The narration should help a sighted undergraduate follow the target in at most 100 words. The full instruction and the exact textual responses are retained in the experiment record. All inputs and outputs are authored development material. A local Ollama check returned an empty model list; independent provider trials remain pending.
 
-= Source passage: least squares and projection <source>
+= Source and transcripts: least squares and projection <source>
 
-#for segment in passage {
-  block(above: 0.7em, below: 0.7em)[
-    #set par(first-line-indent: 0pt)
-    #segment
-  ]
+Read the mathematical source in order, followed by the shaded transcript blocks. The context-led script explains the current step's meaning and role, and the formula-led script supports reconstruction of the notation and computation. At T1–T4, three additional transcript blocks show how the allowed preceding context affects the reading. Each block contains one complete candidate that can be read aloud directly.
+
+#let observations = (
+  T1: [
+    C0 retains the expression's structure and positive-definiteness argument. C1 connects the equation to the residual condition in S2; C2 recovers the minimization objective of S1 and the meaning of the unknown. In particular, a learner can separate the coefficient vector from the ambient fitted point. The C2 response explains the construction but leaves the exact factor order visible in the displayed formula. If reconstruction with eyes closed were required, that omission would matter.
+
+    The evidence chain has three links: S1 establishes independent spanning columns and the fitting objective, S2 derives orthogonality, and T1 solves the resulting system. The final formula has a computational reading and a role in the minimization proof.
+  ],
+  T2: [
+    C1 already has the map and residual definitions in S3. The longer prefix adds the least-squares origin and the interpretation of the Gram matrix. Here nearby context is adequate for the central geometric meaning. This observation motivates retrieval by mathematical dependency alongside sliding-window context.
+  ],
+  T3: [
+    The local statement S4 establishes the fixed-point property on $U$. The deeper prefix S3 supplies the image condition. Both are used in the justification of idempotence. The full contextual response can therefore connect the algebraic assertion to the completed geometric action. This is a concrete proof dependency, which would be lost if the transcript simply told the learner that the formula meant multiplication twice.
+  ],
+  T4: [
+    The immediate prefix explains the new and old coefficients. The longer prefix identifies $P$ as the least-squares projection, so the equality becomes a statement of invariance under the choice of spanning basis. The transcript must keep the coefficient change separate from the ambient map. A learner can hear why the symbol on the right is the same operator introduced earlier in the exposition.
+  ],
+)
+#let target-equations = (
+  T1: [$ A^T A x = A^T b, quad x = (A^T A)^(-1) A^T b. $],
+  T2: [$ P^T = P, quad ker(P) = U^perp. $],
+  T3: [$ P^2 = P. $],
+  T4: [$ y = S^(-1) x, quad B(B^T B)^(-1) B^T = P. $],
+)
+#for (index, segment) in passage.enumerate() {
+  let current = context-led.at(index)
+  let reconstruction = formula-led.at(index)
+  assert.eq(current.id, reconstruction.id)
+  // The numerical source spans several displays, which may flow across a page.
+  source-block(segment, keep-with-transcript: current.id != "S5")
+  transcript([#current.id · Context-led transcript], current.speech)
+  transcript([#current.id · Formula-led transcript], reconstruction.speech)
+  if current.id in observations {
+    heading(level: 2)[#current.id — context comparison]
+    // Repeat the target display without a new equation number for direct comparison.
+    block(sticky: true, above: 0.3em, below: 0.3em)[
+      #set math.equation(numbering: none)
+      #target-equations.at(current.id)
+    ]
+    comparisons(current.id)
+    observations.at(current.id)
+  }
 }
-
-= Context comparison
-
-== T1. Why solve these equations?
-
-#comparisons("T1")
-
-C0 retains the expression's structure and positive-definiteness argument. C1 connects the equation to the residual condition in S2; C2 recovers S1's minimization objective and the meaning of the unknown. In particular, a learner can separate the coefficient vector from the ambient fitted point. The C2 response explains the construction but leaves the exact factor order visible in the displayed formula. If reconstruction with eyes closed were required, that omission would matter.
-
-The evidence chain has three links: S1 establishes independent spanning columns and the fitting objective, S2 derives orthogonality, and T1 solves the resulting system. The final formula has a computational reading and a role in the minimization proof.
-
-== T2. What does the matrix do?
-
-#comparisons("T2")
-
-C1 already has the map and residual definitions in S3. The longer prefix adds the least-squares origin and the interpretation of the Gram matrix. Here nearby context is adequate for the central geometric meaning. This observation motivates retrieval by mathematical dependency alongside sliding-window context.
-
-== T3. What makes a projection idempotent?
-
-#comparisons("T3")
-
-The local statement S4 establishes the fixed-point property on $U$. The deeper prefix S3 supplies the image condition. Both are used in the justification of idempotence. The full contextual response can therefore connect the algebraic assertion to the completed geometric action. This is a concrete proof dependency, which would be lost if the transcript simply told the learner that the formula meant multiplication twice.
-
-== T4. Why does the fitted vector stay the same?
-
-#comparisons("T4")
-
-The immediate prefix explains the new and old coefficients. The longer prefix identifies $P$ as the least-squares projection, so the equality becomes a statement of invariance under the choice of spanning basis. The transcript must keep the coefficient change separate from the ambient map. A learner can hear why the symbol on the right is the same operator introduced earlier in the exposition.
 
 #figure(
   align(center, block(width: 112mm, height: 36mm)[
@@ -136,17 +159,21 @@ The immediate prefix explains the new and old coefficients. The longer prefix id
   caption: [The two representations of the same fitted vector. The upper arrow changes coefficients, and both downward arrows form the ambient vector. The paths agree because $B=A S$.],
 )
 
-= Matched context substitution
+= Matched context substitution <alternative-context>
 
-To make the role of context explicit, replace the preceding exposition of T3 with the following independent passage. S4 and the target are held verbatim. The plane is the same numerical plane used in S5 of the original exposition.
+To make the role of context explicit, replace the preceding exposition of T3 with the following independent passage. S4 and the target are held verbatim. The plane is the same numerical plane used in S5 of the original exposition. This matched condition has one transcript, immediately after T3.
 
-#for segment in alternative {
-  block(above: 0.7em, below: 0.7em)[
-    #set par(first-line-indent: 0pt)
-    #segment
-  ]
+#for (index, segment) in alternative.enumerate() {
+  if index == alternative.len() - 1 {
+    source-block(segment)
+  } else {
+    block(above: 0.7em, below: 0.7em)[
+      #set par(first-line-indent: 0pt)
+      #segment
+    ]
+  }
 }
-#spoken("T3 C2 alternative")
+#spoken("T3 C2 alternative", [T3 · C2 · Alternative preceding context])
 
 For the input $b=(2,1,0)^T$ from S5, the orthogonal projection is $p=(5/3,4/3,1/3)^T$. The alternative map sends it to $q=(2,1,1)^T$, so its residual is $(0,0,-1)^T$. This follows by direct multiplication with the alternative matrix. The distance to $p$ has squared value $1/3$, whereas the distance to $q$ has squared value $1$. Both maps are idempotent. The nearest-point claim is licensed only by the Euclidean orthogonal projection context.
 
@@ -174,7 +201,7 @@ For the input $b=(2,1,0)^T$ from S5, the orthogonal projection is $p=(5/3,4/3,1/
 
 The following retrospective author review records the strongest semantic content explicitly voiced in each condition. Full arithmetic reconstruction often requires an additional reading goal. The comparison concerns the availability of context-dependent information and the actual candidate text; it supplies no statistical estimate of model quality.
 
-#block[
+#block(breakable: false)[
   #set par(justify: false, first-line-indent: 0pt)
   #table(
     columns: (10mm, 40mm, 40mm, 40mm),
@@ -193,18 +220,6 @@ The following retrospective author review records the strongest semantic content
 The retrospective claim audit records 7 of 16 selected units explicitly expressed with C0, 11 with C1, and 16 with C2. These counts describe the authored readings, including deliberate deferrals where the context was insufficient. They do not estimate independent model performance. The arithmetic check also verifies the example fit, both projection matrices and the basis transformation using exact rational arithmetic.
 
 We can now distinguish three sources of context: definitions that ground the symbols, dependencies that supply the proof warrants, and discourse goals that explain why the statement matters. A context window containing every previous word is one baseline. A dependency-aware approach could carry forward the current problem, active assumptions, map definitions and verified claims. S3 is important for T3 even though it is separated by other statements.
-
-= Continuous narration
-
-The next two sections contain complete scripts aligned with the source blocks in Section 3. They can be read aloud in order while following the original passage. Both preserve source order. The formula-led script aims for reconstructible operations and numerical values. The context-led script intentionally relies on visual access to some formulas and emphasizes their roles, logical links and geometric meaning.
-
-== Formula-led script
-
-#for paragraph in script("formula-led.txt") { paragraph }
-
-== Context-led script
-
-#for paragraph in script("context-led.txt") { paragraph }
 
 = Evaluation beyond isolated equation reading
 

@@ -65,7 +65,7 @@ Source and output SHA-256 hashes (UTF-8 source files, v1):
 - [13 short responses](responses.txt), ordered by target and context.
 - [Formula-led script](formula-led.txt), 11 blocks, 610 words.
 - [Context-led script](context-led.txt), 11 blocks, 752 words.
-- [Revised academic write-up](../../examples/examples.pdf), including the entire source, all outputs, diagrams and clickable literature references.
+- [Revised academic write-up](../../examples/examples.pdf), including the entire source, all outputs, diagrams and clickable literature references. Each source block is directly followed by its labelled transcripts, with C0–C2 responses at the corresponding target.
 
 The 13 responses contain 35–85 words each. The [exact-arithmetic and structure check](check.py) verifies the Gram matrix, normal-equation solution, residual, basis transformation, orthogonal and oblique projection properties, matched numerical example, and transfer calculation. Run `python3 milestones/02-math-to-text/experiments/M02-E05-linear-algebra/check.py` or `make check` from the repository root.
 

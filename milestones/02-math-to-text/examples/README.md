@@ -2,7 +2,7 @@
 
 **[Read the revised research article (PDF)](examples.pdf)** · [Typst source](examples.typ) · [Experiment M02-E05](../experiments/M02-E05-linear-algebra/README.md)
 
-The article follows a single mathematical argument: least squares, normal equations, orthogonal projection, numerical fitting and change of basis. Four target statements are narrated with the target alone, a local preceding block, and the complete preceding exposition. A matched alternative uses the same idempotence equation for oblique projection. Two continuous scripts show how the entire chapter can be read aloud with attention to formula reconstruction or conceptual and proof-oriented guidance.
+The article follows a single mathematical argument: least squares, normal equations, orthogonal projection, numerical fitting and change of basis. Four target statements are narrated with the target alone, a local preceding block, and the complete preceding exposition. A matched alternative uses the same idempotence equation for oblique projection. Two continuous scripts show how the entire chapter can be read aloud with attention to formula reconstruction or conceptual and proof-oriented guidance. Each source block is immediately followed by its two shaded, source-labelled transcript blocks. The three context-window readings appear at the corresponding target, so the chapter can be read in source order without referring back to a separate script section.
 
 | Material | Purpose |
 | --- | --- |
