@@ -13,7 +13,7 @@ Mathematical formulas can be understood as miniature presentations, communicatin
 | [M03 · Independent transcript validation](milestones/03-transcript-validation/README.md) | Proposed | Held-out bilingual evaluation and text-based reconstruction. |
 | [M04 · Reader application](milestones/04-reader-application/README.md) | Proposed | Integrating the transcript interface with a local Zotero reading application. |
 
-The [milestone index](milestones/README.md) explains the research sequence and the evidence required to close each milestone. The M02 [protocol](milestones/02-math-to-text/protocol.md) and [proposed experiments](milestones/02-math-to-text/experiments/README.md) define the active research work.
+The [milestone index](milestones/README.md) explains the research sequence and the evidence required to close each milestone. The M02 [protocol](milestones/02-math-to-text/protocol.md) and [experiment register](milestones/02-math-to-text/experiments/README.md) define the active research work. The [linear algebra context comparison](milestones/02-math-to-text/examples/examples.pdf) presents a sustained exposition with three preceding-context conditions and two complete narration scripts.
 
 ## Example of the research problem
 

@@ -1,0 +1,40 @@
+AI author: Codex (OpenAI) — M02-E05, authored candidate responses, 29 December 2026.
+
+T1 C0
+A transpose times A times x equals A transpose times b. Multiply by the inverse of A transpose A to isolate x. The inverse exists because the quadratic form is the squared norm of A times z, which is strictly positive for every nonzero z in R to the n. The supplied block does not identify what x and b represent.
+
+T1 C1
+Substitute b minus A x for the residual in the condition A transpose r equals zero. Move the term involving x to the other side to obtain the normal equations. Solve by multiplying on the left by the inverse of A transpose A. This inverse exists because the squared norm of A z is positive for nonzero z. The residual is orthogonal to every column. The preceding block does not give the original dimensions or fitting objective explicitly.
+
+T1 C2
+We are determining the unique coefficients of the closest vector in the column space of A. The preceding orthogonality condition says that the residual has no component along any column. Substituting the residual gives the normal equations. The matrix formed by the inner products of the columns is invertible: independent columns make its quadratic form strictly positive for every nonzero coefficient vector. Solving this system gives the coefficients x. The ambient fitted vector is obtained by multiplying those coefficients by A.
+
+T2 C0
+The matrix P is symmetric, and its kernel is the orthogonal complement of U. The first property follows from symmetry of A transpose A and its inverse. A vector in the orthogonal complement of U is sent to zero; the stated decomposition also gives the converse. The block does not define the map or U.
+
+T2 C1
+The map sends b to its nearest vector in U, leaving an orthogonal residual. Its matrix is symmetric because the middle factor, the inverse of A transpose A, is symmetric and the two outer factors are transposes of each other. The vectors annihilated by the map are exactly those in the orthogonal complement of U. A vector already perpendicular to U has zero projection, and a zero projected vector implies the entire input is the orthogonal residual.
+
+T2 C2
+The least-squares computation now defines a linear operator on ambient vectors, P. Its matrix has the original columns on the left, their inverse Gram matrix in the middle, and the transposed columns on the right. Transposing reverses the factors and leaves the product unchanged. The map removes exactly the directions perpendicular to the fitted subspace: if the column inner products are zero, so is the projection; if the fitted vector is zero, the original vector is itself the perpendicular residual.
+
+T3 C0
+P squared equals P. Applying the map represented by P twice is equivalent to applying it once. The target does not identify the map, the space it acts on, or the reason for this property.
+
+T3 C1
+Every vector in U stays unchanged under P. The target asserts that the map is idempotent: applying P again has no further effect. The preceding block gives the fixed-point property on U. To establish the displayed identity by this argument, we also need every output of P to lie in U, which the supplied blocks do not explicitly state.
+
+T3 C2
+The first projection takes the ambient vector to its closest point in U and removes its perpendicular residual. The result already lies in U, where P fixes every vector. Projecting a second time therefore leaves the same point unchanged. This is the meaning of P squared equals P: the first operation has already completed the orthogonal projection.
+
+T4 C0
+Y equals S inverse times x. The product B times the inverse of B transpose B times B transpose equals P. The stated inverse identity expands the middle factor into three factors, so the extra S and transposed S factors cancel. The block does not specify the coordinate systems or the meaning of P.
+
+T4 C1
+The columns of B are obtained by multiplying A by the invertible matrix S. The coefficient vector y is obtained by applying S inverse to x, so the resulting ambient vector stays the same. In the second identity the S factors introduced by replacing A with B cancel against their inverses in the expanded middle factor. The passage identifies the coordinate change but does not define P explicitly in the supplied window.
+
+T4 C2
+We have changed the basis used to describe the plane, not the plane itself. The new coefficients are obtained by multiplying the old coefficients by S inverse, since both column combinations must describe the same point. The second equation says that the entire least-squares projection operator is independent of this choice of spanning basis. In the expanded inverse Gram matrix, S inverse and the inverse transpose of S cancel the corresponding factors from B and B transpose. Every input therefore has the same closest point.
+
+T3 C2 alternative
+The first projection takes b to its component in U along the prescribed vertical direction W. Its result belongs to U, and the map fixes every vector in U. A second application leaves that result unchanged. This explains P squared equals P even though the projection direction is oblique. The identity expresses idempotence. Whether the projection is orthogonal depends on the complement; here the vertical complement is oblique.

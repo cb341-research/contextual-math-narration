@@ -1,6 +1,6 @@
 # M02 experimental protocol
 
-**Status: proposed protocol, before new M02 runs.** Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
+**Status: proposed protocol for independent model comparisons.** M02-E05 records an exploratory authored comparison. Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
 
 ## 1. The transformation
 
@@ -55,7 +55,7 @@ Provide the generated transcript to a reviewer who can answer a prewritten mathe
 
 For a purpose-focused task, ask independent reviewers to describe the same source and explain which feature or pattern they chose to convey. Keep their accounts separate. When possible, obtain the author's own description of their intended takeaway before showing the alternative transcripts. Compare preservation of mathematical claims, fit to the specified reading goal, and agreement about communicative focus. Several different transcripts can satisfy the same goal. Author-intent agreement can be assessed only when the author supplies evidence of that intent. Otherwise, record interpretive disagreement and uncertainty among reviewers. The [interpretation catalogue](examples/catalogue.md#compare-interpretations-at-a-glance) supplies the first designed contrasts.
 
-The [task-oriented research article](examples/examples.pdf) further distinguishes source-equivalent readings, source-linked guidance, introduced examples and learner prompts. Before comparing outputs, specify the learning objective, whether the source is visible, required information, permitted explanatory additions and a concrete assessment question. The paper includes purposeful readings for formula reconstruction, meaning, visually guided attention, proof structure, execution and transfer. Its pedagogical hypotheses have no measured learner outcomes yet.
+The [earlier task-oriented research article](examples/breadth.pdf) further distinguishes source-equivalent readings, source-linked guidance, introduced examples and learner prompts. Before comparing outputs, specify the learning objective, whether the source is visible, required information, permitted explanatory additions and a concrete assessment question. The paper includes purposeful readings for formula reconstruction, meaning, visually guided attention, proof structure, execution and transfer. Its pedagogical hypotheses have no measured learner outcomes yet.
 
 ## 5. Evidence and provenance
 
@@ -67,6 +67,6 @@ For each execution retain:
 - An independently reviewable reference claim list and observed assessment, with AI or human authorship declared.
 - Meaningful side-by-side visualizations of source and transcript and a Typst review of known and unresolved questions.
 
-No new M02 measurements have been collected yet. Use the [M02 experiment register](experiments/README.md) to record each execution and resulting decision. The [M01 review](../../reports/milestone-1/README.md) remains the evidence base for these hypotheses.
+M02-E05 records authored contextual responses, an author-rated claim audit and exact arithmetic checks. Independent provider and learner measurements remain pending. Use the [M02 experiment register](experiments/README.md) to record each execution and resulting decision. The [M01 review](../../reports/milestone-1/README.md) remains the evidence base for these hypotheses.
 
 [Back to M02](README.md) · [Milestone index](../README.md)

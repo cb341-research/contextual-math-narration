@@ -1,41 +1,35 @@
-# Transcription as a tool for reading mathematics
+# Contextual transcription of linear algebra
 
-**[Read the research article (PDF)](examples.pdf)** · [Typst source](examples.typ) · [Pedagogical literature and teaching resources](../../../literature/pedagogy.md)
+**[Read the revised research article (PDF)](examples.pdf)** · [Typst source](examples.typ) · [Experiment M02-E05](../experiments/M02-E05-linear-algebra/README.md)
 
-This M02 development write-up asks which mathematical reading activities a transcript could support. It is written as a research article, with an abstract, numbered sections and equations, worked cases, a proposed comparison design and references. Its examples connect actual readings to a learner goal, the source evidence, and a task through which the proposed benefit can be evaluated.
+The article follows a single mathematical argument: least squares, normal equations, orthogonal projection, numerical fitting and change of basis. Four target statements are narrated with the target alone, a local preceding block, and the complete preceding exposition. A matched alternative uses the same idempotence equation for oblique projection. Two continuous scripts show how the entire chapter can be read aloud with attention to formula reconstruction or conceptual and proof-oriented guidance.
 
-## What a learner can do with a transcript
-
-| Reading stage | Intended activities |
+| Material | Purpose |
 | --- | --- |
-| Before detailed reading | Orient to a section, recover definitions and identify a theorem or construction's purpose. |
-| During reading | Decode notation, reconstruct grouping, navigate a figure, interpret a claim, perform steps or follow a proof warrant. |
-| After a passage | Generate examples, check conditions, summarize a technique, explain from memory or transfer it to a new problem. |
+| [Original linear algebra exposition](../experiments/M02-E05-linear-algebra/passage.typ) | Exact source blocks and alternative context |
+| [13 context-window responses](../experiments/M02-E05-linear-algebra/responses.txt) | Compare grounding, inference and discourse purpose |
+| [Formula-led script](../experiments/M02-E05-linear-algebra/formula-led.txt) | Follow the mathematical operations in source order |
+| [Context-led script](../experiments/M02-E05-linear-algebra/context-led.txt) | Hear the meaning and warrants while looking at the mathematics |
+| [Evaluation record](../experiments/M02-E05-linear-algebra/README.md#actual-outputs-and-observations) | Exact arithmetic checks, claim review and limitations |
+| [Pedagogical literature and teaching resources](../../../literature/pedagogy.md) | Research basis and practical training materials |
 
-The article includes 56 explicitly labelled proposed readings and prompts across nine worked cases. The cases cover the inverse-function notation, nested fractions, a function plot, a change-of-basis diagram, a set-distributivity proof tree, a probability tree, a contingency table, a lower-bound search algorithm and a real research construction. It distinguishes faithful restatement, source-linked guidance, introduced examples and learner-generated explanations. It includes a selected advanced-document example from the user-supplied article rather than assuming isolated equations cover realistic reading needs.
+The candidate transcripts were authored by Codex; no independent provider or learner comparison has been executed. The numerical results are independently reproducible by exact rational arithmetic.
 
-### Compare interpretations at a glance
+## Prior development material
 
-The [development case catalogue](catalogue.md) retains 43 families and 152 bilingual candidate readings, including deliberately distorted controls useful for checking models. The research article omits those controls from its worked examples. The underlying [candidate JSON](examples.json), [schema](examples.schema.json), [original drawings](figures/README.md), and [supplied visual sources](sources/README.md) provide reusable development evidence. No independent human evaluation or new provider runs have been performed.
-
-### Analogy with algorithmic programming
-
-The eight [programming cases](catalogue.md#analogy-with-algorithmic-programming) connect syntax, execution, behavioural contracts, invariants and examples to mathematical narration. Section 4.8 of the research article develops the lower-bound search example through operational, contract, trace, invariant, boundary and prediction readings. This is grounded in adjacent instructional resources on code comprehension and explicit prediction/tracing exercises.
-
-## Supplied research article
-
-Dani Bengl supplied `/Users/cb341/Downloads/article.pdf` as a formatting reference. It is titled *A C1 Counterexample to the Entropy Conjecture*, credited to OpenAI and dated 25 September 2026. The supplied file is 15 Letter pages; SHA-256 `b94336b4fbbd3b5589bd97ffa954ce7cd46d4c9599c7d4b24fe3cd00ad7ad8a1`. We consulted the local title page, numbered sections and the clock figure as a visual reference. Section 4.9 of our article uses the supplied article's equations (4), (9), (10) and associated explanations from pages 3–5, ending before its Section 2.3. The relevant statements, conditions and locators are reproduced or paraphrased in the write-up. The underlying supplied mathematical result has not been independently evaluated. The file was processed locally.
+The [earlier breadth-oriented paper](breadth.pdf) ([source and provenance](breadth.md)) preserves the 56 proposed readings and prompts across nine cases, including the supplied research article. The [interpretation catalogue](catalogue.md) retains all 43 families and 152 bilingual candidate readings, including diagnostic controls, the two user-supplied diagrams and eight programming cases. The [underlying JSON](examples.json), [schema](examples.schema.json), [drawings](figures/README.md) and [supplied visual sources](sources/README.md) are unchanged.
 
 ## Reproduce
 
 ```sh
-make m02-examples       # generate the figures and compile the research article
-make m02-catalogue      # optional original case-by-case diagnostic catalogue
-make check              # schema checks, citation/manifest consistency and project checks
+make m02-examples       # current linear algebra article
+make m02-breadth        # archived breadth-oriented article
+make m02-catalogue      # optional diagnostic catalogue
+make check              # numerical checks, schema and citation consistency
 ```
 
-The separate [catalogue Typst source](catalogue.typ) and [inline mathematical typesetting](inline-format.typ) retain the prior detailed case presentation. The article uses Typst 0.15.0, the project academic typography specification, and the shared [BibTeX bibliography](../../../references.bib). The bibliography is synchronized with the local citation-key manifest; the 16 new pedagogy references have local reading notes and are pending import into the Zotero application.
+The current article uses Typst 0.15.0, New Computer Modern and Math, and the project's academic formatting specification. In-text citations and explicit reference links are clickable. The shared [bibliography](../../../references.bib) and local citation manifest remain synchronized.
 
 [Back to M02](../README.md) · [M02 protocol](../protocol.md) · [Milestone index](../../README.md)
 
-🤖 AI author: Codex (OpenAI). Research direction, programming analogy and supplied examples: Dani Bengl.
+🤖 AI author: Codex (OpenAI). Research direction: Dani Bengl.

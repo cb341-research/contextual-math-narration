@@ -2,7 +2,7 @@
 
 This M02 development atlas collects contrasting interpretations of the same mathematical notation or representation. It examines recoverable content, differences in mathematical meaning, and the author's potentially underspecified communicative purpose.
 
-**[Read the task-oriented research article](examples.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json) · [Diagnostic catalogue source](catalogue.typ) · [Inline mathematical typesetting](inline-format.typ)
+**[Read the earlier task-oriented research article](breadth.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json) · [Diagnostic catalogue source](catalogue.typ) · [Inline mathematical typesetting](inline-format.typ)
 
 Forty-three example families contain 152 AI-authored candidate contrasts in English and Swiss High German. The original 11 families and 38 candidates retain their IDs. Cases flow across pages and can be located by their PDF headings and bookmarks. The 29 December 2026 extensions add 10 notation families, four structured expressions, 10 diagrams and eight programming examples. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
 

@@ -1,0 +1,23 @@
+AI author: Codex (OpenAI) — M02-E05, context-led continuous candidate.
+
+S1. Imagine the columns of A as the directions along which you are allowed to move. They span the subspace U. The given vector b may lie outside that subspace. The problem is to find the closest allowed point. Notice the variable under the minimum: x is a list of coordinates for the allowed directions. A x is the actual point in the ambient space. Independent columns ensure each allowed point has only one coordinate list.
+
+S2. What would tell us that we have reached the closest point? Look at the residual, the arrow from A x to b. Try shifting the fitted point in the column space by A h. In the expanded squared distance, the middle term is the only one that is linear in the shift. If it were nonzero for some direction, a sufficiently small shift with the appropriate sign would decrease the distance. So every allowed direction must be perpendicular to the residual. The remaining squared term explains why this condition is also sufficient.
+
+T1. Follow that perpendicularity condition into the normal equations. A transpose measures the residual against every column. To make all these measurements zero, we solve the small system whose matrix is formed by the pairwise inner products of the columns. The matrix can be inverted because independent columns cannot combine to give zero except with zero coefficients. The formula on the right now gives our unique coefficient vector.
+
+S3. We can reuse this calculation for every possible input b. Multiply the coefficient formula by A to return to the ambient space. The resulting matrix P combines the three operations: measure against the columns, solve for the coefficients, then form the column combination. Its output lies in U, and the part it leaves behind is perpendicular to U. That is why this matrix represents orthogonal projection.
+
+T2. Two features summarize how this operator treats directions. Its symmetry is visible in the outer factors of P, which are transposes, and the symmetric middle factor. Its kernel consists exactly of the directions perpendicular to U. Those inputs give all-zero column measurements. Looking in the other direction, if the projected point is zero, the input itself is the perpendicular residual.
+
+S4. Consider an input that already belongs to the allowed subspace. It can be written as A z. In the expression for P applied to that vector, the middle inverse cancels the factor A transpose A, leaving the same A z. Points in U are fixed.
+
+T3. Now follow the effect of two applications. The first puts the input in U. We have just shown that every point there stays fixed. There is nothing more for the second application to do. The compact equation P squared equals P expresses exactly that.
+
+S5. Let's make this concrete with the two columns displayed. Their squared lengths are both two, and their inner product is one. This explains the two diagonal entries and the nonzero off-diagonal entries of the Gram matrix. On the right, the inner products of b with the columns are two and three. Solving gives weights one third and four thirds. Follow the fitted vector p: it is the weighted combination of the columns. The residual points away from that fitted point. Check its dot products: with the first column the first and third entries cancel, and with the second the first and second entries cancel.
+
+S6. We can now change the directions used to label points of the same subspace. The invertible matrix S tells us how the new columns B are assembled out of A. The two coordinate lists need to describe one and the same fitted point. If y is the new list, S y gives the old list x, because A has independent columns.
+
+T4. Applying S inverse converts the old coordinates to the new coordinates. Look at the second identity: replacing A with A S introduces two extra factors outside the inverse, and their inverse factors occur inside. They cancel, leaving the original P. Thus the method does not depend on the particular independent spanning columns. Changing the coordinates has no effect on the closest point.
+
+S7. In this example the new first column stays the same and the new second column is the sum of the old two. The new second weight is still four thirds. Because that new direction already contains the first column, its contribution has to be subtracted from the old first weight, giving minus one. Compare B y with the earlier p. All three ambient coordinates agree. The basis controls our numerical description; the geometric fit stays unchanged.

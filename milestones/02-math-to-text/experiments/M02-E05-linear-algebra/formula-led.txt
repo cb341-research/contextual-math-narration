@@ -1,0 +1,23 @@
+AI author: Codex (OpenAI) — M02-E05, formula-led continuous candidate.
+
+S1. Let A be an m by n real matrix with independent columns, with m at least n. Let b be a real vector with m entries. U is the column space of A. We want the point in U closest to b in Euclidean distance. Each point of U has unique n-dimensional coefficients x, and we minimize the squared norm of A x minus b over all such x.
+
+S2. Define the residual r as b minus A x. For any n-dimensional vector h, the squared norm of r minus A h expands as follows: the squared norm of r, minus two times h transpose A transpose r, plus the squared norm of A h. At a minimizer, the term linear in the perturbation must vanish in every direction. Thus A transpose r equals zero. Conversely, if it is zero, the remaining squared norm is nonnegative, proving minimality.
+
+T1. Substitute r into that condition to obtain A transpose A x equals A transpose b. Therefore x equals the inverse of A transpose A, multiplied by A transpose b. To justify the inverse, take any nonzero n-dimensional vector z. Z transpose A transpose A z equals the squared norm of A z, which is positive by independence of the columns.
+
+S3. The fitted vector p equals A x. Substituting the expression for x gives P equals A times the inverse of A transpose A times A transpose. P sends b to p. The image lies in U and the residual lies in its orthogonal complement, so this map is the orthogonal projection onto U.
+
+T2. P transpose equals P, and the kernel of P equals the orthogonal complement of U. A transpose A is symmetric, and its inverse is symmetric, which makes P symmetric. If b is perpendicular to U, A transpose b is zero and therefore P b is zero. Conversely if P b is zero the decomposition says b itself is perpendicular to U.
+
+S4. For u equal to A z, substituting in P u gives A times the inverse of A transpose A times A transpose A z, which equals A z, or u. Every vector in U is fixed.
+
+T3. P squared equals P. Applying P twice produces the same result as applying P once.
+
+S5. Take m equal to three and n equal to two. A has rows one one, zero one, and one zero. The column vector b has entries two, one, zero. A has independent, nonorthogonal columns. A transpose A has rows two one and one two. A transpose b has entries two and three. The solution x has entries one third and four thirds. The fitted vector p has entries five thirds, four thirds and one third. The residual r has entries one third, minus one third and minus one third. Its inner product with each column is zero.
+
+S6. Let B equal A S, with S an invertible real n by n matrix. The new coefficient vector y satisfies B y equals A x. Substitution and independence of A's columns give S y equals x.
+
+T4. Thus y equals S inverse x. B times the inverse of B transpose B times B transpose equals P. The inverse of S transpose A transpose A S equals S inverse times the inverse of A transpose A times the inverse of S transpose. The extra factors cancel.
+
+S7. Choose S with rows one one and zero one. B has rows one two, zero one and one one. Y has entries minus one and four thirds. B y has entries five thirds, four thirds and one third, the same as p. The coefficients have changed, while the fitted vector and the residual have stayed the same.

@@ -1,8 +1,8 @@
 # M02 experiment register
 
-These are proposed experiments for the mathematical document-to-text research question. Record the detailed design using the [project experiment template](../../../docs/experiments/template.md) before executing each experiment. Preserve any subsequent changes to the design in the record.
+This register records proposed and exploratory experiments for the mathematical document-to-text research question. Record the detailed design using the [project experiment template](../../../docs/experiments/template.md) before executing each experiment. Preserve any subsequent changes to the design in the record.
 
-The [M02 interpretation catalogue](../examples/catalogue.md) supplies 43 development example families and 152 contrasting bilingual transcript candidates, including eight programming analogies. The [task-oriented research article](../examples/examples.pdf) develops 56 purposeful reading examples and prompts across nine cases. These designed comparisons are preliminary artifacts. Provider runs and human assessments are still proposed.
+The [M02 interpretation catalogue](../examples/catalogue.md) supplies 43 development example families and 152 contrasting bilingual transcript candidates, including eight programming analogies. The [earlier task-oriented research article](../examples/breadth.pdf) develops 56 purposeful reading examples and prompts across nine cases. These designed comparisons are preliminary artifacts. Provider runs and human assessments are still proposed.
 
 ## M02-E01 — Structural linearization
 
@@ -44,7 +44,15 @@ Motivation: [proof source and corpus](../../../corpus/README.md), [Lean trace](.
 
 Fix the mathematical passage and permitted preceding context. Vary the reading objective (reconstruction, semantic interpretation, guided visual navigation, computation, proof justification, or transfer) while holding the underlying source fixed. Record whether the reading assumes visual access and whether it introduces a labelled example or learner prompt. Predefine the corresponding task, necessary claims, expected answer and forbidden additions; compare a source-equivalent reading with goal-conditioned candidate outputs. Assess mathematical fidelity and task fit separately. A later learner study can investigate whether those readings improve comprehension under controlled presentation conditions.
 
-Development examples and literature: [task-oriented article](../examples/examples.pdf), [pedagogical sources](../../../literature/pedagogy.md). The 56 article examples and prompts are authored illustrations. No M02-E04 comparison or learner study has been executed.
+Development examples and literature: [earlier task-oriented article](../examples/breadth.pdf), [pedagogical sources](../../../literature/pedagogy.md). The 56 article examples and prompts are authored illustrations. No M02-E04 comparison or learner study has been executed.
+
+## M02-E05 — Context in linear algebra
+
+**Status: authored exploratory comparison complete; independent evaluation pending.**
+
+Compare four targets in a sustained least-squares and change-of-basis exposition under three preceding-context conditions, plus a matched oblique projection with the identical idempotence target. Two complete source-aligned narration scripts examine formula-led and conceptual-guided reading. The exact numerical claims are verified. The qualitative author review records 7, 11 and 16 of 16 selected claim units preserved under target-only, local and full context, respectively. This is development evidence from designed candidates; independent provider sampling and learner assessment remain unrun.
+
+[Experiment record, sources and outputs](M02-E05-linear-algebra/README.md) · [Research article (PDF)](../examples/examples.pdf)
 
 ## Record the results
 

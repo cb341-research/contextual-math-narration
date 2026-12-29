@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active research formulation.** Experiments are proposed and await execution.
+**Status: active research formulation and exploratory comparison.** M02-E05 contains authored contextual comparisons; independent provider and learner studies are proposed.
 
 ## Research question
 
@@ -22,7 +22,7 @@ A mathematical representation can carry information in three distinct ways. Iden
 | [Change-of-basis diagram](examples/sources/change-of-basis-user.png), $M'=P^{-1}MP$ | Reconstruct arrows, explain the computation, or describe the equivalence of the paths. | Identify the relationships that matter for a requested explanation. |
 | [Set-distributivity proof tree](examples/sources/proof-tree-user.png), $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$ | List inferences, explain the parallel branch pattern, or state the proof strategy. | Preserve dependencies while studying which visual patterns can be communicated efficiently in linear text. |
 
-The [full comparison tables](examples/catalogue.md#compare-interpretations-at-a-glance) and [task-oriented article](examples/examples.pdf) make these differences explicit. They supply concrete research examples rather than a single canonical reading for each representation.
+The [full comparison tables](examples/catalogue.md#compare-interpretations-at-a-glance) and [earlier task-oriented article](examples/breadth.pdf) make these differences explicit. They supply concrete research examples rather than a single canonical reading for each representation.
 
 The author's communicative intention is a separate question from the mathematical meaning supported by the source. A previous definition may determine what `f⁻¹` means. The purpose of a proof tree or diagram may remain open even when its mathematical content is completely interpretable. An author statement, explicit annotation, surrounding discourse or a user-selected reading goal provides evidence for the intended focus. If that evidence is unavailable, several transcripts may be equally faithful at different levels of detail.
 
@@ -36,7 +36,7 @@ The [eight programming cases in the catalogue](examples/catalogue.md#analogy-wit
 
 ### Reading objectives and pedagogy
 
-The [research article on transcription as a tool for reading mathematics](examples/examples.pdf) develops 56 proposed readings and prompts across nine worked cases. A reader can use a transcript to orient, decode, reconstruct, navigate, understand, execute, justify, illustrate, organize, transfer or retrieve mathematical information. The [pedagogical literature map](../../literature/pedagogy.md) grounds this in representation research, proof comprehension, self-explanation, multimedia instruction, and practical study guides. M02 can compare transcript outputs for declared objectives and separately assess semantic fidelity. The benefit to learners is a further empirical question requiring task-specific comprehension measures.
+The [earlier research article on transcription as a tool for reading mathematics](examples/breadth.pdf) develops 56 proposed readings and prompts across nine worked cases. A reader can use a transcript to orient, decode, reconstruct, navigate, understand, execute, justify, illustrate, organize, transfer or retrieve mathematical information. The [pedagogical literature map](../../literature/pedagogy.md) grounds this in representation research, proof comprehension, self-explanation, multimedia instruction, and practical study guides. M02 can compare transcript outputs for declared objectives and separately assess semantic fidelity. The benefit to learners is a further empirical question requiring task-specific comprehension measures.
 
 ## What counts as mathematical document content?
 
@@ -74,12 +74,13 @@ M02 studies the transformation from the document's representation and earlier di
 | [M02-E02 · Contextual grounding](experiments/README.md#m02-e02--contextual-grounding) | Can the transcript bind the correct meaning to an occurrence using earlier definitions, redefinitions and scope? |
 | [M02-E03 · Equivalent presentations](experiments/README.md#m02-e03--equivalent-presentations) | Can different representations of a mathematical claim or argument yield equally faithful transcripts? |
 | [M02-E04 · Task-conditioned usefulness](experiments/README.md#m02-e04--task-conditioned-usefulness) | Can a faithful transcript serve a specified mathematical reading objective, with an appropriate task assessment? |
+| [M02-E05 · Context in linear algebra](experiments/M02-E05-linear-algebra/README.md) | How do target-only, adjacent and full preceding context affect grounding, warrants and purpose within a sustained exposition? |
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 
 The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
 
-Start with the [task-oriented research article and interpretation catalogue](examples/README.md). The catalogue contains 43 example families and 152 bilingual candidate contrasts, including the two user-supplied diagrams and eight programming analogies. The article develops the learning objectives and purposeful readings. Both are development resources for the investigations.
+Start with the [current linear algebra article](examples/examples.pdf) and [M02-E05 experiment record](experiments/M02-E05-linear-algebra/README.md). The controlled authored comparison varies context across a connected treatment of least squares, projection and change of basis. The [earlier article and interpretation catalogue](examples/README.md#prior-development-material) preserve prior development evidence.
 
 ## Exit criteria
 

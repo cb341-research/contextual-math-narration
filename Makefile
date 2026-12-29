@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -39,11 +39,15 @@ milestone-video: milestone
 m02-examples:
 	$(PYTHON) scripts/m02-examples.py
 	$(TYPST) compile --root . --creation-timestamp 1798502400 milestones/02-math-to-text/examples/examples.typ milestones/02-math-to-text/examples/examples.pdf
+m02-breadth:
+	$(PYTHON) scripts/m02-examples.py
+	$(TYPST) compile --root . --creation-timestamp 1798502400 milestones/02-math-to-text/examples/breadth.typ milestones/02-math-to-text/examples/breadth.pdf
 m02-catalogue:
 	$(PYTHON) scripts/m02-examples.py
 	$(TYPST) compile --root . --creation-timestamp 1798502400 milestones/02-math-to-text/examples/catalogue.typ milestones/02-math-to-text/examples/catalogue.pdf
 check:
 	$(PYTHON) scripts/check.py
+	$(PYTHON) milestones/02-math-to-text/experiments/M02-E05-linear-algebra/check.py
 	node --check demos/demo.js
 run: demo
 	$(PYTHON) -m http.server 8765 --bind 127.0.0.1
