@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
 <rect width="600" height="240" fill="white"/>
 <defs>
-<marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#132d3a"/></marker>
-<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#176d70"/></marker>
-<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#385e96"/></marker>
-<marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a43d50"/></marker>
+<marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#111111"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222222"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#555555"/></marker>
+<marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#777777"/></marker>
 </defs>
-<line x1="300" y1="188" x2="195" y2="120" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="300" y1="188" x2="405" y2="120" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="195" y1="120" x2="300" y2="52" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<line x1="405" y1="120" x2="300" y2="52" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-<ellipse cx="300" cy="188" rx="17" ry="17" stroke="#176d70" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
-<ellipse cx="195" cy="120" rx="17" ry="17" stroke="#176d70" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
-<ellipse cx="405" cy="120" rx="17" ry="17" stroke="#176d70" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
-<ellipse cx="300" cy="52" rx="17" ry="17" stroke="#176d70" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
-<text x="300" y="193" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0</text>
-<text x="195" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">a</text>
-<text x="405" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">b</text>
-<text x="300" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">1</text>
-<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>
+<line x1="300" y1="188" x2="195" y2="120" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="188" x2="405" y2="120" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="195" y1="120" x2="300" y2="52" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="405" y1="120" x2="300" y2="52" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="300" cy="188" rx="17" ry="17" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
+<ellipse cx="195" cy="120" rx="17" ry="17" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
+<ellipse cx="405" cy="120" rx="17" ry="17" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
+<ellipse cx="300" cy="52" rx="17" ry="17" stroke="#222222" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="white" fill-opacity="1"/>
+<text x="300" y="193" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">0</text>
+<text x="195" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">a</text>
+<text x="405" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">b</text>
+<text x="300" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#111111">1</text>
+<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>

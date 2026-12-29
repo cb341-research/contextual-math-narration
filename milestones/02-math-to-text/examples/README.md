@@ -4,7 +4,7 @@ This M02 development atlas collects contrasting interpretations of the same math
 
 **[Open the visual atlas (PDF)](examples.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json) · [Typst source](examples.typ)
 
-Thirty-five example families contain 121 AI-authored candidate contrasts in English and Swiss High German. The original 11 families and 38 candidates retain their IDs and page numbers. The 29 December 2026 extension adds 10 notation families, four structured expressions and 10 diagrams. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
+Forty-three example families contain 152 AI-authored candidate contrasts in English and Swiss High German. The original 11 families and 38 candidates retain their IDs and page numbers. The 29 December 2026 extensions add 10 notation families, four structured expressions, 10 diagrams and eight programming examples. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
 
 ## Compare interpretations at a glance
 
@@ -78,6 +78,40 @@ The [visual atlas](examples.pdf) expands each row into the complete English tran
 
 These examples support a comparison between a listener who needs to reconstruct the representation and a sighted learner who can follow the illustration while listening. For the latter, test whether a shorter reading focused on a relevant relation improves understanding, and whether omitting symbol-level details creates new misunderstandings. The intended learning task must be specified before deciding which information can be compressed.
 
+## Analogy with algorithmic programming
+
+Dani Bengl proposed comparing mathematical narration with the narration of code. A short program is another highly structured representation which can be described at several levels: its syntax and execution order, its observable behaviour, its invariant or proof of correctness, and its role in a larger task. Each perspective may serve a distinct learning goal.
+
+For example, a function testing whether all list elements are positive can be described as a loop with an early return, as a universal quantification, or through the empty-list edge case. The first helps reconstruct the implementation, the second helps a caller understand the contract, and the third clarifies a mathematical consequence that a brief summary might omit.
+
+| ID / page | Python example | Alternative readings | Typical error |
+| --- | --- | --- | --- |
+| P01 · 36 | Remove duplicates | Statements, output contract preserving first occurrences, loop invariant | Introduce sorting |
+| P02 · 37 | `return a + b` | Integer addition, string or list concatenation, unresolved overload | Assume operand types without caller evidence |
+| P03 · 38 | Binary search for lower bound | Boundary updates, insertion-index contract, invariant | Treat it as exact search |
+| P04 · 39 | Euclidean GCD algorithm | Simultaneous assignment, mathematical result, GCD invariant | Treat tuple assignment as sequential |
+| P05 · 40 | All elements positive | Early return, universal claim, vacuous truth | Replace “all” with “at least one” |
+| P06 · 41 | Count adjacent increases | Indentation and control flow, cardinality of a set of adjacent indices | Count all increasing pairs |
+| P07 · 42 | In-place sorting | Method call, returned contents, side effects and aliasing | Invent a sorted copy |
+| P08 · 43 | Recursive binary tree size | Base case and recursion, node count, structural induction | Confuse size with height |
+
+The programming examples supply an analogy for the M02 comparisons. Their execution permits direct behaviour checks at specified inputs. Mathematical reconstruction, claim preservation, and human evaluation address the more general fidelity question. See also the project’s [code summarization literature note](../../../literature/README.md#adjacent-research) concerning Stapleton et al. (2020).
+
+### Illustrative execution checks
+
+The eight original Python functions were executed locally with Python 3.9.6 on the concrete inputs below. All checks passed. These checks establish selected input-output observations and demonstrate counterexamples to inaccurate readings. General correctness and human comprehension remain independent research questions.
+
+| ID | Inputs | Observed result |
+| --- | --- | --- |
+| P01 | `[3, 1, 3]` | `[3, 1]` |
+| P02 | `2, 3`; `"ab", "cd"`; `[1], [2]` | `5`; `"abcd"`; `[1, 2]` |
+| P03 | `[1, 3, 3, 7]` with `3`, `4`, `8` | `1`, `3`, `4` |
+| P04 | `48, 18`; `0, 5` | `6`; `5` |
+| P05 | `[]`; `[2, 0, 3]` | `True`; `False` |
+| P06 | `[1, 3, 2, 4]`; `[]` | `2`; `0` |
+| P07 | `[3, 1, 3]` | Same list object, mutated to `[1, 3, 3]` |
+| P08 | `(None, (None, None))`; `None` | `2`; `0` |
+
 ## Three distinct sources of variation
 
 ```mermaid
@@ -105,9 +139,9 @@ The two supplied screenshots are retained as [local source evidence](sources/REA
 
 ## Structured data contract
 
-The [Draft 2020-12 schema](examples.schema.json) defines each source as one of five explicit representation types. A formula has LaTeX and separate hypothesis expressions. A graph has vertex identifiers and directed edge objects. A function plot has a typed function, interval and axes. A supplied diagram has a diagram type, original image hash and explicit symbolic content. A schematic has a diagram family and bounded visual primitives describing explicit coordinates, labels, arrows, markers and regions. Schematic coordinates are drawing units; mathematical measurements require visible labels or additional context. Candidate records require a condition type, evidence status, symbolic interpretation (LaTeX counterpart, underdetermined meaning, or descriptive focus), bilingual transcript, and concrete interpretation difference. The data carries its schema version and relative `$schema` reference.
+The [Draft 2020-12 schema](examples.schema.json) defines each source as one of six explicit representation types. A formula has LaTeX and separate hypothesis expressions. A graph has vertex identifiers and directed edge objects. A function plot has a typed function, interval and axes. A supplied diagram has a diagram type, original image hash and explicit symbolic content. A schematic has a diagram family and bounded visual primitives describing explicit coordinates, labels, arrows, markers and regions. Schematic coordinates are drawing units; mathematical measurements require visible labels or additional context. A program has an exact Python 3 source fragment, a named entry point and explicit input assumptions. Candidate records require a condition type, evidence status, symbolic interpretation (LaTeX counterpart, underdetermined meaning, or descriptive focus), bilingual transcript, and concrete interpretation difference. The data carries its schema version and relative `$schema` reference.
 
-`make check` validates the actual JSON against this schema and additionally checks ID uniqueness, edge endpoints, coordinate bounds and source hashes. Schema validity establishes the data contract. Mathematical fidelity and author intention remain separate research judgments.
+`make check` validates the actual JSON against this schema and additionally checks ID uniqueness, edge endpoints, coordinate bounds, source hashes, Python syntax and entry-point names. Schema validity establishes the data contract. Mathematical fidelity and author intention remain separate research judgments.
 
 ## Regenerate
 
@@ -121,4 +155,4 @@ The Python script renders the authored graph, plot and schematics from the JSON 
 
 [Back to M02](../README.md) · [M02 protocol](../protocol.md) · [Milestone index](../../README.md)
 
-🤖 AI author: Codex (OpenAI). Research questions and the two user-provided visual examples: Dani Bengl.
+🤖 AI author: Codex (OpenAI). Research questions, programming analogy and the two user-provided visual examples: Dani Bengl.

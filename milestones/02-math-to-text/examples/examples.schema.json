@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "M02 mathematical interpretation atlas, version 1.1.0",
+  "title": "M02 mathematical interpretation atlas, version 1.2.0",
   "description": "Well-formed M02 mathematical interpretation atlas. AI author: Codex (OpenAI).",
   "type": "object",
   "properties": {
@@ -9,7 +9,7 @@
       "description": "Relative instance schema location."
     },
     "schema_version": {
-      "const": "1.1.0",
+      "const": "1.2.0",
       "description": "Atlas schema version."
     },
     "attribution": {
@@ -387,6 +387,9 @@
         },
         {
           "$ref": "#/$defs/schematicSource"
+        },
+        {
+          "$ref": "#/$defs/programSource"
         }
       ]
     },
@@ -537,7 +540,7 @@
           "type": "string",
           "minLength": 1,
           "description": "Candidate identifier, unique within the atlas and prefixed by its example family.",
-          "pattern": "^[ASG][0-9]{2}-C[0-9]{2}$"
+          "pattern": "^[ASGP][0-9]{2}-C[0-9]{2}$"
         },
         "label": {
           "type": "string",
@@ -695,8 +698,8 @@
         "id": {
           "type": "string",
           "minLength": 1,
-          "description": "Atlas family ID: A notation, S structure, G graphic/proof.",
-          "pattern": "^[ASG][0-9]{2}$"
+          "description": "Atlas family ID: A notation, S structure, G graphic/proof, P programming analogy.",
+          "pattern": "^[ASGP][0-9]{2}$"
         },
         "title": {
           "type": "string",
@@ -717,7 +720,8 @@
             "plot",
             "proof-tree",
             "formula-extra",
-            "schematic"
+            "schematic",
+            "program"
           ],
           "description": "Typst source illustration selector for this atlas."
         },
@@ -748,7 +752,8 @@
               "topology",
               "edge-semantics",
               "communicative-focus",
-              "proof-dependency"
+              "proof-dependency",
+              "program-state"
             ],
             "description": "Dimension that changes or remains uncertain."
           },
@@ -905,6 +910,26 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "visual": {
+                "const": "program"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "program"
+                  }
+                }
+              }
+            }
+          }
         }
       ]
     },
@@ -953,7 +978,7 @@
         "blue",
         "rose"
       ],
-      "description": "Named visual style. Colour alone does not encode mathematical semantics."
+      "description": "Named visual style identifiers, mapped to grayscale. Mathematical semantics are communicated by labels and visual structure."
     },
     "schematicSegment": {
       "type": "object",
@@ -1181,6 +1206,45 @@
         "kind",
         "diagram_type",
         "elements"
+      ],
+      "additionalProperties": false
+    },
+    "programSource": {
+      "type": "object",
+      "description": "Original Python function fragment and explicit input assumptions supplied alongside it. Source code is the literal visible program, with whitespace and indentation preserved. No execution result is implied.",
+      "properties": {
+        "kind": {
+          "const": "program"
+        },
+        "language": {
+          "const": "python-3"
+        },
+        "entrypoint": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_]*$",
+          "description": "Top-level function defined by the fragment."
+        },
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Exact Python 3 source text; line breaks and indentation are significant."
+        },
+        "input_assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "description": "Explicit assumptions provided alongside the code, including input type, domain and termination conditions. Empty array means no such assumptions are supplied."
+        }
+      },
+      "required": [
+        "kind",
+        "language",
+        "entrypoint",
+        "code",
+        "input_assumptions"
       ],
       "additionalProperties": false
     }

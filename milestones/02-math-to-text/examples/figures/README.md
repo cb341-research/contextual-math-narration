@@ -10,6 +10,6 @@ These twelve figures are generated for the M02 atlas from the graph, function an
 - [Scatter plot](g10.svg), [vector parallelogram](g11.svg) and [right triangle](g12.svg) distinguish spatial descriptions from mathematical claims motivated by the visual arrangement.
 - [Contingency table](g13.svg) and [bar chart](g14.svg) illustrate numeric information with different comparison goals and denominators.
 
-Run `make m02-examples` at the project root to regenerate these figures and the atlas. The new schematics are rendered from their bounded coordinates, labels and explicit visual primitives. Coordinate positions are schematic unless a mathematical scale or value is labelled. All figures visibly credit their AI author.
+Run `make m02-examples` at the project root to regenerate these figures and the atlas. The schematics are rendered in grayscale from their bounded coordinates, labels and explicit visual primitives. Coordinate positions are schematic unless a mathematical scale or value is labelled. All figures visibly credit their AI author.
 
 🤖 AI author: Codex (OpenAI).

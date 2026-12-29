@@ -18,7 +18,7 @@ def diamond(graph):
     positions = {"A": (93, 102), "B": (300, 45), "C": (300, 159), "D": (507, 102)}
     elements = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="216" viewBox="0 0 600 216">',
                 '<rect width="600" height="216" fill="white"/>',
-                '<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526875"/></marker></defs>']
+                '<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker></defs>']
     for edge in graph["edges"]:
         start, end = edge["from"], edge["to"]
         x1, y1 = positions[start]
@@ -28,12 +28,12 @@ def diamond(graph):
         pad = 29 / length
         ax, ay = x1 + dx * pad, y1 + dy * pad
         bx, by = x2 - dx * pad, y2 - dy * pad
-        elements.append(f'<line x1="{ax:.2f}" y1="{ay:.2f}" x2="{bx:.2f}" y2="{by:.2f}" stroke="#526875" stroke-width="2.5" marker-end="url(#arrow)"/>')
+        elements.append(f'<line x1="{ax:.2f}" y1="{ay:.2f}" x2="{bx:.2f}" y2="{by:.2f}" stroke="#555555" stroke-width="2.5" marker-end="url(#arrow)"/>')
     for node in graph["nodes"]:
         x, y = positions[node]
-        elements.extend([f'<circle cx="{x}" cy="{y}" r="26" fill="#eaf2f1" stroke="#176d70" stroke-width="2"/>',
-                         f'<text x="{x}" y="{y+7}" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#132d3a">{node}</text>'])
-    elements.append('<text x="590" y="208" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>')
+        elements.extend([f'<circle cx="{x}" cy="{y}" r="26" fill="#f2f2f2" stroke="#222222" stroke-width="2"/>',
+                         f'<text x="{x}" y="{y+7}" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#111111">{node}</text>'])
+    elements.append('<text x="590" y="208" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>')
     return "\n".join(elements)
 
 
@@ -54,26 +54,26 @@ def plot(spec):
     items = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
              f'<rect width="{width}" height="{height}" fill="white"/>']
     for tick in range(math.ceil(xmin), math.floor(xmax) + 1):
-        items.append(f'<line x1="{x(tick)}" x2="{x(tick)}" y1="{top}" y2="{bottom}" stroke="#dce4e7" stroke-width="1"/>')
-        items.append(f'<text x="{x(tick)}" y="{bottom+19}" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#132d3a">{tick}</text>')
+        items.append(f'<line x1="{x(tick)}" x2="{x(tick)}" y1="{top}" y2="{bottom}" stroke="#dddddd" stroke-width="1"/>')
+        items.append(f'<text x="{x(tick)}" y="{bottom+19}" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#111111">{tick}</text>')
     for tick in range(math.ceil(ymin), math.floor(ymax) + 1):
-        items.append(f'<line x1="{left}" x2="{right}" y1="{y(tick)}" y2="{y(tick)}" stroke="#dce4e7" stroke-width="1"/>')
-        items.append(f'<text x="{left-12}" y="{y(tick)+5}" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#132d3a">{tick}</text>')
-    items.append(f'<line x1="{left}" x2="{right+15}" y1="{y(0)}" y2="{y(0)}" stroke="#132d3a" stroke-width="2"/>')
-    items.append(f'<line x1="{x(0)}" x2="{x(0)}" y1="{top-8}" y2="{bottom}" stroke="#132d3a" stroke-width="2"/>')
+        items.append(f'<line x1="{left}" x2="{right}" y1="{y(tick)}" y2="{y(tick)}" stroke="#dddddd" stroke-width="1"/>')
+        items.append(f'<text x="{left-12}" y="{y(tick)+5}" text-anchor="end" font-family="Arial,sans-serif" font-size="14" fill="#111111">{tick}</text>')
+    items.append(f'<line x1="{left}" x2="{right+15}" y1="{y(0)}" y2="{y(0)}" stroke="#111111" stroke-width="2"/>')
+    items.append(f'<line x1="{x(0)}" x2="{x(0)}" y1="{top-8}" y2="{bottom}" stroke="#111111" stroke-width="2"/>')
     # Uniform samples of the exact function on the declared interval.
     values = [xmin + (xmax-xmin)*i/100 for i in range(101)]
     points = " ".join(f"{x(v):.2f},{y(v**exponent):.2f}" for v in values)
-    items.append(f'<polyline points="{points}" fill="none" stroke="#176d70" stroke-width="3" stroke-linecap="round"/>')
-    items.append(f'<text x="{right+20}" y="{bottom+5}" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#132d3a">{spec["axes"]["x"]}</text>')
-    items.append(f'<text x="{x(0)+10}" y="{top+6}" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#132d3a">{spec["axes"]["y"]}</text>')
-    items.append('<text x="590" y="260" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>')
+    items.append(f'<polyline points="{points}" fill="none" stroke="#222222" stroke-width="3" stroke-linecap="round"/>')
+    items.append(f'<text x="{right+20}" y="{bottom+5}" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111111">{spec["axes"]["x"]}</text>')
+    items.append(f'<text x="{x(0)+10}" y="{top+6}" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#111111">{spec["axes"]["y"]}</text>')
+    items.append('<text x="590" y="260" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>')
     return "\n".join(items)
 
 
 def schematic(spec):
     """Render the explicitly authored visual primitives in their paint order."""
-    colors = {"ink": "#132d3a", "teal": "#176d70", "blue": "#385e96", "rose": "#a43d50"}
+    colors = {"ink": "#111111", "teal": "#222222", "blue": "#555555", "rose": "#777777"}
     items = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">',
              '<rect width="600" height="240" fill="white"/>', '<defs>']
     for style, color in colors.items():
@@ -83,7 +83,8 @@ def schematic(spec):
         kind = element["kind"]
         style = element["style"]
         color = colors[style]
-        stroke = f'stroke="{color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"'
+        stroke_width = 3.2 if style == "teal" and kind == "segment" else 2.2
+        stroke = f'stroke="{color}" stroke-width="{stroke_width}" stroke-linejoin="round" stroke-linecap="round"'
         if kind == "segment":
             x1, y1 = element["start"]
             x2, y2 = element["end"]
@@ -109,7 +110,7 @@ def schematic(spec):
             tag = 'polygon' if element["closed"] else 'polyline'
             fill = color if element["filled"] else 'none'
             items.append(f'<{tag} points="{points}" {stroke} fill="{fill}" fill-opacity="0.18"/>')
-    items.append('<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>')
+    items.append('<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>')
     return '\n'.join(items)
 
 

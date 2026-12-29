@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Check deliverable consistency. AI author: Codex (OpenAI)."""
+import ast
 import hashlib
 import json
 import re
@@ -221,6 +222,10 @@ for case in atlas["cases"]:
                 x, y = element["position"]
                 width, height = element["size"]
                 assert x+width <= 600 and y+height <= 220, case["id"]
+    elif source["kind"] == "program":
+        tree = ast.parse(source["code"])
+        functions = {node.name for node in tree.body if isinstance(node, ast.FunctionDef)}
+        assert source["entrypoint"] in functions, case["id"]
 assert (atlas_dir / "examples.pdf").read_bytes().startswith(b"%PDF-")
 assert all((atlas_dir / "figures" / name).exists() for name in ("diamond.svg", "square-plot.svg"))
 

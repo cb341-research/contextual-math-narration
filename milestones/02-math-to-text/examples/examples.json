@@ -1,11 +1,11 @@
 {
   "$schema": "./examples.schema.json",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "attribution": "🤖 Codex (OpenAI), AI-authored example designs, candidate transcripts and assessments; research direction and supplied images: Dani Bengl.",
   "date": "2026-12-29",
   "status": "authored-development",
   "status_detail": "Proposed development examples; AI-authored candidates, no independent human review or evaluated provider runs.",
-  "purpose": "Separate notation meaning, recoverable structure and communicative focus; distinguish evidence-supported interpretations from uncertain intention and deliberate counterexamples.",
+  "purpose": "Separate notation meaning, recoverable structure and communicative focus; distinguish evidence-supported interpretations from uncertain intention and deliberate counterexamples. Include original programming examples as an analogy for syntax, behaviour, invariants and task-conditioned explanation.",
   "languages": [
     "en",
     "de"
@@ -4999,6 +4999,823 @@
           },
           "difference": "The units are counts, not percentages.",
           "id": "G14-C04"
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "title": "Duplicate removal: statements, effect and invariant",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "unique",
+        "code": "def unique(items):\n    seen = set()\n    result = []\n    for item in items:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+        "input_assumptions": [
+          "items is a finite list of integers."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P01",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "reading-goal",
+        "communicative-focus",
+        "program-state"
+      ],
+      "visible_or_established": "The function maintains a set of seen values and appends unseen items while iterating from left to right.",
+      "ambiguity": "A statement-by-statement reading, behavioural summary and maintained invariant convey different information.",
+      "author_question": "Which information helps the listener understand or reconstruct the algorithm?",
+      "candidates": [
+        {
+          "label": "Execution steps",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the loop, guard and two data structures."
+          },
+          "transcript": {
+            "en": "Initialize an empty set and list. For each item, if it is not in the set, add it to the set and append it to the list. Return the list.",
+            "de": "Initialisiere eine leere Menge und eine leere Liste. Durchlaufe die Elemente. Falls ein Element noch nicht in der Menge ist, füge es der Menge hinzu und hänge es an die Liste an. Gib die Liste zurück."
+          },
+          "difference": "Preserves the loop, guard and two data structures.",
+          "id": "P01-C01"
+        },
+        {
+          "label": "Observable result",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain what the function returns."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "States the output contract without reproducing every statement."
+          },
+          "transcript": {
+            "en": "Return the distinct values in the input, preserving the order of their first occurrences.",
+            "de": "Gib die verschiedenen Werte der Eingabe in der Reihenfolge ihres ersten Auftretens zurück."
+          },
+          "difference": "States the output contract without reproducing every statement.",
+          "id": "P01-C02"
+        },
+        {
+          "label": "Loop invariant",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain why the algorithm is correct."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Makes the maintained relation explicit."
+          },
+          "transcript": {
+            "en": "After each processed prefix, seen contains its distinct values, and result contains them in first-occurrence order.",
+            "de": "Nach jedem verarbeiteten Präfix enthält seen dessen verschiedene Werte, und result enthält sie in der Reihenfolge ihres ersten Auftretens."
+          },
+          "difference": "Makes the maintained relation explicit.",
+          "id": "P01-C03"
+        },
+        {
+          "label": "Sorted output",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Invents sorting; input [3,1,3] produces [3,1]."
+          },
+          "transcript": {
+            "en": "Return the distinct values in increasing order.",
+            "de": "Gib die verschiedenen Werte in aufsteigender Reihenfolge zurück."
+          },
+          "difference": "Invents sorting; input [3,1,3] produces [3,1].",
+          "id": "P01-C04"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "The same operator, different operand types",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "combine",
+        "code": "def combine(a, b):\n    return a + b",
+        "input_assumptions": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P02",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "notation-meaning",
+        "object-type",
+        "notation-convention"
+      ],
+      "visible_or_established": "The return expression uses Python’s binary plus operator. No type annotation is present.",
+      "ambiguity": "Runtime operand types and their operations determine the behaviour.",
+      "author_question": "Which caller context establishes what plus means?",
+      "candidates": [
+        {
+          "label": "Integer addition",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "The arguments are Python integers."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "a+b"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Return the integer sum of a and b.",
+            "de": "Gib die ganzzahlige Summe von a und b zurück."
+          },
+          "difference": "Numeric addition.",
+          "id": "P02-C01"
+        },
+        {
+          "label": "String concatenation",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Both arguments are Python strings."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Sequence concatenation preserves operand order."
+          },
+          "transcript": {
+            "en": "Return the string a followed by the string b.",
+            "de": "Gib die Zeichenkette a gefolgt von der Zeichenkette b zurück."
+          },
+          "difference": "Sequence concatenation preserves operand order.",
+          "id": "P02-C02"
+        },
+        {
+          "label": "List concatenation",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Both arguments are built-in Python lists."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Creates a new list, without modifying either input list."
+          },
+          "transcript": {
+            "en": "Return a new list with the elements of a followed by the elements of b.",
+            "de": "Gib eine neue Liste mit den Elementen von a gefolgt von den Elementen von b zurück."
+          },
+          "difference": "Creates a new list, without modifying either input list.",
+          "id": "P02-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "The caller has supplied no operand types."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Avoids choosing addition, concatenation or a custom overload."
+          },
+          "transcript": {
+            "en": "Return the result of a plus b; the operand types and operation are unspecified.",
+            "de": "Gib das Ergebnis von a plus b zurück; die Operandentypen und die Operation sind nicht angegeben."
+          },
+          "difference": "Avoids choosing addition, concatenation or a custom overload.",
+          "id": "P02-C04"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "Binary search: mechanism, contract and invariant",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "lower_bound",
+        "code": "def lower_bound(a, x):\n    lo, hi = 0, len(a)\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if a[mid] < x:\n            lo = mid + 1\n        else:\n            hi = mid\n    return lo",
+        "input_assumptions": [
+          "a is a finite list of integers in nondecreasing order.",
+          "x is an integer."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P03",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "reading-goal",
+        "communicative-focus",
+        "program-state"
+      ],
+      "visible_or_established": "The code shrinks a half-open search interval by testing its midpoint and returns the common boundary.",
+      "ambiguity": "A contract identifies the first admissible index; the invariant explains why no earlier qualifying element is skipped.",
+      "author_question": "Is the intended reading about using, implementing or proving the algorithm?",
+      "candidates": [
+        {
+          "label": "Control flow",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the comparison, updates and interval condition."
+          },
+          "transcript": {
+            "en": "Start with lo zero and hi the list length. While lo is below hi, compute the integer midpoint. If its value is less than x, move lo past mid; otherwise move hi to mid. Return lo.",
+            "de": "Beginne mit lo gleich null und hi gleich der Listenlänge. Solange lo kleiner als hi ist, berechne die ganzzahlige Mitte. Ist ihr Wert kleiner als x, setze lo hinter mid, andernfalls hi auf mid. Gib lo zurück."
+          },
+          "difference": "Preserves the comparison, updates and interval condition.",
+          "id": "P03-C01"
+        },
+        {
+          "label": "Input-output contract",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain how to use the returned index."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\min(\\{i:0\\le i<|a|\\land a_i\\ge x\\}\\cup\\{|a|\\})"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Return the first index whose value is at least x, or the length of the sorted list if no such index exists.",
+            "de": "Gib den ersten Index zurück, dessen Wert mindestens x beträgt, oder die Länge der sortierten Liste, falls kein solcher Index existiert."
+          },
+          "difference": "Includes duplicates and the missing-target case.",
+          "id": "P03-C02"
+        },
+        {
+          "label": "Loop invariant",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain why the boundary search is correct."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The invariant supplies the correctness argument."
+          },
+          "transcript": {
+            "en": "Throughout the loop, every index below lo has value less than x and every index at or above hi has value at least x.",
+            "de": "Während der Schleife ist jeder Wert unterhalb von lo kleiner als x und jeder Wert ab hi mindestens x."
+          },
+          "difference": "The invariant supplies the correctness argument.",
+          "id": "P03-C03"
+        },
+        {
+          "label": "Exact search",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The function returns an insertion index even if x is absent."
+          },
+          "transcript": {
+            "en": "Return an index with value exactly x, or minus one if x is absent.",
+            "de": "Gib einen Index mit dem Wert genau x zurück, oder minus eins, falls x fehlt."
+          },
+          "difference": "The function returns an insertion index even if x is absent.",
+          "id": "P03-C04"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "Euclidean algorithm: updates and mathematical invariant",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "gcd",
+        "code": "def gcd(a, b):\n    while b != 0:\n        a, b = b, a % b\n    return a",
+        "input_assumptions": [
+          "a and b are nonnegative integers.",
+          "At least one argument is positive."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P04",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "reading-goal",
+        "communicative-focus",
+        "program-state"
+      ],
+      "visible_or_established": "Each iteration assigns the previous b to a and the remainder of the previous a divided by b to b.",
+      "ambiguity": "The assignments, preserved greatest common divisor and final result are distinct explanatory levels.",
+      "author_question": "Should the transcript help execute the loop or explain why it works?",
+      "candidates": [
+        {
+          "label": "Simultaneous update",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves simultaneous assignment and termination."
+          },
+          "transcript": {
+            "en": "While b is nonzero, replace a by the old b and b by the remainder of the old a divided by the old b. Return a.",
+            "de": "Solange b ungleich null ist, ersetze a durch das alte b und b durch den Rest der Division des alten a durch das alte b. Gib a zurück."
+          },
+          "difference": "Preserves simultaneous assignment and termination.",
+          "id": "P04-C01"
+        },
+        {
+          "label": "Mathematical purpose",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Identify the computed mathematical object."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The output contract abstracts away the loop."
+          },
+          "transcript": {
+            "en": "Return the greatest common divisor of the two input integers.",
+            "de": "Gib den grössten gemeinsamen Teiler der beiden eingegebenen ganzen Zahlen zurück."
+          },
+          "difference": "The output contract abstracts away the loop.",
+          "id": "P04-C02"
+        },
+        {
+          "label": "Invariant",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain the invariant and progress."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\gcd(a,b)=\\gcd(b,a\\bmod b)"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Each replacement preserves the greatest common divisor, while the nonzero second argument decreases until it becomes zero.",
+            "de": "Jede Ersetzung erhält den grössten gemeinsamen Teiler, während das von null verschiedene zweite Argument kleiner wird, bis es null ist."
+          },
+          "difference": "Links correctness to the Euclidean identity and termination.",
+          "id": "P04-C03"
+        },
+        {
+          "label": "Sequential confusion",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Uses the updated value of a and would make the remainder zero."
+          },
+          "transcript": {
+            "en": "Set a to b first, then compute the remainder of the new a divided by b.",
+            "de": "Setze zuerst a auf b und berechne dann den Rest bei Division des neuen a durch b."
+          },
+          "difference": "Uses the updated value of a and would make the remainder zero.",
+          "id": "P04-C04"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "Short-circuit evaluation and universal quantification",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "all_positive",
+        "code": "def all_positive(xs):\n    for x in xs:\n        if x <= 0:\n            return False\n    return True",
+        "input_assumptions": [
+          "xs is a finite list of integers."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P05",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "quantifier-scope",
+        "reading-goal",
+        "communicative-focus"
+      ],
+      "visible_or_established": "The loop returns False immediately at a nonpositive value and reaches True only if the loop completes.",
+      "ambiguity": "A quantifier reading conveys the predicate; an operational reading conveys early termination.",
+      "author_question": "Which reading should emphasize the empty-input case?",
+      "candidates": [
+        {
+          "label": "Early return",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the early return and fall-through behaviour."
+          },
+          "transcript": {
+            "en": "Iterate over the values. Stop and return false as soon as a nonpositive value occurs. If the loop finishes, return true.",
+            "de": "Durchlaufe die Werte. Sobald ein nichtpositiver Wert auftritt, beende die Funktion mit falsch. Falls die Schleife endet, gib wahr zurück."
+          },
+          "difference": "Preserves the early return and fall-through behaviour.",
+          "id": "P05-C01"
+        },
+        {
+          "label": "Universal claim",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "State the tested mathematical property."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\forall x\\in xs:x>0"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Return true exactly when every element is strictly positive. The empty list also satisfies the condition.",
+            "de": "Gib genau dann wahr zurück, wenn jedes Element strikt positiv ist. Auch die leere Liste erfüllt die Bedingung."
+          },
+          "difference": "Makes the universal quantifier and vacuous truth explicit.",
+          "id": "P05-C02"
+        },
+        {
+          "label": "Existential confusion",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Changes universal quantification to existential quantification."
+          },
+          "transcript": {
+            "en": "Return true if at least one value is positive.",
+            "de": "Gib wahr zurück, wenn mindestens ein Wert positiv ist."
+          },
+          "difference": "Changes universal quantification to existential quantification.",
+          "id": "P05-C03"
+        },
+        {
+          "label": "Empty-input error",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The explicit final return is reached on an empty list."
+          },
+          "transcript": {
+            "en": "Return false when there are no values to test.",
+            "de": "Gib falsch zurück, wenn keine Werte zu prüfen sind."
+          },
+          "difference": "The explicit final return is reached on an empty list.",
+          "id": "P05-C04"
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "Indentation as visual scope",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "count_increases",
+        "code": "def count_increases(xs):\n    count = 0\n    for i in range(1, len(xs)):\n        if xs[i] > xs[i - 1]:\n            count += 1\n    return count",
+        "input_assumptions": [
+          "xs is a finite list of integers."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P06",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "spatial-grouping",
+        "program-state",
+        "reading-goal"
+      ],
+      "visible_or_established": "The increment statement is nested inside the conditional, and the return lies outside the loop.",
+      "ambiguity": "The layout fixes scope. A flattened reading may lose the nesting or confuse adjacent pairs with all pairs.",
+      "author_question": "Should the narration preserve syntax nesting or state the counted relation?",
+      "candidates": [
+        {
+          "label": "Indented blocks",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the conditional and loop boundary."
+          },
+          "transcript": {
+            "en": "Set count to zero. For each index from one through the last index, increment count only if the current value exceeds the previous value. After the loop, return count.",
+            "de": "Setze count auf null. Erhöhe count für jeden Index von eins bis zum letzten Index nur dann, wenn der aktuelle Wert grösser als der vorherige ist. Gib count nach der Schleife zurück."
+          },
+          "difference": "Preserves the conditional and loop boundary.",
+          "id": "P06-C01"
+        },
+        {
+          "label": "Mathematical description",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain the computed statistic."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\#\\{i:1\\le i<|xs|\\land xs_i>xs_{i-1}\\}"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Count the adjacent pairs in the list where the second value is strictly greater than the first.",
+            "de": "Zähle die benachbarten Paare in der Liste, bei denen der zweite Wert echt grösser als der erste ist."
+          },
+          "difference": "Captures adjacency and strictness; empty and singleton lists produce zero.",
+          "id": "P06-C02"
+        },
+        {
+          "label": "All increasing pairs",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Counts nonadjacent pairs that the source does not inspect."
+          },
+          "transcript": {
+            "en": "Count every pair of indices in increasing order whose values increase.",
+            "de": "Zähle jedes Paar aufsteigender Indizes, dessen Werte ansteigen."
+          },
+          "difference": "Counts nonadjacent pairs that the source does not inspect.",
+          "id": "P06-C03"
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "title": "In-place sorting: return value and side effect",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "ordered",
+        "code": "def ordered(xs):\n    xs.sort()\n    return xs",
+        "input_assumptions": [
+          "xs is a built-in Python list of integers."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P07",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "reading-goal",
+        "communicative-focus",
+        "program-state"
+      ],
+      "visible_or_established": "The method sort is called on the supplied list; the function then returns that list.",
+      "ambiguity": "A summary of returned values may omit mutation and aliasing, which matter to a caller.",
+      "author_question": "Is the reader using the result or reasoning about the caller’s state?",
+      "candidates": [
+        {
+          "label": "Execution",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the method call and return expression."
+          },
+          "transcript": {
+            "en": "Call sort on xs, then return xs.",
+            "de": "Rufe sort auf xs auf und gib danach xs zurück."
+          },
+          "difference": "Preserves the method call and return expression.",
+          "id": "P07-C01"
+        },
+        {
+          "label": "Returned values",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Describe the returned list contents."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Describes result contents; omits object identity."
+          },
+          "transcript": {
+            "en": "Return the elements of xs in nondecreasing order, retaining duplicates.",
+            "de": "Gib die Elemente von xs in nicht absteigender Reihenfolge zurück, wobei Duplikate erhalten bleiben."
+          },
+          "difference": "Describes result contents; omits object identity.",
+          "id": "P07-C02"
+        },
+        {
+          "label": "State and aliasing",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain the side effect that a caller must know."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves mutation and alias identity."
+          },
+          "transcript": {
+            "en": "Sort the original list in place and return that same list object. Other references to it observe the reordered elements.",
+            "de": "Sortiere die ursprüngliche Liste an Ort und Stelle und gib dasselbe Listenobjekt zurück. Andere Referenzen darauf sehen die neu geordneten Elemente."
+          },
+          "difference": "Preserves mutation and alias identity.",
+          "id": "P07-C03"
+        },
+        {
+          "label": "Copying sort",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Invents nonmutation and a new list object."
+          },
+          "transcript": {
+            "en": "Return a sorted copy while leaving xs unchanged.",
+            "de": "Gib eine sortierte Kopie zurück und lass xs unverändert."
+          },
+          "difference": "Invents nonmutation and a new list object.",
+          "id": "P07-C04"
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "title": "Recursive traversal: local rule and recursive structure",
+      "visual": "program",
+      "source": {
+        "kind": "program",
+        "language": "python-3",
+        "entrypoint": "size",
+        "code": "def size(tree):\n    if tree is None:\n        return 0\n    left, right = tree\n    return 1 + size(left) + size(right)",
+        "input_assumptions": [
+          "tree is None or a pair of subtrees.",
+          "The input is a finite binary tree, with None denoting the empty tree. The tree depth is within the Python recursion limit."
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas P08",
+        "description": "Original Python 3 example by Codex (OpenAI); comparative development material."
+      },
+      "ambiguity_kind": "Algorithmic programming analogy",
+      "ambiguity_axes": [
+        "proof-dependency",
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "The base case returns zero. A nonempty pair is unpacked into left and right subtrees; both recursive results are added to one.",
+      "ambiguity": "A structural reading supplies base case and recursive step; a result-focused reading identifies the tree statistic.",
+      "author_question": "Should the listener reconstruct recursion or understand the decomposition into smaller problems?",
+      "candidates": [
+        {
+          "label": "Base and recursive case",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Describe the statements, evaluation order and visible control flow."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the base case and both recursive branches."
+          },
+          "transcript": {
+            "en": "If the tree is empty, return zero. Otherwise unpack its two subtrees, recursively count each and return one plus both counts.",
+            "de": "Falls der Baum leer ist, gib null zurück. Andernfalls entpacke die beiden Teilbäume, zähle beide rekursiv und gib eins plus beide Anzahlen zurück."
+          },
+          "difference": "Preserves the base case and both recursive branches.",
+          "id": "P08-C01"
+        },
+        {
+          "label": "Computed property",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "State the mathematical result."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Identifies the node count rather than height or leaf count."
+          },
+          "transcript": {
+            "en": "Return the number of nonempty nodes in the binary tree, including the root when it exists.",
+            "de": "Gib die Anzahl nichtleerer Knoten im Binärbaum zurück, einschliesslich der Wurzel, sofern sie existiert."
+          },
+          "difference": "Identifies the node count rather than height or leaf count.",
+          "id": "P08-C02"
+        },
+        {
+          "label": "Inductive reasoning",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain how correctness reduces to smaller subtrees."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "|T|=1+|L|+|R|"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "The empty tree has size zero. For a nonempty tree, the root contributes one and the independent left and right subtree sizes supply the remaining nodes.",
+            "de": "Der leere Baum hat Grösse null. Bei einem nichtleeren Baum trägt die Wurzel eins bei, und die Knotenzahlen des linken und rechten Teilbaums liefern die restlichen Knoten."
+          },
+          "difference": "Gives the structural induction decomposition.",
+          "id": "P08-C03"
+        },
+        {
+          "label": "Height confusion",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberately inaccurate behaviour description."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Replaces the sum of both results by their maximum."
+          },
+          "transcript": {
+            "en": "Return the height, one plus the larger of the two subtree heights.",
+            "de": "Gib die Höhe zurück, eins plus die grössere der beiden Teilbaumhöhen."
+          },
+          "difference": "Replaces the sum of both results by their maximum.",
+          "id": "P08-C04"
         }
       ]
     }

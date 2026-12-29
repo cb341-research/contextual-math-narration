@@ -6,6 +6,7 @@
 - For every newly authored structured JSON artifact, include a companion JSON Schema (Draft 2020-12) and validate the actual instance. Specify required fields, enums, discriminated object types, identifier patterns, units and bounds as appropriate. Give free-text and symbolic fields precise semantics, and distinguish missing, unresolved and failed values explicitly.
 - Maintain the project BibTeX bibliography and Zotero citation-key manifest together.
 - Use Make and Typst for reproducibility. Run `make check` before committing.
+- Use restrained academic formatting for PDFs: serif body text, black text on white paper, conventional headings, equations, captions and tables, and grayscale figures with legible labels and line styles. Avoid decorative colour panels, badges and presentation-style layouts in research documents. Preserve the original appearance of supplied evidence where it matters.
 - Document source versions, exact prompts, parameters and actual results. Flag unavailable evidence and unrun methods.
 - Keep extraction, verbalization and synthesis independently inspectable. Preserve hypotheses, quantifier scope and mathematical distinctions. Use preceding context only.
 - The active research question concerns mathematical document-to-text and transcript fidelity. Text-to-speech and Zotero playback are downstream reader-application work in M04.

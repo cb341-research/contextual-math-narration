@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="216" viewBox="0 0 600 216">
 <rect width="600" height="216" fill="white"/>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#526875"/></marker></defs>
-<line x1="120.96" y1="94.30" x2="272.04" y2="52.70" stroke="#526875" stroke-width="2.5" marker-end="url(#arrow)"/>
-<line x1="120.96" y1="109.70" x2="272.04" y2="151.30" stroke="#526875" stroke-width="2.5" marker-end="url(#arrow)"/>
-<line x1="327.96" y1="52.70" x2="479.04" y2="94.30" stroke="#526875" stroke-width="2.5" marker-end="url(#arrow)"/>
-<line x1="327.96" y1="151.30" x2="479.04" y2="109.70" stroke="#526875" stroke-width="2.5" marker-end="url(#arrow)"/>
-<circle cx="93" cy="102" r="26" fill="#eaf2f1" stroke="#176d70" stroke-width="2"/>
-<text x="93" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#132d3a">A</text>
-<circle cx="300" cy="45" r="26" fill="#eaf2f1" stroke="#176d70" stroke-width="2"/>
-<text x="300" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#132d3a">B</text>
-<circle cx="300" cy="159" r="26" fill="#eaf2f1" stroke="#176d70" stroke-width="2"/>
-<text x="300" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#132d3a">C</text>
-<circle cx="507" cy="102" r="26" fill="#eaf2f1" stroke="#176d70" stroke-width="2"/>
-<text x="507" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#132d3a">D</text>
-<text x="590" y="208" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker></defs>
+<line x1="120.96" y1="94.30" x2="272.04" y2="52.70" stroke="#555555" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="120.96" y1="109.70" x2="272.04" y2="151.30" stroke="#555555" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="327.96" y1="52.70" x2="479.04" y2="94.30" stroke="#555555" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="327.96" y1="151.30" x2="479.04" y2="109.70" stroke="#555555" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="93" cy="102" r="26" fill="#f2f2f2" stroke="#222222" stroke-width="2"/>
+<text x="93" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#111111">A</text>
+<circle cx="300" cy="45" r="26" fill="#f2f2f2" stroke="#222222" stroke-width="2"/>
+<text x="300" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#111111">B</text>
+<circle cx="300" cy="159" r="26" fill="#f2f2f2" stroke="#222222" stroke-width="2"/>
+<text x="300" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#111111">C</text>
+<circle cx="507" cy="102" r="26" fill="#f2f2f2" stroke="#222222" stroke-width="2"/>
+<text x="507" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#111111">D</text>
+<text x="590" y="208" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#555555">AI-authored figure · Codex (OpenAI)</text></svg>

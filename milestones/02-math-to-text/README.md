@@ -28,6 +28,12 @@ The author's communicative intention is a separate question from the mathematica
 
 This motivates studying both **grounding** (which meaning is licensed by the source) and **task-conditioned transcription** (which supported information to express for a specified purpose). Human transcribers may contribute by identifying relevant patterns and selecting an appropriate abstraction. Comparing independently authored accounts, and the author's stated purpose when available, can reveal the limits of inference about intention.
 
+### Analogy with programming
+
+Dani Bengl suggested that algorithms provide a parallel example. The same code can be read as literal statements, an execution procedure, an input-output contract, or an invariant that explains correctness. An overloaded `+` requires operand-type context, Python indentation carries scope, and a brief summary of an in-place operation can omit mutation of the caller's state. These parallel contextual notation, spatial structure and information selection in mathematical narration.
+
+The [eight programming cases in the atlas](examples/README.md#analogy-with-algorithmic-programming) use these differences to sharpen the reading-goal and fidelity distinctions of M02. Selected input-output observations provide a way to test behavioural descriptions. The existing research on [code summarization and task comprehension](../../literature/README.md#adjacent-research) supplies an adjacent evaluation perspective.
+
 ## What counts as mathematical document content?
 
 | Representation | What a transcript must convey |
@@ -68,7 +74,7 @@ M01's corpus and reproductions are the development evidence. The [M02 protocol](
 
 The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
 
-Start with the [mathematical interpretation atlas](examples/README.md). It contains 35 example families and 121 bilingual candidate contrasts, including the two user-supplied diagrams. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus across symbols, formulas, graphs, geometry, tables and other visual representations. It is a development resource for the three investigations.
+Start with the [mathematical interpretation atlas](examples/README.md). It contains 43 example families and 152 bilingual candidate contrasts, including the two user-supplied diagrams and eight programming analogies. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus across symbols, formulas, graphs, geometry, tables and other visual representations. It is a development resource for the three investigations.
 
 ## Exit criteria
 
