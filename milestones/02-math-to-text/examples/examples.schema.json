@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "M02 mathematical interpretation atlas, version 1.0.0",
-  "description": "Well-formed M02 mathematical interpretation atlas.",
+  "title": "M02 mathematical interpretation atlas, version 1.1.0",
+  "description": "Well-formed M02 mathematical interpretation atlas. AI author: Codex (OpenAI).",
   "type": "object",
   "properties": {
     "$schema": {
@@ -9,7 +9,7 @@
       "description": "Relative instance schema location."
     },
     "schema_version": {
-      "const": "1.0.0",
+      "const": "1.1.0",
       "description": "Atlas schema version."
     },
     "attribution": {
@@ -384,6 +384,9 @@
         },
         {
           "$ref": "#/$defs/diagramSource"
+        },
+        {
+          "$ref": "#/$defs/schematicSource"
         }
       ]
     },
@@ -712,7 +715,9 @@
             "basis-diagram",
             "diamond",
             "plot",
-            "proof-tree"
+            "proof-tree",
+            "formula-extra",
+            "schematic"
           ],
           "description": "Typst source illustration selector for this atlas."
         },
@@ -800,7 +805,8 @@
                   "subset",
                   "square",
                   "fraction",
-                  "quantifiers"
+                  "quantifiers",
+                  "formula-extra"
                 ]
               }
             }
@@ -879,8 +885,304 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "visual": {
+                "const": "schematic"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source": {
+                "properties": {
+                  "kind": {
+                    "const": "schematic"
+                  }
+                }
+              }
+            }
+          }
         }
       ]
+    },
+    "schematicPoint": {
+      "type": "array",
+      "description": "Unitless x and y coordinates in the 600 by 240 drawing view box; content avoids the credit at the bottom.",
+      "prefixItems": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 600
+        },
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 220
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2,
+      "items": false
+    },
+    "schematicSize": {
+      "type": "array",
+      "description": "Positive width and height, or horizontal and vertical radii, in view-box units.",
+      "prefixItems": [
+        {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 600
+        },
+        {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 220
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2,
+      "items": false
+    },
+    "schematicStyle": {
+      "enum": [
+        "ink",
+        "teal",
+        "blue",
+        "rose"
+      ],
+      "description": "Named visual style. Colour alone does not encode mathematical semantics."
+    },
+    "schematicSegment": {
+      "type": "object",
+      "description": "Straight line from start to end; arrow denotes a visible arrowhead, not an inferred relation.",
+      "properties": {
+        "kind": {
+          "const": "segment"
+        },
+        "style": {
+          "$ref": "#/$defs/schematicStyle"
+        },
+        "start": {
+          "$ref": "#/$defs/schematicPoint"
+        },
+        "end": {
+          "$ref": "#/$defs/schematicPoint"
+        },
+        "arrow": {
+          "type": "boolean"
+        },
+        "dashed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "style",
+        "start",
+        "end",
+        "arrow",
+        "dashed"
+      ],
+      "additionalProperties": false
+    },
+    "schematicLabel": {
+      "type": "object",
+      "description": "Visible literal label centered at the specified baseline position.",
+      "properties": {
+        "kind": {
+          "const": "label"
+        },
+        "style": {
+          "$ref": "#/$defs/schematicStyle"
+        },
+        "position": {
+          "$ref": "#/$defs/schematicPoint"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        }
+      },
+      "required": [
+        "kind",
+        "style",
+        "position",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "schematicEllipse": {
+      "type": "object",
+      "description": "Ellipse or circle with explicit center and radii; filled controls actual marker or region shading.",
+      "properties": {
+        "kind": {
+          "const": "ellipse"
+        },
+        "style": {
+          "$ref": "#/$defs/schematicStyle"
+        },
+        "center": {
+          "$ref": "#/$defs/schematicPoint"
+        },
+        "radii": {
+          "$ref": "#/$defs/schematicSize"
+        },
+        "filled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "style",
+        "center",
+        "radii",
+        "filled"
+      ],
+      "additionalProperties": false
+    },
+    "schematicRectangle": {
+      "type": "object",
+      "description": "Rectangle defined by top-left position and size.",
+      "properties": {
+        "kind": {
+          "const": "rectangle"
+        },
+        "style": {
+          "$ref": "#/$defs/schematicStyle"
+        },
+        "position": {
+          "$ref": "#/$defs/schematicPoint"
+        },
+        "size": {
+          "$ref": "#/$defs/schematicSize"
+        },
+        "filled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "style",
+        "position",
+        "size",
+        "filled"
+      ],
+      "additionalProperties": false
+    },
+    "schematicPolyline": {
+      "type": "object",
+      "description": "Ordered points defining connected straight segments; closed joins last point to first.",
+      "properties": {
+        "kind": {
+          "const": "polyline"
+        },
+        "style": {
+          "$ref": "#/$defs/schematicStyle"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/schematicPoint"
+          },
+          "minItems": 2
+        },
+        "closed": {
+          "type": "boolean"
+        },
+        "filled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "style",
+        "points",
+        "closed",
+        "filled"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "filled": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "closed": {
+                "const": true
+              },
+              "points": {
+                "minItems": 3
+              }
+            }
+          }
+        }
+      ]
+    },
+    "schematicElement": {
+      "description": "Discriminated visual primitives describing the actual figure, in paint order. Coordinates encode layout rather than mathematical measurements unless explicitly labelled.",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/schematicSegment"
+        },
+        {
+          "$ref": "#/$defs/schematicLabel"
+        },
+        {
+          "$ref": "#/$defs/schematicEllipse"
+        },
+        {
+          "$ref": "#/$defs/schematicRectangle"
+        },
+        {
+          "$ref": "#/$defs/schematicPolyline"
+        }
+      ]
+    },
+    "schematicSource": {
+      "type": "object",
+      "description": "Original schematic mathematical diagram; visual elements are sufficient to regenerate the figure. Labels and marks are source evidence; semantic interpretations remain candidate-level.",
+      "properties": {
+        "kind": {
+          "const": "schematic"
+        },
+        "diagram_type": {
+          "enum": [
+            "venn-diagram",
+            "number-line",
+            "mapping-diagram",
+            "order-diagram",
+            "probability-tree",
+            "scatter-plot",
+            "vector-diagram",
+            "geometry-diagram",
+            "table",
+            "bar-chart"
+          ],
+          "description": "Visible representation family."
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/schematicElement"
+          },
+          "minItems": 2
+        }
+      },
+      "required": [
+        "kind",
+        "diagram_type",
+        "elements"
+      ],
+      "additionalProperties": false
     }
   }
 }

@@ -210,6 +210,17 @@ for case in atlas["cases"]:
     elif source["kind"] == "function-plot":
         for interval in (source["domain"], source["display_y_range"]):
             assert interval["minimum"] < interval["maximum"], case["id"]
+    elif source["kind"] == "schematic":
+        assert (atlas_dir / "figures" / f'{case["id"].lower()}.svg').exists(), case["id"]
+        for element in source["elements"]:
+            if element["kind"] == "ellipse":
+                x, y = element["center"]
+                rx, ry = element["radii"]
+                assert 0 <= x-rx <= x+rx <= 600 and 0 <= y-ry <= y+ry <= 220, case["id"]
+            elif element["kind"] == "rectangle":
+                x, y = element["position"]
+                width, height = element["size"]
+                assert x+width <= 600 and y+height <= 220, case["id"]
 assert (atlas_dir / "examples.pdf").read_bytes().startswith(b"%PDF-")
 assert all((atlas_dir / "figures" / name).exists() for name in ("diamond.svg", "square-plot.svg"))
 

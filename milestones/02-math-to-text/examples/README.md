@@ -4,7 +4,7 @@ This M02 development atlas collects contrasting interpretations of the same math
 
 **[Open the visual atlas (PDF)](examples.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json) · [Typst source](examples.typ)
 
-Eleven example families contain 38 AI-authored candidate contrasts in English and Swiss High German. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
+Thirty-five example families contain 121 AI-authored candidate contrasts in English and Swiss High German. The original 11 families and 38 candidates retain their IDs and page numbers. The 29 December 2026 extension adds 10 notation families, four structured expressions and 10 diagrams. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
 
 ## Compare interpretations at a glance
 
@@ -35,6 +35,49 @@ These representations also admit different faithful readings according to the in
 
 The [visual atlas](examples.pdf) expands each row into the complete English transcript candidates, explicit source evidence, and a question for the author. The JSON includes their German versions.
 
+## Extended collection
+
+### Further notation conventions
+
+| ID / page | Representation | Alternative meanings | Information needed |
+| --- | --- | --- | --- |
+| A06 · 12 | $a\cdot b$ | Scalar multiplication, Euclidean dot product, group operation | Operand types and operation definition |
+| A07 · 13 | $[a,b]$ | Closed interval, commutator | Domain and bracket convention |
+| A08 · 14 | $\langle a,b\rangle$ | Inner product, ordered pair, generated subgroup | Object type and delimiter convention |
+| A09 · 15 | $\log x$ | Natural, binary, common logarithm | Base convention |
+| A10 · 16 | $n\in\mathbb N$ | Nonnegative or positive integer | Whether zero belongs to the domain |
+| A11 · 17 | $\Delta x$ | Finite increment, Laplacian | Object type and delta convention |
+| A12 · 18 | $\lVert x\rVert$ | Euclidean norm, maximum norm | Defined norm on the space |
+| A13 · 19 | $AB$ | Matrix product, segment length, function composition | Operand type and composition convention |
+| A14 · 20 | $A^*$ | Conjugate transpose, Kleene star, optimal choice | Field and defined star operation |
+| A15 · 21 | $a\sim b$ | Matrix similarity, equivalence relation, asymptotic equivalence | Defined relation and limiting regime |
+
+### Further spatially structured expressions
+
+| ID / page | Representation | Structural reading | Guided or contextual reading | Deliberate error |
+| --- | --- | --- | --- | --- |
+| S03 · 22 | $\sum_{k=1}^n(u_{k+1}-u_k)$, $n\ge1$ | Bound index and summand | Telescoping cancellation leaves $u_{n+1}-u_1$. | Lose the final index increment. |
+| S04 · 23 | $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | Two rows with all entries | Left multiplication of column vectors gives $(x,y)\mapsto(x+2y,y)$. | Transpose the off-diagonal entry. |
+| S05 · 24 | $f(x)=\begin{cases}x^2&x<0\\x&x\ge0\end{cases}$, $x\in\mathbb R$ | Each formula with its condition | The branches meet continuously at zero. | Reverse the branch conditions. |
+| S06 · 25 | $-2^{3^2}$ | Nested exponent and external negation | Evaluate to $-512$. | Left-associate the powers. |
+
+### Further diagrams, graphs and tables
+
+| ID / page | Visual source | Possible readings | Specific risk |
+| --- | --- | --- | --- |
+| G05 · 26 | [Venn diagram](figures/g05.svg) | Locate four regions, identify the intersection, identify the symmetric difference. | Confuse intersection and union. |
+| G06 · 27 | [Number line](figures/g06.svg) | Describe marked endpoints, read the interval, state the inequality. | Include an excluded endpoint. |
+| G07 · 28 | [Mapping diagram](figures/g07.svg) | Enumerate arrows, explain noninjectivity, explain nonsurjectivity. | Assert bijectivity despite repeated and unused targets. |
+| G08 · 29 | [Order diagram](figures/g08.svg) | Explain partial order under Hasse conventions, or describe an undirected graph. | Infer order from geometry alone. |
+| G09 · 30 | [Probability tree](figures/g09.svg) | Read a conditional probability, multiply along one path, sum path probabilities. | Confuse conditional and joint probability. |
+| G10 · 31 | [Scatter plot](figures/g10.svg) | Describe the point pattern or qualitative association. | Claim causality from a plot. |
+| G11 · 32 | [Vector diagram](figures/g11.svg) | Reconstruct the parallelogram or describe the vector sum. | Read the diagonal as subtraction. |
+| G12 · 33 | [Right triangle](figures/g12.svg) | Identify sides and right angle, derive the Pythagorean relation under Euclidean assumptions. | Infer exact length ratios from a schematic. |
+| G13 · 34 | [Contingency table](figures/g13.svg) | Reconstruct the cells, compare pass rates, describe group composition among passes. | Change the conditioning denominator. |
+| G14 · 35 | [Bar chart](figures/g14.svg) | Read absolute counts, compute the difference, compute the ratio. | Apply percentage-point units to counts. |
+
+These examples support a comparison between a listener who needs to reconstruct the representation and a sighted learner who can follow the illustration while listening. For the latter, test whether a shorter reading focused on a relevant relation improves understanding, and whether omitting symbol-level details creates new misunderstandings. The intended learning task must be specified before deciding which information can be compressed.
+
 ## Three distinct sources of variation
 
 ```mermaid
@@ -58,11 +101,11 @@ The atlas serves the [structural linearization](../experiments/README.md#m02-e01
 
 For a human study, provide the source and defined task to several independent reviewers. Ask them to describe the mathematical content, identify what the picture makes clear, and explain which information their transcript preserves or compresses. Separately ask the source author about their intended takeaway when available. Compare the reviewers' transcripts, their claim fidelity and their stated task assumptions. The candidate differences in this atlas are hypotheses and designed contrasts for that evaluation, not measured agreement or intention-recovery results.
 
-The two supplied screenshots are retained as [local source evidence](sources/README.md), and the original [graph and plot](figures/README.md) are generated from exact data. The German candidates are in the JSON. The visual PDF uses English for compact comparison.
+The two supplied screenshots are retained as [local source evidence](sources/README.md), and twelve original [figures](figures/README.md) are generated from structured data. The German candidates are in the JSON. The visual PDF uses English for compact comparison.
 
 ## Structured data contract
 
-The [Draft 2020-12 schema](examples.schema.json) defines each source as one of four explicit representation types. A formula has LaTeX and separate hypothesis expressions. A graph has vertex identifiers and directed edge objects. A function plot has a typed function, interval and axes. A supplied diagram has a diagram type, original image hash and explicit symbolic content. Candidate records require a condition type, evidence status, symbolic interpretation (LaTeX counterpart, underdetermined meaning, or descriptive focus), bilingual transcript, and concrete interpretation difference. The data carries its schema version and relative `$schema` reference.
+The [Draft 2020-12 schema](examples.schema.json) defines each source as one of five explicit representation types. A formula has LaTeX and separate hypothesis expressions. A graph has vertex identifiers and directed edge objects. A function plot has a typed function, interval and axes. A supplied diagram has a diagram type, original image hash and explicit symbolic content. A schematic has a diagram family and bounded visual primitives describing explicit coordinates, labels, arrows, markers and regions. Schematic coordinates are drawing units; mathematical measurements require visible labels or additional context. Candidate records require a condition type, evidence status, symbolic interpretation (LaTeX counterpart, underdetermined meaning, or descriptive focus), bilingual transcript, and concrete interpretation difference. The data carries its schema version and relative `$schema` reference.
 
 `make check` validates the actual JSON against this schema and additionally checks ID uniqueness, edge endpoints, coordinate bounds and source hashes. Schema validity establishes the data contract. Mathematical fidelity and author intention remain separate research judgments.
 
@@ -74,7 +117,7 @@ From the repository root:
 make m02-examples
 ```
 
-The Python script renders the authored graph and plot from the JSON data, and Typst compiles the atlas. Run `make check` to verify the candidate data, source hashes and the other project evidence.
+The Python script renders the authored graph, plot and schematics from the JSON data, and Typst compiles the atlas. Run `make check` to verify the candidate data, source hashes and the other project evidence.
 
 [Back to M02](../README.md) · [M02 protocol](../protocol.md) · [Milestone index](../../README.md)
 

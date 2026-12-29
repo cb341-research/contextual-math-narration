@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">
+<rect width="600" height="240" fill="white"/>
+<defs>
+<marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#132d3a"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#176d70"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#385e96"/></marker>
+<marker id="arrow-rose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a43d50"/></marker>
+</defs>
+<text x="90" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">Start</text>
+<line x1="120" y1="114" x2="258" y2="58" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<line x1="120" y1="126" x2="258" y2="182" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="180" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0.6</text>
+<text x="180" y="175" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0.4</text>
+<text x="280" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">A</text>
+<text x="280" y="182" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">¬A</text>
+<line x1="302" y1="55" x2="465" y2="27" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<line x1="302" y1="61" x2="465" y2="89" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<line x1="302" y1="179" x2="465" y2="151" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<line x1="302" y1="185" x2="465" y2="213" stroke="#132d3a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="380" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0.8</text>
+<text x="380" y="99" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0.2</text>
+<text x="380" y="149" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0.3</text>
+<text x="380" y="218" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">0.7</text>
+<text x="488" y="27" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">B</text>
+<text x="488" y="89" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">¬B</text>
+<text x="488" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">B</text>
+<text x="488" y="213" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#132d3a">¬B</text>
+<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>

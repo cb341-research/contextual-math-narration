@@ -1,8 +1,8 @@
 {
   "$schema": "./examples.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "attribution": "🤖 Codex (OpenAI), AI-authored example designs, candidate transcripts and assessments; research direction and supplied images: Dani Bengl.",
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "status": "authored-development",
   "status_detail": "Proposed development examples; AI-authored candidates, no independent human review or evaluated provider runs.",
   "purpose": "Separate notation meaning, recoverable structure and communicative focus; distinguish evidence-supported interpretations from uncertain intention and deliberate counterexamples.",
@@ -1134,6 +1134,3871 @@
             "de": "Dieses Bild zeigt beide vollständigen Inklusionsbeweise."
           },
           "difference": "The other inclusion appears as a premise of equality introduction; its full derivation lies outside the supplied crop."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "title": "Product, dot product, or multiplication in a group?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "a\\cdot b",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A06",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "A centered dot separates a and b.",
+      "ambiguity": "The operand types and the defined binary operation determine the output.",
+      "author_question": "Which multiplication and operand types are in use?",
+      "candidates": [
+        {
+          "label": "Scalar product",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b are real numbers."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "ab"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Multiply a by b.",
+            "de": "Multipliziere a mit b."
+          },
+          "difference": "Returns a real number via ordinary multiplication.",
+          "id": "A06-C01"
+        },
+        {
+          "label": "Vector dot product",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b are vectors in Euclidean n-space."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\sum_{i=1}^n a_i b_i"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Take the inner product of a and b.",
+            "de": "Bilde das Skalarprodukt von a und b."
+          },
+          "difference": "Returns a scalar via componentwise products summed over all coordinates.",
+          "id": "A06-C02"
+        },
+        {
+          "label": "Group operation",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "G is a group with operation · and a,b belong to G."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\cdot:G\\times G\\to G"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Combine a and b using the group operation.",
+            "de": "Verknüpfe a und b mit der Gruppenoperation."
+          },
+          "difference": "Returns a group element; commutativity is unspecified.",
+          "id": "A06-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "The types and operation are unknown."
+          },
+          "transcript": {
+            "en": "a dot b; the operation is unspecified.",
+            "de": "a Punkt b; die Operation ist nicht angegeben."
+          },
+          "difference": "The types and operation are unknown.",
+          "id": "A06-C04"
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "title": "Closed interval or commutator?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "[a,b]",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A07",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "Square brackets enclose two comma-separated symbols.",
+      "ambiguity": "Interval and Lie bracket notation have different result types.",
+      "author_question": "Does the bracket specify a set or an operation?",
+      "candidates": [
+        {
+          "label": "Closed interval",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b are real endpoints with a ≤ b."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\{x\\in\\mathbb R:a\\le x\\le b\\}"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The closed interval from a to b, including both endpoints.",
+            "de": "Das abgeschlossene Intervall von a bis b, einschliesslich beider Randpunkte."
+          },
+          "difference": "Defines a subset of the real numbers.",
+          "id": "A07-C01"
+        },
+        {
+          "label": "Commutator",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b are elements of an associative algebra; brackets denote the commutator."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "ab-ba"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The product a b minus the product b a.",
+            "de": "Das Produkt a b minus das Produkt b a."
+          },
+          "difference": "Defines an algebra element.",
+          "id": "A07-C02"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "The bracket may denote a set or an operation."
+          },
+          "transcript": {
+            "en": "a and b in square brackets; the convention is unknown.",
+            "de": "a und b in eckigen Klammern; die Konvention ist unklar."
+          },
+          "difference": "The bracket may denote a set or an operation.",
+          "id": "A07-C03"
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "title": "Inner product, ordered pair, or generated subgroup?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\langle a,b\\rangle",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A08",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "Angle brackets contain a and b.",
+      "ambiguity": "The same delimiter can describe an operation, an ordered object, or a generated subgroup.",
+      "author_question": "What is the mathematical type of the result?",
+      "candidates": [
+        {
+          "label": "Inner product",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b lie in a real inner-product space."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\langle\\cdot,\\cdot\\rangle:V\\times V\\to\\mathbb R"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The inner product of a and b.",
+            "de": "Das Skalarprodukt von a und b."
+          },
+          "difference": "Returns a scalar.",
+          "id": "A08-C01"
+        },
+        {
+          "label": "Ordered pair",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Angle brackets are used for tuple construction."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "(a,b)"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The ordered pair with first entry a and second entry b.",
+            "de": "Das geordnete Paar mit a als erstem und b als zweitem Eintrag."
+          },
+          "difference": "Preserves order.",
+          "id": "A08-C02"
+        },
+        {
+          "label": "Generated subgroup",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b are elements of a group; angle brackets denote generators."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\langle a,b\\rangle\\le G"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The subgroup generated by a and b.",
+            "de": "Die von a und b erzeugte Untergruppe."
+          },
+          "difference": "Includes all finite products of generators and inverses.",
+          "id": "A08-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "The result type is unresolved."
+          },
+          "transcript": {
+            "en": "a and b in angle brackets; the meaning is unspecified.",
+            "de": "a und b in spitzen Klammern; die Bedeutung ist nicht angegeben."
+          },
+          "difference": "The result type is unresolved.",
+          "id": "A08-C04"
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "title": "Which logarithm base?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\log x",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A09",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "The function name log has no displayed base.",
+      "ambiguity": "The numerical value depends on a convention.",
+      "author_question": "Has the text established the base of log?",
+      "candidates": [
+        {
+          "label": "Natural logarithm",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "In this calculus text, log denotes the natural logarithm; x > 0."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\ln x"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The natural logarithm of x.",
+            "de": "Der natürliche Logarithmus von x."
+          },
+          "difference": "Base e.",
+          "id": "A09-C01"
+        },
+        {
+          "label": "Binary logarithm",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "In this information-theory text, log means logarithm base two; x > 0."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\log_2 x"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The base-two logarithm of x.",
+            "de": "Der Logarithmus von x zur Basis zwei."
+          },
+          "difference": "Base 2.",
+          "id": "A09-C02"
+        },
+        {
+          "label": "Common logarithm",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "In this text, log means base ten and x > 0."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\log_{10}x"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The base-ten logarithm of x.",
+            "de": "Der Logarithmus von x zur Basis zehn."
+          },
+          "difference": "Base 10.",
+          "id": "A09-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Retains the operation without choosing a base."
+          },
+          "transcript": {
+            "en": "The logarithm of x, with base unspecified.",
+            "de": "Der Logarithmus von x mit nicht angegebener Basis."
+          },
+          "difference": "Retains the operation without choosing a base.",
+          "id": "A09-C04"
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "title": "Does the natural-number domain contain zero?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "n\\in\\mathbb N",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A10",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "The variable n belongs to the set denoted by ℕ.",
+      "ambiguity": "Some conventions include zero and others start at one.",
+      "author_question": "Which convention fixes the quantifier domain?",
+      "candidates": [
+        {
+          "label": "Zero included",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Define ℕ = {0,1,2,…}."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "n\\in\\mathbb Z\\land n\\ge0"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "n is a nonnegative integer.",
+            "de": "n ist eine nichtnegative ganze Zahl."
+          },
+          "difference": "Zero is admissible.",
+          "id": "A10-C01"
+        },
+        {
+          "label": "Zero excluded",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Define ℕ = {1,2,3,…}."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "n\\in\\mathbb Z\\land n\\ge1"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "n is a positive integer.",
+            "de": "n ist eine positive ganze Zahl."
+          },
+          "difference": "Zero is excluded.",
+          "id": "A10-C02"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Does not silently change the domain."
+          },
+          "transcript": {
+            "en": "n is a natural number; whether zero is included is unspecified.",
+            "de": "n ist eine natürliche Zahl; ob Null dazugehört, ist nicht angegeben."
+          },
+          "difference": "Does not silently change the domain.",
+          "id": "A10-C03"
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "title": "Finite increment or Laplacian?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\Delta x",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A11",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "A capital delta precedes x.",
+      "ambiguity": "Delta may denote a difference or a differential operator.",
+      "author_question": "Is x a changing quantity or a function?",
+      "candidates": [
+        {
+          "label": "Finite increment",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "x records a scalar measurement; Δ denotes final minus initial value."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "x_{\\mathrm{final}}-x_{\\mathrm{initial}}"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The change in x, final value minus initial value.",
+            "de": "Die Änderung von x, Endwert minus Anfangswert."
+          },
+          "difference": "A difference of two values.",
+          "id": "A11-C01"
+        },
+        {
+          "label": "Laplacian",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "x is a twice differentiable scalar function on an open subset of Euclidean n-space; Δ is the positive-sum Laplacian convention."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\sum_{i=1}^n\\partial_i^2 x"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The Laplacian of x, the sum of its pure second partial derivatives.",
+            "de": "Der Laplace-Operator angewandt auf x, also die Summe seiner reinen zweiten partiellen Ableitungen."
+          },
+          "difference": "A differential operator on a function.",
+          "id": "A11-C02"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "No difference or operator is selected."
+          },
+          "transcript": {
+            "en": "Delta x; the meaning of delta is unresolved.",
+            "de": "Delta x; die Bedeutung von Delta ist unklar."
+          },
+          "difference": "No difference or operator is selected.",
+          "id": "A11-C03"
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "Which norm?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\lVert x\\rVert",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A12",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "Double vertical bars enclose x.",
+      "ambiguity": "The norm convention determines its numerical value.",
+      "author_question": "Which norm is defined on the space?",
+      "candidates": [
+        {
+          "label": "Euclidean norm",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "x is a real n-vector and the norm is Euclidean."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "(\\sum_i x_i^2)^{1/2}"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The square root of the sum of the squares of the components of x.",
+            "de": "Die Quadratwurzel der Summe der Quadrate der Komponenten von x."
+          },
+          "difference": "Uses the two-norm.",
+          "id": "A12-C01"
+        },
+        {
+          "label": "Maximum norm",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "x is a real n-vector and the norm is the infinity norm."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\max_i|x_i|"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The largest absolute component of x.",
+            "de": "Der grösste Absolutbetrag einer Komponente von x."
+          },
+          "difference": "Uses the infinity norm.",
+          "id": "A12-C02"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Retains the norm without assigning a formula."
+          },
+          "transcript": {
+            "en": "The norm of x; the norm convention is not specified.",
+            "de": "Die Norm von x; die verwendete Norm ist nicht angegeben."
+          },
+          "difference": "Retains the norm without assigning a formula.",
+          "id": "A12-C03"
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "title": "Juxtaposition: product or composition?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "AB",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A13",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "A and B appear adjacent.",
+      "ambiguity": "Juxtaposition does not identify the operand types or order convention.",
+      "author_question": "What are A and B, and what operation is written?",
+      "candidates": [
+        {
+          "label": "Matrix product",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A and B are conformable matrices."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "(AB)_{ij}=\\sum_k A_{ik}B_{kj}"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The matrix product A times B.",
+            "de": "Das Matrixprodukt A mal B."
+          },
+          "difference": "Order matters in general.",
+          "id": "A13-C01"
+        },
+        {
+          "label": "Segment length",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A and B are labelled points; AB denotes their distance."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "d(A,B)"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The distance from point A to point B.",
+            "de": "Der Abstand zwischen den Punkten A und B."
+          },
+          "difference": "A nonnegative scalar, symmetric in A and B.",
+          "id": "A13-C02"
+        },
+        {
+          "label": "Function composition",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A and B are endomaps, with rightmost map applied first."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\circ B"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Apply B, then apply A.",
+            "de": "Wende zuerst B und danach A an."
+          },
+          "difference": "A map with specified order.",
+          "id": "A13-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "No operand type is assumed."
+          },
+          "transcript": {
+            "en": "A B; the operation is unspecified.",
+            "de": "A B; die Operation ist nicht angegeben."
+          },
+          "difference": "No operand type is assumed.",
+          "id": "A13-C04"
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "title": "Adjoint, closure, or optimum?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "A^*",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A14",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "A bears a superscript star.",
+      "ambiguity": "The star has unrelated meanings in different fields.",
+      "author_question": "What does the star operation denote here?",
+      "candidates": [
+        {
+          "label": "Conjugate transpose",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is a complex matrix and star denotes conjugate transpose."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\overline A^{\\mathsf T}"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The conjugate transpose of A.",
+            "de": "Die konjugiert transponierte Matrix A."
+          },
+          "difference": "Transposes and complex-conjugates entries.",
+          "id": "A14-C01"
+        },
+        {
+          "label": "Kleene star",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A is a language over an alphabet."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\bigcup_{n\\ge0}A^n"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "All finite concatenations of words from A, including the empty word.",
+            "de": "Alle endlichen Verkettungen von Wörtern aus A, einschliesslich des leeren Wortes."
+          },
+          "difference": "Includes zero repetitions.",
+          "id": "A14-C02"
+        },
+        {
+          "label": "Optimal choice",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "A ranges over feasible decisions, and A* denotes a selected maximizer of J."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A^*\\in\\operatorname{argmax}_{A\\in\\mathcal F}J(A)"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "An optimal feasible choice A star.",
+            "de": "Eine optimale zulässige Wahl A Stern."
+          },
+          "difference": "Depends on an objective and feasibility set, without claiming uniqueness.",
+          "id": "A14-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "No meaning or type is selected."
+          },
+          "transcript": {
+            "en": "A star; the star convention is unresolved.",
+            "de": "A Stern; die Stern-Konvention ist unklar."
+          },
+          "difference": "No meaning or type is selected.",
+          "id": "A14-C04"
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "Similarity, equivalence, or asymptotics?",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "a\\sim b",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas A15",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Notation and convention",
+      "ambiguity_axes": [
+        "notation-convention",
+        "object-type"
+      ],
+      "visible_or_established": "A tilde occurs between a and b.",
+      "ambiguity": "A relation is written, but its defining property depends on the domain.",
+      "author_question": "Which relation does the tilde represent?",
+      "candidates": [
+        {
+          "label": "Matrix similarity",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b denote square matrices of the same size, and ~ means similarity."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\exists P\\text{ invertible}: b=P^{-1}aP"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "a and b are similar matrices, related by an invertible change of basis.",
+            "de": "a und b sind ähnliche Matrizen, verbunden durch einen invertierbaren Basiswechsel."
+          },
+          "difference": "Similarity preserves the characteristic polynomial.",
+          "id": "A15-C01"
+        },
+        {
+          "label": "Equivalence relation",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "~ is a specified equivalence relation on a set."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "[a]=[b]"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "a is equivalent to b under the defined relation.",
+            "de": "a ist bezüglich der definierten Relation äquivalent zu b."
+          },
+          "difference": "Indicates membership in the same equivalence class.",
+          "id": "A15-C02"
+        },
+        {
+          "label": "Asymptotic equivalence",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "a and b denote sequences with b_n nonzero eventually; ~ means asymptotic equivalence as n tends to infinity."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\lim_{n\\to\\infty}a_n/b_n=1"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The ratio of a to b tends to one as n tends to infinity.",
+            "de": "Der Quotient von a und b konvergiert gegen eins, wenn n gegen unendlich strebt."
+          },
+          "difference": "A limiting ratio, not an exact equality.",
+          "id": "A15-C03"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "No relation definition is inferred."
+          },
+          "transcript": {
+            "en": "a tilde b; the relation is unspecified.",
+            "de": "a Tilde b; die Relation ist nicht angegeben."
+          },
+          "difference": "No relation definition is inferred.",
+          "id": "A15-C04"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Summation: scope and cancellation",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\sum_{k=1}^n (u_{k+1}-u_k)",
+        "conditions_latex": [
+          "n\\in\\mathbb Z",
+          "n\\ge1"
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas S03",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Structure and scope",
+      "ambiguity_axes": [
+        "spatial-grouping",
+        "reading-goal"
+      ],
+      "visible_or_established": "The sum runs from k = 1 to n and each term is a difference.",
+      "ambiguity": "A structural reading preserves the bound index; a compact reading gives the cancellation pattern.",
+      "author_question": "Should narration convey the finite sum or the telescoping mechanism?",
+      "candidates": [
+        {
+          "label": "Read the sum",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\sum_{k=1}^n(u_{k+1}-u_k)"
+            ],
+            "relation": "relationships"
+          },
+          "transcript": {
+            "en": "For a positive integer n, sum from k equals one to n the difference between u indexed by k plus one and u indexed by k.",
+            "de": "Für eine positive ganze Zahl n, summiere für k von eins bis n die Differenz zwischen u mit Index k plus eins und u mit Index k."
+          },
+          "difference": "Preserves the index range and each term.",
+          "id": "S03-C01"
+        },
+        {
+          "label": "Telescoping",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Explain the resulting simplification."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "u_{n+1}-u_1"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "For positive integer n, adjacent terms cancel, leaving u indexed by n plus one minus u indexed by one.",
+            "de": "Für eine positive ganze Zahl n heben sich benachbarte Terme auf; übrig bleibt u mit Index n plus eins minus u mit Index eins."
+          },
+          "difference": "Conveys the cancellation mechanism and equivalent result.",
+          "id": "S03-C02"
+        },
+        {
+          "label": "Wrong endpoint",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "u_n-u_1"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "The sum is u sub n minus u sub one.",
+            "de": "Die Summe ist u mit Index n minus u mit Index eins."
+          },
+          "difference": "Loses the increment in the final index.",
+          "id": "S03-C03"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Matrix entries and linear transformation",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas S04",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Structure and scope",
+      "ambiguity_axes": [
+        "spatial-grouping",
+        "reading-goal"
+      ],
+      "visible_or_established": "A two-by-two matrix is displayed with rows (1,2) and (0,1).",
+      "ambiguity": "The same entries can be read by row, as images of basis vectors, or as a geometric map.",
+      "author_question": "Does the reader need entry reconstruction or geometric effect?",
+      "candidates": [
+        {
+          "label": "Row-by-row",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves every entry and its position."
+          },
+          "transcript": {
+            "en": "A two-by-two matrix: first row one, two; second row zero, one.",
+            "de": "Eine Zwei-mal-zwei-Matrix: erste Zeile eins, zwei; zweite Zeile null, eins."
+          },
+          "difference": "Preserves every entry and its position.",
+          "id": "S04-C01"
+        },
+        {
+          "label": "Linear map",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "The matrix acts on real column vectors by left multiplication."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "(x,y)\\mapsto(x+2y,y)"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "It maps the point x, y to x plus twice y, y.",
+            "de": "Sie bildet den Punkt x, y auf x plus zweimal y, y ab."
+          },
+          "difference": "Describes the action as a horizontal shear.",
+          "id": "S04-C02"
+        },
+        {
+          "label": "Transpose confusion",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\begin{pmatrix}1&0\\\\2&1\\end{pmatrix}"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "The second row is two, one.",
+            "de": "Die zweite Zeile lautet zwei, eins."
+          },
+          "difference": "Transposes an off-diagonal entry.",
+          "id": "S04-C03"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Piecewise function: branch conditions",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "f(x)=\\begin{cases}x^2&x<0\\\\x&x\\ge0\\end{cases}",
+        "conditions_latex": [
+          "x\\in\\mathbb R"
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas S05",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Structure and scope",
+      "ambiguity_axes": [
+        "spatial-grouping",
+        "reading-goal"
+      ],
+      "visible_or_established": "Two expressions are aligned with disjoint conditions covering real x.",
+      "ambiguity": "Narration must bind each expression to its condition, including equality at zero.",
+      "author_question": "Should the reader reconstruct the function or understand its behaviour?",
+      "candidates": [
+        {
+          "label": "Branch reading",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves both branch formulas and conditions."
+          },
+          "transcript": {
+            "en": "For real x, if x is negative, f of x equals x squared. Otherwise f of x equals x, including at zero.",
+            "de": "Für reelle x gilt: Ist x negativ, so ist f von x gleich x zum Quadrat. Andernfalls ist f von x gleich x, auch bei Null."
+          },
+          "difference": "Preserves both branch formulas and conditions.",
+          "id": "S05-C01"
+        },
+        {
+          "label": "Behaviour at zero",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Describe how the function joins at zero."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "\\lim_{x\\to0}f(x)=f(0)=0"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "The two branches meet at zero; the function is continuous there.",
+            "de": "Die beiden Zweige treffen sich bei Null; die Funktion ist dort stetig."
+          },
+          "difference": "Both one-sided limits and the value equal zero.",
+          "id": "S05-C02"
+        },
+        {
+          "label": "Reversed condition",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "f(x)=\\begin{cases}x&x<0\\\\x^2&x\\ge0\\end{cases}"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "Square x for positive x and leave negative x unchanged.",
+            "de": "Quadriere x für positives x und lass negatives x unverändert."
+          },
+          "difference": "Switches the two domains.",
+          "id": "S05-C03"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Exponent nesting and sign",
+      "visual": "formula-extra",
+      "source": {
+        "kind": "formula",
+        "notation": "latex",
+        "latex": "-2^{3^2}",
+        "conditions_latex": []
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas S06",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Structure and scope",
+      "ambiguity_axes": [
+        "spatial-grouping",
+        "reading-goal"
+      ],
+      "visible_or_established": "A minus precedes 2; 3 has superscript 2 and is itself the exponent of 2.",
+      "ambiguity": "Linear text can lose the nested exponent or absorb the leading minus into the base.",
+      "author_question": "Which grouping must a listener recover?",
+      "candidates": [
+        {
+          "label": "Grouped reading",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "-(2^{(3^2)})"
+            ],
+            "relation": "relationships"
+          },
+          "transcript": {
+            "en": "Negate two raised to the power whose value is three squared.",
+            "de": "Negiere zwei hoch den Exponenten, dessen Wert drei zum Quadrat ist."
+          },
+          "difference": "The exponent is 3 squared; the minus is outside.",
+          "id": "S06-C01"
+        },
+        {
+          "label": "Evaluate",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Compute the number in precedence order."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "-512"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Three squared is nine, so the expression is minus five hundred and twelve.",
+            "de": "Drei zum Quadrat ergibt neun, also ist der Ausdruck minus fünfhundertzwölf."
+          },
+          "difference": "Conveys the equivalent value.",
+          "id": "S06-C02"
+        },
+        {
+          "label": "Left-associated powers",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "-(2^3)^2"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "Take two cubed, square it, then negate.",
+            "de": "Bilde zwei hoch drei, quadriere das Ergebnis und negiere es."
+          },
+          "difference": "Changes exponent nesting and value.",
+          "id": "S06-C03"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "title": "Venn regions: overlap and exclusion",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "venn-diagram",
+        "elements": [
+          {
+            "kind": "rectangle",
+            "position": [
+              140,
+              12
+            ],
+            "size": [
+              320,
+              208
+            ],
+            "style": "ink",
+            "filled": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              440,
+              32
+            ],
+            "text": "U",
+            "style": "ink"
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              250,
+              115
+            ],
+            "radii": [
+              88,
+              74
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              350,
+              115
+            ],
+            "radii": [
+              88,
+              74
+            ],
+            "style": "blue",
+            "filled": true
+          },
+          {
+            "kind": "label",
+            "position": [
+              199,
+              78
+            ],
+            "text": "A",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              400,
+              78
+            ],
+            "text": "B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              238,
+              122
+            ],
+            "text": "1",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              300,
+              122
+            ],
+            "text": "2",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              361,
+              122
+            ],
+            "text": "3",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              405,
+              200
+            ],
+            "text": "4",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G05",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "Two overlapping sets A and B lie in U; region labels 1, 2, 3 and 4 are placed in the four distinct regions.",
+      "ambiguity": "A region index can refer to set operations or to an element/class/count when a legend defines it.",
+      "author_question": "Which region or set relationship should the narration highlight?",
+      "candidates": [
+        {
+          "label": "Region location",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Reconstructs the label-to-region mapping."
+          },
+          "transcript": {
+            "en": "Region one is only in A, two is in both, three is only in B, and four is outside both.",
+            "de": "Region eins liegt nur in A, zwei in beiden, drei nur in B und vier ausserhalb beider Mengen."
+          },
+          "difference": "Reconstructs the label-to-region mapping.",
+          "id": "G05-C01"
+        },
+        {
+          "label": "Intersection",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Identify the common part."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\cap B"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Region two represents the intersection of A and B.",
+            "de": "Region zwei stellt den Durchschnitt von A und B dar."
+          },
+          "difference": "Focuses on membership in both sets.",
+          "id": "G05-C02"
+        },
+        {
+          "label": "Exclusive union",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Describe the parts belonging to exactly one set."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "(A\\setminus B)\\cup(B\\setminus A)"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Regions one and three together represent the symmetric difference of A and B.",
+            "de": "Die Regionen eins und drei zusammen stellen die symmetrische Differenz von A und B dar."
+          },
+          "difference": "Combines exclusive regions.",
+          "id": "G05-C03"
+        },
+        {
+          "label": "Overlap as union",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "A\\cup B"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "Region two is the union of A and B.",
+            "de": "Region zwei ist die Vereinigung von A und B."
+          },
+          "difference": "Drops both exclusive regions.",
+          "id": "G05-C04"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "title": "Number line: included and excluded boundaries",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "number-line",
+        "elements": [
+          {
+            "kind": "segment",
+            "start": [
+              70,
+              120
+            ],
+            "end": [
+              530,
+              120
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              163,
+              120
+            ],
+            "end": [
+              437,
+              120
+            ],
+            "style": "teal",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              163,
+              110
+            ],
+            "end": [
+              163,
+              130
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              254.333,
+              110
+            ],
+            "end": [
+              254.333,
+              130
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              437,
+              110
+            ],
+            "end": [
+              437,
+              130
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              163,
+              120
+            ],
+            "radii": [
+              7,
+              7
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              437,
+              120
+            ],
+            "radii": [
+              7,
+              7
+            ],
+            "style": "teal",
+            "filled": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              163,
+              153
+            ],
+            "text": "−1",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              254.333,
+              153
+            ],
+            "text": "0",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              437,
+              153
+            ],
+            "text": "2",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              300,
+              87
+            ],
+            "text": "Highlighted interval",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G06",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "notation-convention",
+        "logical-strength"
+      ],
+      "visible_or_established": "A highlighted segment runs from −1 to 2 with a filled left marker and hollow right marker. Numeric labels are explicit.",
+      "ambiguity": "The endpoint convention determines inclusion; a spoken reading can omit the distinction.",
+      "author_question": "Should the transcript express the interval or the equivalent inequalities?",
+      "candidates": [
+        {
+          "label": "Interval notation",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Filled markers mean included endpoints; hollow markers mean excluded endpoints."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "[-1,2)"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The interval from minus one inclusive to two exclusive.",
+            "de": "Das Intervall von minus eins einschliesslich bis zwei ausschliesslich."
+          },
+          "difference": "Preserves both endpoint conditions.",
+          "id": "G06-C01"
+        },
+        {
+          "label": "Inequality",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Filled markers mean included endpoints; hollow markers mean excluded endpoints."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "-1\\le x<2"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "All real x with minus one less than or equal to x and x strictly less than two.",
+            "de": "Alle reellen x mit minus eins kleiner oder gleich x und x echt kleiner als zwei."
+          },
+          "difference": "Equivalent inequality description.",
+          "id": "G06-C02"
+        },
+        {
+          "label": "Both endpoints closed",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "[-1,2]"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "All numbers from minus one to two inclusive.",
+            "de": "Alle Zahlen von minus eins bis zwei einschliesslich."
+          },
+          "difference": "Incorrectly includes two.",
+          "id": "G06-C03"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "title": "Mapping diagram: function properties",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "mapping-diagram",
+        "elements": [
+          {
+            "kind": "ellipse",
+            "center": [
+              155,
+              120
+            ],
+            "radii": [
+              75,
+              90
+            ],
+            "style": "teal",
+            "filled": false
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              445,
+              120
+            ],
+            "radii": [
+              75,
+              90
+            ],
+            "style": "blue",
+            "filled": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              155,
+              45
+            ],
+            "text": "X",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              445,
+              45
+            ],
+            "text": "Y",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              155,
+              82
+            ],
+            "text": "a",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              155,
+              130
+            ],
+            "text": "b",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              155,
+              178
+            ],
+            "text": "c",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              445,
+              82
+            ],
+            "text": "1",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              445,
+              130
+            ],
+            "text": "2",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              445,
+              178
+            ],
+            "text": "3",
+            "style": "ink"
+          },
+          {
+            "kind": "segment",
+            "start": [
+              175,
+              82
+            ],
+            "end": [
+              425,
+              82
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              175,
+              130
+            ],
+            "end": [
+              425,
+              82
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              175,
+              178
+            ],
+            "end": [
+              425,
+              178
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G07",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "X has a, b, c and Y has 1, 2, 3. Each source node has one outgoing arrow; a and b share target 1.",
+      "ambiguity": "With arrows representing function values, the picture establishes injectivity and surjectivity properties.",
+      "author_question": "Should we narrate every assignment or characterize the map?",
+      "candidates": [
+        {
+          "label": "Assignments",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Reconstructs the displayed arrows."
+          },
+          "transcript": {
+            "en": "An arrow runs from a to one, from b to one, and from c to three.",
+            "de": "Je ein Pfeil führt von a nach eins, von b nach eins und von c nach drei."
+          },
+          "difference": "Reconstructs the displayed arrows.",
+          "id": "G07-C01"
+        },
+        {
+          "label": "Noninjective",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Arrows represent a function from exactly the listed X to the listed Y."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Uses distinct preimages of one."
+          },
+          "transcript": {
+            "en": "The function is not injective, because a and b have the same image.",
+            "de": "Die Funktion ist nicht injektiv, weil a und b dasselbe Bild haben."
+          },
+          "difference": "Uses distinct preimages of one.",
+          "id": "G07-C02"
+        },
+        {
+          "label": "Nonsurjective",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Arrows represent a function from exactly the listed X to the listed Y."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Uses the unused target."
+          },
+          "transcript": {
+            "en": "The function is not surjective, because two has no preimage.",
+            "de": "Die Funktion ist nicht surjektiv, weil zwei kein Urbild hat."
+          },
+          "difference": "Uses the unused target.",
+          "id": "G07-C03"
+        },
+        {
+          "label": "Bijection",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Both injectivity and surjectivity fail."
+          },
+          "transcript": {
+            "en": "The function is bijective.",
+            "de": "Die Funktion ist bijektiv."
+          },
+          "difference": "Both injectivity and surjectivity fail.",
+          "id": "G07-C04"
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "title": "Hasse diagram: order or physical links?",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "order-diagram",
+        "elements": [
+          {
+            "kind": "segment",
+            "start": [
+              300,
+              188
+            ],
+            "end": [
+              195,
+              120
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              300,
+              188
+            ],
+            "end": [
+              405,
+              120
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              195,
+              120
+            ],
+            "end": [
+              300,
+              52
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              405,
+              120
+            ],
+            "end": [
+              300,
+              52
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              300,
+              188
+            ],
+            "radii": [
+              17,
+              17
+            ],
+            "style": "teal",
+            "filled": false
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              195,
+              120
+            ],
+            "radii": [
+              17,
+              17
+            ],
+            "style": "teal",
+            "filled": false
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              405,
+              120
+            ],
+            "radii": [
+              17,
+              17
+            ],
+            "style": "teal",
+            "filled": false
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              300,
+              52
+            ],
+            "radii": [
+              17,
+              17
+            ],
+            "style": "teal",
+            "filled": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              300,
+              193
+            ],
+            "text": "0",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              195,
+              125
+            ],
+            "text": "a",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              405,
+              125
+            ],
+            "text": "b",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              300,
+              57
+            ],
+            "text": "1",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G08",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "edge-semantics",
+        "topology"
+      ],
+      "visible_or_established": "Four vertices form a diamond; lower and upper vertices are linked through a and b. No direct edge joins a and b.",
+      "ambiguity": "If upward edges are cover relations, transitive order is implied. Ordinary undirected graph edges do not assert that order.",
+      "author_question": "Is this a cover diagram or a connectivity diagram?",
+      "candidates": [
+        {
+          "label": "Partial order",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "This is a Hasse diagram; upward means greater."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "0<a<1,\\quad 0<b<1"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Zero is below a and b, which are both below one. a and b are incomparable.",
+            "de": "Null liegt unter a und b; beide liegen unter eins. a und b sind unvergleichbar."
+          },
+          "difference": "Derives transitive order and incomparability.",
+          "id": "G08-C01"
+        },
+        {
+          "label": "Connectivity",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "This is an undirected graph; lines mean adjacency only."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Describes adjacency without order."
+          },
+          "transcript": {
+            "en": "Four vertices form a cycle of length four.",
+            "de": "Vier Knoten bilden einen Zyklus der Länge vier."
+          },
+          "difference": "Describes adjacency without order.",
+          "id": "G08-C02"
+        },
+        {
+          "label": "Unresolved",
+          "condition": {
+            "kind": "missing-context",
+            "description": "No disambiguating convention or legend is supplied."
+          },
+          "status": "unresolved",
+          "symbolic_interpretation": {
+            "kind": "underdetermined",
+            "reason": "Does not infer a partial order from geometry alone."
+          },
+          "transcript": {
+            "en": "The four vertices form a diamond; the meaning of vertical position and edges is unknown.",
+            "de": "Die vier Knoten bilden eine Raute; die Bedeutung der Höhe und der Kanten ist unklar."
+          },
+          "difference": "Does not infer a partial order from geometry alone.",
+          "id": "G08-C03"
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "title": "Probability tree: conditional versus joint",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "probability-tree",
+        "elements": [
+          {
+            "kind": "label",
+            "position": [
+              90,
+              120
+            ],
+            "text": "Start",
+            "style": "ink"
+          },
+          {
+            "kind": "segment",
+            "start": [
+              120,
+              114
+            ],
+            "end": [
+              258,
+              58
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              120,
+              126
+            ],
+            "end": [
+              258,
+              182
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              180,
+              68
+            ],
+            "text": "0.6",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              180,
+              175
+            ],
+            "text": "0.4",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              280,
+              58
+            ],
+            "text": "A",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              280,
+              182
+            ],
+            "text": "¬A",
+            "style": "ink"
+          },
+          {
+            "kind": "segment",
+            "start": [
+              302,
+              55
+            ],
+            "end": [
+              465,
+              27
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              302,
+              61
+            ],
+            "end": [
+              465,
+              89
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              302,
+              179
+            ],
+            "end": [
+              465,
+              151
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              302,
+              185
+            ],
+            "end": [
+              465,
+              213
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              380,
+              27
+            ],
+            "text": "0.8",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              380,
+              99
+            ],
+            "text": "0.2",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              380,
+              149
+            ],
+            "text": "0.3",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              380,
+              218
+            ],
+            "text": "0.7",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              488,
+              27
+            ],
+            "text": "B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              488,
+              89
+            ],
+            "text": "¬B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              488,
+              151
+            ],
+            "text": "B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              488,
+              213
+            ],
+            "text": "¬B",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G09",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "edge-semantics",
+        "proof-dependency",
+        "reading-goal"
+      ],
+      "visible_or_established": "Two successive branch levels split A versus not A, then B versus not B. Each pair of outgoing labels sums to one.",
+      "ambiguity": "Under conditional probability semantics, a complete path probability is a product; marginal probabilities combine paths.",
+      "author_question": "Is the goal to follow one event path or calculate a marginal?",
+      "candidates": [
+        {
+          "label": "Conditional probability",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Edges show conditional probabilities given the path so far."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "P(B\\mid A)=0.8"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "Given A, B has probability zero point eight.",
+            "de": "Unter der Bedingung A hat B die Wahrscheinlichkeit null Komma acht."
+          },
+          "difference": "Reads the conditional at the second level.",
+          "id": "G09-C01"
+        },
+        {
+          "label": "Joint probability",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Edges show conditional probabilities given the path so far."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "P(A\\cap B)=0.48"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The probability of A and B together is zero point six times zero point eight, or zero point four eight.",
+            "de": "Die Wahrscheinlichkeit von A und B zusammen beträgt null Komma sechs mal null Komma acht, also null Komma vier acht."
+          },
+          "difference": "Multiplies along one path.",
+          "id": "G09-C02"
+        },
+        {
+          "label": "Marginal probability",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "Edges show conditional probabilities given the path so far."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "P(B)=0.6\\cdot0.8+0.4\\cdot0.3=0.6"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "B occurs on two paths, with total probability zero point six.",
+            "de": "B tritt auf zwei Pfaden auf, mit einer Gesamtwahrscheinlichkeit von null Komma sechs."
+          },
+          "difference": "Adds the two disjoint path products.",
+          "id": "G09-C03"
+        },
+        {
+          "label": "Read conditional as joint",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "P(A\\cap B)=0.8"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "The probability of A and B together is zero point eight.",
+            "de": "Die Wahrscheinlichkeit von A und B zusammen beträgt null Komma acht."
+          },
+          "difference": "Confuses a conditional with a joint probability.",
+          "id": "G09-C04"
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "title": "Scatter plot: association and causal claims",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "scatter-plot",
+        "elements": [
+          {
+            "kind": "segment",
+            "start": [
+              100,
+              210
+            ],
+            "end": [
+              510,
+              210
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              100,
+              210
+            ],
+            "end": [
+              100,
+              22
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              520,
+              211
+            ],
+            "text": "x",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              100,
+              16
+            ],
+            "text": "y",
+            "style": "ink"
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              138,
+              186
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              175,
+              168
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              220,
+              169
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              245,
+              135
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              290,
+              140
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              325,
+              108
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              365,
+              115
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              410,
+              72
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              455,
+              59
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "ellipse",
+            "center": [
+              480,
+              76
+            ],
+            "radii": [
+              5,
+              5
+            ],
+            "style": "teal",
+            "filled": true
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G10",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "source-loss",
+        "reading-goal"
+      ],
+      "visible_or_established": "Ten points generally rise from lower left to upper right. Axes have labels but no numeric scale or units.",
+      "ambiguity": "A qualitative association is visible; slope magnitude, statistical significance and causality are not established.",
+      "author_question": "Does narration describe the pattern or a quantitatively supported analysis?",
+      "candidates": [
+        {
+          "label": "Visual pattern",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Describes the observable arrangement without numerical claims."
+          },
+          "transcript": {
+            "en": "Ten points form an upward trend with some scatter.",
+            "de": "Zehn Punkte bilden einen aufwärts gerichteten Trend mit etwas Streuung."
+          },
+          "difference": "Describes the observable arrangement without numerical claims.",
+          "id": "G10-C01"
+        },
+        {
+          "label": "Association",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Describe the qualitative relation."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Describes positive association without a causal claim."
+          },
+          "transcript": {
+            "en": "Larger observed x values tend to have larger observed y values.",
+            "de": "Grössere beobachtete x-Werte gehen tendenziell mit grösseren beobachteten y-Werten einher."
+          },
+          "difference": "Describes positive association without a causal claim.",
+          "id": "G10-C02"
+        },
+        {
+          "label": "Causal conclusion",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "A scatter plot alone does not identify a causal effect."
+          },
+          "transcript": {
+            "en": "Increasing x causes y to increase.",
+            "de": "Eine Erhöhung von x bewirkt eine Erhöhung von y."
+          },
+          "difference": "A scatter plot alone does not identify a causal effect.",
+          "id": "G10-C03"
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "title": "Vector parallelogram: addition or displacement?",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "vector-diagram",
+        "elements": [
+          {
+            "kind": "segment",
+            "start": [
+              150,
+              190
+            ],
+            "end": [
+              350,
+              190
+            ],
+            "style": "teal",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              150,
+              190
+            ],
+            "end": [
+              235,
+              63
+            ],
+            "style": "blue",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              350,
+              190
+            ],
+            "end": [
+              435,
+              63
+            ],
+            "style": "blue",
+            "arrow": false,
+            "dashed": true
+          },
+          {
+            "kind": "segment",
+            "start": [
+              235,
+              63
+            ],
+            "end": [
+              435,
+              63
+            ],
+            "style": "teal",
+            "arrow": false,
+            "dashed": true
+          },
+          {
+            "kind": "segment",
+            "start": [
+              150,
+              190
+            ],
+            "end": [
+              435,
+              63
+            ],
+            "style": "rose",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              250,
+              208
+            ],
+            "text": "u",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              177,
+              108
+            ],
+            "text": "v",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              324,
+              104
+            ],
+            "text": "w",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              132,
+              205
+            ],
+            "text": "O",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G11",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "Two arrows u and v share an origin. Dashed translated sides complete a parallelogram; w points to its opposite corner.",
+      "ambiguity": "The arrow meanings and the goal determine whether to describe geometric construction, vector equation or a physical example.",
+      "author_question": "Is the intended message vector addition or a specific application?",
+      "candidates": [
+        {
+          "label": "Construction",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Retains the graphical construction."
+          },
+          "transcript": {
+            "en": "u and v start at O; parallel translated sides form a parallelogram with diagonal w.",
+            "de": "u und v beginnen bei O; parallel verschobene Seiten bilden ein Parallelogramm mit der Diagonale w."
+          },
+          "difference": "Retains the graphical construction.",
+          "id": "G11-C01"
+        },
+        {
+          "label": "Vector addition",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "The arrows are free vectors in a real vector space."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "w=u+v"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The diagonal w is the sum of u and v.",
+            "de": "Die Diagonale w ist die Summe von u und v."
+          },
+          "difference": "Expresses the vector equation.",
+          "id": "G11-C02"
+        },
+        {
+          "label": "Difference",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "w=u-v"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "w equals u minus v.",
+            "de": "w ist gleich u minus v."
+          },
+          "difference": "Reverses the contribution of v.",
+          "id": "G11-C03"
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "title": "Right triangle: visual facts and theorem",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "geometry-diagram",
+        "elements": [
+          {
+            "kind": "polyline",
+            "points": [
+              [
+                160,
+                190
+              ],
+              [
+                160,
+                50
+              ],
+              [
+                440,
+                190
+              ]
+            ],
+            "style": "ink",
+            "closed": true,
+            "filled": false
+          },
+          {
+            "kind": "polyline",
+            "points": [
+              [
+                160,
+                169
+              ],
+              [
+                181,
+                169
+              ],
+              [
+                181,
+                190
+              ]
+            ],
+            "style": "ink",
+            "closed": false,
+            "filled": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              148,
+              205
+            ],
+            "text": "A",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              145,
+              38
+            ],
+            "text": "B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              455,
+              204
+            ],
+            "text": "C",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              137,
+              120
+            ],
+            "text": "b",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              300,
+              211
+            ],
+            "text": "a",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              316,
+              105
+            ],
+            "text": "c",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G12",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "The triangle has a right-angle marker at A, leg labels a and b, and hypotenuse label c.",
+      "ambiguity": "The drawing supports a Pythagorean relation under Euclidean metric conventions; it does not establish numerical lengths.",
+      "author_question": "Is this a diagram to reconstruct or a cue for a theorem?",
+      "candidates": [
+        {
+          "label": "Geometry",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Identifies the marked angle and side roles."
+          },
+          "transcript": {
+            "en": "Triangle A B C is right-angled at A. Its legs are a and b, and its hypotenuse is c.",
+            "de": "Das Dreieck A B C ist rechtwinklig bei A. Seine Katheten sind a und b, seine Hypotenuse ist c."
+          },
+          "difference": "Identifies the marked angle and side roles.",
+          "id": "G12-C01"
+        },
+        {
+          "label": "Pythagoras",
+          "condition": {
+            "kind": "preceding-context",
+            "description": "The triangle is Euclidean and a, b, c denote positive side lengths."
+          },
+          "status": "context-supported",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "a^2+b^2=c^2"
+            ],
+            "relation": "meaning"
+          },
+          "transcript": {
+            "en": "The squares of the two leg lengths add to the square of the hypotenuse length.",
+            "de": "Die Quadrate der beiden Kathetenlängen ergeben zusammen das Quadrat der Hypotenusenlänge."
+          },
+          "difference": "Infers a theorem under the metric assumptions.",
+          "id": "G12-C02"
+        },
+        {
+          "label": "Measure from sketch",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "a=2b"
+            ],
+            "relation": "distorted-claim"
+          },
+          "transcript": {
+            "en": "The horizontal leg is exactly twice the vertical leg.",
+            "de": "Die waagrechte Kathete ist genau doppelt so lang wie die senkrechte Kathete."
+          },
+          "difference": "A schematic drawing supplies no exact length ratio.",
+          "id": "G12-C03"
+        }
+      ]
+    },
+    {
+      "id": "G13",
+      "title": "Contingency table: row versus column conditioning",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "table",
+        "elements": [
+          {
+            "kind": "segment",
+            "start": [
+              110,
+              40
+            ],
+            "end": [
+              490,
+              40
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              110,
+              84
+            ],
+            "end": [
+              490,
+              84
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              110,
+              128
+            ],
+            "end": [
+              490,
+              128
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              110,
+              172
+            ],
+            "end": [
+              490,
+              172
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              110,
+              216
+            ],
+            "end": [
+              490,
+              216
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              110,
+              40
+            ],
+            "end": [
+              110,
+              216
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              205,
+              40
+            ],
+            "end": [
+              205,
+              216
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              300,
+              40
+            ],
+            "end": [
+              300,
+              216
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              395,
+              40
+            ],
+            "end": [
+              395,
+              216
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              490,
+              40
+            ],
+            "end": [
+              490,
+              216
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              157,
+              64
+            ],
+            "text": "Group",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              252,
+              64
+            ],
+            "text": "Pass",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              347,
+              64
+            ],
+            "text": "Fail",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              442,
+              64
+            ],
+            "text": "Total",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              157,
+              108
+            ],
+            "text": "A",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              252,
+              108
+            ],
+            "text": "12",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              347,
+              108
+            ],
+            "text": "8",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              442,
+              108
+            ],
+            "text": "20",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              157,
+              152
+            ],
+            "text": "B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              252,
+              152
+            ],
+            "text": "18",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              347,
+              152
+            ],
+            "text": "2",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              442,
+              152
+            ],
+            "text": "20",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              157,
+              196
+            ],
+            "text": "Total",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              252,
+              196
+            ],
+            "text": "30",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              347,
+              196
+            ],
+            "text": "10",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              442,
+              196
+            ],
+            "text": "40",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G13",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "A two-by-two table has row and column labels and margins. A has 12 passes of 20; B has 18 of 20.",
+      "ambiguity": "The same cell can support several percentages, depending on the denominator.",
+      "author_question": "Which conditioning event or comparison is of interest?",
+      "candidates": [
+        {
+          "label": "Cell and margins",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Reconstructs the four interior counts."
+          },
+          "transcript": {
+            "en": "Group A has twelve passes and eight failures; group B has eighteen passes and two failures.",
+            "de": "Gruppe A hat zwölf bestandene und acht nicht bestandene Fälle; Gruppe B hat achtzehn bestandene und zwei nicht bestandene Fälle."
+          },
+          "difference": "Reconstructs the four interior counts.",
+          "id": "G13-C01"
+        },
+        {
+          "label": "Pass rate in A",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Compare pass rates by group."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "12/20=0.6,\\quad18/20=0.9"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Sixty percent of group A passed, compared with ninety percent of group B.",
+            "de": "Sechzig Prozent der Gruppe A haben bestanden, gegenüber neunzig Prozent der Gruppe B."
+          },
+          "difference": "Uses each row total as denominator.",
+          "id": "G13-C02"
+        },
+        {
+          "label": "Group composition",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Determine the group among people who passed."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "12/30=0.4"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "Forty percent of those who passed belong to group A.",
+            "de": "Vierzig Prozent derjenigen, die bestanden haben, gehören zur Gruppe A."
+          },
+          "difference": "Uses the pass-column total as denominator.",
+          "id": "G13-C03"
+        },
+        {
+          "label": "Wrong denominator",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Confuses P(A given pass) with P(pass given A)."
+          },
+          "transcript": {
+            "en": "Forty percent of group A passed.",
+            "de": "Vierzig Prozent der Gruppe A haben bestanden."
+          },
+          "difference": "Confuses P(A given pass) with P(pass given A).",
+          "id": "G13-C04"
+        }
+      ]
+    },
+    {
+      "id": "G14",
+      "title": "Bar chart: scale and comparison",
+      "visual": "schematic",
+      "source": {
+        "kind": "schematic",
+        "diagram_type": "bar-chart",
+        "elements": [
+          {
+            "kind": "segment",
+            "start": [
+              120,
+              200
+            ],
+            "end": [
+              505,
+              200
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              120,
+              200
+            ],
+            "end": [
+              120,
+              25
+            ],
+            "style": "ink",
+            "arrow": true,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              112,
+              200
+            ],
+            "end": [
+              120,
+              200
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              112,
+              160
+            ],
+            "end": [
+              120,
+              160
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              112,
+              120
+            ],
+            "end": [
+              120,
+              120
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              112,
+              80
+            ],
+            "end": [
+              120,
+              80
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "segment",
+            "start": [
+              112,
+              40
+            ],
+            "end": [
+              120,
+              40
+            ],
+            "style": "ink",
+            "arrow": false,
+            "dashed": false
+          },
+          {
+            "kind": "label",
+            "position": [
+              95,
+              204
+            ],
+            "text": "0",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              95,
+              164
+            ],
+            "text": "2",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              95,
+              124
+            ],
+            "text": "4",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              95,
+              84
+            ],
+            "text": "6",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              95,
+              44
+            ],
+            "text": "8",
+            "style": "ink"
+          },
+          {
+            "kind": "rectangle",
+            "position": [
+              180,
+              120
+            ],
+            "size": [
+              75,
+              80
+            ],
+            "style": "teal",
+            "filled": true
+          },
+          {
+            "kind": "rectangle",
+            "position": [
+              330,
+              40
+            ],
+            "size": [
+              75,
+              160
+            ],
+            "style": "blue",
+            "filled": true
+          },
+          {
+            "kind": "label",
+            "position": [
+              218,
+              219
+            ],
+            "text": "A",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              368,
+              219
+            ],
+            "text": "B",
+            "style": "ink"
+          },
+          {
+            "kind": "label",
+            "position": [
+              65,
+              25
+            ],
+            "text": "Count",
+            "style": "ink"
+          }
+        ]
+      },
+      "origin": {
+        "kind": "original-authored",
+        "locator": "M02 atlas G14",
+        "description": "Original development example. AI author: Codex (OpenAI)."
+      },
+      "ambiguity_kind": "Visual structure and meaning",
+      "ambiguity_axes": [
+        "communicative-focus",
+        "reading-goal"
+      ],
+      "visible_or_established": "A zero-based numeric axis and two bars report counts 4 and 8.",
+      "ambiguity": "Two valid comparison focuses are additive difference and multiplicative ratio.",
+      "author_question": "Does the user need absolute counts, a difference, or a ratio?",
+      "candidates": [
+        {
+          "label": "Values",
+          "condition": {
+            "kind": "full-structure",
+            "description": "Reconstruct the visible structure and explicit labels."
+          },
+          "status": "source-supported",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "Preserves the original scale and counts."
+          },
+          "transcript": {
+            "en": "A has count four and B has count eight.",
+            "de": "A hat die Anzahl vier und B die Anzahl acht."
+          },
+          "difference": "Preserves the original scale and counts.",
+          "id": "G14-C01"
+        },
+        {
+          "label": "Difference",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Compare absolute counts."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "8-4=4"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "B has four more than A.",
+            "de": "B hat vier mehr als A."
+          },
+          "difference": "Uses the additive difference.",
+          "id": "G14-C02"
+        },
+        {
+          "label": "Ratio",
+          "condition": {
+            "kind": "reading-goal",
+            "description": "Compare relative counts."
+          },
+          "status": "supported-inference",
+          "symbolic_interpretation": {
+            "kind": "latex",
+            "expressions": [
+              "8/4=2"
+            ],
+            "relation": "equivalent-claim"
+          },
+          "transcript": {
+            "en": "B has twice the count of A.",
+            "de": "B hat die doppelte Anzahl von A."
+          },
+          "difference": "Uses the multiplicative ratio.",
+          "id": "G14-C03"
+        },
+        {
+          "label": "Percentage points",
+          "condition": {
+            "kind": "negative-control",
+            "description": "Deliberate interpretation error."
+          },
+          "status": "distorted",
+          "symbolic_interpretation": {
+            "kind": "descriptive-focus",
+            "reason": "The units are counts, not percentages."
+          },
+          "transcript": {
+            "en": "B exceeds A by four percentage points.",
+            "de": "B übertrifft A um vier Prozentpunkte."
+          },
+          "difference": "The units are counts, not percentages.",
+          "id": "G14-C04"
         }
       ]
     }

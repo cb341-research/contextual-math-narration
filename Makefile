@@ -38,7 +38,7 @@ milestone-video: milestone
 	$(PYTHON) scripts/milestone-video.py
 m02-examples:
 	$(PYTHON) scripts/m02-examples.py
-	$(TYPST) compile --root . --creation-timestamp 1798329600 milestones/02-math-to-text/examples/examples.typ milestones/02-math-to-text/examples/examples.pdf
+	$(TYPST) compile --root . --creation-timestamp 1798502400 milestones/02-math-to-text/examples/examples.typ milestones/02-math-to-text/examples/examples.pdf
 check:
 	$(PYTHON) scripts/check.py
 	node --check demos/demo.js

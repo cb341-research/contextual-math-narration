@@ -68,7 +68,7 @@ M01's corpus and reproductions are the development evidence. The [M02 protocol](
 
 The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
 
-Start with the [mathematical interpretation atlas](examples/README.md). It contains 11 example families and 38 bilingual candidate contrasts, including the two user-supplied diagrams. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus. It is a development resource for the three investigations.
+Start with the [mathematical interpretation atlas](examples/README.md). It contains 35 example families and 121 bilingual candidate contrasts, including the two user-supplied diagrams. It explicitly distinguishes notation ambiguity, recoverable structure, and possible communicative focus across symbols, formulas, graphs, geometry, tables and other visual representations. It is a development resource for the three investigations.
 
 ## Exit criteria
 

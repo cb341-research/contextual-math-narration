@@ -6,6 +6,7 @@ data in examples.json. User-provided screenshots are preserved as supplied.
 """
 import json
 import math
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "milestones/02-math-to-text/examples"
@@ -70,7 +71,52 @@ def plot(spec):
     return "\n".join(items)
 
 
+def schematic(spec):
+    """Render the explicitly authored visual primitives in their paint order."""
+    colors = {"ink": "#132d3a", "teal": "#176d70", "blue": "#385e96", "rose": "#a43d50"}
+    items = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240">',
+             '<rect width="600" height="240" fill="white"/>', '<defs>']
+    for style, color in colors.items():
+        items.append(f'<marker id="arrow-{style}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="{color}"/></marker>')
+    items.append('</defs>')
+    for element in spec["elements"]:
+        kind = element["kind"]
+        style = element["style"]
+        color = colors[style]
+        stroke = f'stroke="{color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"'
+        if kind == "segment":
+            x1, y1 = element["start"]
+            x2, y2 = element["end"]
+            marker = f' marker-end="url(#arrow-{style})"' if element["arrow"] else ''
+            dash = ' stroke-dasharray="7 5"' if element["dashed"] else ''
+            items.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" {stroke}{marker}{dash}/>')
+        elif kind == "label":
+            x, y = element["position"]
+            items.append(f'<text x="{x}" y="{y}" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="{color}">{escape(element["text"])}</text>')
+        elif kind == "ellipse":
+            x, y = element["center"]
+            rx, ry = element["radii"]
+            fill = color if element["filled"] else 'white'
+            opacity = 0.18 if element["filled"] and max(rx, ry) > 10 else 1
+            items.append(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" {stroke} fill="{fill}" fill-opacity="{opacity}"/>')
+        elif kind == "rectangle":
+            x, y = element["position"]
+            width, height = element["size"]
+            fill = color if element["filled"] else 'none'
+            items.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" {stroke} fill="{fill}" fill-opacity="0.28"/>')
+        elif kind == "polyline":
+            points = ' '.join(f'{x},{y}' for x, y in element["points"])
+            tag = 'polygon' if element["closed"] else 'polyline'
+            fill = color if element["filled"] else 'none'
+            items.append(f'<{tag} points="{points}" {stroke} fill="{fill}" fill-opacity="0.18"/>')
+    items.append('<text x="590" y="235" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#526875">AI-authored figure · Codex (OpenAI)</text></svg>')
+    return '\n'.join(items)
+
+
 FIGURES.mkdir(parents=True, exist_ok=True)
 (FIGURES / "diamond.svg").write_text(diamond(CASES["G02"]["source"]) + "\n")
 (FIGURES / "square-plot.svg").write_text(plot(CASES["G03"]["source"]) + "\n")
-print("Generated two original figures from the atlas data.")
+schematics = [case for case in CASES.values() if case["source"]["kind"] == "schematic"]
+for case in schematics:
+    (FIGURES / f'{case["id"].lower()}.svg').write_text(schematic(case["source"]) + "\n")
+print(f"Generated {2 + len(schematics)} original figures from the atlas data.")

@@ -25,6 +25,22 @@
 #let source-box(body) = block(width: 100%, fill: rgb("#f4f6f7"), radius: 3pt, inset: 8pt, body)
 #let formula-body(body) = block(width: 100%, height: 72pt,
   align(center + horizon, text(size: 30pt, body)))
+#let extra-formulas = (
+  "A06": $a dot b$,
+  "A07": $[a,b]$,
+  "A08": $⟨a,b⟩$,
+  "A09": $log x$,
+  "A10": $n in NN$,
+  "A11": $Delta x$,
+  "A12": $norm(x)$,
+  "A13": $A B$,
+  "A14": $A^∗$,
+  "A15": $a ∼ b$,
+  "S03": $sum_(k=1)^n (u_(k+1)-u_k), quad n in ZZ, n >= 1$,
+  "S04": $mat(1, 2; 0, 1)$,
+  "S05": $f(x) = cases(x^2 & x < 0, x & x >= 0), quad x in RR$,
+  "S06": $-2^(3^2)$,
+)
 #let view-source(c) = source-box[
   #if c.visual == "inverse" {
     formula-body[$f^(-1)(y)$]
@@ -64,6 +80,10 @@
     align(center, text(size: 11pt, weight: "bold")[$y = x^2, quad -2 <= x <= 2$])
     v(3pt)
     align(center, image("figures/square-plot.svg", width: 100%, height: 139pt, fit: "contain"))
+  } else if c.visual == "formula-extra" {
+    formula-body(extra-formulas.at(c.id))
+  } else if c.visual == "schematic" {
+    align(center, image("figures/" + lower(c.id) + ".svg", width: 100%, height: 192pt, fit: "contain"))
   }
   #v(2pt)
   #small(c.origin.description)
