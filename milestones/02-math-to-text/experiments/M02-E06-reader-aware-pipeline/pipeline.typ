@@ -49,7 +49,7 @@
 #grid(
   columns: (1fr, 8mm, 1fr),
   align: top,
-  process("4. Generate an in-place reading", "LLM · low–medium · authored illustration", [Low for resolved expressions, medium for adaptation, high for proofs. Use surrounding prose to avoid repetitive definitions and improve continuity.]),
+  process("4. Generate an in-place reading", "LLM · low–medium · authored illustration", [Low for resolved expressions, medium for adaptation, high for proofs. Use surrounding prose for continuity. Generate only the replacement body.]),
   arrow,
   process("5. Automated verification gate", "TOOL · no model + LLM · high", [Tool validates quotes, scope, arithmetic and text. Separate model checks semantics and fit, then passes, retries or withholds. No manual gate.]),
 )
@@ -67,7 +67,7 @@
   align: top,
   stage("6a. Review exports: inline packet and diff", "TOOL · no model · executed", "diff", [Red minus marks the original formula. Green plus marks the selected spoken replacement.], h: 35mm),
   [],
-  stage("6b. Clean reading copy", "TOOL · no model · executed", "clean", [Box the selected verbalized formulas within continuous prose. Greek letters and operators become words.], h: 35mm),
+  stage("6b. Clean reading copy", "TOOL · no model · executed", "clean", [Tool inserts the source label, such as “Equation one.”, and boxes the replacement. Optional end cue.], h: 35mm),
 )
 #v(0.5mm)
 #text(size: 9pt)[Figure 1. Actual PDF crops. Tools executed selection, prefix extraction and fixture checks. Semantic runner preflight passes. No local model is installed, so the semantic examples are authored. Reasoning weights are proposed.]

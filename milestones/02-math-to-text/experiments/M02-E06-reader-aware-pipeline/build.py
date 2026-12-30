@@ -101,10 +101,53 @@ def pdf_text(path):
     return subprocess.check_output(["pdftotext", str(path), "-"], text=True)
 
 
+
+def spoken_reference_number(number):
+    """Say a printed integer reference. Longer identifiers can be read digit by digit."""
+    small = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+             "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
+             "seventeen", "eighteen", "nineteen")
+    tens = ("", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety")
+    assert isinstance(number, int) and number >= 0
+    if number < 20:
+        return small[number]
+    if number < 100:
+        quotient, remainder = divmod(number, 10)
+        return tens[quotient] + (" " + small[remainder] if remainder else "")
+    return " ".join(small[int(digit)] for digit in str(number))
+
+
+def reference_cues(kind, number, policy):
+    """Render a verified object label; this fixture locates numbered equations."""
+    assert kind in {"equation", "figure", "table", "formula"}
+    assert policy in {"none", "start", "start-end"}
+    if policy == "none":
+        return None, None
+    spoken_label = kind.capitalize()
+    if number is not None:
+        spoken_label += " " + spoken_reference_number(number)
+    return spoken_label + ".", "End " + kind + "." if policy == "start-end" else None
+
+
+def assemble_spoken(block, profile, text):
+    start, end = reference_cues("equation", block["equation_number"], profile["boundary_cues"])
+    return {
+        "cue_start": start,
+        "cue_end": end,
+        "spoken_text": " ".join(part for part in (start, text, end) if part),
+    }
+
+
+def add_cues(data):
+    profiles = {p["id"]: p for p in data["profiles"]}
+    for block in data["blocks"]:
+        for transcript in block["transcripts"]:
+            transcript.update(assemble_spoken(block, profiles[transcript["profile"]], transcript["text"]))
+
 def plain_text(data):
     body = ["The average and the difference", "AI author: Codex (OpenAI)."]
     for b in data["blocks"]:
-        body.extend([b["prose"], next(t["text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])])
+        body.extend([b["prose"], next(t["spoken_text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])])
     return "\n\n".join(body) + "\n"
 
 
@@ -154,6 +197,10 @@ def validate(data):
         assert {t["profile"] for t in b["transcripts"]} == set(profiles)
         assert len(b["transcripts"]) == len(profiles)
         for t in b["transcripts"]:
+            expected = assemble_spoken(b, profiles[t["profile"]], t["text"])
+            assert all(t[k] == value for k, value in expected.items()), (b["id"], t["profile"])
+            start, end = reference_cues("equation", b["equation_number"], "start-end")
+            assert not t["text"].startswith(start) and not t["text"].endswith(end)
             assert t["text"].isascii(), t
             assert not re.search(r"[0-9=+*/<>]", t["text"]), t
             if not profiles[t["profile"]]["allow_page_cues"]:
@@ -191,6 +238,7 @@ def prepare():
                 assert source_text.count(span["quote"]) == 1, span
                 span["start"] = source_text.index(span["quote"])
                 span["end"] = span["start"] + len(span["quote"])
+    add_cues(data)
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     (HERE / "clean.txt").write_text(plain_text(data))
     validate(data)
@@ -266,26 +314,29 @@ def check():
     for definition in ("the greek letter mu names", "the greek letter delta names"):
         assert normalized.lower().count(definition) == 1, definition
     for b in data["blocks"]:
-        t = next(t["text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])
+        t = next(t["spoken_text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])
         assert " ".join(t.split()) in normalized
     inline = pdf_text(HERE / "inline.pdf")
     for b in data["blocks"]:
         for t in b["transcripts"]:
-            assert " ".join(t["text"].split()) in " ".join(inline.split()), (b["id"], t["profile"])
+            assert " ".join(t["spoken_text"].split()) in " ".join(inline.split()), (b["id"], t["profile"])
     for label in ("Assumptions", "Other context", "Writer intention (LLM hypothesis)", "Reader parameters", "Editorial context", "Formula", "Transcript"):
         assert inline.count(label) >= 2, label
     diff = " ".join(pdf_text(HERE / "diff.pdf").split())
     assert diff.count("Original formula") == len(data["blocks"])
     assert diff.count("Replacement transcript") == len(data["blocks"])
     for b in data["blocks"]:
-        chosen = next(t["text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])
+        chosen = next(t["spoken_text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])
         assert " ".join(chosen.split()) in diff
         assert " ".join(b["prose"].split()) in diff
     pipeline = pdf_text(HERE / "pipeline.pdf")
     for label in ("TOOL", "LLM", "READER", "no model", "high", "low"):
         assert label in pipeline, label
     assert (HERE / "pipeline.pdf").read_bytes().startswith(b"%PDF-")
-    print("Validated two formula packets, preceding evidence, three profiles, six readings and clean text.")
+    assert reference_cues("figure", 1, "start") == ("Figure one.", None)
+    assert reference_cues("equation", 12, "start-end") == ("Equation twelve.", "End equation.")
+    assert reference_cues("equation", 1, "none") == (None, None)
+    print("Validated two formula packets, preceding evidence, six readings, source-label cues and clean text.")
 
 
 if __name__ == "__main__":

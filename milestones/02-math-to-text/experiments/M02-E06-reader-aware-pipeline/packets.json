@@ -1,6 +1,6 @@
 {
   "$schema": "packets.schema.json",
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "attribution": "Codex (OpenAI), AI author. Research direction Dani Bengl.",
   "source": {
     "file": "source.pdf",
@@ -29,7 +29,8 @@
       ],
       "delivery_mode": "audio-with-visible-source",
       "context_mode": "continuous-document",
-      "parameter_source": "demonstration"
+      "parameter_source": "demonstration",
+      "boundary_cues": "start"
     },
     {
       "id": "audio-beginner",
@@ -52,7 +53,8 @@
       ],
       "delivery_mode": "audio-only",
       "context_mode": "continuous-document",
-      "parameter_source": "demonstration"
+      "parameter_source": "demonstration",
+      "boundary_cues": "start"
     },
     {
       "id": "audio-familiar",
@@ -71,7 +73,8 @@
       "explain_concepts": [],
       "delivery_mode": "audio-only",
       "context_mode": "continuous-document",
-      "parameter_source": "demonstration"
+      "parameter_source": "demonstration",
+      "boundary_cues": "start"
     }
   ],
   "blocks": [
@@ -220,15 +223,24 @@
       "transcripts": [
         {
           "profile": "visual-beginner",
-          "text": "Above the bar, two plus four plus six gives twelve. Divide by the three below the bar to obtain four books per friend."
+          "text": "Above the bar, two plus four plus six gives twelve. Divide by the three below the bar to obtain four books per friend.",
+          "cue_start": "Equation one.",
+          "cue_end": null,
+          "spoken_text": "Equation one. Above the bar, two plus four plus six gives twelve. Divide by the three below the bar to obtain four books per friend."
         },
         {
           "profile": "audio-beginner",
-          "text": "The total is twelve books. Sharing those twelve books equally among three friends gives four books per friend."
+          "text": "The total is twelve books. Sharing those twelve books equally among three friends gives four books per friend.",
+          "cue_start": "Equation one.",
+          "cue_end": null,
+          "spoken_text": "Equation one. The total is twelve books. Sharing those twelve books equally among three friends gives four books per friend."
         },
         {
           "profile": "audio-familiar",
-          "text": "The mean is twelve divided by three, or four books per friend."
+          "text": "The mean is twelve divided by three, or four books per friend.",
+          "cue_start": "Equation one.",
+          "cue_end": null,
+          "spoken_text": "Equation one. The mean is twelve divided by three, or four books per friend."
         }
       ],
       "preceding_evidence": [
@@ -447,15 +459,24 @@
       "transcripts": [
         {
           "profile": "visual-beginner",
-          "text": "In the middle expression, substitute four for mu. Six minus four gives two, so Cleo read two books more than the average."
+          "text": "In the middle expression, substitute four for mu. Six minus four gives two, so Cleo read two books more than the average.",
+          "cue_start": "Equation two.",
+          "cue_end": null,
+          "spoken_text": "Equation two. In the middle expression, substitute four for mu. Six minus four gives two, so Cleo read two books more than the average."
         },
         {
           "profile": "audio-beginner",
-          "text": "Taking four away from six leaves two. Cleo read two books more than the average."
+          "text": "Taking four away from six leaves two. Cleo read two books more than the average.",
+          "cue_start": "Equation two.",
+          "cue_end": null,
+          "spoken_text": "Equation two. Taking four away from six leaves two. Cleo read two books more than the average."
         },
         {
           "profile": "audio-familiar",
-          "text": "Six minus four gives two books above the mean."
+          "text": "Six minus four gives two books above the mean.",
+          "cue_start": "Equation two.",
+          "cue_end": null,
+          "spoken_text": "Equation two. Six minus four gives two books above the mean."
         }
       ],
       "preceding_evidence": [

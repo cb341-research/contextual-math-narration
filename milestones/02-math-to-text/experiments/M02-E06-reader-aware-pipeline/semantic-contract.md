@@ -15,6 +15,7 @@ The application takes a PDF and a declared reader configuration. Deterministic t
 | `delivery_mode` | `audio-only` (no reliance on visible page) or `audio-with-visible-source` (the listener follows the page) |
 | `visual_access` | `visual`, `nonvisual` or `unknown` |
 | `allow_page_cues` | Boolean. False for audio-only or unknown page access. Mathematical spatial relationships can still be described explicitly. |
+| `boundary_cues` | `start` (default, speak the verified label once), `start-end` (also speak a closing marker), or `none` |
 | `context_mode` | `continuous-document`. Definitions and prior statements have already been read aloud or occur in the surrounding prose. |
 | `math_familiarity` | `beginner`, `familiar` or `unknown`, independently of page access |
 | `assumed_knowledge` / `explain_concepts` | Explicit lists of known mathematical concepts and concepts to explain |
@@ -69,6 +70,14 @@ One actual assumption record from F1:
 The equal weighting and nonzero divisor are derived from equal sharing among three friends. The exact quoted source is mechanically verifiable. Whether the normalized claim is warranted remains a semantic question. The symbolic expressions are inspectable normalization, with their meaning grounded in source and prose. They are not formal executable proof terms.
 
 Writer intention is an LLM hypothesis. A stated goal such as “We want one number…” is evidence for the inference. Even a strong cue does not convert the model's interpretation into a verified author intention. The model may mark its purpose hypothesis unknown when it lacks evidence.
+
+## Source-reference cues
+
+Short spoken labels identify where the replacement starts. The deterministic renderer uses the original printed label recovered by the locator. For this fixture it converts equation (1) to “Equation one.” and equation (2) to “Equation two.” The same label renderer supports a verified figure, table or formula label. Detection of figures and tables has yet to be implemented.
+
+The default start-only cue adds two spoken words to each of these formulas. In closed mode, the renderer appends “End equation.”, which can help when a larger spoken mathematical block has an ambiguous boundary. No label is invented when the source has none. An unnumbered object can instead use a generic label such as “Formula.” The reader can disable cues completely. The original source stays visible in the review PDF.
+
+Each transcript record separates the model-written body from the optional start cue, end cue and exact assembled spoken text. The tool inserts the cues after generation. The model does not spend output tokens reproducing verified equation labels or closing markers.
 
 ## Realization and automated verification
 

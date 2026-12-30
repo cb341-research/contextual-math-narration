@@ -17,4 +17,4 @@
 ]
 #let data = json("packets.json")
 #let math-body(b) = eval("$ " + b.formula_typst + " $", mode: "markup")
-#let transcript(b, profile) = b.transcripts.find(t => t.profile == profile).text
+#let transcript(b, profile) = b.transcripts.find(t => t.profile == profile).spoken_text

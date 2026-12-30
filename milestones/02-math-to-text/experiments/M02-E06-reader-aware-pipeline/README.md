@@ -95,7 +95,7 @@ In the audio-beginner clean copy, the actual transition now reads:
 
 F2 likewise follows its existing definition and question with the calculation and conclusion. Its replacement is “Taking four away from six leaves two. Cleo read two books more than the average.”
 
-The original source prose and formula are preserved. The selected clean reading falls from 76 to 33 replacement words in the two formulas. The regression check now verifies that the two symbol-introduction phrases occur exactly once in each assembled reading profile. This checks the observed duplication specifically. General editorial fluency and mathematical fidelity require separate review. All revised outputs are authored, and quantitative learner benefit remains untested.
+The original source prose and formula are preserved. The selected model-written bodies fell from 76 to 33 replacement words in the two formulas. The later reference-cue revision adds four tool-rendered words total to identify the two source equations. The regression check now verifies that the two symbol-introduction phrases occur exactly once in each assembled reading profile. This checks the observed duplication specifically. General editorial fluency and mathematical fidelity require separate review. All revised outputs are authored, and quantitative learner benefit remains untested.
 
 ## Research decision pending
 
@@ -106,3 +106,5 @@ This prototype demonstrates the proposed artifact structure and local pipeline o
 The instance field `selected_clean_profile` controls the independent clean export. It defaults to `audio-beginner`. The selection is validated against the profile records and requires a profile whose scripts do not depend on page cues. The alternate concise profile is also available.
 
 Packet schema v2 records typed claim IDs, source-stated or derived status, normalized expressions, derivation warrants, target scope, exact evidence quotes with machine-resolved offsets, LLM intention hypotheses and explicit audio delivery parameters. The automatic semantic runner is implemented in `semantic.py`, with the report validated against `semantic-run.schema.json`. Preflight passes, but live model calls could not be executed because the local model list is empty. Deterministic verification and output production are executed for the authored fixture.
+
+A short source-reference cue is inserted by the renderer before each replacement. The default start-only policy produces “Equation one.” and “Equation two.”, derived from verified equation numbers. The profile parameter `boundary_cues` can also request `start-end` (explicit closing cue) or `none`. The exact body, cues and assembled spoken text are separate schema fields. This adds four spoken words in the default two-formula sample and requires no model generation for the cues.

@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "M02-E06 reader-aware formula context packet, v2",
+  "title": "M02-E06 reader-aware formula context packet, v2.1",
   "description": "AI author: Codex (OpenAI). Records an original PDF lesson, extracted formula locators, preceding evidence and reader-conditioned natural-language outputs.",
   "type": "object",
   "additionalProperties": false,
   "required": ["$schema", "schema_version", "attribution", "source", "profiles", "blocks", "selected_clean_profile", "automated_review_policy"],
   "properties": {
     "$schema": {"const": "packets.schema.json"},
-    "schema_version": {"const": "2.0.0"},
+    "schema_version": {"const": "2.1.0"},
     "attribution": {"type": "string", "minLength": 1},
     "source": {
       "type": "object",
@@ -314,7 +314,8 @@
         "explain_concepts",
         "delivery_mode",
         "context_mode",
-        "parameter_source"
+        "parameter_source",
+        "boundary_cues"
       ],
       "properties": {
         "id": {
@@ -383,6 +384,10 @@
         "context_mode": {
           "const": "continuous-document",
           "description": "The selected transcript is inserted into preceding and following spoken prose, so prior definitions are available to the listener."
+        },
+        "boundary_cues": {
+          "enum": ["none", "start", "start-end"],
+          "description": "Deterministic spoken reference boundaries. Start reads the verified source label once. Start-end also states the end of the referenced object. None leaves the model-written body alone."
         },
         "parameter_source": {
           "enum": [
@@ -548,10 +553,13 @@
     "transcript": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["profile", "text"],
+      "required": ["profile", "text", "cue_start", "cue_end", "spoken_text"],
       "properties": {
         "profile": {"$ref": "#/$defs/identifier"},
-        "text": {"$ref": "#/$defs/text", "description": "Exact spoken insertion intended to fit between adjacent source prose, without formulas, Greek glyphs, mathematical operators or profile metadata."}
+        "text": {"$ref": "#/$defs/text", "description": "Model-written spoken insertion body, excluding deterministic boundary cues, formulas and profile metadata."},
+        "cue_start": {"type": ["string", "null"], "minLength": 1, "description": "Tool-rendered start cue using the verified printed source label. Null if disabled."},
+        "cue_end": {"type": ["string", "null"], "minLength": 1, "description": "Tool-rendered end cue. Null if disabled."},
+        "spoken_text": {"$ref": "#/$defs/text", "description": "Exact final spoken replacement, assembled deterministically from optional start cue, model body and optional end cue."}
       }
     },
     "block": {

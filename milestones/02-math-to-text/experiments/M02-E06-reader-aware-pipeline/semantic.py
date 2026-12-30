@@ -9,7 +9,7 @@ import subprocess
 from pathlib import Path
 
 from jsonschema import Draft202012Validator, ValidationError
-from build import HERE, load, validate
+from build import HERE, load, validate, assemble_spoken, reference_cues
 
 PACKET_SCHEMA = json.loads((HERE / "packets.schema.json").read_text())
 REPORT_SCHEMA = json.loads((HERE / "semantic-run.schema.json").read_text())
@@ -90,7 +90,7 @@ def realize_prompt(block, grounding, profile, feedback=""):
         "Preserve the mathematical claim and any necessary hypotheses. Honor the explicit delivery_mode, knowledge, "
         "goal, detail and symbol_policy. Audio-only means the source page cannot be seen; use no page-relative cues. "
         "Inspect neighboring prose for cohesion and duplication only. An intent hypothesis is a possible focus, not a fact. "
-        "Do not reintroduce names or definitions already stated. Spell symbols and numbers as words. " + feedback,
+        "Do not reintroduce names or definitions already stated. Spell symbols and numbers as words. The renderer supplies equation or figure boundary cues separately, so generate only the replacement body. " + feedback,
         {"target_formula_typst": block["formula_typst"], "grounding": grounding,
          "profile": profile, "preceding_prose": block["prose"], "editorial_context": block["editorial_context"]}, REALIZE)
 
@@ -100,13 +100,16 @@ def review_prompt(data, block, grounding, profile, text):
         "Independently verify this candidate against the source. Review mathematical fidelity, claim grounding and scope, "
         "reader-parameter compliance and editorial coherence. Recompute simple arithmetic where possible. "
         "Treat the writer-intention hypothesis as optional focus, never evidence. Use following prose only for editorial fit. "
-        "Mark uncertain when evidence is insufficient. Return pass only if every check passes; otherwise repair or withhold. "
+        "The candidate is the model-written replacement body. The tool adds verified reference cues after acceptance, so boundary labels are not required in the body. Mark uncertain when evidence is insufficient. Return pass only if every check passes; otherwise repair or withhold. "
         "Provide a concise machine-actionable repair instruction on failure.",
         {**mathematical_input(data, block), "grounding": grounding, "profile": profile,
          "editorial_context": block["editorial_context"], "candidate": text}, REVIEW)
 
 
 def mechanical_candidate(text, profile, block):
+    start, end = reference_cues("equation", block["equation_number"], "start-end")
+    if text.lower().startswith(start.lower()) or text.lower().endswith(end.lower()):
+        raise ValueError("The renderer adds reference cues; return only the replacement body")
     if not text.isascii() or re.search(r"[0-9=+*/<>]", text):
         raise ValueError("Spoken text has unexpanded symbols or numbers")
     if not profile["allow_page_cues"] and re.search(
@@ -196,7 +199,7 @@ def run_local(data, model, reviewer, report_path, clean_path):
                               REVIEW, attempt["calls"])
                 attempt["review"] = review
                 if review_passed(review):
-                    result.update(status="accepted", transcript=text)
+                    result.update(status="accepted", transcript=assemble_spoken(b, profile, text)["spoken_text"])
                     break
                 if review["decision"] == "withhold":
                     break

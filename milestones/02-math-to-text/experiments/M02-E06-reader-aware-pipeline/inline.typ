@@ -15,7 +15,7 @@
 ]
 #let speech(profile, content) = block(
   width: 100%, breakable: false, fill: luma(96%), stroke: (left: 0.7pt + black),
-  inset: (x: 7pt, y: 5pt), above: 0.45em, below: 0.45em,
+  inset: (x: 7pt, y: 4pt), above: 0.35em, below: 0.35em,
 )[
   #set par(justify: false)
   *#profile.label.* #content
@@ -39,11 +39,11 @@
     ])
     #field("Reader parameters", [
       #for p in data.profiles {
-        text(size: 9pt)[*#p.id*: mode=#p.delivery_mode, page-cues=#if p.allow_page_cues { [true] } else { [false] }, detail=#p.detail.]
+        text(size: 9pt)[*#p.id*: #p.delivery_mode, page-cues=#if p.allow_page_cues { [true] } else { [false] }, #p.detail, cue=#p.boundary_cues.]
         if p != data.profiles.last() { linebreak() }
       }
       #linebreak()
-      #text(size: 9pt)[Common: context=#data.profiles.first().context_mode, language=en, symbols spoken. Audio-only means no visible page. Beginners know counting and addition and want to understand the calculation. The familiar reader knows means and signed differences and wants the relationship.]
+      #text(size: 9pt)[Common: context=continuous-document, language=en, symbols spoken. Audio-only means no visible page. Start cue: verified source label. Beginners know counting and addition. The familiar reader knows means and signed differences.]
     ])
   ]
   block(width: 100%, stroke: 0.9pt + black, fill: luma(97%), inset: 7pt, sticky: true)[
