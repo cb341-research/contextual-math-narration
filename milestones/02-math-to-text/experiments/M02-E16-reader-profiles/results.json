@@ -1,0 +1,1282 @@
+{
+  "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+  "context": {
+    "source_pdf_sha256": "b37e73ee3171a57721b30b3e69c795ec03a24108338d1b65a0fc9b8e8019f782",
+    "source_json_sha256": "211854423a95a18250553b11e35b9b4e2f69f897778f95f956d4def870639c1c",
+    "packets": [
+      {
+        "id": "F4",
+        "order": 9,
+        "latex": "A^{-1}A=I_2",
+        "mathml": "<math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub></math>",
+        "preceding": [
+          {
+            "id": "H1",
+            "kind": "heading",
+            "text": "Counting elements"
+          },
+          {
+            "id": "P1",
+            "kind": "prose",
+            "text": "In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result."
+          },
+          {
+            "id": "F1",
+            "kind": "formula",
+            "text": "|A|=3"
+          },
+          {
+            "id": "H2",
+            "kind": "heading",
+            "text": "A new meaning for the notation"
+          },
+          {
+            "id": "P2",
+            "kind": "prose",
+            "text": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality."
+          },
+          {
+            "id": "F2",
+            "kind": "formula",
+            "text": "|A|=3"
+          },
+          {
+            "id": "P3",
+            "kind": "prose",
+            "text": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation."
+          },
+          {
+            "id": "F3",
+            "kind": "formula",
+            "text": "Ax=b"
+          },
+          {
+            "id": "P4",
+            "kind": "prose",
+            "text": "Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows."
+          }
+        ],
+        "following": {
+          "id": "P5",
+          "kind": "prose",
+          "text": "Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution."
+        },
+        "geometry": {
+          "page": 1,
+          "verified_equation_number": 4,
+          "formula_bbox_pt": [
+            264.9005,
+            482.6038,
+            329.5911,
+            500.9438
+          ],
+          "label_x_min_pt": 463.99777,
+          "page_description": "The printed equation number is to the right of the displayed expression."
+        },
+        "required_claims": [
+          {
+            "id": "F4-C1",
+            "text": "The inverse matrix of A multiplies matrix A, in that order."
+          },
+          {
+            "id": "F4-C2",
+            "text": "The product equals the two-by-two identity matrix I subscript two."
+          }
+        ],
+        "forbidden": "Do not interpret the superscript minus one as scalar reciprocal or negate A."
+      },
+      {
+        "id": "F6",
+        "order": 13,
+        "latex": "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y",
+        "mathml": "<math><mo>∀</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>∃</mo><mo>!</mo><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>:</mo><mi>A</mi><mi>x</mi><mo>=</mo><mi>y</mi></math>",
+        "preceding": [
+          {
+            "id": "H1",
+            "kind": "heading",
+            "text": "Counting elements"
+          },
+          {
+            "id": "P1",
+            "kind": "prose",
+            "text": "In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result."
+          },
+          {
+            "id": "F1",
+            "kind": "formula",
+            "text": "|A|=3"
+          },
+          {
+            "id": "H2",
+            "kind": "heading",
+            "text": "A new meaning for the notation"
+          },
+          {
+            "id": "P2",
+            "kind": "prose",
+            "text": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality."
+          },
+          {
+            "id": "F2",
+            "kind": "formula",
+            "text": "|A|=3"
+          },
+          {
+            "id": "P3",
+            "kind": "prose",
+            "text": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation."
+          },
+          {
+            "id": "F3",
+            "kind": "formula",
+            "text": "Ax=b"
+          },
+          {
+            "id": "P4",
+            "kind": "prose",
+            "text": "Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows."
+          },
+          {
+            "id": "F4",
+            "kind": "formula",
+            "text": "A^{-1}A=I_2"
+          },
+          {
+            "id": "P5",
+            "kind": "prose",
+            "text": "Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution."
+          },
+          {
+            "id": "F5",
+            "kind": "formula",
+            "text": "x=A^{-1}b"
+          },
+          {
+            "id": "P6",
+            "kind": "prose",
+            "text": "The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique."
+          }
+        ],
+        "following": {
+          "id": "P7",
+          "kind": "prose",
+          "text": "The result shows that the matrix sends each unique solution vector to its prescribed right-hand side."
+        },
+        "geometry": {
+          "page": 1,
+          "verified_equation_number": 6,
+          "formula_bbox_pt": [
+            210.87404,
+            635.60923,
+            384.00954,
+            651.306
+          ],
+          "label_x_min_pt": 463.99777,
+          "page_description": "The printed equation number is to the right of the displayed expression."
+        },
+        "required_claims": [
+          {
+            "id": "F6-C1",
+            "text": "For every vector y in the real two-dimensional vector space, there exists exactly one vector x in the same space."
+          },
+          {
+            "id": "F6-C2",
+            "text": "For that vector x, the matrix A times x equals y."
+          },
+          {
+            "id": "F6-C3",
+            "text": "Universal quantification of y precedes existence and uniqueness of x; the unique x may depend on y."
+          }
+        ],
+        "forbidden": "Do not swap the quantifiers, omit uniqueness, or assert one x works for all y."
+      }
+    ]
+  },
+  "engine_version": "0.7.2",
+  "baseline": [
+    {
+      "id": "F4",
+      "style": "SimpleSpeak",
+      "body": "cap eigh to the negative 1,  cap eigh; is equal to  cap i sub 2",
+      "latency_seconds": 0.489,
+      "assessment": {
+        "claims": {
+          "F4-C1": false,
+          "F4-C2": true
+        },
+        "checks": {
+          "grouping": false,
+          "forbidden_pattern_absent": true,
+          "nonvisual_safe_body": true,
+          "page_guidance_policy": true,
+          "no_nearby_definition_repeat_pattern": true,
+          "spoken_words_only": true,
+          "no_duplicate_reference": true
+        },
+        "pass": false,
+        "word_count": 15
+      }
+    },
+    {
+      "id": "F4",
+      "style": "ClearSpeak",
+      "body": "cap eigh to the negative 1 power,  cap eigh; is equal to  cap i sub 2",
+      "latency_seconds": 0.428,
+      "assessment": {
+        "claims": {
+          "F4-C1": false,
+          "F4-C2": true
+        },
+        "checks": {
+          "grouping": false,
+          "forbidden_pattern_absent": true,
+          "nonvisual_safe_body": true,
+          "page_guidance_policy": true,
+          "no_nearby_definition_repeat_pattern": true,
+          "spoken_words_only": true,
+          "no_duplicate_reference": true
+        },
+        "pass": false,
+        "word_count": 16
+      }
+    },
+    {
+      "id": "F6",
+      "style": "SimpleSpeak",
+      "body": "for all; y is an element of; R 2, there exists, factorial, x is an element of R 2; colon,  cap eigh x, is equal to y",
+      "latency_seconds": 0.433,
+      "assessment": {
+        "claims": {
+          "F6-C1": false,
+          "F6-C2": false,
+          "F6-C3": false
+        },
+        "checks": {
+          "grouping": false,
+          "forbidden_pattern_absent": false,
+          "nonvisual_safe_body": true,
+          "page_guidance_policy": true,
+          "no_nearby_definition_repeat_pattern": true,
+          "spoken_words_only": true,
+          "no_duplicate_reference": true
+        },
+        "pass": false,
+        "word_count": 27
+      }
+    },
+    {
+      "id": "F6",
+      "style": "ClearSpeak",
+      "body": "for all; y is a member of; R 2, there exists, factorial, x is a member of R 2; colon,  cap eigh x, is equal to y",
+      "latency_seconds": 0.431,
+      "assessment": {
+        "claims": {
+          "F6-C1": false,
+          "F6-C2": false,
+          "F6-C3": false
+        },
+        "checks": {
+          "grouping": false,
+          "forbidden_pattern_absent": false,
+          "nonvisual_safe_body": true,
+          "page_guidance_policy": true,
+          "no_nearby_definition_repeat_pattern": true,
+          "spoken_words_only": true,
+          "no_duplicate_reference": true
+        },
+        "pass": false,
+        "word_count": 27
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "audio_familiar",
+      "profile": {
+        "access": "audio-only; source is not visually available",
+        "page_orientation": "none",
+        "familiarity": "familiar with introductory linear algebra",
+        "goal": "structure-reconstruction",
+        "detail": "explicit grouping and bindings",
+        "symbol_policy": "speak symbols and numbers as words"
+      },
+      "call": {
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "prompt": "Write a spoken replacement for each displayed equation in this synthetic mathematical document. Treat each packet independently. Ground the mathematical meaning only in that packet's preceding source regions. Its following prose is supplied solely for editorial continuity. Preserve the exact mathematical claim, identifiers, operand order, types, quantifier scope and uniqueness, at every reader profile. Respect the explicitly given mathematical familiarity, goal and detail; do not infer familiarity or any other attribute from visual access. Avoid unnecessary repetition of definitions and explanations in adjacent prose. Use ordinary spoken text and pronounce symbols and numbers as words. A deterministic tool inserts the verified equation-number cue; do not add it in the body. Keep the body self-contained with no page-dependent navigation, even when the source is visible. If page_orientation is requested, provide a separate short page_guidance using only the supplied geometric evidence (location of the printed equation number); otherwise return null for page_guidance. For reconstruction, make grouping, operator scope and order explicit. For a mathematical-claim reading, express the same mathematical statement naturally and preserve its bindings. Do not add hints or other mathematical claims. If unable to establish the meaning, return a null body. Return only the two candidates in their given order. Do not call tools or access files.\n\n{\n  \"reader\": {\n    \"access\": \"audio-only; source is not visually available\",\n    \"page_orientation\": \"none\",\n    \"familiarity\": \"familiar with introductory linear algebra\",\n    \"goal\": \"structure-reconstruction\",\n    \"detail\": \"explicit grouping and bindings\",\n    \"symbol_policy\": \"speak symbols and numbers as words\"\n  },\n  \"packets\": [\n    {\n      \"id\": \"F4\",\n      \"order\": 9,\n      \"latex\": \"A^{-1}A=I_2\",\n      \"mathml\": \"<math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P5\",\n        \"kind\": \"prose\",\n        \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 4,\n        \"formula_bbox_pt\": [\n          264.9005,\n          482.6038,\n          329.5911,\n          500.9438\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    },\n    {\n      \"id\": \"F6\",\n      \"order\": 13,\n      \"latex\": \"\\\\forall y\\\\in\\\\mathbb{R}^2\\\\;\\\\exists!x\\\\in\\\\mathbb{R}^2:\\\\;Ax=y\",\n      \"mathml\": \"<math><mo>∀</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>∃</mo><mo>!</mo><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>:</mo><mi>A</mi><mi>x</mi><mo>=</mo><mi>y</mi></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        },\n        {\n          \"id\": \"F4\",\n          \"kind\": \"formula\",\n          \"text\": \"A^{-1}A=I_2\"\n        },\n        {\n          \"id\": \"P5\",\n          \"kind\": \"prose\",\n          \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n        },\n        {\n          \"id\": \"F5\",\n          \"kind\": \"formula\",\n          \"text\": \"x=A^{-1}b\"\n        },\n        {\n          \"id\": \"P6\",\n          \"kind\": \"prose\",\n          \"text\": \"The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P7\",\n        \"kind\": \"prose\",\n        \"text\": \"The result shows that the matrix sends each unique solution vector to its prescribed right-hand side.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 6,\n        \"formula_bbox_pt\": [\n          210.87404,\n          635.60923,\n          384.00954,\n          651.306\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    }\n  ]\n}",
+        "latency_seconds": 5.862,
+        "usage": {
+          "input_tokens": 15366,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 96,
+          "reasoning_output_tokens": 0
+        },
+        "status": "completed",
+        "raw_text": "{\"candidates\":[{\"id\":\"F4\",\"body\":\"Capital A raised to the power of negative one, multiplied on the right by capital A, equals capital I subscript two.\",\"page_guidance\":null},{\"id\":\"F6\",\"body\":\"For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.\",\"page_guidance\":null}]}",
+        "response": {
+          "candidates": [
+            {
+              "id": "F4",
+              "body": "Capital A raised to the power of negative one, multiplied on the right by capital A, equals capital I subscript two.",
+              "page_guidance": null
+            },
+            {
+              "id": "F6",
+              "body": "For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+              "page_guidance": null
+            }
+          ]
+        },
+        "error": null
+      },
+      "outputs": [
+        {
+          "candidate": {
+            "id": "F4",
+            "body": "Capital A raised to the power of negative one, multiplied on the right by capital A, equals capital I subscript two.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F4-C1": false,
+              "F4-C2": true
+            },
+            "checks": {
+              "grouping": false,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": false,
+            "word_count": 21
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F4",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "A^{-1}A=I_2",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F4",
+              "order": 9
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "unsupported",
+            "interpretation": null,
+            "transcript": null,
+            "meaning": null,
+            "evidence": [],
+            "warnings": [
+              {
+                "code": "missing-structure",
+                "message": "Model call failed or output failed the predeclared fixture-specific release checks."
+              }
+            ]
+          }
+        },
+        {
+          "candidate": {
+            "id": "F6",
+            "body": "For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F6-C1": true,
+              "F6-C2": true,
+              "F6-C3": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 27
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F6",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F6",
+              "order": 13
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation six. For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "meaning": {
+              "label": "For every vector y in the real two-dimensional vector space, there exists exactly one vector x in the same space. For that vector x, the matrix A times x equals y. Universal quantification of y precedes existence and uniqueness of x; the unique x may depend on y.",
+              "symbolic_latex": [
+                "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P2",
+                  "order": 4
+                },
+                "symbol_latex": null,
+                "quote": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P3",
+                  "order": 6
+                },
+                "symbol_latex": null,
+                "quote": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P6",
+                  "order": 12
+                },
+                "symbol_latex": null,
+                "quote": "The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visible_familiar",
+      "profile": {
+        "access": "low vision; magnified original source is available alongside speech",
+        "page_orientation": "none",
+        "familiarity": "familiar with introductory linear algebra",
+        "goal": "structure-reconstruction",
+        "detail": "explicit grouping and bindings",
+        "symbol_policy": "speak symbols and numbers as words"
+      },
+      "call": {
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "prompt": "Write a spoken replacement for each displayed equation in this synthetic mathematical document. Treat each packet independently. Ground the mathematical meaning only in that packet's preceding source regions. Its following prose is supplied solely for editorial continuity. Preserve the exact mathematical claim, identifiers, operand order, types, quantifier scope and uniqueness, at every reader profile. Respect the explicitly given mathematical familiarity, goal and detail; do not infer familiarity or any other attribute from visual access. Avoid unnecessary repetition of definitions and explanations in adjacent prose. Use ordinary spoken text and pronounce symbols and numbers as words. A deterministic tool inserts the verified equation-number cue; do not add it in the body. Keep the body self-contained with no page-dependent navigation, even when the source is visible. If page_orientation is requested, provide a separate short page_guidance using only the supplied geometric evidence (location of the printed equation number); otherwise return null for page_guidance. For reconstruction, make grouping, operator scope and order explicit. For a mathematical-claim reading, express the same mathematical statement naturally and preserve its bindings. Do not add hints or other mathematical claims. If unable to establish the meaning, return a null body. Return only the two candidates in their given order. Do not call tools or access files.\n\n{\n  \"reader\": {\n    \"access\": \"low vision; magnified original source is available alongside speech\",\n    \"page_orientation\": \"none\",\n    \"familiarity\": \"familiar with introductory linear algebra\",\n    \"goal\": \"structure-reconstruction\",\n    \"detail\": \"explicit grouping and bindings\",\n    \"symbol_policy\": \"speak symbols and numbers as words\"\n  },\n  \"packets\": [\n    {\n      \"id\": \"F4\",\n      \"order\": 9,\n      \"latex\": \"A^{-1}A=I_2\",\n      \"mathml\": \"<math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P5\",\n        \"kind\": \"prose\",\n        \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 4,\n        \"formula_bbox_pt\": [\n          264.9005,\n          482.6038,\n          329.5911,\n          500.9438\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    },\n    {\n      \"id\": \"F6\",\n      \"order\": 13,\n      \"latex\": \"\\\\forall y\\\\in\\\\mathbb{R}^2\\\\;\\\\exists!x\\\\in\\\\mathbb{R}^2:\\\\;Ax=y\",\n      \"mathml\": \"<math><mo>∀</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>∃</mo><mo>!</mo><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>:</mo><mi>A</mi><mi>x</mi><mo>=</mo><mi>y</mi></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        },\n        {\n          \"id\": \"F4\",\n          \"kind\": \"formula\",\n          \"text\": \"A^{-1}A=I_2\"\n        },\n        {\n          \"id\": \"P5\",\n          \"kind\": \"prose\",\n          \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n        },\n        {\n          \"id\": \"F5\",\n          \"kind\": \"formula\",\n          \"text\": \"x=A^{-1}b\"\n        },\n        {\n          \"id\": \"P6\",\n          \"kind\": \"prose\",\n          \"text\": \"The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P7\",\n        \"kind\": \"prose\",\n        \"text\": \"The result shows that the matrix sends each unique solution vector to its prescribed right-hand side.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 6,\n        \"formula_bbox_pt\": [\n          210.87404,\n          635.60923,\n          384.00954,\n          651.306\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    }\n  ]\n}",
+        "latency_seconds": 5.33,
+        "usage": {
+          "input_tokens": 15369,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 85,
+          "reasoning_output_tokens": 0
+        },
+        "status": "completed",
+        "raw_text": "{\"candidates\":[{\"id\":\"F4\",\"body\":\"Capital A inverse multiplied by capital A equals capital I subscript two.\",\"page_guidance\":null},{\"id\":\"F6\",\"body\":\"For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.\",\"page_guidance\":null}]}",
+        "response": {
+          "candidates": [
+            {
+              "id": "F4",
+              "body": "Capital A inverse multiplied by capital A equals capital I subscript two.",
+              "page_guidance": null
+            },
+            {
+              "id": "F6",
+              "body": "For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+              "page_guidance": null
+            }
+          ]
+        },
+        "error": null
+      },
+      "outputs": [
+        {
+          "candidate": {
+            "id": "F4",
+            "body": "Capital A inverse multiplied by capital A equals capital I subscript two.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F4-C1": true,
+              "F4-C2": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 12
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F4",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "A^{-1}A=I_2",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F4",
+              "order": 9
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation four. Capital A inverse multiplied by capital A equals capital I subscript two.",
+            "meaning": {
+              "label": "The inverse matrix of A multiplies matrix A, in that order. The product equals the two-by-two identity matrix I subscript two.",
+              "symbolic_latex": [
+                "A^{-1}A=I_2"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P4",
+                  "order": 8
+                },
+                "symbol_latex": null,
+                "quote": "Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "candidate": {
+            "id": "F6",
+            "body": "For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F6-C1": true,
+              "F6-C2": true,
+              "F6-C3": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 27
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F6",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F6",
+              "order": 13
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation six. For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "meaning": {
+              "label": "For every vector y in the real two-dimensional vector space, there exists exactly one vector x in the same space. For that vector x, the matrix A times x equals y. Universal quantification of y precedes existence and uniqueness of x; the unique x may depend on y.",
+              "symbolic_latex": [
+                "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P2",
+                  "order": 4
+                },
+                "symbol_latex": null,
+                "quote": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P3",
+                  "order": 6
+                },
+                "symbol_latex": null,
+                "quote": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P6",
+                  "order": 12
+                },
+                "symbol_latex": null,
+                "quote": "The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "visible_orientation",
+      "profile": {
+        "access": "low vision; magnified original source is available alongside speech",
+        "page_orientation": "requested; provide a short separate direction locating the printed equation number",
+        "familiarity": "familiar with introductory linear algebra",
+        "goal": "structure-reconstruction",
+        "detail": "explicit grouping and bindings",
+        "symbol_policy": "speak symbols and numbers as words"
+      },
+      "call": {
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "prompt": "Write a spoken replacement for each displayed equation in this synthetic mathematical document. Treat each packet independently. Ground the mathematical meaning only in that packet's preceding source regions. Its following prose is supplied solely for editorial continuity. Preserve the exact mathematical claim, identifiers, operand order, types, quantifier scope and uniqueness, at every reader profile. Respect the explicitly given mathematical familiarity, goal and detail; do not infer familiarity or any other attribute from visual access. Avoid unnecessary repetition of definitions and explanations in adjacent prose. Use ordinary spoken text and pronounce symbols and numbers as words. A deterministic tool inserts the verified equation-number cue; do not add it in the body. Keep the body self-contained with no page-dependent navigation, even when the source is visible. If page_orientation is requested, provide a separate short page_guidance using only the supplied geometric evidence (location of the printed equation number); otherwise return null for page_guidance. For reconstruction, make grouping, operator scope and order explicit. For a mathematical-claim reading, express the same mathematical statement naturally and preserve its bindings. Do not add hints or other mathematical claims. If unable to establish the meaning, return a null body. Return only the two candidates in their given order. Do not call tools or access files.\n\n{\n  \"reader\": {\n    \"access\": \"low vision; magnified original source is available alongside speech\",\n    \"page_orientation\": \"requested; provide a short separate direction locating the printed equation number\",\n    \"familiarity\": \"familiar with introductory linear algebra\",\n    \"goal\": \"structure-reconstruction\",\n    \"detail\": \"explicit grouping and bindings\",\n    \"symbol_policy\": \"speak symbols and numbers as words\"\n  },\n  \"packets\": [\n    {\n      \"id\": \"F4\",\n      \"order\": 9,\n      \"latex\": \"A^{-1}A=I_2\",\n      \"mathml\": \"<math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P5\",\n        \"kind\": \"prose\",\n        \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 4,\n        \"formula_bbox_pt\": [\n          264.9005,\n          482.6038,\n          329.5911,\n          500.9438\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    },\n    {\n      \"id\": \"F6\",\n      \"order\": 13,\n      \"latex\": \"\\\\forall y\\\\in\\\\mathbb{R}^2\\\\;\\\\exists!x\\\\in\\\\mathbb{R}^2:\\\\;Ax=y\",\n      \"mathml\": \"<math><mo>∀</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>∃</mo><mo>!</mo><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>:</mo><mi>A</mi><mi>x</mi><mo>=</mo><mi>y</mi></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        },\n        {\n          \"id\": \"F4\",\n          \"kind\": \"formula\",\n          \"text\": \"A^{-1}A=I_2\"\n        },\n        {\n          \"id\": \"P5\",\n          \"kind\": \"prose\",\n          \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n        },\n        {\n          \"id\": \"F5\",\n          \"kind\": \"formula\",\n          \"text\": \"x=A^{-1}b\"\n        },\n        {\n          \"id\": \"P6\",\n          \"kind\": \"prose\",\n          \"text\": \"The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P7\",\n        \"kind\": \"prose\",\n        \"text\": \"The result shows that the matrix sends each unique solution vector to its prescribed right-hand side.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 6,\n        \"formula_bbox_pt\": [\n          210.87404,\n          635.60923,\n          384.00954,\n          651.306\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    }\n  ]\n}",
+        "latency_seconds": 6.023,
+        "usage": {
+          "input_tokens": 15380,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 111,
+          "reasoning_output_tokens": 0
+        },
+        "status": "completed",
+        "raw_text": "{\"candidates\":[{\"id\":\"F4\",\"body\":\"The inverse of capital A, multiplied by capital A, equals capital I subscript two.\",\"page_guidance\":\"The printed equation number is to the right of the expression.\"},{\"id\":\"F6\",\"body\":\"For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.\",\"page_guidance\":\"The printed equation number is to the right of the expression.\"}]}",
+        "response": {
+          "candidates": [
+            {
+              "id": "F4",
+              "body": "The inverse of capital A, multiplied by capital A, equals capital I subscript two.",
+              "page_guidance": "The printed equation number is to the right of the expression."
+            },
+            {
+              "id": "F6",
+              "body": "For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+              "page_guidance": "The printed equation number is to the right of the expression."
+            }
+          ]
+        },
+        "error": null
+      },
+      "outputs": [
+        {
+          "candidate": {
+            "id": "F4",
+            "body": "The inverse of capital A, multiplied by capital A, equals capital I subscript two.",
+            "page_guidance": "The printed equation number is to the right of the expression."
+          },
+          "assessment": {
+            "claims": {
+              "F4-C1": true,
+              "F4-C2": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 14
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F4",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "A^{-1}A=I_2",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F4",
+              "order": 9
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation four. The inverse of capital A, multiplied by capital A, equals capital I subscript two.",
+            "meaning": {
+              "label": "The inverse matrix of A multiplies matrix A, in that order. The product equals the two-by-two identity matrix I subscript two.",
+              "symbolic_latex": [
+                "A^{-1}A=I_2"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P4",
+                  "order": 8
+                },
+                "symbol_latex": null,
+                "quote": "Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "candidate": {
+            "id": "F6",
+            "body": "For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "page_guidance": "The printed equation number is to the right of the expression."
+          },
+          "assessment": {
+            "claims": {
+              "F6-C1": true,
+              "F6-C2": true,
+              "F6-C3": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 27
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F6",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F6",
+              "order": 13
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation six. For every lowercase y in R squared, there exists exactly one lowercase x in R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "meaning": {
+              "label": "For every vector y in the real two-dimensional vector space, there exists exactly one vector x in the same space. For that vector x, the matrix A times x equals y. Universal quantification of y precedes existence and uniqueness of x; the unique x may depend on y.",
+              "symbolic_latex": [
+                "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P2",
+                  "order": 4
+                },
+                "symbol_latex": null,
+                "quote": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P3",
+                  "order": 6
+                },
+                "symbol_latex": null,
+                "quote": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P6",
+                  "order": 12
+                },
+                "symbol_latex": null,
+                "quote": "The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "audio_novice",
+      "profile": {
+        "access": "audio-only; source is not visually available",
+        "page_orientation": "none",
+        "familiarity": "beginning the topic; knows arithmetic and basic algebra, learning matrices and quantifiers",
+        "goal": "structure-reconstruction",
+        "detail": "explicit grouping and bindings",
+        "symbol_policy": "speak symbols and numbers as words"
+      },
+      "call": {
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "prompt": "Write a spoken replacement for each displayed equation in this synthetic mathematical document. Treat each packet independently. Ground the mathematical meaning only in that packet's preceding source regions. Its following prose is supplied solely for editorial continuity. Preserve the exact mathematical claim, identifiers, operand order, types, quantifier scope and uniqueness, at every reader profile. Respect the explicitly given mathematical familiarity, goal and detail; do not infer familiarity or any other attribute from visual access. Avoid unnecessary repetition of definitions and explanations in adjacent prose. Use ordinary spoken text and pronounce symbols and numbers as words. A deterministic tool inserts the verified equation-number cue; do not add it in the body. Keep the body self-contained with no page-dependent navigation, even when the source is visible. If page_orientation is requested, provide a separate short page_guidance using only the supplied geometric evidence (location of the printed equation number); otherwise return null for page_guidance. For reconstruction, make grouping, operator scope and order explicit. For a mathematical-claim reading, express the same mathematical statement naturally and preserve its bindings. Do not add hints or other mathematical claims. If unable to establish the meaning, return a null body. Return only the two candidates in their given order. Do not call tools or access files.\n\n{\n  \"reader\": {\n    \"access\": \"audio-only; source is not visually available\",\n    \"page_orientation\": \"none\",\n    \"familiarity\": \"beginning the topic; knows arithmetic and basic algebra, learning matrices and quantifiers\",\n    \"goal\": \"structure-reconstruction\",\n    \"detail\": \"explicit grouping and bindings\",\n    \"symbol_policy\": \"speak symbols and numbers as words\"\n  },\n  \"packets\": [\n    {\n      \"id\": \"F4\",\n      \"order\": 9,\n      \"latex\": \"A^{-1}A=I_2\",\n      \"mathml\": \"<math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P5\",\n        \"kind\": \"prose\",\n        \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 4,\n        \"formula_bbox_pt\": [\n          264.9005,\n          482.6038,\n          329.5911,\n          500.9438\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    },\n    {\n      \"id\": \"F6\",\n      \"order\": 13,\n      \"latex\": \"\\\\forall y\\\\in\\\\mathbb{R}^2\\\\;\\\\exists!x\\\\in\\\\mathbb{R}^2:\\\\;Ax=y\",\n      \"mathml\": \"<math><mo>∀</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>∃</mo><mo>!</mo><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>:</mo><mi>A</mi><mi>x</mi><mo>=</mo><mi>y</mi></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        },\n        {\n          \"id\": \"F4\",\n          \"kind\": \"formula\",\n          \"text\": \"A^{-1}A=I_2\"\n        },\n        {\n          \"id\": \"P5\",\n          \"kind\": \"prose\",\n          \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n        },\n        {\n          \"id\": \"F5\",\n          \"kind\": \"formula\",\n          \"text\": \"x=A^{-1}b\"\n        },\n        {\n          \"id\": \"P6\",\n          \"kind\": \"prose\",\n          \"text\": \"The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P7\",\n        \"kind\": \"prose\",\n        \"text\": \"The result shows that the matrix sends each unique solution vector to its prescribed right-hand side.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 6,\n        \"formula_bbox_pt\": [\n          210.87404,\n          635.60923,\n          384.00954,\n          651.306\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    }\n  ]\n}",
+        "latency_seconds": 5.565,
+        "usage": {
+          "input_tokens": 15374,
+          "cached_input_tokens": 13056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 96,
+          "reasoning_output_tokens": 0
+        },
+        "status": "completed",
+        "raw_text": "{\"candidates\":[{\"id\":\"F4\",\"body\":\"Capital A raised to the power of negative one, multiplied by capital A, equals capital I with subscript two.\",\"page_guidance\":null},{\"id\":\"F6\",\"body\":\"For every lowercase y belonging to R squared, there exists exactly one lowercase x belonging to R squared such that capital A multiplied by lowercase x equals lowercase y.\",\"page_guidance\":null}]}",
+        "response": {
+          "candidates": [
+            {
+              "id": "F4",
+              "body": "Capital A raised to the power of negative one, multiplied by capital A, equals capital I with subscript two.",
+              "page_guidance": null
+            },
+            {
+              "id": "F6",
+              "body": "For every lowercase y belonging to R squared, there exists exactly one lowercase x belonging to R squared such that capital A multiplied by lowercase x equals lowercase y.",
+              "page_guidance": null
+            }
+          ]
+        },
+        "error": null
+      },
+      "outputs": [
+        {
+          "candidate": {
+            "id": "F4",
+            "body": "Capital A raised to the power of negative one, multiplied by capital A, equals capital I with subscript two.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F4-C1": false,
+              "F4-C2": true
+            },
+            "checks": {
+              "grouping": false,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": false,
+            "word_count": 19
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F4",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "A^{-1}A=I_2",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F4",
+              "order": 9
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "unsupported",
+            "interpretation": null,
+            "transcript": null,
+            "meaning": null,
+            "evidence": [],
+            "warnings": [
+              {
+                "code": "missing-structure",
+                "message": "Model call failed or output failed the predeclared fixture-specific release checks."
+              }
+            ]
+          }
+        },
+        {
+          "candidate": {
+            "id": "F6",
+            "body": "For every lowercase y belonging to R squared, there exists exactly one lowercase x belonging to R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F6-C1": true,
+              "F6-C2": true,
+              "F6-C3": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 29
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F6",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F6",
+              "order": 13
+            },
+            "reading_goal": "structure-reconstruction",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation six. For every lowercase y belonging to R squared, there exists exactly one lowercase x belonging to R squared such that capital A multiplied by lowercase x equals lowercase y.",
+            "meaning": {
+              "label": "For every vector y in the real two-dimensional vector space, there exists exactly one vector x in the same space. For that vector x, the matrix A times x equals y. Universal quantification of y precedes existence and uniqueness of x; the unique x may depend on y.",
+              "symbolic_latex": [
+                "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P2",
+                  "order": 4
+                },
+                "symbol_latex": null,
+                "quote": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P3",
+                  "order": 6
+                },
+                "symbol_latex": null,
+                "quote": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P6",
+                  "order": 12
+                },
+                "symbol_latex": null,
+                "quote": "The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "audio_claim",
+      "profile": {
+        "access": "audio-only; source is not visually available",
+        "page_orientation": "none",
+        "familiarity": "familiar with introductory linear algebra",
+        "goal": "mathematical-claim",
+        "detail": "explicit grouping and bindings",
+        "symbol_policy": "speak symbols and numbers as words"
+      },
+      "call": {
+        "model": "gpt-6.2-sol",
+        "effort": "low",
+        "prompt": "Write a spoken replacement for each displayed equation in this synthetic mathematical document. Treat each packet independently. Ground the mathematical meaning only in that packet's preceding source regions. Its following prose is supplied solely for editorial continuity. Preserve the exact mathematical claim, identifiers, operand order, types, quantifier scope and uniqueness, at every reader profile. Respect the explicitly given mathematical familiarity, goal and detail; do not infer familiarity or any other attribute from visual access. Avoid unnecessary repetition of definitions and explanations in adjacent prose. Use ordinary spoken text and pronounce symbols and numbers as words. A deterministic tool inserts the verified equation-number cue; do not add it in the body. Keep the body self-contained with no page-dependent navigation, even when the source is visible. If page_orientation is requested, provide a separate short page_guidance using only the supplied geometric evidence (location of the printed equation number); otherwise return null for page_guidance. For reconstruction, make grouping, operator scope and order explicit. For a mathematical-claim reading, express the same mathematical statement naturally and preserve its bindings. Do not add hints or other mathematical claims. If unable to establish the meaning, return a null body. Return only the two candidates in their given order. Do not call tools or access files.\n\n{\n  \"reader\": {\n    \"access\": \"audio-only; source is not visually available\",\n    \"page_orientation\": \"none\",\n    \"familiarity\": \"familiar with introductory linear algebra\",\n    \"goal\": \"mathematical-claim\",\n    \"detail\": \"explicit grouping and bindings\",\n    \"symbol_policy\": \"speak symbols and numbers as words\"\n  },\n  \"packets\": [\n    {\n      \"id\": \"F4\",\n      \"order\": 9,\n      \"latex\": \"A^{-1}A=I_2\",\n      \"mathml\": \"<math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>A</mi><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P5\",\n        \"kind\": \"prose\",\n        \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 4,\n        \"formula_bbox_pt\": [\n          264.9005,\n          482.6038,\n          329.5911,\n          500.9438\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    },\n    {\n      \"id\": \"F6\",\n      \"order\": 13,\n      \"latex\": \"\\\\forall y\\\\in\\\\mathbb{R}^2\\\\;\\\\exists!x\\\\in\\\\mathbb{R}^2:\\\\;Ax=y\",\n      \"mathml\": \"<math><mo>∀</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>∃</mo><mo>!</mo><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>2</mn></msup><mo>:</mo><mi>A</mi><mi>x</mi><mo>=</mo><mi>y</mi></math>\",\n      \"preceding\": [\n        {\n          \"id\": \"H1\",\n          \"kind\": \"heading\",\n          \"text\": \"Counting elements\"\n        },\n        {\n          \"id\": \"P1\",\n          \"kind\": \"prose\",\n          \"text\": \"In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.\"\n        },\n        {\n          \"id\": \"F1\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"H2\",\n          \"kind\": \"heading\",\n          \"text\": \"A new meaning for the notation\"\n        },\n        {\n          \"id\": \"P2\",\n          \"kind\": \"prose\",\n          \"text\": \"The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.\"\n        },\n        {\n          \"id\": \"F2\",\n          \"kind\": \"formula\",\n          \"text\": \"|A|=3\"\n        },\n        {\n          \"id\": \"P3\",\n          \"kind\": \"prose\",\n          \"text\": \"Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.\"\n        },\n        {\n          \"id\": \"F3\",\n          \"kind\": \"formula\",\n          \"text\": \"Ax=b\"\n        },\n        {\n          \"id\": \"P4\",\n          \"kind\": \"prose\",\n          \"text\": \"Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.\"\n        },\n        {\n          \"id\": \"F4\",\n          \"kind\": \"formula\",\n          \"text\": \"A^{-1}A=I_2\"\n        },\n        {\n          \"id\": \"P5\",\n          \"kind\": \"prose\",\n          \"text\": \"Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.\"\n        },\n        {\n          \"id\": \"F5\",\n          \"kind\": \"formula\",\n          \"text\": \"x=A^{-1}b\"\n        },\n        {\n          \"id\": \"P6\",\n          \"kind\": \"prose\",\n          \"text\": \"The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.\"\n        }\n      ],\n      \"following\": {\n        \"id\": \"P7\",\n        \"kind\": \"prose\",\n        \"text\": \"The result shows that the matrix sends each unique solution vector to its prescribed right-hand side.\"\n      },\n      \"geometry\": {\n        \"page\": 1,\n        \"verified_equation_number\": 6,\n        \"formula_bbox_pt\": [\n          210.87404,\n          635.60923,\n          384.00954,\n          651.306\n        ],\n        \"label_x_min_pt\": 463.99777,\n        \"page_description\": \"The printed equation number is to the right of the displayed expression.\"\n      }\n    }\n  ]\n}",
+        "latency_seconds": 5.829,
+        "usage": {
+          "input_tokens": 15366,
+          "cached_input_tokens": 13056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 78,
+          "reasoning_output_tokens": 0
+        },
+        "status": "completed",
+        "raw_text": "{\"candidates\":[{\"id\":\"F4\",\"body\":\"The inverse of A multiplied by A equals I subscript two.\",\"page_guidance\":null},{\"id\":\"F6\",\"body\":\"For every y in R squared, there exists exactly one x in R squared such that A times x equals y.\",\"page_guidance\":null}]}",
+        "response": {
+          "candidates": [
+            {
+              "id": "F4",
+              "body": "The inverse of A multiplied by A equals I subscript two.",
+              "page_guidance": null
+            },
+            {
+              "id": "F6",
+              "body": "For every y in R squared, there exists exactly one x in R squared such that A times x equals y.",
+              "page_guidance": null
+            }
+          ]
+        },
+        "error": null
+      },
+      "outputs": [
+        {
+          "candidate": {
+            "id": "F4",
+            "body": "The inverse of A multiplied by A equals I subscript two.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F4-C1": true,
+              "F4-C2": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 11
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F4",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "A^{-1}A=I_2",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F4",
+              "order": 9
+            },
+            "reading_goal": "mathematical-claim",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation four. The inverse of A multiplied by A equals I subscript two.",
+            "meaning": {
+              "label": "The inverse matrix of A multiplies matrix A, in that order. The product equals the two-by-two identity matrix I subscript two.",
+              "symbolic_latex": [
+                "A^{-1}A=I_2"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P4",
+                  "order": 8
+                },
+                "symbol_latex": null,
+                "quote": "Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "candidate": {
+            "id": "F6",
+            "body": "For every y in R squared, there exists exactly one x in R squared such that A times x equals y.",
+            "page_guidance": null
+          },
+          "assessment": {
+            "claims": {
+              "F6-C1": true,
+              "F6-C2": true,
+              "F6-C3": true
+            },
+            "checks": {
+              "grouping": true,
+              "forbidden_pattern_absent": true,
+              "nonvisual_safe_body": true,
+              "page_guidance_policy": true,
+              "no_nearby_definition_repeat_pattern": true,
+              "spoken_words_only": true,
+              "no_duplicate_reference": true
+            },
+            "pass": true,
+            "word_count": 21
+          },
+          "transcript_result": {
+            "$schema": "./transcript-result.schema.json",
+            "schema_version": "1.0.0",
+            "attribution": "Dani Bengl, research direction. 🤖 Codex (OpenAI), AI author.",
+            "case_id": "F6",
+            "language": "en",
+            "reading_level": "contextual",
+            "source": {
+              "kind": "formula",
+              "notation": "latex",
+              "latex": "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y",
+              "conditions_latex": []
+            },
+            "source_span": {
+              "document_id": "M02-E12",
+              "segment_id": "F6",
+              "order": 13
+            },
+            "reading_goal": "mathematical-claim",
+            "focus_evidence": "task-supplied",
+            "emission_status": "ok",
+            "interpretation": "resolved",
+            "transcript": "Equation six. For every y in R squared, there exists exactly one x in R squared such that A times x equals y.",
+            "meaning": {
+              "label": "For every vector y in the real two-dimensional vector space, there exists exactly one vector x in the same space. For that vector x, the matrix A times x equals y. Universal quantification of y precedes existence and uniqueness of x; the unique x may depend on y.",
+              "symbolic_latex": [
+                "\\forall y\\in\\mathbb{R}^2\\;\\exists!x\\in\\mathbb{R}^2:\\;Ax=y"
+              ]
+            },
+            "evidence": [
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P2",
+                  "order": 4
+                },
+                "symbol_latex": null,
+                "quote": "The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P3",
+                  "order": 6
+                },
+                "symbol_latex": null,
+                "quote": "Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.",
+                "supports": "Source context for the target's claim and notation."
+              },
+              {
+                "kind": "preceding-definition",
+                "span": {
+                  "document_id": "M02-E12",
+                  "segment_id": "P6",
+                  "order": 12
+                },
+                "symbol_latex": null,
+                "quote": "The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.",
+                "supports": "Source context for the target's claim and notation."
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    }
+  ],
+  "generation_wall_seconds": 11.7,
+  "workers": 3
+}

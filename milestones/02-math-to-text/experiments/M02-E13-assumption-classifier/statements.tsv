@@ -1,0 +1,98 @@
+# AI author: Codex (OpenAI). Original synthetic English mathematical statement regions.
+id	split	family	label	text
+tr01	train	def-let-denote	definition	Let d denote the distance between p and q.
+tr02	train	def-let-denote	definition	Let m denote the smallest element of S.
+tr03	train	def-define-as	definition	Define the trace as the sum of the diagonal entries.
+tr04	train	def-define-as	definition	Define the norm of v as the length of v.
+tr05	train	def-call-if	definition	We call a matrix diagonal if its off-diagonal entries are zero.
+tr06	train	def-call-if	definition	We call a map constant if it has the same value everywhere.
+tr07	train	def-stands-for	definition	The symbol I stands for the identity matrix.
+tr08	train	def-stands-for	definition	The symbol ker stands for the kernel of a map.
+tr09	train	def-introduce-notation	definition	We introduce the notation s for the sum of the entries.
+tr10	train	def-introduce-notation	definition	We introduce the notation P for the product of the factors.
+tr11	train	type-let-be	type	Let A be a real square matrix.
+tr12	train	type-let-be	type	Let x be an integer.
+tr13	train	type-belongs	type	The vector v belongs to the real vector space V.
+tr14	train	type-belongs	type	The parameter n belongs to the positive integers.
+tr15	train	type-take-from	type	Take a scalar a from the field F.
+tr16	train	type-take-from	type	Take a vector w from the space W.
+tr17	train	type-ranges	type	The index j ranges over the natural numbers.
+tr18	train	type-ranges	type	The variable t ranges over the complex numbers.
+tr19	train	type-is-element	type	The number c is an element of the field K.
+tr20	train	type-is-element	type	The vector u is an element of the space U.
+tr21	train	assume-that	assumption	Assume that A is invertible.
+tr22	train	assume-that	assumption	Assume that x is nonnegative.
+tr23	train	suppose	assumption	Suppose that the vectors are linearly independent.
+tr24	train	suppose	assumption	Suppose that f is continuous.
+tr25	train	under-hypothesis	assumption	Under the hypothesis that the determinant is nonzero, proceed with the calculation.
+tr26	train	under-hypothesis	assumption	Under the hypothesis that the sequence is bounded, consider its tail.
+tr27	train	throughout-assumed	assumption	Throughout this argument we assume that n is even.
+tr28	train	throughout-assumed	assumption	Throughout this proof we assume that B has full rank.
+tr29	train	given-for-proof	assumption	It is given for this proof that a is not zero.
+tr30	train	given-for-proof	assumption	It is given for this proof that T is injective.
+tr31	train	result-therefore	result	Therefore the rank of A is two.
+tr32	train	result-therefore	result	Therefore the sum is zero.
+tr33	train	result-follows	result	It follows from Lemma 2 that the map is linear.
+tr34	train	result-follows	result	It follows from the previous equation that x equals y.
+tr35	train	result-hence	result	Hence the determinant is positive.
+tr36	train	result-hence	result	Hence the two subspaces intersect only at zero.
+tr37	train	result-theorem-if	result	The theorem asserts that if n is even, then the sum is even.
+tr38	train	result-theorem-if	result	The theorem asserts that if A is symmetric, then its eigenvalues are real.
+tr39	train	result-conclude	result	We conclude that the inverse exists.
+tr40	train	result-conclude	result	We conclude that the sequence converges.
+tr41	train	goal-show-that	goal	We will show that A is invertible.
+tr42	train	goal-show-that	goal	We will show that the sum is finite.
+tr43	train	goal-remains	goal	It remains to prove that f is injective.
+tr44	train	goal-remains	goal	It remains to prove that these vectors span V.
+tr45	train	goal-want	goal	We want to establish that B is symmetric.
+tr46	train	goal-want	goal	We want to establish that the limit is zero.
+tr47	train	goal-suffices	goal	It suffices to demonstrate that the rank is full.
+tr48	train	goal-suffices	goal	It suffices to demonstrate that the series converges.
+tr49	train	goal-objective	goal	Our objective is to prove that the solution is unique.
+tr50	train	goal-objective	goal	Our objective is to prove that the determinant vanishes.
+tr51	train	other-next	other	In the next section we discuss some examples.
+tr52	train	other-next	other	In the next section we compare the algorithms.
+tr53	train	other-see	other	See Figure 1 for a geometric illustration.
+tr54	train	other-see	other	See Chapter 3 for more details.
+tr55	train	other-recall-not-needed	other	Recall that the assumption of boundedness is no longer needed here.
+tr56	train	other-recall-not-needed	other	Recall that the assumption of symmetry is no longer needed here.
+tr57	train	other-do-not-assume	other	We do not assume that the determinant is positive.
+tr58	train	other-do-not-assume	other	We do not assume that f is differentiable.
+tr59	train	other-history	other	The terminology was first used in an earlier article.
+tr60	train	other-history	other	The proof was first published in a different form.
+te01	test	def-abbreviate	definition	To abbreviate the diameter of S, write D.
+te02	test	def-hereafter	definition	Hereafter, N(A) means the null space of A.
+te03	test	def-set-equal	definition	Set q equal to the quotient of a by b.
+te04	test	def-rebind	definition	In this example only, rank denotes the number of nonzero rows.
+te05	test	def-by-term	definition	By a unit vector we mean one whose length is one.
+te06	test	def-label	definition	Label the sum of the two products by R.
+te07	test	type-work-with	type	We work with A in the space of all two by two real matrices.
+te08	test	type-allowed-values	type	The allowed values of k are the integers.
+te09	test	type-rebind	type	For the following lemma, x is a vector in R squared.
+te10	test	type-kind	type	Here p is a polynomial over the rationals.
+te11	test	type-choose-domain	type	Choose a point z on the complex plane.
+te12	test	type-domain-exclude	type	The domain of t consists of nonzero rational numbers.
+te13	test	assumption-require	assumption	For the theorem below, require that the determinant does not vanish.
+te14	test	assumption-branch	assumption	In the present branch only, x is negative.
+te15	test	assumption-fix	assumption	Fix an invertible matrix B for the duration of the argument.
+te16	test	assumption-on-condition	assumption	Continue under the condition that v and w are orthogonal.
+te17	test	assumption-take-for-granted	assumption	For now take it for granted that the sequence has no upper bound.
+te18	test	assumption-given-branch	assumption	Given a nonzero determinant in this case, calculate the inverse.
+te19	test	result-ensures	result	Lemma 4 ensures that this division is valid.
+te20	test	result-forces	result	The displayed equality forces x to vanish.
+te21	test	result-conditional	result	For every matrix A, if A is invertible then its determinant is not zero.
+te22	test	result-established	result	We have established that the null space contains only zero.
+te23	test	result-implies	result	Equation 3 implies that the vectors are perpendicular.
+te24	test	result-negation	result	The calculation proves that the two matrices are not equal.
+te25	test	goal-must	goal	The claim that must be justified is that the determinant is negative.
+te26	test	goal-task	goal	The task now is to establish uniqueness.
+te27	test	goal-derive	goal	Derive the fact that the rank of B equals three.
+te28	test	goal-conditional	goal	We seek to prove, if f is continuous, that its limit exists.
+te29	test	goal-verify	goal	Verify whether the proposed vectors form a basis.
+te30	test	goal-negation	goal	Our next step is to demonstrate that A is not singular.
+te31	test	other-discharge	other	The preceding hypothesis of invertibility is now discharged.
+te32	test	other-denied-premise	other	No assumption of continuity is made in this section.
+te33	test	other-pointer	other	The following table lists examples of matrix notation.
+te34	test	other-comment	other	The notation in the earlier chapter is sometimes inconvenient.
+te35	test	other-counterfactual	other	An assumption of nonzero determinant would be convenient, but cannot be justified here.
+te36	test	other-summary	other	The last paragraph outlines the argument in words.

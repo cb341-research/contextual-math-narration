@@ -1,0 +1,1209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E12 prompt-format, retrieval and batching pilot",
+  "description": "Codex (OpenAI), AI author. Source provenance, model calls using shared run-record, masked reviews and selected substitutions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "attribution",
+    "extraction",
+    "packets",
+    "retrieval_scores",
+    "mathcat",
+    "generation",
+    "candidates",
+    "reviews",
+    "selection",
+    "clean_text",
+    "metrics",
+    "generation_phase_wall_seconds",
+    "review_phase_wall_seconds",
+    "pipeline_wall_seconds"
+  ],
+  "properties": {
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "extraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_sha256",
+        "pages",
+        "prose_verified",
+        "formula_locators",
+        "structure_provenance"
+      ],
+      "properties": {
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pages": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prose_verified": {
+          "const": true
+        },
+        "formula_locators": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "page",
+              "page_height_pt",
+              "bbox_pt",
+              "pdf_text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^F[1-6]$"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "page_height_pt": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "bbox_pt": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              },
+              "pdf_text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "structure_provenance": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "packets": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "preceding",
+          "editorial",
+          "reader",
+          "retrieval"
+        ],
+        "properties": {
+          "target": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "scope",
+              "source_label",
+              "latex",
+              "pdf_text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^F[1-6]$"
+              },
+              "scope": {
+                "enum": [
+                  "set",
+                  "matrix"
+                ]
+              },
+              "source_label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "latex": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pdf_text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "preceding": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "kind",
+                "scope",
+                "text"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[HPF][1-9][0-9]*$"
+                },
+                "kind": {
+                  "enum": [
+                    "prose",
+                    "heading",
+                    "formula"
+                  ]
+                },
+                "scope": {
+                  "enum": [
+                    "set",
+                    "matrix"
+                  ]
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "editorial": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "before",
+              "after"
+            ],
+            "properties": {
+              "before": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "kind",
+                  "scope",
+                  "text"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[HPF][1-9][0-9]*$"
+                  },
+                  "kind": {
+                    "enum": [
+                      "prose",
+                      "heading",
+                      "formula"
+                    ]
+                  },
+                  "scope": {
+                    "enum": [
+                      "set",
+                      "matrix"
+                    ]
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "after": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "kind",
+                      "scope",
+                      "text"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "pattern": "^[HPF][1-9][0-9]*$"
+                      },
+                      "kind": {
+                        "enum": [
+                          "prose",
+                          "heading",
+                          "formula"
+                        ]
+                      },
+                      "scope": {
+                        "enum": [
+                          "set",
+                          "matrix"
+                        ]
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "reader": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "delivery",
+              "visual_access",
+              "familiarity",
+              "goal",
+              "detail",
+              "symbol_policy",
+              "boundary_cue"
+            ],
+            "properties": {
+              "delivery": {
+                "type": "string",
+                "minLength": 1
+              },
+              "visual_access": {
+                "type": "string",
+                "minLength": 1
+              },
+              "familiarity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "goal": {
+                "type": "string",
+                "minLength": 1
+              },
+              "detail": {
+                "type": "string",
+                "minLength": 1
+              },
+              "symbol_policy": {
+                "type": "string",
+                "minLength": 1
+              },
+              "boundary_cue": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "retrieval": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "bm25",
+              "scope_index"
+            ],
+            "properties": {
+              "bm25": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[HPF][1-9][0-9]*$"
+                },
+                "uniqueItems": true
+              },
+              "scope_index": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[HPF][1-9][0-9]*$"
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "retrieval_scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bm25",
+        "scope_index"
+      ],
+      "properties": {
+        "bm25": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hits",
+            "required",
+            "per_target"
+          ],
+          "properties": {
+            "hits": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "required": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "per_target": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "hits",
+                  "required",
+                  "selected"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^F[1-6]$"
+                  },
+                  "hits": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "required": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "selected": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "scope_index": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hits",
+            "required",
+            "per_target"
+          ],
+          "properties": {
+            "hits": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "required": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "per_target": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "hits",
+                  "required",
+                  "selected"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^F[1-6]$"
+                  },
+                  "hits": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "required": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "selected": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "mathcat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "properties": {
+        "F1": {
+          "type": "string",
+          "minLength": 1
+        },
+        "F2": {
+          "type": "string",
+          "minLength": 1
+        },
+        "F3": {
+          "type": "string",
+          "minLength": 1
+        },
+        "F4": {
+          "type": "string",
+          "minLength": 1
+        },
+        "F5": {
+          "type": "string",
+          "minLength": 1
+        },
+        "F6": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "generation": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "condition",
+          "target_ids",
+          "image_hashes",
+          "elapsed_seconds",
+          "run"
+        ],
+        "properties": {
+          "condition": {
+            "enum": [
+              "flat-batch",
+              "xml-batch",
+              "xml-retrieved",
+              "xml-shared",
+              "xml-mathcat",
+              "xml-single",
+              "whole-document"
+            ]
+          },
+          "target_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^F[1-6]$"
+            },
+            "minItems": 1,
+            "maxItems": 6,
+            "uniqueItems": true
+          },
+          "image_hashes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          "elapsed_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "run": {
+            "$ref": "urn:cmn:run-record"
+          }
+        }
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "minItems": 48,
+      "maxItems": 48,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "condition",
+          "target",
+          "body",
+          "mechanical_status",
+          "errors",
+          "claims",
+          "purpose_hypothesis"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^C[0-9]{2}$"
+          },
+          "condition": {
+            "enum": [
+              "flat-batch",
+              "xml-batch",
+              "xml-retrieved",
+              "xml-shared",
+              "xml-mathcat",
+              "xml-single",
+              "whole-document",
+              "mathcat-only"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^F[1-6]$"
+          },
+          "body": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mechanical_status": {
+            "enum": [
+              "valid",
+              "invalid",
+              "withhold",
+              "baseline"
+            ]
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "statement",
+                "status",
+                "region_id",
+                "quote"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "type",
+                    "definition",
+                    "assumption",
+                    "previous_statement",
+                    "derived_property",
+                    "notation",
+                    "other"
+                  ]
+                },
+                "statement": {
+                  "type": "string",
+                  "description": "Concise normalized mathematical statement."
+                },
+                "status": {
+                  "enum": [
+                    "source_stated",
+                    "derived",
+                    "unresolved"
+                  ]
+                },
+                "region_id": {
+                  "type": "string",
+                  "description": "Earlier source region ID from this packet."
+                },
+                "quote": {
+                  "type": "string",
+                  "description": "Exact substring of that region's text supporting the statement."
+                }
+              }
+            }
+          },
+          "purpose_hypothesis": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "reviews": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidate_ids",
+          "run"
+        ],
+        "properties": {
+          "candidate_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^C[0-9]{2}$"
+            },
+            "uniqueItems": true
+          },
+          "run": {
+            "$ref": "urn:cmn:run-record"
+          }
+        }
+      }
+    },
+    "selection": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "target",
+          "candidate_id",
+          "condition",
+          "status",
+          "body"
+        ],
+        "properties": {
+          "target": {
+            "type": "string",
+            "pattern": "^F[1-6]$"
+          },
+          "candidate_id": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^C[0-9]{2}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "condition": {
+            "enum": [
+              "flat-batch",
+              "xml-batch",
+              "xml-retrieved",
+              "xml-shared",
+              "xml-mathcat",
+              "xml-single",
+              "whole-document",
+              "mathcat-only",
+              null
+            ]
+          },
+          "status": {
+            "enum": [
+              "accepted",
+              "withheld"
+            ]
+          },
+          "body": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "clean_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "flat-batch",
+        "xml-batch",
+        "xml-retrieved",
+        "xml-shared",
+        "xml-mathcat",
+        "xml-single",
+        "whole-document",
+        "mathcat-only"
+      ],
+      "properties": {
+        "flat-batch": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "xml-batch": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "xml-retrieved": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "xml-shared": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "xml-mathcat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "xml-single": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "whole-document": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "mathcat-only": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewed_targets",
+            "total_claims",
+            "preserved",
+            "omitted",
+            "distorted",
+            "unresolved",
+            "pass_targets",
+            "mechanically_valid",
+            "invented_assertions"
+          ],
+          "properties": {
+            "reviewed_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_claims": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "preserved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "omitted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "distorted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unresolved": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pass_targets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mechanically_valid": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invented_assertions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "generation_phase_wall_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Measured phase wall seconds, null when unavailable."
+    },
+    "review_phase_wall_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Measured phase wall seconds, null when unavailable."
+    },
+    "pipeline_wall_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "Measured phase wall seconds, null when unavailable."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# AI assistant: Codex (OpenAI). Versions used for the recorded run.
+scikit-learn==1.6.1
+numpy==2.0.2
+scipy==1.13.1

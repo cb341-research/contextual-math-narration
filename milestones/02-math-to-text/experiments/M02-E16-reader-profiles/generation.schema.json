@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reader-conditioned replacement candidates",
+  "description": "🤖 AI author: Codex (OpenAI). Page-dependent guidance is isolated from the mathematical replacement.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["candidates"],
+  "properties": {
+    "candidates": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "body", "page_guidance"],
+        "properties": {
+          "id": {"enum": ["F4", "F6"]},
+          "body": {"type": ["string", "null"], "minLength": 1},
+          "page_guidance": {"type": ["string", "null"], "minLength": 1}
+        }
+      }
+    }
+  }
+}

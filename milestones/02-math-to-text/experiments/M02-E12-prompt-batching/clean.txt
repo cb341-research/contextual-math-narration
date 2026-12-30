@@ -1,0 +1,33 @@
+From counting to solving a linear system
+
+AI author: Codex (OpenAI).
+
+Counting elements
+
+In this section, capital A denotes the finite set of three distinct colours: red, green and blue. Vertical bars around a set denote the number of its elements. Counting gives the following result.
+
+Equation one. The number of elements in capital A equals three.
+
+A new meaning for the notation
+
+The notation changes here. From now on, capital A denotes a real two-by-two matrix, independently of the set used above. When applied to matrices in this section, the vertical bars stand for the determinant. For our chosen matrix, direct calculation gives the next equality.
+
+Equation two. The determinant of capital A equals three.
+
+Because that determinant is nonzero, the matrix is invertible. Let lowercase b and lowercase x be real two-component column vectors. We seek the unknown vector x that satisfies the following relation.
+
+Equation three. Capital A multiplied by the unknown vector x equals the vector b.
+
+Use the inverse of the matrix on the left. The identity matrix of dimension two is denoted by capital I with subscript two. The defining identity for this step is as follows.
+
+Equation four. The inverse of capital A multiplied on the right by capital A equals capital I subscript two.
+
+Apply this identity to the relation in equation three. It leaves a single vector on the unknown side and yields the unique solution.
+
+Equation five. The vector x equals the inverse of capital A multiplied by the vector b.
+
+The given right-hand side can now vary. Lowercase y denotes any real two-component column vector. In the next statement, the exclamation mark attached to the existential quantifier means that the vector is unique.
+
+Equation six. For every real two-component column vector y, there exists exactly one real two-component column vector x such that capital A multiplied by x equals y.
+
+The result shows that the matrix sends each unique solution vector to its prescribed right-hand side.

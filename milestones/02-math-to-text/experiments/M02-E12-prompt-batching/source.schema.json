@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E12 synthetic mathematical source and preregistered claim rubric",
+  "description": "Codex (OpenAI), AI author. Prose and structured source are authoritative fixture inputs; required claims are withheld from generation.",
+  "type": "object",
+  "required": ["attribution", "title", "regions"],
+  "additionalProperties": false,
+  "properties": {
+    "attribution": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "regions": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "kind", "scope", "text"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^[HP][1-9][0-9]*$"},
+              "kind": {"enum": ["heading", "prose"]},
+              "scope": {"enum": ["set", "matrix"]},
+              "text": {"type": "string", "minLength": 1}
+            }
+          },
+          {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "kind", "scope", "number", "latex", "typst", "mathml", "required_regions", "claims", "forbidden"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^F[1-9][0-9]*$"},
+              "kind": {"const": "formula"},
+              "scope": {"enum": ["set", "matrix"]},
+              "number": {"type": "integer", "minimum": 1},
+              "latex": {"type": "string", "minLength": 1},
+              "typst": {"type": "string", "minLength": 1},
+              "mathml": {"type": "string", "pattern": "^<math[ >].*</math>$"},
+              "required_regions": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[HPF][1-9][0-9]*$"}},
+              "claims": {
+                "type": "array", "minItems": 1,
+                "items": {"type": "object", "required": ["id", "text"], "additionalProperties": false,
+                  "properties": {"id": {"type": "string", "pattern": "^F[1-9][0-9]*-C[1-9][0-9]*$"}, "text": {"type": "string", "minLength": 1}}
+                }
+              },
+              "forbidden": {"type": "string", "minLength": 1}
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Batched isolated mathematical transcription",
+  "description": "🤖 Codex (OpenAI), AI author. Assumptions, possible purpose and spoken body for each target.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["transcripts"],
+  "properties": {
+    "transcripts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "status", "body", "claims", "purpose_hypothesis", "purpose_evidence", "reason"],
+        "properties": {
+          "id": {"type": "string", "description": "Exact supplied target ID."},
+          "status": {"enum": ["candidate", "withhold"]},
+          "body": {"type": ["string", "null"], "description": "Replacement body with symbols spoken as words; null if withheld."},
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["kind", "statement", "status", "region_id", "quote"],
+              "properties": {
+                "kind": {"enum": ["type", "definition", "assumption", "previous_statement", "derived_property", "notation", "other"]},
+                "statement": {"type": "string", "description": "Concise normalized mathematical statement."},
+                "status": {"enum": ["source_stated", "derived", "unresolved"]},
+                "region_id": {"type": "string", "description": "Earlier source region ID from this packet."},
+                "quote": {"type": "string", "description": "Exact substring of that region's text supporting the statement."}
+              }
+            }
+          },
+          "purpose_hypothesis": {"type": ["string", "null"], "description": "Possible communicative purpose, not a fact."},
+          "purpose_evidence": {"type": ["string", "null"], "description": "Earlier region ID supporting hypothesis, null if unknown."},
+          "reason": {"type": "string", "description": "Short public rationale or withholding reason."}
+        }
+      }
+    }
+  }
+}

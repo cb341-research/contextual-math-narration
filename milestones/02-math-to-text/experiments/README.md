@@ -15,6 +15,12 @@ One row per experiment. Results, limits and reproduction steps live only in the 
 | [E09](M02-E09-isolated-block/README.md) | Can one equation be sent as a structured request? | Executed, one target | Schema-valid candidates; single timings only. |
 | [E10](M02-E10-object-classification/README.md) | Which object categories need a model? | Executed, 19 synthetic cases | Mono and hybrid tie on meaning and role; routing was only replayed. |
 | [E11](M02-E11-whole-document-baseline/README.md) | How good is one prompt for the whole document? | Executed, two pages | Coherent transcripts that keep every numbered equation. |
+| [E12](M02-E12-prompt-batching/README.md) | Does structured input, retrieval or batched processing improve a complete substituted reading? | Executed, one six-formula source with masked model review | All LLM conditions tied on this fixture; a scope index retained required evidence and shared XML reduced repeated input. |
+| [E13](M02-E13-assumption-classifier/README.md) | Can a small locally trained classifier identify statement roles? | Executed synthetic train/test split | The transparent rules outperform the initial learned classifier; both miss assumptions. |
+
+| [E14](#m02-e14--longer-scope-comparison) | Does isolation help on multi-page scopes and future-only conventions? | Proposed | |
+| [E15](M02-E15-real-context-data/README.md) | Can a local learned model link annotated variable and type candidates in real mathematical text? | Executed, published test data | Pair classifier improves on the nearest-type baseline; scope and PDF extraction remain open. |
+| [E16](M02-E16-reader-profiles/README.md) | Can matched reader profiles change guidance and detail while preserving claims? | Executed, five model calls | Requested visual guidance stays separate; the lexical verifier rejects two valid readings. |
 
 # Proposed designs
 
@@ -63,3 +69,7 @@ Development examples and literature: [earlier task-oriented article](../examples
 [M02 protocol](../protocol.md) · [M02 overview](../README.md) · [Milestone index](../../README.md)
 
 🤖 AI author: Codex (OpenAI), condensed by Claude (Anthropic). Research direction: Dani Bengl.
+
+## M02-E14 — Longer scope comparison
+
+**Status: proposed.** Use a held-out multi-page synthetic source with local proof hypotheses, rebinding, and conventions introduced only after ambiguous formula occurrences. Compare a whole-document prompt with preceding-only isolated and batched inputs, keeping predeclared claim checks and deferral requirements fixed. Test end-to-end substitution and record latency.

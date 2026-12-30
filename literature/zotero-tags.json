@@ -499,6 +499,162 @@
       "topic: accessibility",
       "topic: contextual mathematical narration",
       "kind: article"
+    ],
+    "frankel2017mathmlpilot": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "riga2024mathrecall": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "vanleendert2019braillereading": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "dzierzgowska2025audiographic": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "herzberg2026digitalmath": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "immelman2026tertiarymath": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "white2020mathnotation": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "vanleendert2020braillespeech": [
+      "experiment: M02-E04 — task-conditioned reading",
+      "topic: reader accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "stathopoulos2018variabletyping": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "lai2022symlink": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "martinboyle2023symdef": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "asakura2022grounding": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "dev2024formulagrounding": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "kang2020heddex": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "horowitz2024definition": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "mishra2024multimodal": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "ginev2018statementdataset": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "welleck2021naturalproofs": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "head2021scholarphi": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "ju2025mirb": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "li2024raglongcontext": [
+      "experiment: M02-E12 — prompt and context retrieval",
+      "topic: mathematical context retrieval",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "ahmetovic2018axessibility": [
+      "experiment: M04-E01 — PDF transcript transport",
+      "topic: PDF accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "mittelbach2025mathmlpdf": [
+      "experiment: M04-E01 — PDF transcript transport",
+      "topic: PDF accessibility",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "pdfa2026accessiblemath": [
+      "experiment: M04-E01 — PDF transcript transport",
+      "topic: PDF accessibility",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
+    ],
+    "stillman2026zotero10": [
+      "experiment: M04-E01 — PDF transcript transport",
+      "topic: PDF accessibility",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
+    ],
+    "zotero2023annotations": [
+      "experiment: M04-E01 — PDF transcript transport",
+      "topic: PDF accessibility",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
     ]
   }
 }

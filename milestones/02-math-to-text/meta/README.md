@@ -58,3 +58,7 @@ The following selected user-origin questions preserve the research progression. 
 
 [Milestone overview](../README.md) · [Interim results](../interim-results.md)
 
+## Extended research and experiments
+
+[Delegated prompts and provenance](extended-research-prompts.md) records the reader-access, context-retrieval, learned classifier and PDF transport research tasks. [E12](../experiments/M02-E12-prompt-batching/README.md) records the exact prompt/serialization conditions and actual full substitute output. [E13](../experiments/M02-E13-assumption-classifier/README.md) records the local trained model and same-test rules.
+

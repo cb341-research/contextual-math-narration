@@ -1,6 +1,6 @@
 # M04 — Reader application
 
-**Status: proposed engineering milestone.** The application depends on an inspectable transcript interface from the preceding research milestones.
+**Status: downstream engineering milestone. Local PDF transport and native MathML probes have been executed; live reader integration remains proposed.** The application depends on an inspectable transcript interface from the preceding research milestones.
 
 ## Goal
 
@@ -15,6 +15,12 @@ flowchart LR
 ```
 
 Investigate existing [TTS for Math and Zotero reader tooling](../../literature/tooling.md) in an isolated development profile. Validate selection and ordered prefix acquisition, loss warnings, transcript inspection and editing, and a minimal local playback path. Cache identity must reflect source, context, transcript, provider and voice configuration. Existing local macOS voices are an executed baseline for the application.
+
+## Local PDF transport evidence
+
+[M04-E01](experiments/M04-E01-pdf-injection/README.md) compares tagged formula Alt, marked-content and structure-level ActualText, invisible-text negative control and an interactive annotation. [Open the formula notes](experiments/M04-E01-pdf-injection/click-to-reveal.pdf). PDF object, Poppler, PDF.js and PDFKit checks are completed; actual screen-reader speech and Zotero playback are pending. See also [reader access literature](../../literature/reader-access-math.md). The preferred application design retains the source and structural math, and lets the reader queue a verified contextual replacement or open an attached transcript on demand.
+
+[M04-E02](experiments/M04-E02-mathml-associated/README.md) tests native PDF 2.0 MathML associated files alongside an optional contextual alternative. PDF.js, CoreGraphics and MathCAT can recover or process the associated MathML in the tested local libraries. Actual assistive-technology speech and PDF/UA conformance remain unverified.
 
 ## Engineering exit criteria
 

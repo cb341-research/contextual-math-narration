@@ -1,0 +1,562 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E16 reader profile perturbation results",
+  "description": "🤖 AI author: Codex (OpenAI). Reuses M02 transcript and core model call records.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_pdf_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "source_json_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "packets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "enum": [
+                  "F4",
+                  "F6"
+                ]
+              },
+              "order": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "latex": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mathml": {
+                "type": "string",
+                "minLength": 1
+              },
+              "preceding": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "kind": {
+                      "enum": [
+                        "formula",
+                        "prose",
+                        "heading"
+                      ]
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "kind",
+                    "text"
+                  ]
+                }
+              },
+              "following": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "kind": {
+                        "enum": [
+                          "formula",
+                          "prose",
+                          "heading"
+                        ]
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "text"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "geometry": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "page": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "verified_equation_number": {
+                    "enum": [
+                      4,
+                      6
+                    ]
+                  },
+                  "formula_bbox_pt": {
+                    "type": "array",
+                    "items": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  },
+                  "label_x_min_pt": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "page_description": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "page",
+                  "verified_equation_number",
+                  "formula_bbox_pt",
+                  "label_x_min_pt",
+                  "page_description"
+                ]
+              },
+              "required_claims": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "text"
+                  ]
+                }
+              },
+              "forbidden": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "order",
+              "latex",
+              "mathml",
+              "preceding",
+              "following",
+              "geometry",
+              "required_claims",
+              "forbidden"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "source_pdf_sha256",
+        "source_json_sha256",
+        "packets"
+      ]
+    },
+    "engine_version": {
+      "const": "0.7.2"
+    },
+    "baseline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "F4",
+              "F6"
+            ]
+          },
+          "style": {
+            "enum": [
+              "SimpleSpeak",
+              "ClearSpeak"
+            ]
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
+          "latency_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "assessment": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "claims": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "F4-C1": {
+                        "type": "boolean"
+                      },
+                      "F4-C2": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "F4-C1",
+                      "F4-C2"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "F6-C1": {
+                        "type": "boolean"
+                      },
+                      "F6-C2": {
+                        "type": "boolean"
+                      },
+                      "F6-C3": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [
+                      "F6-C1",
+                      "F6-C2",
+                      "F6-C3"
+                    ]
+                  }
+                ]
+              },
+              "checks": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "grouping": {
+                    "type": "boolean"
+                  },
+                  "forbidden_pattern_absent": {
+                    "type": "boolean"
+                  },
+                  "nonvisual_safe_body": {
+                    "type": "boolean"
+                  },
+                  "page_guidance_policy": {
+                    "type": "boolean"
+                  },
+                  "no_nearby_definition_repeat_pattern": {
+                    "type": "boolean"
+                  },
+                  "spoken_words_only": {
+                    "type": "boolean"
+                  },
+                  "no_duplicate_reference": {
+                    "type": "boolean"
+                  }
+                },
+                "required": [
+                  "grouping",
+                  "forbidden_pattern_absent",
+                  "nonvisual_safe_body",
+                  "page_guidance_policy",
+                  "no_nearby_definition_repeat_pattern",
+                  "spoken_words_only",
+                  "no_duplicate_reference"
+                ]
+              },
+              "pass": {
+                "type": "boolean"
+              },
+              "word_count": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "claims",
+              "checks",
+              "pass",
+              "word_count"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "style",
+          "body",
+          "latency_seconds",
+          "assessment"
+        ]
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "audio_familiar",
+              "visible_familiar",
+              "visible_orientation",
+              "audio_novice",
+              "audio_claim"
+            ]
+          },
+          "profile": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "access": {
+                "type": "string",
+                "minLength": 1
+              },
+              "page_orientation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "familiarity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "goal": {
+                "type": "string",
+                "minLength": 1
+              },
+              "detail": {
+                "type": "string",
+                "minLength": 1
+              },
+              "symbol_policy": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "access",
+              "page_orientation",
+              "familiarity",
+              "goal",
+              "detail",
+              "symbol_policy"
+            ]
+          },
+          "call": {
+            "$ref": "https://local.example/run-record.schema.json"
+          },
+          "outputs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "candidate": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "enum": [
+                        "F4",
+                        "F6"
+                      ]
+                    },
+                    "body": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "page_guidance": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "body",
+                    "page_guidance"
+                  ]
+                },
+                "assessment": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "claims": {
+                      "oneOf": [
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "F4-C1": {
+                              "type": "boolean"
+                            },
+                            "F4-C2": {
+                              "type": "boolean"
+                            }
+                          },
+                          "required": [
+                            "F4-C1",
+                            "F4-C2"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "F6-C1": {
+                              "type": "boolean"
+                            },
+                            "F6-C2": {
+                              "type": "boolean"
+                            },
+                            "F6-C3": {
+                              "type": "boolean"
+                            }
+                          },
+                          "required": [
+                            "F6-C1",
+                            "F6-C2",
+                            "F6-C3"
+                          ]
+                        }
+                      ]
+                    },
+                    "checks": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "grouping": {
+                          "type": "boolean"
+                        },
+                        "forbidden_pattern_absent": {
+                          "type": "boolean"
+                        },
+                        "nonvisual_safe_body": {
+                          "type": "boolean"
+                        },
+                        "page_guidance_policy": {
+                          "type": "boolean"
+                        },
+                        "no_nearby_definition_repeat_pattern": {
+                          "type": "boolean"
+                        },
+                        "spoken_words_only": {
+                          "type": "boolean"
+                        },
+                        "no_duplicate_reference": {
+                          "type": "boolean"
+                        }
+                      },
+                      "required": [
+                        "grouping",
+                        "forbidden_pattern_absent",
+                        "nonvisual_safe_body",
+                        "page_guidance_policy",
+                        "no_nearby_definition_repeat_pattern",
+                        "spoken_words_only",
+                        "no_duplicate_reference"
+                      ]
+                    },
+                    "pass": {
+                      "type": "boolean"
+                    },
+                    "word_count": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "claims",
+                    "checks",
+                    "pass",
+                    "word_count"
+                  ]
+                },
+                "transcript_result": {
+                  "$ref": "https://local.example/transcript-result.schema.json"
+                }
+              },
+              "required": [
+                "candidate",
+                "assessment",
+                "transcript_result"
+              ]
+            },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "required": [
+          "id",
+          "profile",
+          "call",
+          "outputs"
+        ]
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "generation_wall_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "workers": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "attribution",
+    "context",
+    "engine_version",
+    "baseline",
+    "conditions",
+    "generation_wall_seconds",
+    "workers"
+  ]
+}

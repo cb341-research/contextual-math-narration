@@ -2,6 +2,8 @@
 
 **Status: active.** [Decisions and open questions](interim-results.md) · [Experiment register](experiments/README.md) · [Protocol](protocol.md) · [Metadata and prompts](meta/README.md)
 
+[Architecture and next experiments](architectures.md) · [Context retrieval literature](../../literature/context-retrieval-ml.md) · [Reader access literature](../../literature/reader-access-math.md)
+
 ## Research question
 
 > How can a visually and symbolically structured mathematical discourse be transformed into linear natural language while preserving its mathematical meaning?

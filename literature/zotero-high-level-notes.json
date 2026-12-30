@@ -455,6 +455,188 @@
       "findings": "The participant uses an initial overview, rereads groups, modifies code and recognizes useful repeated structures. Recognizing a repeated group changes the selected equation-solving procedure.",
       "relevance": "Distinguish structural readability, navigability, independently discovering algebraic patterns and receiving task-specific hints. Figure 1 provides four useful matched structural equations.",
       "limitations_and_local_status": "Single experienced solver, no comparative estimate of learning benefit. M02-E08 locally executes MathCAT speech on the four Figure 1 expressions; it does not reproduce the study's human observations."
+    },
+    "frankel2017mathmlpilot": {
+      "question": "Expanding Audio Access to Mathematics Expressions by Students With Visual Impairments via MathML — how does this method or evidence inform mathematical document access?",
+      "approach": "Compare navigable ClearSpeak speech with learners' usual Braille or print access on matched questions.",
+      "findings": "Overall mean accuracy was similar in the two conditions; learners reported varying preferences.",
+      "relevance": "Evaluate continuous speech with optional structural navigation and preferred baseline.",
+      "limitations_and_local_status": "Pilot of 21 students; subgroup counts in different tables conflict."
+    },
+    "riga2024mathrecall": {
+      "question": "How Blind Individuals Recall Mathematical Expressions in Auditory, Tactile, and Auditory–Tactile Modalities — how does this method or evidence inform mathematical document access?",
+      "approach": "Sixteen blind learners recall expressions presented through prerecorded audio, tactile Braille or both.",
+      "findings": "Intermediate-size expressions show fewer recall errors with tactile or combined presentation than fixed audio alone.",
+      "relevance": "Distinguish passive listening from navigable mathematical speech and Braille.",
+      "limitations_and_local_status": "Study-specific recall task; audio navigation unavailable."
+    },
+    "vanleendert2019braillereading": {
+      "question": "An Exploratory Study of Reading Mathematical Expressions by Braille Readers — how does this method or evidence inform mathematical document access?",
+      "approach": "Finger and eye tracking when Braille and print readers read and solve expressions.",
+      "findings": "Reading strategies differ and two experienced Braille readers required longer solving time than print comparators.",
+      "relevance": "Support revisit points and access to mathematical substructure.",
+      "limitations_and_local_status": "Very small sample, three Braille and five print readers."
+    },
+    "dzierzgowska2025audiographic": {
+      "question": "Alternative audio-graphic method for presenting structural information in mathematical graphs designed for low-vision users — how does this method or evidence inform mathematical document access?",
+      "approach": "Compare an interactive SVG graph system with adapted graph materials in matched low-vision student groups.",
+      "findings": "Reported workload and task time outcomes favor the tested integrated graph interaction package.",
+      "relevance": "Evaluate magnification, evidence-linked audio and optional deeper visual descriptions.",
+      "limitations_and_local_status": "Specific function-graph tasks and system; no evidence for general contextual narration."
+    },
+    "herzberg2026digitalmath": {
+      "question": "Digital Mathematics Experiences and Perspectives of High School and College Students Who Are Blind or Have Low Vision — how does this method or evidence inform mathematical document access?",
+      "approach": "Focus groups with eleven high-school and ten college students.",
+      "findings": "Themes include technology skills, preferences and barriers.",
+      "relevance": "Record access modality, technology experience and familiarity independently.",
+      "limitations_and_local_status": "Abstract-only source consulted; qualitative, no comparative intervention."
+    },
+    "immelman2026tertiarymath": {
+      "question": "Tertiary Mathematics Teaching To VI Students and the Role of Assistive Technologies: A Systematic Review — how does this method or evidence inform mathematical document access?",
+      "approach": "Systematic review of 64 works on tertiary mathematics and assistive technologies.",
+      "findings": "Maps research and prototype landscape, highlighting varied modalities and tasks.",
+      "relevance": "Use as an entry point for reader-specific support and gaps.",
+      "limitations_and_local_status": "Review is descriptive; no pooled causal estimate of effect."
+    },
+    "white2020mathnotation": {
+      "question": "The Accessibility of Mathematical Notation on the Web and Beyond — how does this method or evidence inform mathematical document access?",
+      "approach": "Discussion of user needs and structured mathematical representations.",
+      "findings": "Serial access imposes different navigation and working-memory demands.",
+      "relevance": "Preserve structured math as an alternative to continuous narration.",
+      "limitations_and_local_status": "Conceptual article, not a comparative trial."
+    },
+    "vanleendert2020braillespeech": {
+      "question": "Supporting Braille Readers in Mathematical Practices Using the Braille Display in Coordination with the Speech Synthesizer — how does this method or evidence inform mathematical document access?",
+      "approach": "Pre/post work with nine experienced Braille readers and teacher support.",
+      "findings": "Reported improvement in Braille task correctness and smaller improvement in speech tasks.",
+      "relevance": "Consider AT training independently from transcript choice.",
+      "limitations_and_local_status": "Abstract-only consultation; uncontrolled pre/post design."
+    },
+    "stathopoulos2018variabletyping": {
+      "question": "Variable Typing: Assigning Meaning to Variables in Mathematical Text — how does this method or evidence inform mathematical document access?",
+      "approach": "Annotate links between variables and candidate type terms and train a BiLSTM edge model.",
+      "findings": "Reported edge F1 78.98%, versus 44.39% nearest-type baseline.",
+      "relevance": "Candidate type extraction with explicit no-type class.",
+      "limitations_and_local_status": "Sentence-level edges do not establish document scope or matrix dimensions."
+    },
+    "lai2022symlink": {
+      "question": "SemEval 2022 Task 12: Symlink — Linking Mathematical Symbols to their Descriptions — how does this method or evidence inform mathematical document access?",
+      "approach": "Annotate symbol/description spans and relationships across source documents.",
+      "findings": "Best relation F1 37.19%; entity-type F1 47.70%.",
+      "relevance": "Train and test span extraction and relation linking rather than only transcript output.",
+      "limitations_and_local_status": "Paragraph/source-LaTeX conditions; document-scope and PDF acquisition remain separate."
+    },
+    "martinboyle2023symdef": {
+      "question": "Complex Mathematical Symbol Definition Structures: A Dataset and Model for Coordination Resolution in Definition Extraction — how does this method or evidence inform mathematical document access?",
+      "approach": "Target-conditioned span tagging for mathematical definitions and coordinated variables.",
+      "findings": "Macro token-label F1 84.82 and definition-token F1 73.56 reported.",
+      "relevance": "Handle respective variable assignments and shared qualifiers.",
+      "limitations_and_local_status": "Token score does not establish exact occurrence binding or document scope."
+    },
+    "asakura2022grounding": {
+      "question": "Building Dataset for Grounding of Formulae — Annotating Coreference Relations Among Math Identifiers — how does this method or evidence inform mathematical document access?",
+      "approach": "Annotate document-local concept IDs, identifier occurrences and grounding spans.",
+      "findings": "Fifteen papers with 12,352 occurrences and 938 grounding spans.",
+      "relevance": "Support a scope-aware binding index and type/constraint annotations.",
+      "limitations_and_local_status": "Grounding data access-controlled; no download or reproduction attempted."
+    },
+    "dev2024formulagrounding": {
+      "question": "An Approach to Co-reference Resolution and Formula Grounding for Mathematical Identifiers Using Large Language Models — how does this method or evidence inform mathematical document access?",
+      "approach": "Assemble document candidate dictionary, resolve per-occurrence meaning with LLM.",
+      "findings": "GPT-4 reported CoNLL score 80.15 on forty texts, coverage 92.87%.",
+      "relevance": "Amortize extraction across targets and select meanings locally.",
+      "limitations_and_local_status": "Whole-document chunks and prior predictions may introduce future context or propagated errors."
+    },
+    "kang2020heddex": {
+      "question": "Document-Level Definition Detection in Scholarly Documents: Existing Models, Error Analyses, and Future Directions — how does this method or evidence inform mathematical document access?",
+      "approach": "Joint sentence classifier, token extraction and filters in scientific text.",
+      "findings": "Macro F1 fell from sentence evaluation 73.4 to whole-document 50.4.",
+      "relevance": "Evaluate recall over all eligible document regions, including negatives.",
+      "limitations_and_local_status": "Full-document annotations cover two papers; candidate extraction is distinct from scope."
+    },
+    "horowitz2024definition": {
+      "question": "Fine-Tuning BERTs for Definition Extraction from Mathematical Text — how does this method or evidence inform mathematical document access?",
+      "approach": "Fine-tune BERT-family classifiers for mathematical definition sentences.",
+      "findings": "F1 varies across training and test corpora; cross-corpus transfer is challenging.",
+      "relevance": "Candidate nomination by a smaller trained model.",
+      "limitations_and_local_status": "Sentence classifier does not link definitions to occurrences or scopes; local checkpoint access unverified."
+    },
+    "mishra2024multimodal": {
+      "question": "Modular Multimodal Machine Learning for Extraction of Theorems and Proofs in Long Scientific Documents — how does this method or evidence inform mathematical document access?",
+      "approach": "Use labelled LaTeX environments and multimodal paragraph features for theorem/proof classification.",
+      "findings": "Reported mean F1 86.67% text-only and 87.18% multimodal sequential fusion.",
+      "relevance": "Locate candidate hypothesis/proof regions before finer grounding.",
+      "limitations_and_local_status": "Environment classes do not establish hypothesis lifetime; reported training resources are large."
+    },
+    "ginev2018statementdataset": {
+      "question": "Scientific statement classification dataset from arXMLiv 08.2018 — how does this method or evidence inform mathematical document access?",
+      "approach": "Author environment labels and paired mathematical-text variants.",
+      "findings": "Resource offers multiple statement classes for weak supervision.",
+      "relevance": "Pretrain candidate discourse-region classification.",
+      "limitations_and_local_status": "Access controlled under SIGMathLing NDA; no local download."
+    },
+    "welleck2021naturalproofs": {
+      "question": "NaturalProofs: Mathematical Theorem Proving in Natural Language — how does this method or evidence inform mathematical document access?",
+      "approach": "Retrieve proof references and generate proofs from theorem and definition graph data.",
+      "findings": "Reported in-domain recall@10 improves from TF-IDF 10.27% to BERT joint 42.45%.",
+      "relevance": "Test named earlier results and mathematical premise retrieval with hard negatives.",
+      "limitations_and_local_status": "Proof corpus and task differ from document-local transcript context."
+    },
+    "head2021scholarphi": {
+      "question": "Augmenting Scientific Papers with Just-in-Time, Position-Sensitive Definitions of Terms and Symbols — how does this method or evidence inform mathematical document access?",
+      "approach": "Browser PDF reader with in-paper definitions, equation diagrams and occurrence filtering.",
+      "findings": "Position-sensitive definition interactions provide an adjacent reading-interface precedent.",
+      "relevance": "Useful design for on-demand transcript or definition inspection.",
+      "limitations_and_local_status": "Study used curated definitions because automatic extraction was limited; not AT validation."
+    },
+    "ju2025mirb": {
+      "question": "MIRB: Mathematical Information Retrieval Benchmark — how does this method or evidence inform mathematical document access?",
+      "approach": "Benchmark mathematical retrieval across datasets and retriever methods.",
+      "findings": "General-purpose rerankers often decrease reported mathematical retrieval performance.",
+      "relevance": "Test dense and lexical retrieval under equal context budget.",
+      "limitations_and_local_status": "Tasks differ from preceding-evidence grounding in this project."
+    },
+    "li2024raglongcontext": {
+      "question": "Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach — how does this method or evidence inform mathematical document access?",
+      "approach": "Compare retrieval and long-context prompting and route between them.",
+      "findings": "Reported task scores and token tradeoffs favor a hybrid router in their evaluation.",
+      "relevance": "Motivates empirical comparison of full prefix, retrieved contexts and conditional routing.",
+      "limitations_and_local_status": "General long-document tasks rather than mathematical transcription."
+    },
+    "ahmetovic2018axessibility": {
+      "question": "Axessibility: a LaTeX Package for Mathematical Formulae Accessibility in PDF Documents — how does this method or evidence inform mathematical document access?",
+      "approach": "Embed accessible formula text in authored PDFs.",
+      "findings": "Demonstrates an authored-document alternative-text approach.",
+      "relevance": "Prior art for formula-level accessible PDF markup and reader testing.",
+      "limitations_and_local_status": "Requires compatible viewers and authored source; generated contextual speech not assessed."
+    },
+    "mittelbach2025mathmlpdf": {
+      "question": "MathML and other XML Technologies for Accessible PDF from LaTeX — how does this method or evidence inform mathematical document access?",
+      "approach": "Describe incorporating structured mathematical XML into accessible PDFs from LaTeX.",
+      "findings": "MathML can be represented structurally or associated with formulas.",
+      "relevance": "Retain native mathematical navigation alongside optional contextual text.",
+      "limitations_and_local_status": "Authoring techniques and consumer support differ; not a test of generated narration."
+    },
+    "pdfa2026accessiblemath": {
+      "question": "Accessible math in PDF – finally! — how does this method or evidence inform mathematical document access?",
+      "approach": "Describe recent accessible mathematics support for structured PDF.",
+      "findings": "Documents paths for MathML-enabled formula access.",
+      "relevance": "Interpret portable structured-math compatibility requirements.",
+      "limitations_and_local_status": "Documentation, not local screen-reader or PDF/UA validation."
+    },
+    "stillman2026zotero10": {
+      "question": "Zotero 10 — how does this method or evidence inform mathematical document access?",
+      "approach": "Describe Zotero's native Read Aloud and related features.",
+      "findings": "Document analysis is described as skipping equations during ordinary playback.",
+      "relevance": "A Zotero reader adapter must control formula insertion into its reading queue.",
+      "limitations_and_local_status": "Product documentation; behavior of local annotation variants in Zotero remains untested."
+    },
+    "zotero2023annotations": {
+      "question": "Why does Zotero store PDF annotations in its database instead of in the PDF file — how does this method or evidence inform mathematical document access?",
+      "approach": "Describe native Zotero annotation storage and PDF export/import.",
+      "findings": "Native annotations are database records and portable copies can embed annotations.",
+      "relevance": "Distinguish editable Zotero-native notes and portable PDF derivatives.",
+      "limitations_and_local_status": "Documentation; no user-library write or live playback test performed."
     }
   }
 }

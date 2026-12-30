@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AI author: Codex (OpenAI). Exact structured form of E06 equation (1). -->
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" intent=":system-of-equations">
+    <mtr>
+      <mtd intent=":equation-label"><mtext>(1)</mtext></mtd>
+      <mtd>
+        <mi>μ</mi><mo>=</mo>
+        <mfrac>
+          <mrow><mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>6</mn></mrow>
+          <mn>3</mn>
+        </mfrac>
+        <mo>=</mo><mn>4</mn>
+      </mtd>
+    </mtr>
+  </mtable>
+</math>

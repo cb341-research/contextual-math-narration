@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-breadth m02-reader-pipeline m02-mathcat m02-mathcat-report m02-isolated m02-whole-document
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-breadth m02-reader-pipeline m02-mathcat m02-mathcat-report m02-isolated m02-whole-document m02-batching m02-assumption-classifier m04-pdf-injection
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -73,16 +73,29 @@ m02-isolated:
 M02_WHOLE = $(M02)/experiments/M02-E11-whole-document-baseline
 m02-whole-document:
 	$(PYTHON) $(M02_WHOLE)/run.py --export
+M02_BATCH = $(M02)/experiments/M02-E12-prompt-batching
+M02_ASSUMPTION = $(M02)/experiments/M02-E13-assumption-classifier
+M02_REAL = $(M02)/experiments/M02-E15-real-context-data
+M02_PROFILES = $(M02)/experiments/M02-E16-reader-profiles
+M04_INJECTION = milestones/04-reader-application/experiments/M04-E01-pdf-injection
+M04_MATHML = milestones/04-reader-application/experiments/M04-E02-mathml-associated
+m02-batching:
+	$(PYTHON) $(M02_BATCH)/check.py
+	$(PYTHON) $(M02_BATCH)/review.py --export
+m02-assumption-classifier:
+	$(PYTHON) $(M02_ASSUMPTION)/run.py
+m04-pdf-injection:
+	$(PYTHON) $(M04_INJECTION)/run.py --check
 # Each section owns its check. Add new experiments here.
 CHECKS = corpus/check.py literature/check.py reproductions/check.py reports/milestone-1/check.py \
-	$(M02_EXAMPLES)/check.py $(M02)/experiments/M02-E05-linear-algebra/check.py
-RUN_CHECKS = $(M02_MATHCAT) $(M02_ISOLATED) $(M02)/experiments/M02-E10-object-classification $(M02_WHOLE)
+	$(M02_EXAMPLES)/check.py $(M02)/experiments/M02-E05-linear-algebra/check.py $(M02_BATCH)/check.py
+RUN_CHECKS = $(M02_MATHCAT) $(M02_ISOLATED) $(M02)/experiments/M02-E10-object-classification $(M02_WHOLE) $(M02_ASSUMPTION) $(M02_REAL) $(M02_PROFILES) $(M04_INJECTION) $(M04_MATHML)
 check:
 	@set -e; for file in $(CHECKS); do $(PYTHON) $$file; done
 	$(PYTHON) $(M02_READER)/build.py check
 	$(PYTHON) $(M02_READER)/semantic.py --preflight
 	@set -e; for folder in $(RUN_CHECKS); do $(PYTHON) $$folder/run.py --check; done
-	$(PYTHON) docs/templates/check.py $(M02_MATHCAT)/comparison.pdf $(M02_ISOLATED)/source.pdf
+	$(PYTHON) docs/templates/check.py $(M02_MATHCAT)/comparison.pdf $(M02_ISOLATED)/source.pdf $(M02_BATCH)/source.pdf
 	$(PYTHON) docs/templates/check.py --allow-diff $(M02_ISOLATED)/pipeline.pdf
 	node --check demos/demo.js
 run: demo

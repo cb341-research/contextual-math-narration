@@ -7,8 +7,8 @@
   },
   "project": "Contextual mathematical narration",
   "literature_subcollection": "Literature",
-  "status": "31/65 bibliographic records verified; 16 pedagogy and 17 visual annotation and one algebraic structure-sense source catalogued locally, pending Zotero import. 31 AI notes, 14 stored PDFs and 40 PDF highlights verified previously.",
-  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately. The 29 December pedagogy and 30 December visual annotation extensions have null item keys pending local reconciliation. No new Zotero writes were made. M02-E08 algebraic structure-sense reference added locally; Zotero import remains pending.",
+  "status": "31/91 bibliographic records verified in Zotero; 60 sources with local reading notes and intended tags are pending local import. 31 AI notes, 14 stored PDFs and 40 PDF highlights verified previously.",
+  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately. The 29 December pedagogy and 30 December visual annotation extensions have null item keys pending local reconciliation. No new Zotero writes were made. M02-E08 algebraic structure-sense reference added locally; Zotero import remains pending. The 30 December reader-access, context-retrieval/ML and PDF transport literature extensions are catalogued locally; no new Zotero writes were made.",
   "records": [
     {
       "citation_key": "volbach2026readaloud",
@@ -738,6 +738,214 @@
     },
     {
       "citation_key": "maffia2025algebra",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "frankel2017mathmlpilot",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "riga2024mathrecall",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "vanleendert2019braillereading",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "dzierzgowska2025audiographic",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "herzberg2026digitalmath",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "immelman2026tertiarymath",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "white2020mathnotation",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "vanleendert2020braillespeech",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "stathopoulos2018variabletyping",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "lai2022symlink",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "martinboyle2023symdef",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "asakura2022grounding",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "dev2024formulagrounding",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "kang2020heddex",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "horowitz2024definition",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "mishra2024multimodal",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "ginev2018statementdataset",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "welleck2021naturalproofs",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "head2021scholarphi",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "ju2025mirb",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "li2024raglongcontext",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "ahmetovic2018axessibility",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "mittelbach2025mathmlpdf",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "pdfa2026accessiblemath",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "stillman2026zotero10",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "zotero2023annotations",
       "zotero_item_key": null,
       "import_status": "pending local import",
       "annotation_status": "pending local import",

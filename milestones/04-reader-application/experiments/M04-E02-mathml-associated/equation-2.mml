@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AI author: Codex (OpenAI). Exact structured form of E06 equation (2). -->
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" intent=":system-of-equations">
+    <mtr>
+      <mtd intent=":equation-label"><mtext>(2)</mtext></mtd>
+      <mtd>
+        <mi>δ</mi><mo>=</mo><mn>6</mn><mo>−</mo><mi>μ</mi><mo>=</mo><mn>2</mn>
+      </mtd>
+    </mtr>
+  </mtable>
+</math>

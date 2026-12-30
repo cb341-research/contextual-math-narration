@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Masked claim-level transcript review",
+  "description": "🤖 Codex (OpenAI), AI author. Review each candidate with the predeclared source-claim rubric.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reviews"],
+  "properties": {
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["candidate_id", "claims", "invented", "decision", "reason"],
+        "properties": {
+          "candidate_id": {"type": "string"},
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["id", "status", "reason"],
+              "properties": {
+                "id": {"type": "string"},
+                "status": {"enum": ["preserved", "omitted", "distorted", "unresolved"]},
+                "reason": {"type": "string"}
+              }
+            }
+          },
+          "invented": {"type": "array", "items": {"type": "string"}},
+          "decision": {"enum": ["pass", "withhold"]},
+          "reason": {"type": "string"}
+        }
+      }
+    }
+  }
+}
