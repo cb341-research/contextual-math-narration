@@ -62,6 +62,14 @@ A beginner-level PDF with two formulas supports a three-profile comparison. Popp
 
 [Experiment record](M02-E06-reader-aware-pipeline/README.md) · [Pipeline flowchart (PDF)](M02-E06-reader-aware-pipeline/pipeline.pdf) · [Formula-to-transcript diff (PDF)](M02-E06-reader-aware-pipeline/diff.pdf) · [Inline sample (PDF)](M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript (PDF)](M02-E06-reader-aware-pipeline/clean.pdf)
 
+## M02-E07 — Contextual annotation of figures, graphs and tables
+
+**Status: proposed.**
+
+Extend the contextual formula packet to visual objects and table regions. Match structured data versus rendered images, source-local versus earlier contextual evidence, different reader tasks, and inline versus object-attached descriptions. Preserve units, axes, labels, cells, dependencies and provenance. Evaluate claim fidelity before task usefulness. Formula automation remains the prior research priority.
+
+[Proposed design](M02-E07-visual-object-transcription/README.md) · [Literature review](../../../literature/visual-annotation.md) · [Exact subagent prompt](../meta/visual-literature-prompt.md)
+
 ## Record the results
 
 Each executed experiment gets its own reader-facing record, linked exact inputs and outputs, claim rubric, actual commands or prompts, analysis, limitations and reviewer decision. Store reusable implementations and corpora in the top-level project directories and explicitly link to their versions.

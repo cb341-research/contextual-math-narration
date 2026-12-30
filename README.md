@@ -108,7 +108,7 @@ M01 demonstrates context responsiveness and specific limitations on development 
 
 The [research reframing record](metadata/research-reframing.md) documents the rationale and transition from the original brief. The previous reports preserve their historical recommendations and measured results.
 
-The Zotero Literature subcollection has 31 verified bibliographic records, 31 AI research notes, 14 locally stored PDFs and 40 actual PDF highlights. The [task-oriented M02 literature review](literature/pedagogy.md) adds 16 local references and reading notes pending Zotero import. See the [verified Zotero hierarchy and provenance](literature/zotero-status.md), [bibliography](references.bib) and [import manifest](literature/zotero-manifest.json).
+The Zotero Literature subcollection has 31 verified bibliographic records, 31 AI research notes, 14 locally stored PDFs and 40 actual PDF highlights. The [task-oriented M02 literature review](literature/pedagogy.md) adds 16 local references and the [visual annotation review](literature/visual-annotation.md) adds 17, with reading notes pending Zotero import. The [M02 interim question chain](milestones/02-math-to-text/interim-results.md) records the current decisions and next tests. See the [verified Zotero hierarchy and provenance](literature/zotero-status.md), [bibliography](references.bib) and [import manifest](literature/zotero-manifest.json).
 
 ## Authorship
 

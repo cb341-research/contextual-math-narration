@@ -329,6 +329,125 @@
       "findings": "Introduces deliberate practice of reading, tracing and understanding code.",
       "relevance": "Provides an adjacent textbook for instructional strategies transferable as hypotheses to mathematics reading.",
       "limitations_and_local_status": "Publisher description and contents only; no direct math narration evidence."
+    },
+    "hoque2025visnlg": {
+      "question": "What dimensions organize visualization-to-text research?",
+      "approach": "Systematic literature review with a five-question taxonomy of purpose, content, method, placement and timing.",
+      "findings": "The review organizes 30 core papers within a wider set of 122 relevant studies using those dimensions.",
+      "relevance": "Provides a direct independent research map for the M02 question chain and embedding decisions.",
+      "limitations_and_local_status": "Survey of visualization NLG, not spoken mathematical document comprehension. No local reproduction."
+    },
+    "lundgard2022visdescription": {
+      "question": "What semantic content makes visual descriptions useful?",
+      "approach": "Grounded theory coding followed by a mixed-method usefulness ranking with 30 blind and 90 sighted readers.",
+      "findings": "Four levels describe construction, statistics, patterns and domain context. Reader preferences differed within and across groups.",
+      "relevance": "Select description content by task, prior knowledge and access. Keep supported data claims apart from domain interpretations.",
+      "limitations_and_local_status": "Preference ranking of visual descriptions, not a comprehension experiment for mathematical read-aloud. No local reproduction."
+    },
+    "zong2022screenreader": {
+      "question": "How can nonvisual readers traverse data at varying granularity?",
+      "approach": "Co-design and exploratory evaluation of navigational and description prototypes with 13 blind/low-vision readers.",
+      "findings": "Traversal structure and adjustable detail supported reader agency and selective exploration in the study.",
+      "relevance": "Test labelled short descriptions, expandable detail and targeted traversal rather than a single fixed script.",
+      "limitations_and_local_status": "Exploratory accessible visualization study. No M02 playback evaluation or local reproduction."
+    },
+    "stokes2023textcharts": {
+      "question": "How do chart annotation content, amount and placement change reader takeaways?",
+      "approach": "302 participants ranked text-chart arrangements and described takeaways from line charts.",
+      "findings": "Heavily annotated charts were preferred in these stimuli. Semantic content and placement influenced takeaways.",
+      "relevance": "Compare prose, attached captions and localized guidance while holding supported content fixed.",
+      "limitations_and_local_status": "Visual line-chart preference/takeaway study. Not spoken math comprehension; no local reproduction."
+    },
+    "kim2021chartcaptions": {
+      "question": "How do readers integrate chart salience and text emphasis?",
+      "approach": "Crowdsourced line-chart study marking prominent features and collecting takeaways from chart-caption pairs.",
+      "findings": "Mutually emphasized prominent features often dominated takeaways. External context supported the caption message.",
+      "relevance": "Evaluate source-linked visual guidance and contextual framing for selected chart features.",
+      "limitations_and_local_status": "Visual line charts and reported takeaways, not audio or mathematical learning. No local reproduction."
+    },
+    "qian2021captionunits": {
+      "question": "Can figure captions be constructed from individually accurate typed units?",
+      "approach": "Controlled single-bar-chart caption-unit generation with visual metadata, automated evaluations, 10 expert ratings and a post-editing simulation.",
+      "findings": "Typed units capture specific figure facts. The study demonstrates a candidate approach for merging units into longer captions.",
+      "relevance": "Define atomic figure claim types, verify against regions/metadata, then compose contextual prose.",
+      "limitations_and_local_status": "Single bar charts and caption accuracy/naturalness evaluations, not learner comprehension. No local reproduction."
+    },
+    "godfrey2015blindstats": {
+      "question": "What description practices support blind statistics students?",
+      "approach": "Experience-based guidance by blind statistics educators.",
+      "findings": "The scatterplot example varies description depth between teaching the plot and interpreting regression.",
+      "relevance": "Condition descriptions on mathematical teaching objective and prior familiarity, independent of access mode.",
+      "limitations_and_local_status": "Practical experiential guidance, not a controlled learner trial. No replication."
+    },
+    "yang2024scicapplus": {
+      "question": "Do figure mentions and OCR labels improve scientific figure caption generation?",
+      "approach": "Augment SciCap with numbered figure mention paragraphs and OCR metadata; compare figure-only and contextual model inputs.",
+      "findings": "The mention context improves reported automatic caption scores in the studied conditions.",
+      "relevance": "Treat source caption, OCR text and earlier mention paragraphs as separately located context evidence.",
+      "limitations_and_local_status": "Caption metrics do not establish claim fidelity or preceding-only context adequacy. No local reproduction."
+    },
+    "tang2023vistext": {
+      "question": "How can charts support semantically varied caption generation?",
+      "approach": "12,441 chart-caption pairs with raster image, table and scene-graph representations, and semantic level conditioning.",
+      "findings": "The benchmark compares different chart representations and permits controlled caption semantic levels.",
+      "relevance": "Compare known data, visual structure and raster extraction while holding semantic description goal fixed.",
+      "limitations_and_local_status": "Captioning metrics and qualitative errors, no read-aloud efficacy study. Benchmark not run locally."
+    },
+    "kantharaj2022charttotext": {
+      "question": "How accurately can chart insights be summarized from data or chart images?",
+      "approach": "Two datasets with 44,096 charts and baselines comparing backing data and image extraction.",
+      "findings": "Factual errors and incorrect trends persist despite fluent summaries.",
+      "relevance": "Evaluate exact quantities, relationships and trend claims independently from fluency; separate acquisition and description.",
+      "limitations_and_local_status": "Model caption evaluation, not task-based math comprehension. Benchmark not run locally."
+    },
+    "parikh2020totto": {
+      "question": "Can a highlighted set of table cells condition a faithful sentence?",
+      "approach": "Controlled table-to-text dataset with more than 120,000 training examples, highlighted cells and associated headers.",
+      "findings": "The benchmark exposes unsupported phrases despite fluent text.",
+      "relevance": "Use explicitly selected cells, header associations and units as local evidence; reward supported quantitative or relational claims.",
+      "limitations_and_local_status": "Wikipedia table descriptions and generation evaluation, not mathematical reading or audio. No local reproduction."
+    },
+    "clark2016pdffigures": {
+      "question": "Can scientific figure/table regions and captions be located in PDFs?",
+      "approach": "Analyze captions, graphical elements and body text space to localize figures and tables; evaluate on annotated computer science papers.",
+      "findings": "Authors report 94% precision at 90% recall for the dataset.",
+      "relevance": "Candidate tool to replace fixture-specific object localization, preserving coordinate and caption provenance.",
+      "limitations_and_local_status": "Object localization, not semantic description; domain evaluation is computer science papers. Not installed or run locally."
+    },
+    "w3c2026compleximages": {
+      "question": "How should complex images be described in accessible documents?",
+      "approach": "Practical guidance and examples specifying brief identification and longer alternatives covering essential information.",
+      "findings": "Layers short identification, detailed descriptions and links or adjacent content.",
+      "relevance": "Test brief cues, structured detailed descriptions and optional long text for graphs and diagrams.",
+      "limitations_and_local_status": "Guideline, not empirical efficacy evidence; accessed December 2026."
+    },
+    "w3c2023tables": {
+      "question": "How can cell meanings be exposed in accessible table structures?",
+      "approach": "Authoring guidance on row/column headers, explicit associations and table summaries.",
+      "findings": "Proper header relationships support navigation without reliance on visual grid position.",
+      "relevance": "Preserve header associations, units and source row/cell identifiers in table claim packets.",
+      "limitations_and_local_status": "Practical HTML guidance. Reader/PDF compatibility needs independent testing."
+    },
+    "w3c2026pdftechniques": {
+      "question": "How can accessible alternatives and meaningful reading sequence be encoded in PDFs?",
+      "approach": "Official practical PDF techniques for alternatives, tagging and structure.",
+      "findings": "Separately tagged descriptions, read order and table semantics provide mechanisms for assistive navigation.",
+      "relevance": "Compare actual inline, sidecar and tagged alternatives in target readers and inspect logical order.",
+      "limitations_and_local_status": "Techniques are implementation examples, not a claim of reader compatibility or WCAG conformance."
+    },
+    "pdfa2023taggedsyntax": {
+      "question": "What are the distinct semantics of alternative descriptions and exact text replacements?",
+      "approach": "Technical guidance for tagged PDF structures and properties.",
+      "findings": "Alt descriptions and ActualText for text as perceived have different use cases. Placing replacements on structural elements may disrupt semantics.",
+      "relevance": "Test separately tagged descriptions and exact replacements while retaining figure and table semantics.",
+      "limitations_and_local_status": "Non-normative design guidance, not a model or reader experiment."
+    },
+    "pdfa2026mathpdf": {
+      "question": "How can math in PDF preserve a structured accessible representation?",
+      "approach": "Non-normative guide to embedding mathematical structure using PDF 2.0 and MathML.",
+      "findings": "Structured math and alternative descriptions require appropriate format and actual reader support.",
+      "relevance": "Keep source mathematical representation distinct from task-conditioned transcript; evaluate software behavior in M04.",
+      "limitations_and_local_status": "Technical guide, not evidence of Zotero or learner behavior. No local implementation."
     }
   }
 }

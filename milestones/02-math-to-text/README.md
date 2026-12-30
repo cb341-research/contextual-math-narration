@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active research formulation and exploratory comparison.** M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. Independent provider and learner studies are proposed.
+**Status: active research formulation and exploratory comparison.** [Interim results and linear question chain](interim-results.md) · [Academic PDF](interim-results.pdf) · [Research metadata and prompts](meta/README.md). M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. Independent provider and learner studies are proposed.
 
 ## Research question
 
@@ -84,12 +84,17 @@ M02 studies the transformation from the document's representation and earlier di
 | [M02-E04 · Task-conditioned usefulness](experiments/README.md#m02-e04--task-conditioned-usefulness) | Can a faithful transcript serve a specified mathematical reading objective, with an appropriate task assessment? |
 | [M02-E05 · Context in linear algebra](experiments/M02-E05-linear-algebra/README.md) | How do target-only, adjacent and full preceding context affect grounding, warrants and purpose within a sustained exposition? |
 | [M02-E06 · Reader-aware contextual transcription](experiments/M02-E06-reader-aware-pipeline/README.md) | Can a located formula, preceding evidence and declared reader profile support inspectable context packets and distinct review/reading outputs? |
+| [M02-E07 · Visual-object transcription](experiments/M02-E07-visual-object-transcription/README.md) | Can the same source-grounded, reader-aware interface extend to plots, figures, diagrams and tables? Proposed. |
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 
 The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
 
 Start with the [current linear algebra article](examples/examples.pdf) and [M02-E05 experiment record](experiments/M02-E05-linear-algebra/README.md). The controlled authored comparison varies context across a connected treatment of least squares, projection and change of basis. The [earlier article and interpretation catalogue](examples/README.md#prior-development-material) preserve prior development evidence.
+
+## Further steps
+
+[M02-E07](experiments/M02-E07-visual-object-transcription/README.md) proposes extending the located-object and context-packet interface to charts, diagrams and tables, with representation-specific evidence and claims. The [visual annotation literature review](../../literature/visual-annotation.md) records supporting benchmarks, reader studies and accessibility guidance. Work on automatic formula grounding and verification remains the immediate research priority.
 
 ## Exit criteria
 

@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline m02-interim
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -46,6 +46,9 @@ m02-catalogue:
 	$(PYTHON) scripts/m02-examples.py
 	$(TYPST) compile --root . --creation-timestamp 1798502400 milestones/02-math-to-text/examples/catalogue.typ milestones/02-math-to-text/examples/catalogue.pdf
 M02_READER = milestones/02-math-to-text/experiments/M02-E06-reader-aware-pipeline
+m02-interim:
+	pandoc --from=markdown --to=typst --standalone --wrap=none --syntax-highlighting=none --template=milestones/02-math-to-text/interim-results.template.typ milestones/02-math-to-text/interim-results.md -o milestones/02-math-to-text/interim-results.typ
+	$(TYPST) compile --root . --creation-timestamp 1798588800 milestones/02-math-to-text/interim-results.typ milestones/02-math-to-text/interim-results.pdf
 m02-reader-pipeline:
 	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/source.typ $(M02_READER)/source.pdf
 	$(PYTHON) $(M02_READER)/build.py prepare

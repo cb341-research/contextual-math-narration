@@ -1,6 +1,6 @@
 # Pedagogy of mathematical reading and explanation
 
-This reading guide supports [M02's task-oriented research article](../milestones/02-math-to-text/examples/examples.pdf). It connects mathematical transcription with skills that learners are explicitly taught in mathematics and computer science. The selected sources were consulted on 29 December 2026. The accompanying [BibTeX bibliography](../references.bib), [reading notes](zotero-high-level-notes.json) and [citation-key manifest](zotero-manifest.json) contain 16 new local records. Import into the Zotero application is pending; the existing 31 records remain verified. Where only an abstract, book description or teaching resource was consulted, the scope is indicated.
+This reading guide supports [M02's earlier task-oriented research article](../milestones/02-math-to-text/examples/breadth.pdf). It connects mathematical transcription with skills that learners are explicitly taught in mathematics and computer science. The selected sources were consulted on 29 December 2026. The accompanying [BibTeX bibliography](../references.bib), [reading notes](zotero-high-level-notes.json) and [citation-key manifest](zotero-manifest.json) contain 16 new local records. Import into the Zotero application is pending; the existing 31 records remain verified. Where only an abstract, book description or teaching resource was consulted, the scope is indicated.
 
 ## Start here — concrete training resources
 
@@ -38,7 +38,7 @@ This reading guide supports [M02's task-oriented research article](../milestones
 
 The most useful starting point for the project is the proof comprehension assessment model, combined with the staged reading and description guides. A pilot could choose one mathematical source and ask different learners to identify a definition, reconstruct the grouping, explain a proof dependency, identify the overarching method, instantiate an example or transfer the method to a related problem. For each task, compare a faithful transcript, a task-directed reading and direct reading of the original. Reserve a learner-generated explanation condition for tasks involving active reasoning.
 
-A source-equivalent transcript, an added worked example, a proof-strategy overview, a visual pointer and a retrieval prompt have different educational functions. The [nine worked cases in the article](../milestones/02-math-to-text/examples/examples.pdf) supply concrete positive examples; they are hypotheses awaiting independent evaluation. This is a focused literature exploration, rather than an exhaustive systematic review of pedagogical practice. No new learner experiments were conducted.
+A source-equivalent transcript, an added worked example, a proof-strategy overview, a visual pointer and a retrieval prompt have different educational functions. The [nine worked cases in the earlier article](../milestones/02-math-to-text/examples/breadth.pdf) supply concrete positive examples; they are hypotheses awaiting independent evaluation. This is a focused literature exploration, rather than an exhaustive systematic review of pedagogical practice. No new learner experiments were conducted.
 
 [Return to literature](README.md) · [M02 milestone](../milestones/02-math-to-text/README.md)
 

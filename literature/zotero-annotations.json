@@ -141,6 +141,74 @@
     "hermans2021programmersbrain": {
       "locator": "Publisher description and contents, especially reading complex code and thinking about code; accessed 29 December 2026.",
       "note": "Provides an adjacent textbook for instructional strategies transferable as hypotheses to mathematics reading. Publisher description and contents only; no direct math narration evidence."
+    },
+    "hoque2025visnlg": {
+      "locator": "Survey abstract, taxonomy, methodology and placement dimension; preprint arXiv:2409.19747. Consulted 30 December 2026.",
+      "note": "Provides a direct independent research map for the M02 question chain and embedding decisions. Survey of visualization NLG, not spoken mathematical document comprehension. No local reproduction."
+    },
+    "lundgard2022visdescription": {
+      "locator": "Sections 4 and 5: semantic content model and reader ranking study. Consulted 30 December 2026.",
+      "note": "Select description content by task, prior knowledge and access. Keep supported data claims apart from domain interpretations. Preference ranking of visual descriptions, not a comprehension experiment for mathematical read-aloud. No local reproduction."
+    },
+    "zong2022screenreader": {
+      "locator": "Sections 4–5: design dimensions and exploratory evaluation. Consulted 30 December 2026.",
+      "note": "Test labelled short descriptions, expandable detail and targeted traversal rather than a single fixed script. Exploratory accessible visualization study. No M02 playback evaluation or local reproduction."
+    },
+    "stokes2023textcharts": {
+      "locator": "Abstract, study design and guidelines. Consulted 30 December 2026.",
+      "note": "Compare prose, attached captions and localized guidance while holding supported content fixed. Visual line-chart preference/takeaway study. Not spoken math comprehension; no local reproduction."
+    },
+    "kim2021chartcaptions": {
+      "locator": "Abstract, PDF page 1 and experimental setup. Consulted 30 December 2026.",
+      "note": "Evaluate source-linked visual guidance and contextual framing for selected chart features. Visual line charts and reported takeaways, not audio or mathematical learning. No local reproduction."
+    },
+    "qian2021captionunits": {
+      "locator": "Abstract, §§3–8: controlled units, metadata, evaluation and stitching. Consulted 30 December 2026.",
+      "note": "Define atomic figure claim types, verify against regions/metadata, then compose contextual prose. Single bar charts and caption accuracy/naturalness evaluations, not learner comprehension. No local reproduction."
+    },
+    "godfrey2015blindstats": {
+      "locator": "Author manuscript, scatterplot-description example and teaching guidance. Consulted 30 December 2026.",
+      "note": "Condition descriptions on mathematical teaching objective and prior familiarity, independent of access mode. Practical experiential guidance, not a controlled learner trial. No replication."
+    },
+    "yang2024scicapplus": {
+      "locator": "Published abstract and preprint arXiv:2306.03491, pp.2,4, Fig.1, Table 2. Consulted 30 December 2026.",
+      "note": "Treat source caption, OCR text and earlier mention paragraphs as separately located context evidence. Caption metrics do not establish claim fidelity or preceding-only context adequacy. No local reproduction."
+    },
+    "tang2023vistext": {
+      "locator": "Abstract, §3 Fig.2 and §5 model comparisons. Consulted 30 December 2026.",
+      "note": "Compare known data, visual structure and raster extraction while holding semantic description goal fixed. Captioning metrics and qualitative errors, no read-aloud efficacy study. Benchmark not run locally."
+    },
+    "kantharaj2022charttotext": {
+      "locator": "Abstract and benchmark/evaluation overview. Consulted 30 December 2026.",
+      "note": "Evaluate exact quantities, relationships and trend claims independently from fluency; separate acquisition and description. Model caption evaluation, not task-based math comprehension. Benchmark not run locally."
+    },
+    "parikh2020totto": {
+      "locator": "Abstract, §3 annotation and §5 baselines. Consulted 30 December 2026.",
+      "note": "Use explicitly selected cells, header associations and units as local evidence; reward supported quantitative or relational claims. Wikipedia table descriptions and generation evaluation, not mathematical reading or audio. No local reproduction."
+    },
+    "clark2016pdffigures": {
+      "locator": "Project page and paper abstract. Consulted 30 December 2026.",
+      "note": "Candidate tool to replace fixture-specific object localization, preserving coordinate and caption provenance. Object localization, not semantic description; domain evaluation is computer science papers. Not installed or run locally."
+    },
+    "w3c2026compleximages": {
+      "locator": "Overview, long descriptions, examples; accessed 30 December 2026. Consulted 30 December 2026.",
+      "note": "Test brief cues, structured detailed descriptions and optional long text for graphs and diagrams. Guideline, not empirical efficacy evidence; accessed December 2026."
+    },
+    "w3c2023tables": {
+      "locator": "Overview, header associations, captions and summaries; updated 16 February 2023. Consulted 30 December 2026.",
+      "note": "Preserve header associations, units and source row/cell identifiers in table claim packets. Practical HTML guidance. Reader/PDF compatibility needs independent testing."
+    },
+    "w3c2026pdftechniques": {
+      "locator": "PDF1 text alternatives, PDF3 logical reading order, PDF6 table tags; accessed 30 December 2026. Consulted 30 December 2026.",
+      "note": "Compare actual inline, sidecar and tagged alternatives in target readers and inspect logical order. Techniques are implementation examples, not a claim of reader compatibility or WCAG conformance."
+    },
+    "pdfa2023taggedsyntax": {
+      "locator": "Version 1.0.1, §§5.5.2–5.5.3, pp.61–63, July 2023 update. Consulted 30 December 2026.",
+      "note": "Test separately tagged descriptions and exact replacements while retaining figure and table semantics. Non-normative design guidance, not a model or reader experiment."
+    },
+    "pdfa2026mathpdf": {
+      "locator": "Version 1.0 copyright 2026, overview and structured MathML guidance. Consulted 30 December 2026.",
+      "note": "Keep source mathematical representation distinct from task-conditioned transcript; evaluate software behavior in M04. Technical guide, not evidence of Zotero or learner behavior. No local implementation."
     }
   }
 }

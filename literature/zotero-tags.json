@@ -390,6 +390,108 @@
       "topic: code comprehension",
       "kind: book",
       "experiment: M02-E04 — task-conditioned usefulness"
+    ],
+    "hoque2025visnlg": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "lundgard2022visdescription": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "zong2022screenreader": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "stokes2023textcharts": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "kim2021chartcaptions": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "qian2021captionunits": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "godfrey2015blindstats": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "yang2024scicapplus": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "tang2023vistext": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "kantharaj2022charttotext": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "parikh2020totto": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "clark2016pdffigures": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: research"
+    ],
+    "w3c2026compleximages": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
+    ],
+    "w3c2023tables": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
+    ],
+    "w3c2026pdftechniques": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
+    ],
+    "pdfa2023taggedsyntax": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
+    ],
+    "pdfa2026mathpdf": [
+      "experiment: M02-E07 — visual-object transcription",
+      "topic: visual annotation",
+      "topic: contextual mathematical narration",
+      "kind: guideline"
     ]
   }
 }
