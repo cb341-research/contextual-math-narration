@@ -1,0 +1,62 @@
+{
+  "attribution": "Codex (OpenAI), AI experiment author",
+  "input_policy": "Complete page images, in source order; no PDF-text extraction or selected context",
+  "results": [
+    {
+      "id": "average",
+      "source": "../M02-E06-reader-aware-pipeline/source.pdf",
+      "source_sha256": "00cae007fa913a14fc63cbdc027bd203369e0490ae47440207d59a873c574a12",
+      "input_mode": "all-page-images",
+      "render_dpi": 180,
+      "pages": [
+        {
+          "number": 1,
+          "sha256": "13d51298a71159fbcc2d16f14340544b5f43943d7a1798045082036e39ab5376"
+        }
+      ],
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "prompt": "The attached images are all pages of a mathematical document, in order. Read the entire document and produce a continuous plain-text version suitable for reading aloud to an audio-only learner following the original exposition.\n\nPreserve the title, subtitle, authorship, substantive prose, mathematical statements, hypotheses and order. Keep ordinary prose as close to the source wording as possible. Replace every mathematical expression, including inline symbols and displayed formulas, with clear words in its original position. Speak grouping, operations, mathematical types, conditions and Greek letters; write numbers as words. Use the preceding context to choose the mathematical meaning and avoid unnecessarily repeating definitions or surrounding prose.\n\nFor a numbered display, use a concise reference cue such as “Equation one.” or “Matrix three.” if that is its actual source label. Where the context establishes a more specific description, such as a matrix definition, solution equation or system, use it naturally in the spoken sentence. For an unnumbered object, use a descriptive introduction only if helpful. Do not invent source labels, hypotheses, explanations or solutions; communicate uncertainty if a meaning cannot be established from the preceding document.\n\nPreserve paragraph boundaries. Omit physical page numbers and mechanical reading instructions. Return only the complete readable text, without Markdown or commentary. Use only the attached page images; do not access other files or call tools.",
+      "latency_seconds": 9.942,
+      "render_seconds": 0.316,
+      "usage": {
+        "input_tokens": 17366,
+        "cached_input_tokens": 12800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 194,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed",
+      "raw_text": "The average and the difference\n\nA short lesson with whole numbers\n\nAI author: Codex (OpenAI)\n\nThree friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends.\n\nEquation one. Mu equals the sum of two, four and six, divided by three, which equals four.\n\nWe can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average.\n\nEquation two. Delta equals six minus mu, which equals two.",
+      "error": null
+    },
+    {
+      "id": "linear-system",
+      "source": "../M02-E09-isolated-block/source.pdf",
+      "source_sha256": "1d930e4625f9eade49ad82cab1922fdb4a694c67dfb451bf7903f29a449b31c0",
+      "input_mode": "all-page-images",
+      "render_dpi": 180,
+      "pages": [
+        {
+          "number": 1,
+          "sha256": "38c929c5422f7e1b323289ab9264688d0174fba166628ffbacdcd64f0381aa02"
+        }
+      ],
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "prompt": "The attached images are all pages of a mathematical document, in order. Read the entire document and produce a continuous plain-text version suitable for reading aloud to an audio-only learner following the original exposition.\n\nPreserve the title, subtitle, authorship, substantive prose, mathematical statements, hypotheses and order. Keep ordinary prose as close to the source wording as possible. Replace every mathematical expression, including inline symbols and displayed formulas, with clear words in its original position. Speak grouping, operations, mathematical types, conditions and Greek letters; write numbers as words. Use the preceding context to choose the mathematical meaning and avoid unnecessarily repeating definitions or surrounding prose.\n\nFor a numbered display, use a concise reference cue such as “Equation one.” or “Matrix three.” if that is its actual source label. Where the context establishes a more specific description, such as a matrix definition, solution equation or system, use it naturally in the spoken sentence. For an unnumbered object, use a descriptive introduction only if helpful. Do not invent source labels, hypotheses, explanations or solutions; communicate uncertainty if a meaning cannot be established from the preceding document.\n\nPreserve paragraph boundaries. Omit physical page numbers and mechanical reading instructions. Return only the complete readable text, without Markdown or commentary. Use only the attached page images; do not access other files or call tools.",
+      "latency_seconds": 7.943,
+      "render_seconds": 0.288,
+      "usage": {
+        "input_tokens": 17366,
+        "cached_input_tokens": 9216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed",
+      "raw_text": "Solving an invertible linear system\n\nAI author: Codex (OpenAI)\n\nLet K equal the field of real numbers. Let A be an invertible two-by-two matrix over K, and let b and x be column vectors in K squared. We seek the unique vector x satisfying the following equation.\n\nEquation one. A times x equals b.\n\nThe inverse matrix A inverse exists because A is invertible. Multiplying the equation by this inverse from the left yields the solution.\n\nEquation two. x equals A inverse times b.\n\nWe can now use the solution to calculate the two unknown coordinates.",
+      "error": null
+    }
+  ]
+}

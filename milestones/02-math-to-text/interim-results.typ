@@ -141,11 +141,17 @@ In a 19-case synthetic development pilot the deterministic MathML parser identif
 
 #strong[Expected allocation.] Deterministic geometry, layout and structural analysis can establish reference and presentation categories. Scoped declarations, symbolic rules and inexpensive supervised classifiers may handle direct definitions and common discourse roles. Escalate uncertain grounding, rebinding, implicit mathematical warrants and purpose-sensitive synthesis. A mono-model baseline captures joint context with few handoffs; a hybrid design offers inspectability, stable labels and scoped validation but may introduce cascading errors or sequential latency. Compare total claim fidelity, cost, coverage and reconstruction on held-out targets before selecting the architecture.
 
+== 13. What does the simplest whole-document baseline achieve?
+<what-does-the-simplest-whole-document-baseline-achieve>
+#strong[Intermediate result.] #link("experiments/M02-E11-whole-document-baseline/baseline.pdf")[M02-E11] uses one plain-text instruction and one actual Codex call per original synthetic document. Each of the two source PDFs (E06 average and difference, E09 invertible linear system) is supplied as its complete 180 DPI full-page raster. No selected representation, context packet, or structured output schema is supplied. Both responses preserve surrounding prose, original author attribution, mathematical expressions and equation reference cues. The linear-system output is concise and uses the earlier prose to convey the solution's uniqueness. Measured CLI wall times are 9.942 s and 7.943 s, with different cache hits. Native PDF-file input remains untested.
+
+#strong[Next test.] Use this direct whole-document method as a primary baseline for the hybrid approach on matched full documents, with repeated measurements and independent claim review, including longer expositions and ambiguities. The #link("experiments/M02-E11-whole-document-baseline/results.json")[exact prompt, inputs and outputs] and plain text reading copies are retained.
+
 == Intermediate conclusion and next decision
 <intermediate-conclusion-and-next-decision>
 The project's present hypothesis is a reader-conditioned document-object-to-text transformation. The source object is located and structured, the mathematical meaning is grounded in prior evidence, the realization adapts to the reader and nearby prose, and deterministic tools assemble and verify the outputs. A separate model verifier handles semantic fidelity with automatic pass, repair or withholding. The formula prototype demonstrates the inspectable artifacts needed for this process.
 
-The immediate priority is integrating validated formula extraction with MathCAT structural speech and executing controlled automatic grounding and realization runs for the current mathematical cases. The proposed visual-object comparison can then test which parts of the existing abstraction transfer to figures, graphs and tables and which require representation-specific acquisition and claim types.
+The immediate priority is comparing direct whole-document transcription with the isolated context and MathCAT-assisted architecture on matched complete mathematical passages, then evaluating scope and fidelity independently. The proposed visual-object comparison can then test which parts of the existing abstraction transfer to figures, graphs and tables and which require representation-specific acquisition and claim types.
 
 #strong[Status.] Active development and interim research formulation. Independent model and learner evidence remains to be collected.
 

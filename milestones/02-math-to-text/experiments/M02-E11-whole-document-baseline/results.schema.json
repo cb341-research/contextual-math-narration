@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E11 whole-document baseline",
+  "description": "AI author: Codex (OpenAI). Complete source-page provenance, exact prompt, raw plain-text model output, tokens and latency.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["attribution", "input_policy", "results"],
+  "properties": {
+    "attribution": {"type": "string", "minLength": 1},
+    "input_policy": {"const": "Complete page images, in source order; no PDF-text extraction or selected context"},
+    "results": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "source", "source_sha256", "input_mode", "render_dpi", "pages", "model", "effort", "prompt", "latency_seconds", "render_seconds", "usage", "status", "raw_text", "error"],
+        "properties": {
+          "id": {"enum": ["average", "linear-system"]},
+          "source": {"type": "string", "minLength": 1},
+          "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "input_mode": {"const": "all-page-images"},
+          "render_dpi": {"const": 180},
+          "pages": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["number", "sha256"],
+              "properties": {
+                "number": {"type": "integer", "minimum": 1},
+                "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+              }
+            }
+          },
+          "model": {"type": "string", "minLength": 1},
+          "effort": {"const": "low"},
+          "prompt": {"type": "string", "minLength": 1, "description": "Exact single whole-document instruction."},
+          "latency_seconds": {"type": ["number", "null"], "minimum": 0, "description": "CLI wall-clock seconds, excluding rasterization. Null when invocation never began."},
+          "render_seconds": {"type": ["number", "null"], "minimum": 0, "description": "Time to render all pages; null if unmeasured."},
+          "usage": {
+            "oneOf": [
+              {"type": "null"},
+              {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}, "description": "Codex CLI token-count fields from turn.completed."}
+            ]
+          },
+          "status": {"enum": ["completed", "failed"]},
+          "raw_text": {"type": ["string", "null"], "description": "Exact final response text, including whitespace; null on failure."},
+          "error": {"type": ["string", "null"]}
+        },
+        "oneOf": [
+          {"properties": {"status": {"const": "completed"}, "raw_text": {"type": "string", "minLength": 1}, "latency_seconds": {"type": "number"}, "error": {"type": "null"}}},
+          {"properties": {"status": {"const": "failed"}, "raw_text": {"type": "null"}, "error": {"type": "string", "minLength": 1}}}
+        ]
+      }
+    }
+  }
+}

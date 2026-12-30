@@ -88,6 +88,12 @@ Extend the contextual formula packet to visual objects and table regions. Match 
 
 [Academic report](M02-E10-object-classification/classification.pdf) · [Experiment record](M02-E10-object-classification/README.md) · [Exact model evidence and scores](M02-E10-object-classification/results.json)
 
+## M02-E11 — Whole-document monolithic baseline
+
+**Status: executed.** The complete original one-page E06 and E09 PDFs were rendered as full-page images and sent separately to authenticated Codex, with one general prompt for a plain-text continuous mathematical reading per document. Both outputs preserve surrounding prose and source-equation cues. Observed CLI wall times were 9.942 and 7.943 seconds, respectively. Native PDF-file input, independent claim evaluation and controlled comparisons on longer documents remain untested.
+
+[Academic report with full model outputs](M02-E11-whole-document-baseline/baseline.pdf) · [Beginner text](M02-E11-whole-document-baseline/average.txt) · [Linear-algebra text](M02-E11-whole-document-baseline/linear-system.txt) · [Exact prompt, outputs and timings](M02-E11-whole-document-baseline/results.json)
+
 ## Record the results
 
 Each executed experiment gets its own reader-facing record, linked exact inputs and outputs, claim rubric, actual commands or prompts, analysis, limitations and reviewer decision. Store reusable implementations and corpora in the top-level project directories and explicitly link to their versions.

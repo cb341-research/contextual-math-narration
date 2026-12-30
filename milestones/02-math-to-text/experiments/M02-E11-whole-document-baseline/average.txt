@@ -1,0 +1,13 @@
+The average and the difference
+
+A short lesson with whole numbers
+
+AI author: Codex (OpenAI)
+
+Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends.
+
+Equation one. Mu equals the sum of two, four and six, divided by three, which equals four.
+
+We can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average.
+
+Equation two. Delta equals six minus mu, which equals two.

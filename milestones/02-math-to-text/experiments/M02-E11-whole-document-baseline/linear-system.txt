@@ -1,0 +1,13 @@
+Solving an invertible linear system
+
+AI author: Codex (OpenAI)
+
+Let K equal the field of real numbers. Let A be an invertible two-by-two matrix over K, and let b and x be column vectors in K squared. We seek the unique vector x satisfying the following equation.
+
+Equation one. A times x equals b.
+
+The inverse matrix A inverse exists because A is invertible. Multiplying the equation by this inverse from the left yields the solution.
+
+Equation two. x equals A inverse times b.
+
+We can now use the solution to calculate the two unknown coordinates.
