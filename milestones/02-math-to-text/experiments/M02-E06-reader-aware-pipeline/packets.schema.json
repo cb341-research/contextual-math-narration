@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E06 reader-aware formula context packet, v1",
+  "description": "AI author: Codex (OpenAI). Records an original PDF lesson, extracted formula locators, preceding evidence and reader-conditioned natural-language outputs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "schema_version", "attribution", "source", "profiles", "blocks", "selected_clean_profile"],
+  "properties": {
+    "$schema": {"const": "packets.schema.json"},
+    "schema_version": {"const": "1.0.0"},
+    "attribution": {"type": "string", "minLength": 1},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "version", "sha256"],
+      "properties": {
+        "file": {"const": "source.pdf"},
+        "version": {"const": "1"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/profile"}
+    },
+    "selected_clean_profile": {"$ref": "#/$defs/identifier", "description": "ID of the declared nonvisual-safe profile selected for the independent text-only export."},
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/block"}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "identifier": {"type": "string", "pattern": "^[a-z][a-z0-9-]+$"},
+    "evidence": {
+      "description": "Ordered source IDs use P for prose and F for a previously established formula. A target F may never support its own prefix context.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[PF][1-9][0-9]*$"}
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "evidence"],
+      "properties": {
+        "text": {"$ref": "#/$defs/text", "description": "Mathematical assumption or relevant established context expressed in ordinary language."},
+        "evidence": {"$ref": "#/$defs/evidence"}
+      }
+    },
+    "intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "text", "evidence"],
+      "properties": {
+        "status": {"enum": ["explicit-author", "inferred", "unknown"]},
+        "text": {"type": ["string", "null"], "minLength": 1, "description": "Author's evidenced purpose or a labelled hypothesis. Null when unknown."},
+        "evidence": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[PF][1-9][0-9]*$"}}
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "unknown"}}}, "then": {"properties": {"text": {"type": "null"}, "evidence": {"maxItems": 0}}}, "else": {"properties": {"text": {"type": "string"}, "evidence": {"minItems": 1}}}}
+      ]
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "visual_access", "math_familiarity", "goal", "detail", "allow_page_cues", "symbol_policy", "language", "assumed_knowledge", "explain_concepts"],
+      "properties": {
+        "id": {"$ref": "#/$defs/identifier"},
+        "label": {"$ref": "#/$defs/text"},
+        "visual_access": {"enum": ["visual", "nonvisual", "unknown"]},
+        "math_familiarity": {"enum": ["beginner", "familiar", "unknown"]},
+        "goal": {"$ref": "#/$defs/text", "description": "Reader-declared or demonstration-specific study goal."},
+        "detail": {"enum": ["step-by-step", "concise"]},
+        "allow_page_cues": {"type": "boolean"},
+        "symbol_policy": {"const": "speak-symbol-names"},
+        "language": {"const": "en", "description": "Spoken output language for this fixture."},
+        "assumed_knowledge": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}, "description": "Specific concepts already familiar to the declared profile, independently of page access. Empty for none declared."},
+        "explain_concepts": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}, "description": "Concepts the reader requests to have expanded in the spoken output."}
+      },
+      "allOf": [
+        {"if": {"properties": {"visual_access": {"enum": ["nonvisual", "unknown"]}}}, "then": {"properties": {"allow_page_cues": {"const": false}}}}
+      ]
+    },
+    "locator": {
+      "description": "Physical page and Poppler PDF-text rectangle from the actual source PDF. All coordinates are PDF points measured from the upper-left page corner.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["page", "page_width_pt", "page_height_pt", "bbox_pt", "extracted_text"],
+      "properties": {
+        "page": {"type": "integer", "minimum": 1},
+        "page_width_pt": {"type": "number", "exclusiveMinimum": 0, "maximum": 10000},
+        "page_height_pt": {"type": "number", "exclusiveMinimum": 0, "maximum": 10000},
+        "bbox_pt": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0, "maximum": 10000}, "description": "Left, top, right, bottom, in PDF points, excluding printed equation number."},
+        "extracted_text": {"$ref": "#/$defs/text", "description": "Raw text extracted from selected lines in PDF extraction order. Fraction grouping may be lost."}
+      }
+    },
+    "prefixItem": {
+      "description": "An actual extracted preceding PDF region in source order. Formula text is the flat PDF extraction, with its validated authored structure retained in the corresponding source block.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "page", "bbox_pt", "extracted_text"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[PF][1-9][0-9]*$"},
+        "kind": {"enum": ["prose", "formula"]},
+        "page": {"type": "integer", "minimum": 1},
+        "bbox_pt": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number", "minimum": 0, "maximum": 10000}, "description": "Left, top, right, bottom in PDF points, origin top-left."},
+        "extracted_text": {"$ref": "#/$defs/text"}
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "prose"}}}, "then": {"properties": {"id": {"pattern": "^P[1-9][0-9]*$"}}}, "else": {"properties": {"id": {"pattern": "^F[1-9][0-9]*$"}}}}
+      ]
+    },
+    "transcript": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profile", "text"],
+      "properties": {
+        "profile": {"$ref": "#/$defs/identifier"},
+        "text": {"$ref": "#/$defs/text", "description": "Exact spoken output, without formulas, Greek glyphs, mathematical operators or profile metadata."}
+      }
+    },
+    "block": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "prose_id", "prose", "formula_typst", "equation_number", "locator", "preceding_evidence", "assumptions", "other_context", "writer_intention", "transcripts"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^F[1-9][0-9]*$"},
+        "prose_id": {"type": "string", "pattern": "^P[1-9][0-9]*$"},
+        "prose": {"$ref": "#/$defs/text", "description": "Exact preceding source prose in this block."},
+        "formula_typst": {"$ref": "#/$defs/text", "description": "Verified authored Typst mathematical expression, distinct from extracted flat PDF text."},
+        "equation_number": {"type": "integer", "minimum": 1},
+        "locator": {"$ref": "#/$defs/locator"},
+        "preceding_evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/prefixItem"}, "description": "Actual extracted prefix regions ordered by source occurrence, excluding the target formula and all later material."},
+        "assumptions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/claim"}},
+        "other_context": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
+        "writer_intention": {"$ref": "#/$defs/intent"},
+        "transcripts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/transcript"}}
+      }
+    }
+  }
+}

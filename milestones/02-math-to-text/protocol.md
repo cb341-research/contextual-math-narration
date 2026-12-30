@@ -1,6 +1,6 @@
 # M02 experimental protocol
 
-**Status: proposed protocol for independent model comparisons.** M02-E05 records an exploratory authored comparison. Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
+**Status: proposed protocol for independent model comparisons.** M02-E05 records an exploratory authored comparison and M02-E06 records a reader-aware pipeline prototype. Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
 
 ## 1. The transformation
 
@@ -25,6 +25,10 @@ The proposed result contract separates transcript emission, interpretation decis
 Read the [schema-validated illustrative result](transcript-result.example.json) for the interpretation of $\lvert A\rvert=3$ from an explicit cardinality convention. The source is a typed LaTeX formula, the meaning has a symbolic counterpart, and evidence spans carry document IDs and ordered locations. The example is a proposed contract instance rather than a measured run. `make check` validates both schema and instance and checks the preceding-evidence order.
 
 Proposed emission statuses are `ok`, `unsupported` and `error`. Record the interpretation independently as `resolved`, `structural`, `literal`, `unresolved` or `fallback`, with the provider and explicit reason. A fallback can still produce a useful faithful reading. The evaluator determines semantic preservation from the actual output and evidence.
+
+Record the reader profile separately from source evidence. Visual access (visual, nonvisual or unknown), mathematical familiarity, intended activity, preference for detail and symbol verbalization policy may change the realization while preserving the mathematical claim. Page-relative guidance requires suitable visual access; a nonvisual or unknown-access reading should be self-contained. Mathematical spatial relations can still be stated explicitly. Reader preferences originate from user choice or an explicitly labelled experiment condition. Author intent may remain unknown.
+
+For each located formula, retain the ordered extracted prefix and the smaller set of source-linked assumptions and context selected for its narration. The review version can display the evidence, profile, boxed formula and alternative transcripts in sequence. The clean reading version replaces each formula with exactly the selected transcript in source order, with all symbols verbalized and the review metadata excluded. The M02-E06 [fixture and schema](experiments/M02-E06-reader-aware-pipeline/README.md) implement this distinction.
 
 Record communicative focus separately. Its evidence can be `explicit-author`, `task-supplied`, `inferred` or `unknown`. A supported mathematical meaning does not by itself establish the purpose for which its author presented it. Permit multiple candidates when the source admits more than one faithful explanation.
 
@@ -67,6 +71,6 @@ For each execution retain:
 - An independently reviewable reference claim list and observed assessment, with AI or human authorship declared.
 - Meaningful side-by-side visualizations of source and transcript and a Typst review of known and unresolved questions.
 
-M02-E05 records authored contextual responses, an author-rated claim audit and exact arithmetic checks. Independent provider and learner measurements remain pending. Use the [M02 experiment register](experiments/README.md) to record each execution and resulting decision. The [M01 review](../../reports/milestone-1/README.md) remains the evidence base for these hypotheses.
+M02-E05 records authored contextual responses, an author-rated claim audit and exact arithmetic checks. M02-E06 records formula selection and prior-region extraction with authored context packets and reader-conditioned transcripts. Independent provider and learner measurements remain pending. Use the [M02 experiment register](experiments/README.md) to record each execution and resulting decision. The [M01 review](../../reports/milestone-1/README.md) remains the evidence base for these hypotheses.
 
 [Back to M02](README.md) · [Milestone index](../README.md)

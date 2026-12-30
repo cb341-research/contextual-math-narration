@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active research formulation and exploratory comparison.** M02-E05 contains authored contextual comparisons; independent provider and learner studies are proposed.
+**Status: active research formulation and exploratory comparison.** M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. Independent provider and learner studies are proposed.
 
 ## Research question
 
@@ -37,6 +37,14 @@ The [eight programming cases in the catalogue](examples/catalogue.md#analogy-wit
 ### Reading objectives and pedagogy
 
 The [earlier research article on transcription as a tool for reading mathematics](examples/breadth.pdf) develops 56 proposed readings and prompts across nine worked cases. A reader can use a transcript to orient, decode, reconstruct, navigate, understand, execute, justify, illustrate, organize, transfer or retrieve mathematical information. The [pedagogical literature map](../../literature/pedagogy.md) grounds this in representation research, proof comprehension, self-explanation, multimedia instruction, and practical study guides. M02 can compare transcript outputs for declared objectives and separately assess semantic fidelity. The benefit to learners is a further empirical question requiring task-specific comprehension measures.
+
+### Reader context and clean reading output
+
+A reference to the right side of a displayed formula can help a visually following reader. A nonvisual reading should communicate the relationship directly and may use spatial terms when the mathematical relationship itself requires them. Visual access, mathematical background, the learner's goal, and desired detail are separate reader-supplied variables. Unknown access defaults to a self-contained spoken reading. A beginner may need definitions and step-by-step reasoning, while a mathematically familiar reader may prefer concise structure or a proof warrant.
+
+[M02-E06](experiments/M02-E06-reader-aware-pipeline/README.md) implements a bounded prototype: PDF formula selection and prior-region extraction, a review packet containing assumptions, other context, writer-intention status, reader preferences, the reference formula, and alternative transcripts, followed by a clean text-only export. The pipeline diagram uses the actual PDF crops.
+
+[Pipeline flowchart](experiments/M02-E06-reader-aware-pipeline/pipeline.pdf) · [Inline review PDF](experiments/M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript](experiments/M02-E06-reader-aware-pipeline/clean.pdf)
 
 ## What counts as mathematical document content?
 
@@ -75,6 +83,7 @@ M02 studies the transformation from the document's representation and earlier di
 | [M02-E03 · Equivalent presentations](experiments/README.md#m02-e03--equivalent-presentations) | Can different representations of a mathematical claim or argument yield equally faithful transcripts? |
 | [M02-E04 · Task-conditioned usefulness](experiments/README.md#m02-e04--task-conditioned-usefulness) | Can a faithful transcript serve a specified mathematical reading objective, with an appropriate task assessment? |
 | [M02-E05 · Context in linear algebra](experiments/M02-E05-linear-algebra/README.md) | How do target-only, adjacent and full preceding context affect grounding, warrants and purpose within a sustained exposition? |
+| [M02-E06 · Reader-aware contextual transcription](experiments/M02-E06-reader-aware-pipeline/README.md) | Can a located formula, preceding evidence and declared reader profile support inspectable context packets and distinct review/reading outputs? |
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 

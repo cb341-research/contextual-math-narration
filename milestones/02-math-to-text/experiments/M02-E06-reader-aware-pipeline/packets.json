@@ -1,0 +1,267 @@
+{
+  "$schema": "packets.schema.json",
+  "schema_version": "1.0.0",
+  "attribution": "Codex (OpenAI), AI author. Research direction Dani Bengl.",
+  "source": {
+    "file": "source.pdf",
+    "version": "1",
+    "sha256": "00cae007fa913a14fc63cbdc027bd203369e0490ae47440207d59a873c574a12"
+  },
+  "profiles": [
+    {
+      "id": "visual-beginner",
+      "label": "Beginner · visual guidance",
+      "visual_access": "visual",
+      "math_familiarity": "beginner",
+      "goal": "Understand the calculation and its meaning",
+      "detail": "step-by-step",
+      "allow_page_cues": true,
+      "symbol_policy": "speak-symbol-names",
+      "language": "en",
+      "assumed_knowledge": [
+        "counting and small whole-number addition",
+        "comparison of small whole numbers"
+      ],
+      "explain_concepts": [
+        "arithmetic mean as equal sharing",
+        "subtraction as taking away",
+        "signed difference as more or fewer"
+      ]
+    },
+    {
+      "id": "audio-beginner",
+      "label": "Beginner · audio-only",
+      "visual_access": "nonvisual",
+      "math_familiarity": "beginner",
+      "goal": "Understand the calculation and its meaning",
+      "detail": "step-by-step",
+      "allow_page_cues": false,
+      "symbol_policy": "speak-symbol-names",
+      "language": "en",
+      "assumed_knowledge": [
+        "counting and small whole-number addition",
+        "comparison of small whole numbers"
+      ],
+      "explain_concepts": [
+        "arithmetic mean as equal sharing",
+        "subtraction as taking away",
+        "signed difference as more or fewer"
+      ]
+    },
+    {
+      "id": "audio-familiar",
+      "label": "Familiar reader · concise audio",
+      "visual_access": "nonvisual",
+      "math_familiarity": "familiar",
+      "goal": "Recover the mathematical relationship",
+      "detail": "concise",
+      "allow_page_cues": false,
+      "symbol_policy": "speak-symbol-names",
+      "language": "en",
+      "assumed_knowledge": [
+        "arithmetic mean",
+        "signed differences"
+      ],
+      "explain_concepts": []
+    }
+  ],
+  "blocks": [
+    {
+      "id": "F1",
+      "prose_id": "P1",
+      "prose": "Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends.",
+      "formula_typst": "mu = frac(2 + 4 + 6, 3) = 4",
+      "equation_number": 1,
+      "locator": {
+        "page": 1,
+        "page_width_pt": 595.2756,
+        "page_height_pt": 841.8898,
+        "bbox_pt": [
+          254.1053,
+          214.4687,
+          341.1703,
+          240.4617
+        ],
+        "extracted_text": "2+4+6 𝜇= =4 3"
+      },
+      "assumptions": [
+        {
+          "text": "Exactly three friends. The counts are two, four and six books in the same period.",
+          "evidence": [
+            "P1"
+          ]
+        },
+        {
+          "text": "Each friend has equal weight. The divisor is three, which is nonzero.",
+          "evidence": [
+            "P1"
+          ]
+        }
+      ],
+      "other_context": [
+        {
+          "text": "Mu denotes the arithmetic mean, measured in books per friend.",
+          "evidence": [
+            "P1"
+          ]
+        },
+        {
+          "text": "Add the three counts before dividing. The numerator is their sum.",
+          "evidence": [
+            "P1"
+          ]
+        }
+      ],
+      "writer_intention": {
+        "status": "explicit-author",
+        "text": "Explain the mean as an equal-share amount, followed by its calculation.",
+        "evidence": [
+          "P1"
+        ]
+      },
+      "transcripts": [
+        {
+          "profile": "visual-beginner",
+          "text": "Look at the fraction. Above the bar are the three counts, two, four and six. Below the bar is three, one for each friend. Add the counts to get twelve, then share that total equally among three friends. Each share is four books. The letter mu names this average."
+        },
+        {
+          "profile": "audio-beginner",
+          "text": "The arithmetic mean is the equal-share amount. Add two, four and six books to get twelve books. Share those twelve books equally among three friends. Each share contains four books. The Greek letter mu names this average."
+        },
+        {
+          "profile": "audio-familiar",
+          "text": "Mu is the arithmetic mean of the three counts: their sum divided by three, which is four books per friend."
+        }
+      ],
+      "preceding_evidence": [
+        {
+          "id": "P1",
+          "kind": "prose",
+          "page": 1,
+          "bbox_pt": [
+            113.3858,
+            140.1197,
+            481.8898,
+            209.7717
+          ],
+          "extracted_text": "Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends."
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "prose_id": "P2",
+      "prose": "We can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average.",
+      "formula_typst": "delta = 6 - mu = 2",
+      "equation_number": 2,
+      "locator": {
+        "page": 1,
+        "page_width_pt": 595.2756,
+        "page_height_pt": 841.8898,
+        "bbox_pt": [
+          264.7887,
+          325.1507,
+          330.4869,
+          336.1507
+        ],
+        "extracted_text": "𝛿 =6−𝜇=2"
+      },
+      "assumptions": [
+        {
+          "text": "The original three counts and equal weighting remain in force.",
+          "evidence": [
+            "P1"
+          ]
+        },
+        {
+          "text": "Cleo read six books. The mean equals four books per friend.",
+          "evidence": [
+            "P1",
+            "F1"
+          ]
+        },
+        {
+          "text": "The difference is Cleo's count minus the mean, so the order matters.",
+          "evidence": [
+            "P2"
+          ]
+        }
+      ],
+      "other_context": [
+        {
+          "text": "Mu refers to the mean calculated in the previous formula.",
+          "evidence": [
+            "P1",
+            "F1"
+          ]
+        },
+        {
+          "text": "Delta denotes the signed difference in books. A positive value means above the mean.",
+          "evidence": [
+            "P2"
+          ]
+        }
+      ],
+      "writer_intention": {
+        "status": "explicit-author",
+        "text": "Explain how many books more or fewer Cleo read relative to the mean.",
+        "evidence": [
+          "P2"
+        ]
+      },
+      "transcripts": [
+        {
+          "profile": "visual-beginner",
+          "text": "The expression after the first equals sign subtracts mu, the average of four, from Cleo's six. Follow the equation to the final two. The letter delta names the difference. Positive two means Cleo read two books more than the average."
+        },
+        {
+          "profile": "audio-beginner",
+          "text": "Cleo read six books. The average was four. Take four away from six, leaving two. The Greek letter delta names the difference. It is positive because six is larger than four. Cleo read two books more than the average."
+        },
+        {
+          "profile": "audio-familiar",
+          "text": "Delta is Cleo's count minus the mean, six minus four, which equals two books above the mean."
+        }
+      ],
+      "preceding_evidence": [
+        {
+          "id": "P1",
+          "kind": "prose",
+          "page": 1,
+          "bbox_pt": [
+            113.3858,
+            140.1197,
+            481.8898,
+            209.7717
+          ],
+          "extracted_text": "Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends."
+        },
+        {
+          "id": "F1",
+          "kind": "formula",
+          "page": 1,
+          "bbox_pt": [
+            254.1053,
+            214.4687,
+            341.1703,
+            240.4617
+          ],
+          "extracted_text": "2+4+6 𝜇= =4 3"
+        },
+        {
+          "id": "P2",
+          "kind": "prose",
+          "page": 1,
+          "bbox_pt": [
+            113.3858,
+            250.4167,
+            481.8898,
+            320.0687
+          ],
+          "extracted_text": "We can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average."
+        }
+      ]
+    }
+  ],
+  "selected_clean_profile": "audio-beginner"
+}

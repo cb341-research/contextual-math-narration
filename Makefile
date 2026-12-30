@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -45,9 +45,19 @@ m02-breadth:
 m02-catalogue:
 	$(PYTHON) scripts/m02-examples.py
 	$(TYPST) compile --root . --creation-timestamp 1798502400 milestones/02-math-to-text/examples/catalogue.typ milestones/02-math-to-text/examples/catalogue.pdf
+M02_READER = milestones/02-math-to-text/experiments/M02-E06-reader-aware-pipeline
+m02-reader-pipeline:
+	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/source.typ $(M02_READER)/source.pdf
+	$(PYTHON) $(M02_READER)/build.py prepare
+	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/inline.typ $(M02_READER)/inline.pdf
+	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/clean.typ $(M02_READER)/clean.pdf
+	$(PYTHON) $(M02_READER)/build.py crops
+	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/pipeline.typ $(M02_READER)/pipeline.pdf
+	$(PYTHON) $(M02_READER)/build.py check
 check:
 	$(PYTHON) scripts/check.py
 	$(PYTHON) milestones/02-math-to-text/experiments/M02-E05-linear-algebra/check.py
+	$(PYTHON) $(M02_READER)/build.py check
 	node --check demos/demo.js
 run: demo
 	$(PYTHON) -m http.server 8765 --bind 127.0.0.1
