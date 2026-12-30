@@ -16,7 +16,7 @@ import urllib.request
 import uuid
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 LIBRARY = "/users/0"
 PARENT_NAME = "RESEARCH_PROJECTS"
 PROJECT_NAME = "Contextual mathematical narration"

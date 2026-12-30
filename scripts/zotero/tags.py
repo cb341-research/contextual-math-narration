@@ -9,8 +9,8 @@ import json
 import runpy
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-SYNC = runpy.run_path(str(ROOT / "scripts/zotero-sync.py"))
+ROOT = Path(__file__).resolve().parents[2]
+SYNC = runpy.run_path(str(ROOT / "scripts/zotero/sync.py"))
 
 
 def tag_pairs(tags):

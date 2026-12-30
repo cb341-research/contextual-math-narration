@@ -883,6 +883,13 @@
             "string",
             "null"
           ]
+        },
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact final response text, kept when validation fails. Absent in runs recorded before the shared runner."
         }
       },
       "oneOf": [

@@ -11,8 +11,8 @@ import runpy
 from html.parser import HTMLParser
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-SYNC = runpy.run_path(str(ROOT / "scripts/zotero-sync.py"))
+ROOT = Path(__file__).resolve().parents[2]
+SYNC = runpy.run_path(str(ROOT / "scripts/zotero/sync.py"))
 MARKER = "🤖 High-level reading note — Codex (OpenAI)"
 LABELS = {
     "question": "Central question",

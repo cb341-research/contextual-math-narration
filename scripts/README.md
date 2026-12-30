@@ -26,15 +26,15 @@ Most scripts use the Python 3.9+ standard library. Schema validation in `make ch
 Requires Zotero 10+ with its local API enabled in Settings → Advanced, Python 3.9+, curl and Poppler. Its native write-authorization dialog grants the local session access. The project uses only the exact verified Literature subcollection.
 
 ```sh
-python3 scripts/zotero-sync.py                        # Read-only bibliographic reconciliation
-python3 scripts/zotero-sync.py --apply                # Create/verify project records, notes and source links
-python3 scripts/zotero-high-level-notes.py            # Inspect reading-note coverage
-python3 scripts/zotero-high-level-notes.py --apply    # Enrich and verify the existing child notes
-python3 scripts/zotero-tags.py                         # Inspect project tag coverage
-python3 scripts/zotero-tags.py --apply                 # Add and verify missing tags on bibliography items
-python3 scripts/zotero-pdfs.py --attach                # Download public PDFs and verify Zotero storage
-python3 scripts/zotero-annotate.py                    # Validate actual PDF word anchors
-python3 scripts/zotero-annotate.py --apply             # Create/reconcile highlights and descriptive comments
+python3 scripts/zotero/sync.py                        # Read-only bibliographic reconciliation
+python3 scripts/zotero/sync.py --apply                # Create/verify project records, notes and source links
+python3 scripts/zotero/high-level-notes.py            # Inspect reading-note coverage
+python3 scripts/zotero/high-level-notes.py --apply    # Enrich and verify the existing child notes
+python3 scripts/zotero/tags.py                         # Inspect project tag coverage
+python3 scripts/zotero/tags.py --apply                 # Add and verify missing tags on bibliography items
+python3 scripts/zotero/pdfs.py --attach                # Download public PDFs and verify Zotero storage
+python3 scripts/zotero/annotate.py                    # Validate actual PDF word anchors
+python3 scripts/zotero/annotate.py --apply             # Create/reconcile highlights and descriptive comments
 ```
 
 The PDF download directory defaults to `/private/tmp/narration-zotero-pdfs`; both PDF scripts accept `--pdf-dir` to use another local staging directory. Existing project items, stored files and highlights are reconciled by Zotero item keys, source hashes and stable annotation identifiers. The source files remain local to Zotero and the staging directory. [Zotero status](../literature/zotero-status.md) documents the verified collection and all records.

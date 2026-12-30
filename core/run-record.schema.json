@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Model run record",
+  "description": "Shared record of one model call. Experiments may add their own fields around it. AI author: Claude (Anthropic).",
+  "type": "object",
+  "required": ["model", "effort", "prompt", "latency_seconds", "usage", "status", "raw_text", "response", "error"],
+  "properties": {
+    "model": {"type": "string", "minLength": 1},
+    "effort": {"type": "string", "minLength": 1, "description": "Requested reasoning effort."},
+    "prompt": {"type": "string", "minLength": 1, "description": "Exact text sent."},
+    "latency_seconds": {"type": ["number", "null"], "minimum": 0, "description": "Wall-clock seconds including CLI startup."},
+    "usage": {"type": ["object", "null"], "description": "Provider token counts; null if not reported."},
+    "status": {"enum": ["completed", "failed"]},
+    "raw_text": {"type": ["string", "null"], "description": "Exact final response, kept even if later validation fails; null only if none was returned."},
+    "response": {"description": "Schema-validated JSON value; null for plain-text or failed calls."},
+    "error": {"type": ["string", "null"]}
+  },
+  "oneOf": [
+    {"properties": {"status": {"const": "completed"}, "raw_text": {"type": "string", "minLength": 1}, "error": {"type": "null"}}},
+    {"properties": {"status": {"const": "failed"}, "response": {"type": "null"}, "error": {"type": "string"}}}
+  ]
+}

@@ -5,13 +5,16 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 import tempfile
-import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from core.codex_exec import run_codex
 
 HERE = Path(__file__).resolve().parent
 NS = {"p": "http://www.w3.org/1999/xhtml"}
@@ -129,42 +132,8 @@ def xml_packet(value):
 
 
 def call(stage, prompt, schema_name, effort, model):
-    schema = read_schema(schema_name)
-    with tempfile.TemporaryDirectory(prefix="m02-e09-") as temp:
-        folder = Path(temp)
-        # Keep the model session outside the project; send only the isolated synthetic input.
-        wire_schema = {key: value for key, value in schema.items() if key != "$schema"}
-        schema_path = folder / "schema.json"
-        schema_path.write_text(dump(wire_schema))
-        output_path = folder / "final.json"
-        command = ["codex", "-a", "never", "exec", "--ignore-user-config", "--ephemeral",
-                   "--skip-git-repo-check", "--no-read-memories", "--no-subagents", "--web-search", "disabled",
-                   "--sandbox", "read-only", "--cd", temp, "--model", model, "--effort", effort,
-                   "--output-schema", str(schema_path), "--output-last-message", str(output_path), "--json", "-"]
-        start = time.perf_counter()
-        try:
-            process = subprocess.run(command, input=prompt, text=True, capture_output=True, timeout=180)
-            elapsed = round(time.perf_counter() - start, 3)
-            usage = None
-            for line in process.stdout.splitlines():
-                try:
-                    event = json.loads(line)
-                except ValueError:
-                    continue
-                if event.get("type") == "turn.completed":
-                    usage = event.get("usage")
-            if process.returncode or not output_path.exists():
-                raise RuntimeError(f"Codex exit {process.returncode}: {process.stderr[-800:]}")
-            raw = output_path.read_text()
-            value = json.loads(raw)
-            Draft202012Validator(schema).validate(value)
-            return {"stage": stage, "model": model, "effort": effort, "prompt": prompt,
-                    "schema": schema_name, "latency_seconds": elapsed, "usage": usage,
-                    "status": "completed", "response": value, "error": None}
-        except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired) as error:
-            return {"stage": stage, "model": model, "effort": effort, "prompt": prompt,
-                    "schema": schema_name, "latency_seconds": round(time.perf_counter()-start, 3),
-                    "usage": None, "status": "failed", "response": None, "error": str(error)}
+    record = run_codex(prompt, model=model, effort=effort, schema=read_schema(schema_name))
+    return {"stage": stage, "schema": schema_name, **record}
 
 
 def render_assets(data):

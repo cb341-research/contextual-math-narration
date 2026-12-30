@@ -9,7 +9,7 @@ import math
 from html import escape
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1] / "milestones/02-math-to-text/examples"
+ROOT = Path(__file__).resolve().parent
 CASES = {case["id"]: case for case in json.loads((ROOT / "examples.json").read_text())["cases"]}
 FIGURES = ROOT / "figures"
 # Convert document point sizes to the 600-unit SVG view box at 130 mm width.

@@ -3,14 +3,15 @@
 import argparse
 import json
 import re
-import subprocess
-import tempfile
-import time
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from jsonschema import Draft202012Validator
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from core.codex_exec import run_codex
 
 HERE = Path(__file__).resolve().parent
 SHAPES = ["equation", "inequality", "matrix-display", "system", "expression", "unknown"]
@@ -176,40 +177,9 @@ def prompt_for(cases, hybrid):
 
 
 def call(cases, hybrid, model):
-    name = "hybrid" if hybrid else "mono"
-    prompt = prompt_for(cases, hybrid)
     schema = candidate_schema(hybrid)
-    record = dict(method=name, model=model, effort="low", prompt=prompt, schema=schema,
-                  latency_seconds=None, usage=None, status="failed", response=None, error=None)
-    with tempfile.TemporaryDirectory(prefix="m02-e10-") as directory:
-        temp = Path(directory)
-        schema_path = temp/"schema.json"
-        schema_path.write_text(dump(schema))
-        output = temp/"output.json"
-        cmd = ["codex", "-a", "never", "exec", "--ignore-user-config", "--ephemeral", "--skip-git-repo-check",
-               "--no-read-memories", "--no-subagents", "--web-search", "disabled", "--sandbox", "read-only",
-               "--cd", directory, "--model", model, "--effort", "low", "--output-schema",
-               str(schema_path), "--output-last-message", str(output), "--json", "-"]
-        started = time.perf_counter()
-        try:
-            process = subprocess.run(cmd, input=prompt, text=True, capture_output=True, timeout=180)
-            record["latency_seconds"] = round(time.perf_counter()-started, 3)
-            for line in process.stdout.splitlines():
-                try:
-                    event = json.loads(line)
-                    if event.get("type") == "turn.completed":
-                        record["usage"] = event.get("usage")
-                except ValueError:
-                    continue
-            if process.returncode or not output.exists():
-                raise RuntimeError(f"Codex exit {process.returncode}: {process.stderr[-500:]}")
-            response = json.loads(output.read_text())
-            Draft202012Validator(schema).validate(response)
-            record.update(status="completed", response=response)
-        except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired) as error:
-            record["latency_seconds"] = round(time.perf_counter()-started, 3)
-            record["error"] = str(error)
-    return record
+    record = run_codex(prompt_for(cases, hybrid), model=model, effort="low", schema=schema)
+    return {"method": "hybrid" if hybrid else "mono", "schema": schema, **record}
 
 
 def normalize_cue(value):

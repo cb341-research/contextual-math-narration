@@ -43,12 +43,12 @@
             ]
           },
           "status": {"enum": ["completed", "failed"]},
-          "raw_text": {"type": ["string", "null"], "description": "Exact final response text, including whitespace; null on failure."},
+          "raw_text": {"type": ["string", "null"], "description": "Exact final response text, including whitespace; null if no response was returned."},
           "error": {"type": ["string", "null"]}
         },
         "oneOf": [
           {"properties": {"status": {"const": "completed"}, "raw_text": {"type": "string", "minLength": 1}, "latency_seconds": {"type": "number"}, "error": {"type": "null"}}},
-          {"properties": {"status": {"const": "failed"}, "raw_text": {"type": "null"}, "error": {"type": "string", "minLength": 1}}}
+          {"properties": {"status": {"const": "failed"}, "error": {"type": "string", "minLength": 1}}}
         ]
       }
     }

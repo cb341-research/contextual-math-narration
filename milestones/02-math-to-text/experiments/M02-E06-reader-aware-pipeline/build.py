@@ -303,8 +303,17 @@ def crops():
 
 
 def check():
+    """Validate tracked evidence. Derived review PDFs are checked at build time."""
+    validate(load())
+    assert reference_cues("figure", 1, "start") == ("Figure one.", None)
+    assert reference_cues("equation", 12, "start-end") == ("Equation twelve.", "End equation.")
+    assert reference_cues("equation", 1, "none") == (None, None)
+    print("Validated two formula packets, preceding evidence, six readings, source-label cues and clean text.")
+
+
+def check_renders():
+    """Compare the locally built PDFs with the packet record."""
     data = load()
-    validate(data)
     assert " ".join(pdf_text(HERE / "source.pdf").split()) == " ".join(pdf_text(HERE / "selected.pdf").split())
     clean = pdf_text(HERE / "clean.pdf")
     assert not re.search(r"[\u0370-\u03ff\u1f00-\u1fff\U0001d400-\U0001d7ff=+*/<>]", clean)
@@ -332,12 +341,8 @@ def check():
     pipeline = pdf_text(HERE / "pipeline.pdf")
     for label in ("TOOL", "LLM", "READER", "no model", "high", "low"):
         assert label in pipeline, label
-    assert (HERE / "pipeline.pdf").read_bytes().startswith(b"%PDF-")
-    assert reference_cues("figure", 1, "start") == ("Figure one.", None)
-    assert reference_cues("equation", 12, "start-end") == ("Equation twelve.", "End equation.")
-    assert reference_cues("equation", 1, "none") == (None, None)
-    print("Validated two formula packets, preceding evidence, six readings, source-label cues and clean text.")
+    print("Validated rendered source, inline, diff, clean and pipeline PDFs.")
 
 
 if __name__ == "__main__":
-    {"prepare": prepare, "crops": crops, "check": check}[sys.argv[1]]()
+    {"prepare": prepare, "crops": crops, "check": check, "check-renders": check_renders}[sys.argv[1]]()

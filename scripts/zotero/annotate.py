@@ -14,8 +14,8 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-SPEC = importlib.util.spec_from_file_location("zotero_sync", ROOT / "scripts/zotero-sync.py")
+ROOT = Path(__file__).resolve().parents[2]
+SPEC = importlib.util.spec_from_file_location("zotero_sync", ROOT / "scripts/zotero/sync.py")
 sync = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(sync)
 LIBRARY = "/users/0"

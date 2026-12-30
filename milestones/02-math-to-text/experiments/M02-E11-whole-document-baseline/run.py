@@ -4,12 +4,16 @@ import argparse
 import hashlib
 import json
 import subprocess
+import sys
 import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[4]))
+from core.codex_exec import run_codex
 
 HERE = Path(__file__).resolve().parent
 SOURCES = {
@@ -47,45 +51,15 @@ def render(pdf, directory):
 
 def convert(case, relative, model):
     pdf = (HERE/relative).resolve()
-    record = {"id": case, "source": relative, "source_sha256": digest(pdf),
-              "input_mode": "all-page-images", "render_dpi": DPI, "pages": [],
-              "model": model, "effort": "low", "prompt": PROMPT, "latency_seconds": None,
-              "render_seconds": None, "usage": None, "status": "failed", "raw_text": None, "error": None}
     with tempfile.TemporaryDirectory(prefix="m02-e11-") as path:
-        directory = Path(path)
         started = time.perf_counter()
-        images = render(pdf, directory)
-        record["render_seconds"] = round(time.perf_counter()-started, 3)
-        record["pages"] = [{"number": i, "sha256": digest(image)} for i, image in enumerate(images, 1)]
-        output = directory/"transcript.txt"
-        command = ["codex", "-a", "never", "exec", "--ignore-user-config", "--ephemeral",
-                   "--skip-git-repo-check", "--no-read-memories", "--no-subagents",
-                   "--web-search", "disabled", "--sandbox", "read-only", "--cd", path,
-                   "--model", model, "--effort", "low",
-                   "--output-last-message", str(output), "--json"]
-        for image in images:
-            command.extend(["--image", str(image)])
-        command.append("-")
-        started = time.perf_counter()
-        try:
-            process = subprocess.run(command, input=PROMPT, capture_output=True, text=True, timeout=180)
-            record["latency_seconds"] = round(time.perf_counter()-started, 3)
-            for line in process.stdout.splitlines():
-                try:
-                    event = json.loads(line)
-                    if event.get("type") == "turn.completed":
-                        record["usage"] = event.get("usage")
-                except ValueError:
-                    continue
-            if process.returncode or not output.exists():
-                raise RuntimeError(f"Codex exit {process.returncode}: {process.stderr[-800:]}")
-            record.update(status="completed", raw_text=output.read_text())
-            if not record["raw_text"].strip():
-                raise RuntimeError("Empty final response")
-        except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired) as error:
-            record.update(latency_seconds=round(time.perf_counter()-started, 3),
-                          status="failed", raw_text=None, error=str(error))
-    return record
+        images = render(pdf, Path(path))
+        render_seconds = round(time.perf_counter()-started, 3)
+        pages = [{"number": i, "sha256": digest(image)} for i, image in enumerate(images, 1)]
+        record = run_codex(PROMPT, model=model, effort="low", images=images)
+    del record["response"]  # Plain-text condition; raw_text is the result.
+    return {"id": case, "source": relative, "source_sha256": digest(pdf), "input_mode": "all-page-images",
+            "render_dpi": DPI, "pages": pages, "render_seconds": render_seconds, **record}
 
 
 def main():
