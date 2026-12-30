@@ -4,7 +4,7 @@
 
 ## Goal
 
-Use the mathematical document-to-text transformation in a practical reader, initially a bounded Zotero experiment. TTS is existing infrastructure that receives a verified or edited transcript.
+Use the mathematical document-to-text transformation in a practical reader, initially a bounded Zotero experiment. Contextual notes attached to equations are a useful candidate feature in their own right. TTS is existing infrastructure that can receive a verified or edited transcript when the reader selects speech. The [project-wide questions](../../QUESTIONS.md#30-december-2026--from-narration-to-mathematical-annotations) record the emerging annotation-first hypothesis and the evidence needed to test it.
 
 ```mermaid
 flowchart LR
@@ -21,6 +21,10 @@ Investigate existing [TTS for Math and Zotero reader tooling](../../literature/t
 [M04-E01](experiments/M04-E01-pdf-injection/README.md) compares tagged formula Alt, marked-content and structure-level ActualText, invisible-text negative control and an interactive annotation. [Open the contextual formula notes](experiments/M04-E01-pdf-injection/click-to-reveal-contextual.pdf). PDF object, Poppler, PDF.js and PDFKit checks are completed; actual screen-reader speech and Zotero playback are pending. See also [reader access literature](../../literature/reader-access-math.md). The preferred application design retains the source and structural math, and lets the reader queue a verified contextual replacement or open an attached transcript on demand.
 
 [M04-E02](experiments/M04-E02-mathml-associated/README.md) tests native PDF 2.0 MathML associated files alongside an optional contextual alternative. PDF.js, CoreGraphics and MathCAT can recover or process the associated MathML in the tested local libraries. Actual assistive-technology speech and PDF/UA conformance remain unverified.
+
+## Proposed next experiment
+
+[M04-E03](../../QUESTIONS.md#m04-e03--is-narration-needed-for-a-reading-task-proposed) compares selectable contextual notes, inline reading and speech on matched reading tasks. The content and structural access are held comparable across delivery conditions.
 
 ## Engineering exit criteria
 

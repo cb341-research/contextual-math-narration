@@ -4,7 +4,7 @@ Research direction: Dani Bengl. AI authors: Codex (OpenAI), condensed by Claude 
 
 Goal: a mathematically faithful, linear transcript of a mathematical document that a learner can read or hear. The main use is a sighted learner listening while following the text. Self-contained nonvisual reading is a second supported condition.
 
-This page records decisions, open hypotheses and next tests. Measurements live only in the linked experiment records, indexed by the [register](experiments/README.md). [Research metadata](meta/README.md) keeps the user's questions and exact prompts.
+This page records decisions, open hypotheses and next tests. [QUESTIONS.md](../../QUESTIONS.md) collects directions that span milestones. Measurements live only in the linked experiment records, indexed by the [register](experiments/README.md). [Research metadata](meta/README.md) keeps the user's questions and exact prompts.
 
 | # | Question | Position so far | Evidence | Next test |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ This page records decisions, open hypotheses and next tests. Measurements live o
 | 14 | How should structure, retrieval and batching interact? | Hold evidence fixed when comparing serialization. Keep a shared region catalogue with explicit per-target permitted IDs; compare scope-aware retrieval against full prefix and whole document. | [E12](experiments/M02-E12-prompt-batching/README.md) | Held-out longer documents, body-only output, future-only distractors, scope-isolated batches. |
 | 15 | Can we learn an assumption/definition extractor? | Use inexpensive trained classifiers as candidate selectors. Hypothesis status and valid scope remain separate tasks. | [E13](experiments/M02-E13-assumption-classifier/README.md), [E15](experiments/M02-E15-real-context-data/README.md), [retrieval literature](../../literature/context-retrieval-ml.md) | Independently labelled whole-prefix data, definition spans, occurrence-binding links and high-recall retrieval. |
 | 16 | How does the input reach sighted, low-vision and nonvisual readers? | Retain mathematical structure and a separately selectable contextual reading, with profiles that distinguish modality, skill, familiarity and task. PDF metadata and annotation transport are application-layer decisions. | [Reader access](../../literature/reader-access-math.md), [M04-E01](../04-reader-application/experiments/M04-E01-pdf-injection/README.md), [M04-E02](../04-reader-application/experiments/M04-E02-mathml-associated/README.md) | Actual screen-reader and viewer compatibility, navigation, copy/search, exactly-once playback. |
+| 17 | Is a contextual annotation sufficient for the reader’s task? | A standalone note can be a valuable natural-language output; inline realization needs its own editorial treatment. | [M04-E01 contextual note](../04-reader-application/experiments/M04-E01-pdf-injection/README.md#contextual-reading-variant) | [M02-E17](../../QUESTIONS.md#m02-e17--standalone-note-versus-inline-reading-proposed), proposed; compare independently understandable notes and inline readings with matched evidence. |
 
 ## Known defect
 

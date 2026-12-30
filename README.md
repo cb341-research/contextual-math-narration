@@ -13,7 +13,7 @@ Mathematical formulas can be understood as miniature presentations, communicatin
 | [M03 · Independent transcript validation](milestones/03-transcript-validation/README.md) | Proposed | Held-out bilingual evaluation and text-based reconstruction. |
 | [M04 · Reader application](milestones/04-reader-application/README.md) | Proposed | Integrating the transcript interface with a local Zotero reading application. |
 
-Current work: [M02 decisions and open questions](milestones/02-math-to-text/interim-results.md) and [experiment register](milestones/02-math-to-text/experiments/README.md).
+Current work: [Research questions and directions](QUESTIONS.md), [M02 decisions and open questions](milestones/02-math-to-text/interim-results.md) and [experiment register](milestones/02-math-to-text/experiments/README.md).
 
 ## Example of the research problem
 
@@ -64,6 +64,7 @@ The [reproduction index](reproductions/README.md) now records executable work or
 
 | Section | Contents |
 | --- | --- |
+| [Research questions](QUESTIONS.md) | Evolving hypothesis, observations and directions across milestones. |
 | [Milestones](milestones/README.md) | Active research question, status, protocols, experiments and later application. |
 | [Demos](demos/README.md) | Browse cases, compare readings and play audio. |
 | [Reports](reports/README.md) | Compiled Typst reports and generated figures. |

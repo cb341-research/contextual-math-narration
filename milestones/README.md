@@ -1,6 +1,6 @@
 # Research milestones
 
-The project investigates the transformation of mathematical documents into faithful, linear natural-language transcripts. Milestones keep the research question, evidence and decision at each stage inspectable.
+The project investigates the transformation of mathematical documents into faithful, linear natural-language transcripts. Milestones keep the research question, evidence and decision at each stage inspectable. The [project-wide research questions](../QUESTIONS.md) record evolving directions and link the supporting work.
 
 | Milestone | Question | Status | Result or exit criterion |
 | --- | --- | --- | --- |

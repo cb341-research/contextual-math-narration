@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active.** [Decisions and open questions](interim-results.md) · [Experiment register](experiments/README.md) · [Protocol](protocol.md) · [Metadata and prompts](meta/README.md)
+**Status: active.** [Project-wide questions](../../QUESTIONS.md) · [Decisions and open questions](interim-results.md) · [Experiment register](experiments/README.md) · [Protocol](protocol.md) · [Metadata and prompts](meta/README.md)
 
 [Architecture and next experiments](architectures.md) · [Context retrieval literature](../../literature/context-retrieval-ml.md) · [Reader access literature](../../literature/reader-access-math.md)
 
