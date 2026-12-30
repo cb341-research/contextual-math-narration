@@ -26,7 +26,7 @@ def check(path, allow_diff):
             assert left >= 40*PT_PER_MM-3 and right <= width-40*PT_PER_MM+3, (path, word.text, left, right)
             assert top >= 30*PT_PER_MM-3 and bottom <= height-35*PT_PER_MM+3, (path, word.text, top, bottom)
     fonts = ET.fromstring(subprocess.check_output(
-        ["pdftohtml", "-q", "-xml", "-zoom", "1", "-stdout", str(path)], text=True))
+        ["pdftohtml", "-q", "-i", "-xml", "-zoom", "1", "-stdout", str(path)], text=True))
     colors = {"#000000"} | ({"#9c2525", "#176a32"} if allow_diff else set())
     for spec in fonts.findall(".//fontspec"):
         family, size, color = spec.attrib["family"], int(spec.attrib["size"]), spec.attrib["color"]
