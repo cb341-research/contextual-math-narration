@@ -17,6 +17,7 @@ The question sequence developed in conversation is:
 7. How should the replacement be embedded, structured and signposted in the document?
 8. How should mathematical fidelity, editorial fit and learning benefit be assessed?
 9. Can the same interface generalize to figures, graphs and tables?
+10. Which parts of structural transcription can an established speech engine provide, and where does mathematical structure sense require contextual interpretation or task-specific guidance?
 
 The user's starting motivation, recorded on 27 December, was that formulas function as miniature presentations in prose, and that their non-linear content must be converted to text before an ordinary read-aloud system can speak it. The user subsequently proposed the chain of questions above and requested that the intermediate results and prompting process be retained.
 
@@ -30,9 +31,11 @@ The user's starting motivation, recorded on 27 December, was that formulas funct
 | M02 contextual packets | [M02-E06](../experiments/M02-E06-reader-aware-pipeline/README.md): two PDF-located formulas, three profiles, six authored readings, deterministic source-reference cues, validated typed assumption claims and exact quotes, and clean output. |
 | M02 model pipeline | [Semantic contract](../experiments/M02-E06-reader-aware-pipeline/semantic-contract.md): model grounding, realization and automated verification prompts, local implementation, schema and preflight checks. No model was installed for live calls at the time of the preflight. |
 | M02 proposed object extension | [M02-E07](../experiments/M02-E07-visual-object-transcription/README.md): proposed matched visual-object comparisons. No provider or learner results yet. |
+| M02 local structural baseline | [M02-E08](../experiments/M02-E08-mathcat-structure/README.md): 16 MathCAT 0.7.2 outputs, exact MathML fixtures, raw structural readings, authored reconstruction and optional hints. |
 
 ## Prompt provenance
 
+- [MathCAT integration and limitations](../experiments/M02-E08-mathcat-structure/README.md#1-research-question) — exact user research prompt, Figure 1 source and executable comparison.
 - [Visual-object literature research prompt](visual-literature-prompt.md) — exact prompt dispatched to the research subagent on 30 December 2026.
 - [M02-E05 comparison instructions](../experiments/M02-E05-linear-algebra/README.md#design-recorded-before-drafting-the-responses) — exact fixed instructions for target, local and full-prefix readings.
 - [M02-E06 model prompts](../experiments/M02-E06-reader-aware-pipeline/semantic.py) — exact executable request construction for grounding, realization, review and automatic repair.
@@ -54,6 +57,7 @@ The following selected user-origin questions preserve the research progression. 
 | 30 Dec, structured extraction | “how do we exctract assumptions? in what format? … there should be zero human involvement needed?” | Typed claims with evidence spans, hypothesized writer intent, defined reader configuration and automated pass/repair/withhold gate. |
 | 30 Dec, navigational cue | “maybe it makes sense to still include stuff like (figure 1) or sth / equation 1? … keep it token efficient” | Deterministically generated source-reference cues. |
 | 30 Dec, extension and synthesis | “this could theoretically be used globally for annotation of figures / graphs /tables ? any literature?” | This interim question chain, literature delegation and proposed visual-object extension. |
+| 30 Dec, structural engine | “whoa can we integrate https://daisy.github.io/MathCATDemo/ … limitations of symbolic transscripts?” | Native MathCAT adapter, paper-based structural comparison and task-conditioned hint distinction. |
 
 [Milestone overview](../README.md) · [Interim results](../interim-results.md)
 

@@ -492,6 +492,13 @@
       "topic: visual annotation",
       "topic: contextual mathematical narration",
       "kind: guideline"
+    ],
+    "maffia2025algebra": [
+      "experiment: M02-E08 — MathCAT structure and algebra",
+      "topic: algebraic structure sense",
+      "topic: accessibility",
+      "topic: contextual mathematical narration",
+      "kind: article"
     ]
   }
 }

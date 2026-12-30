@@ -7,8 +7,8 @@
   },
   "project": "Contextual mathematical narration",
   "literature_subcollection": "Literature",
-  "status": "31/64 bibliographic records verified; 16 pedagogy and 17 visual annotation sources catalogued locally, pending Zotero import. 31 AI notes, 14 stored PDFs and 40 PDF highlights verified previously.",
-  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately. The 29 December pedagogy and 30 December visual annotation extensions have null item keys pending local reconciliation. No new Zotero writes were made.",
+  "status": "31/65 bibliographic records verified; 16 pedagogy and 17 visual annotation and one algebraic structure-sense source catalogued locally, pending Zotero import. 31 AI notes, 14 stored PDFs and 40 PDF highlights verified previously.",
+  "notes": "Zotero 10 local write API. Exact destination and record membership verified through local API. AI notes and linked legitimate full texts checked separately. The 29 December pedagogy and 30 December visual annotation extensions have null item keys pending local reconciliation. No new Zotero writes were made. M02-E08 algebraic structure-sense reference added locally; Zotero import remains pending.",
   "records": [
     {
       "citation_key": "volbach2026readaloud",
@@ -730,6 +730,14 @@
     },
     {
       "citation_key": "pdfa2026mathpdf",
+      "zotero_item_key": null,
+      "import_status": "pending local import",
+      "annotation_status": "pending local import",
+      "high_level_note_status": "pending local import",
+      "project_tag_status": "pending local import"
+    },
+    {
+      "citation_key": "maffia2025algebra",
       "zotero_item_key": null,
       "import_status": "pending local import",
       "annotation_status": "pending local import",

@@ -1,0 +1,191 @@
+{
+  "attribution": "Codex (OpenAI), AI author; MathCAT by Neil Soiffer and contributors",
+  "engine_version": "0.7.2",
+  "language": "en",
+  "cases": [
+    {
+      "id": "quadratic",
+      "source": "MathCAT demo default quadratic formula; user supplied",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>x</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mi>b</mi><mo>±</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></math>",
+      "context": "Declared context: a, b and c are real coefficients of a quadratic equation; a is nonzero. Reader goal: audio-only, reconstruct the formula; familiarity: beginning algebra; detail: explicit grouping.",
+      "authored_reading": "X equals a fraction. Its numerator is negative b, plus or minus the square root of the quantity b squared minus four times a times c. Its denominator is two times a.",
+      "optional_hint": "The plus and minus choices describe two candidate roots. Real roots exist when the quantity inside the square root is nonnegative.",
+      "assessment": "The spoken structure retains the fraction and root scopes. The coefficient condition and real-root condition depend on declared context or mathematical inference. The engine's phonetic spelling ‘eigh’ and digits are intended for speech synthesis; the authored reading uses ordinary text.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "x is equal to; fraction, negative b plus or minus; the square root of b squared minus 4 eigh c, end root; over, 2 eigh, end fraction",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "x is equal to; the fraction with numerator; negative b plus or minus; the square root of b squared minus 4 eigh c; and denominator 2 eigh",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "figure-a",
+      "source": "Maffia et al. (2025), Fig. 1, first equation; Fig. 2 A",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>−</mo><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>110</mn></mrow></mfrac></math>",
+      "context": "Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.",
+      "authored_reading": "One minus the fraction one over the quantity n plus two, minus the entire quantity one minus the fraction one over the quantity n plus two, equals one over one hundred and ten.",
+      "optional_hint": "The expression being subtracted is the same as the expression before the subtraction.",
+      "assessment": "The hint calls attention to identical groups; it is a derived observation. For n different from negative two the first side is zero, so there is no solution. Giving that conclusion would change an independent solving task.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "1 minus, fraction, 1 over, n plus 2, end fraction; minus; open paren; 1 minus, fraction, 1 over, n plus 2, end fraction; close paren; is equal to 1 over 110",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "1 minus, the fraction with numerator 1; and denominator n plus 2; minus; open paren; 1 minus, the fraction with numerator 1; and denominator n plus 2; close paren; is equal to 1 over 110",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "figure-c",
+      "source": "Maffia et al. (2025), Fig. 1, second equation; Fig. 2 C",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>72</mn></mrow></mfrac></math>",
+      "context": "Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.",
+      "authored_reading": "One minus the fraction one over the quantity n plus three, minus one, plus the fraction one over the quantity n plus three, equals one over seventy-two.",
+      "optional_hint": "Look for pairs of terms that undo one another.",
+      "assessment": "Recognizing opposite terms demands algebraic structure sense beyond reading fraction boundaries. For n different from negative three the first side is zero; no solution exists.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "1 minus, fraction, 1 over, n plus 3, end fraction; minus 1 plus, fraction, 1 over, n plus 3, end fraction; is equal to 1 over 72",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "1 minus, the fraction with numerator 1; and denominator n plus 3; minus 1 plus, the fraction with numerator 1; and denominator n plus 3; is equal to 1 over 72",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "figure-y",
+      "source": "Maffia et al. (2025), Fig. 1, third equation; Fig. 2 Y",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo><mo>−</mo><mi>x</mi><mo>=</mo><mn>6</mn><mo>+</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo></math>",
+      "context": "Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.",
+      "authored_reading": "The quantity one quarter minus the fraction x over the quantity x minus one, all minus x, equals six plus the quantity one quarter minus the fraction x over the quantity x minus one.",
+      "optional_hint": "Find the common quantity on both sides of the equality.",
+      "assessment": "The repeated grouped quantity can be subtracted from both sides, provided x is not one. This leaves negative x equals six, hence x equals negative six. The source brackets help expose the group.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "open paren; 1 fourth minus, fraction, x over, x minus 1, end fraction; close paren; minus x; is equal to; 6 plus; open paren; 1 fourth minus, fraction, x over, x minus 1, end fraction; close paren",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "open paren; 1 fourth minus, the fraction with numerator x; and denominator x minus 1; close paren; minus x; is equal to; 6 plus; open paren; 1 fourth minus, the fraction with numerator x; and denominator x minus 1; close paren",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "figure-x",
+      "source": "Maffia et al. (2025), Fig. 1, fourth equation; Fig. 2 X",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>−</mo><mi>x</mi><mo>=</mo><mn>5</mn><mo>+</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo></math>",
+      "context": "Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.",
+      "authored_reading": "One quarter minus the fraction x over the quantity x minus one, minus x, equals five plus the entire quantity one quarter minus the fraction x over the quantity x minus one.",
+      "optional_hint": "Can you identify a quantity on the first side equivalent to the bracketed quantity on the second?",
+      "assessment": "The first side has no enclosing brackets around the repeated expression. Recognizing the same additive structure is an algebraic judgment. With x different from one the equation reduces to negative x equals five; x equals negative five.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "1 fourth minus, fraction, x over, x minus 1, end fraction; minus x; is equal to; 5 plus; open paren; 1 fourth minus, fraction, x over, x minus 1, end fraction; close paren",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "1 fourth minus, the fraction with numerator x; and denominator x minus 1; minus x; is equal to; 5 plus; open paren; 1 fourth minus, the fraction with numerator x; and denominator x minus 1; close paren",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bars-unresolved",
+      "source": "Original M01 intent probe; no supplied definition",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "context": "Declared reader goal: audio-only, meaning; familiarity: unknown; detail: concise. No preceding mathematical definition.",
+      "authored_reading": "Capital A between vertical bars equals three. The meaning of the bars is unresolved.",
+      "optional_hint": null,
+      "assessment": "Engine speech chooses a default interpretation. The source evidence does not support that commitment.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "determinant of  cap eigh, is equal to 3",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "determinant of  cap eigh, is equal to 3",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bars-set",
+      "source": "Original matched intent probe; set context",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow intent=\"cardinality($a)\"><mo>|</mo><mi arg=\"a\">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "context": "Earlier statement: A is a finite set. Declared reader goal: audio-only, meaning; familiarity: beginning algebra; detail: concise.",
+      "authored_reading": "The set A contains three elements.",
+      "optional_hint": null,
+      "assessment": "The supplied preceding definition licenses cardinality. The tested intent annotation is authored, with no automatic inference claim.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "cardinality of  cap eigh, is equal to 3",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "cardinality of  cap eigh, is equal to 3",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bars-matrix",
+      "source": "Original matched intent probe; determinant context",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow intent=\"determinant($a)\"><mo>|</mo><mi arg=\"a\">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "context": "Earlier statement: A is a square matrix and the bars denote its determinant. Declared reader goal: audio-only, meaning; familiarity: linear algebra; detail: concise.",
+      "authored_reading": "The determinant of A equals three.",
+      "optional_hint": null,
+      "assessment": "Identical visible bars can support a different interpretation. The explicitly defined notation licenses the authored intent.",
+      "engine_outputs": [
+        {
+          "style": "SimpleSpeak",
+          "status": "ok",
+          "transcript": "determinant of  cap eigh, is equal to 3",
+          "error": null
+        },
+        {
+          "style": "ClearSpeak",
+          "status": "ok",
+          "transcript": "determinant of  cap eigh, is equal to 3",
+          "error": null
+        }
+      ]
+    }
+  ]
+}

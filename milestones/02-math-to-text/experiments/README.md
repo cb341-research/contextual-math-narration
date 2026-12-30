@@ -70,6 +70,12 @@ Extend the contextual formula packet to visual objects and table regions. Match 
 
 [Proposed design](M02-E07-visual-object-transcription/README.md) · [Literature review](../../../literature/visual-annotation.md) · [Exact subagent prompt](../meta/visual-literature-prompt.md)
 
+## M02-E08 — MathCAT structural speech and algebraic structure sense
+
+**Status: 16 local engine calls completed.** Eight prepared MathML fixtures compare SimpleSpeak and ClearSpeak, including the quadratic formula from the MathCAT demo and the four equations in [Maffia et al. (2025), Figure 1](https://doi.org/10.1007/s10649-025-10394-0). Matched intent probes contrast default speech with explicit source-grounded meanings. Authored text readings and optional algebra hints illustrate task-conditioned alternatives. The [local adapter](../../../core/mathcat.py) provides a reusable deterministic MathML-to-speech-text stage.
+
+[Experiment record](M02-E08-mathcat-structure/README.md) · [Formula comparison](M02-E08-mathcat-structure/index.html) · [Exact MathML and engine outputs](M02-E08-mathcat-structure/results.json)
+
 ## Record the results
 
 Each executed experiment gets its own reader-facing record, linked exact inputs and outputs, claim rubric, actual commands or prompts, analysis, limitations and reviewer decision. Store reusable implementations and corpora in the top-level project directories and explicitly link to their versions.

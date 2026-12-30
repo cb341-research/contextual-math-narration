@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MathCAT structural narration — M02-E08</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23222222'/%3E%3Ctext x='32' y='47' fill='white' text-anchor='middle' font-size='44'%3EΣ%3C/text%3E%3C/svg%3E">
+<style>
+body{max-width:44rem;margin:2rem auto;padding:0 1.25rem;font:1.05rem/1.65 Georgia,serif;color:#181818;background:white}
+h1,h2,h3{line-height:1.3}h1{font-size:1.9rem}h2{font-size:1.4rem}h3{font-size:1.05rem;margin-bottom:.3rem}
+section{border-top:1px solid #bbb;padding:1.4rem 0}math{font-size:1.35rem;margin:1.1rem 0;max-width:100%;overflow:auto}
+blockquote{margin:.25rem 0 .8rem;padding:.45rem .9rem;border-left:2px solid #777;background:#f5f5f5}
+.source,footer{font-size:.9rem}details{margin:.55rem 0}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem}
+a{color:#222;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:2px solid #333}nav{margin:1rem 0}
+</style></head><body>
+<h1>MathCAT as a structural baseline</h1>
+<p>Recorded local engine outputs and authored task-conditioned candidates. The comparisons retain the engine's pronunciation spellings and punctuation. Hints and solution assessments can be opened independently.</p>
+<p><a href="https://daisy.github.io/MathCATDemo/">Official interactive MathCAT demo</a> · <a href="https://doi.org/10.1007/s10649-025-10394-0">Maffia, Manolino and Miragliotta (2025), Figures 1–2</a> · <a href="README.md">Experiment record</a></p>
+<nav aria-label="Examples"><a href="#quadratic">quadratic</a> · <a href="#figure-a">figure-a</a> · <a href="#figure-c">figure-c</a> · <a href="#figure-y">figure-y</a> · <a href="#figure-x">figure-x</a> · <a href="#bars-unresolved">bars-unresolved</a> · <a href="#bars-set">bars-set</a> · <a href="#bars-matrix">bars-matrix</a></nav>
+<section id="quadratic">
+<h2>Quadratic</h2>
+<p class="source">MathCAT demo default quadratic formula; user supplied</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mi>x</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mi>b</mi><mo>±</mo><msqrt><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>a</mi><mi>c</mi></mrow></msqrt></mrow><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>x is equal to; fraction, negative b plus or minus; the square root of b squared minus 4 eigh c, end root; over, 2 eigh, end fraction</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>x is equal to; the fraction with numerator; negative b plus or minus; the square root of b squared minus 4 eigh c; and denominator 2 eigh</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>X equals a fraction. Its numerator is negative b, plus or minus the square root of the quantity b squared minus four times a times c. Its denominator is two times a.</blockquote>
+<details><summary>Reader context and task</summary><p>Declared context: a, b and c are real coefficients of a quadratic equation; a is nonzero. Reader goal: audio-only, reconstruct the formula; familiarity: beginning algebra; detail: explicit grouping.</p></details>
+<details><summary>Optional algebra hint</summary><p>The plus and minus choices describe two candidate roots. Real roots exist when the quantity inside the square root is nonnegative.</p></details>
+<details><summary>Research assessment (may reveal solutions)</summary><p>The spoken structure retains the fraction and root scopes. The coefficient condition and real-root condition depend on declared context or mathematical inference. The engine&#x27;s phonetic spelling ‘eigh’ and digits are intended for speech synthesis; the authored reading uses ordinary text.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mi&gt;b&lt;/mi&gt;&lt;mo&gt;±&lt;/mo&gt;&lt;msqrt&gt;&lt;mrow&gt;&lt;msup&gt;&lt;mi&gt;b&lt;/mi&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/msup&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;mi&gt;c&lt;/mi&gt;&lt;/mrow&gt;&lt;/msqrt&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;mi&gt;a&lt;/mi&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/math&gt;</pre></details>
+</section><section id="figure-a">
+<h2>Figure A</h2>
+<p class="source">Maffia et al. (2025), Fig. 1, first equation; Fig. 2 A</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>−</mo><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>110</mn></mrow></mfrac></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>1 minus, fraction, 1 over, n plus 2, end fraction; minus; open paren; 1 minus, fraction, 1 over, n plus 2, end fraction; close paren; is equal to 1 over 110</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>1 minus, the fraction with numerator 1; and denominator n plus 2; minus; open paren; 1 minus, the fraction with numerator 1; and denominator n plus 2; close paren; is equal to 1 over 110</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>One minus the fraction one over the quantity n plus two, minus the entire quantity one minus the fraction one over the quantity n plus two, equals one over one hundred and ten.</blockquote>
+<details><summary>Reader context and task</summary><p>Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.</p></details>
+<details><summary>Optional algebra hint</summary><p>The expression being subtracted is the same as the expression before the subtraction.</p></details>
+<details><summary>Research assessment (may reveal solutions)</summary><p>The hint calls attention to identical groups; it is a derived observation. For n different from negative two the first side is zero, so there is no solution. Giving that conclusion would change an independent solving task.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;n&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;n&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;110&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/math&gt;</pre></details>
+</section><section id="figure-c">
+<h2>Figure C</h2>
+<p class="source">Maffia et al. (2025), Fig. 1, second equation; Fig. 2 C</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>−</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>72</mn></mrow></mfrac></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>1 minus, fraction, 1 over, n plus 3, end fraction; minus 1 plus, fraction, 1 over, n plus 3, end fraction; is equal to 1 over 72</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>1 minus, the fraction with numerator 1; and denominator n plus 3; minus 1 plus, the fraction with numerator 1; and denominator n plus 3; is equal to 1 over 72</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>One minus the fraction one over the quantity n plus three, minus one, plus the fraction one over the quantity n plus three, equals one over seventy-two.</blockquote>
+<details><summary>Reader context and task</summary><p>Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.</p></details>
+<details><summary>Optional algebra hint</summary><p>Look for pairs of terms that undo one another.</p></details>
+<details><summary>Research assessment (may reveal solutions)</summary><p>Recognizing opposite terms demands algebraic structure sense beyond reading fraction boundaries. For n different from negative three the first side is zero; no solution exists.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;n&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;n&lt;/mi&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;72&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;/math&gt;</pre></details>
+</section><section id="figure-y">
+<h2>Figure Y</h2>
+<p class="source">Maffia et al. (2025), Fig. 1, third equation; Fig. 2 Y</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo><mo>−</mo><mi>x</mi><mo>=</mo><mn>6</mn><mo>+</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>open paren; 1 fourth minus, fraction, x over, x minus 1, end fraction; close paren; minus x; is equal to; 6 plus; open paren; 1 fourth minus, fraction, x over, x minus 1, end fraction; close paren</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>open paren; 1 fourth minus, the fraction with numerator x; and denominator x minus 1; close paren; minus x; is equal to; 6 plus; open paren; 1 fourth minus, the fraction with numerator x; and denominator x minus 1; close paren</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>The quantity one quarter minus the fraction x over the quantity x minus one, all minus x, equals six plus the quantity one quarter minus the fraction x over the quantity x minus one.</blockquote>
+<details><summary>Reader context and task</summary><p>Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.</p></details>
+<details><summary>Optional algebra hint</summary><p>Find the common quantity on both sides of the equality.</p></details>
+<details><summary>Research assessment (may reveal solutions)</summary><p>The repeated grouped quantity can be subtracted from both sides, provided x is not one. This leaves negative x equals six, hence x equals negative six. The source brackets help expose the group.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;6&lt;/mn&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/math&gt;</pre></details>
+</section><section id="figure-x">
+<h2>Figure X</h2>
+<p class="source">Maffia et al. (2025), Fig. 1, fourth equation; Fig. 2 X</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>−</mo><mi>x</mi><mo>=</mo><mn>5</mn><mo>+</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>x</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>)</mo></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>1 fourth minus, fraction, x over, x minus 1, end fraction; minus x; is equal to; 5 plus; open paren; 1 fourth minus, fraction, x over, x minus 1, end fraction; close paren</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>1 fourth minus, the fraction with numerator x; and denominator x minus 1; minus x; is equal to; 5 plus; open paren; 1 fourth minus, the fraction with numerator x; and denominator x minus 1; close paren</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>One quarter minus the fraction x over the quantity x minus one, minus x, equals five plus the entire quantity one quarter minus the fraction x over the quantity x minus one.</blockquote>
+<details><summary>Reader context and task</summary><p>Declared reader goal: audio-only, reconstruct the equation independently; mathematical familiarity: beginning algebra; detail: explicit grouping. Optional hints are requested separately.</p></details>
+<details><summary>Optional algebra hint</summary><p>Can you identify a quantity on the first side equivalent to the bracketed quantity on the second?</p></details>
+<details><summary>Research assessment (may reveal solutions)</summary><p>The first side has no enclosing brackets around the repeated expression. Recognizing the same additive structure is an algebraic judgment. With x different from one the equation reduces to negative x equals five; x equals negative five.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;5&lt;/mn&gt;&lt;mo&gt;+&lt;/mo&gt;&lt;mo&gt;(&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mn&gt;4&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mfrac&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;/mrow&gt;&lt;mrow&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mo&gt;−&lt;/mo&gt;&lt;mn&gt;1&lt;/mn&gt;&lt;/mrow&gt;&lt;/mfrac&gt;&lt;mo&gt;)&lt;/mo&gt;&lt;/math&gt;</pre></details>
+</section><section id="bars-unresolved">
+<h2>Bars Unresolved</h2>
+<p class="source">Original M01 intent probe; no supplied definition</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>determinant of  cap eigh, is equal to 3</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>determinant of  cap eigh, is equal to 3</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>Capital A between vertical bars equals three. The meaning of the bars is unresolved.</blockquote>
+<details><summary>Reader context and task</summary><p>Declared reader goal: audio-only, meaning; familiarity: unknown; detail: concise. No preceding mathematical definition.</p></details>
+
+<details><summary>Research assessment (may reveal solutions)</summary><p>Engine speech chooses a default interpretation. The source evidence does not support that commitment.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mrow&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/math&gt;</pre></details>
+</section><section id="bars-set">
+<h2>Bars Set</h2>
+<p class="source">Original matched intent probe; set context</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow intent="cardinality($a)"><mo>|</mo><mi arg="a">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>cardinality of  cap eigh, is equal to 3</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>cardinality of  cap eigh, is equal to 3</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>The set A contains three elements.</blockquote>
+<details><summary>Reader context and task</summary><p>Earlier statement: A is a finite set. Declared reader goal: audio-only, meaning; familiarity: beginning algebra; detail: concise.</p></details>
+
+<details><summary>Research assessment (may reveal solutions)</summary><p>The supplied preceding definition licenses cardinality. The tested intent annotation is authored, with no automatic inference claim.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mrow intent=&quot;cardinality($a)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;a&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/math&gt;</pre></details>
+</section><section id="bars-matrix">
+<h2>Bars Matrix</h2>
+<p class="source">Original matched intent probe; determinant context</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow intent="determinant($a)"><mo>|</mo><mi arg="a">A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>
+<h3>SimpleSpeak · MathCAT 0.7.2</h3><blockquote>determinant of  cap eigh, is equal to 3</blockquote><h3>ClearSpeak · MathCAT 0.7.2</h3><blockquote>determinant of  cap eigh, is equal to 3</blockquote>
+<h3>Authored reader-aware transcript</h3>
+<blockquote>The determinant of A equals three.</blockquote>
+<details><summary>Reader context and task</summary><p>Earlier statement: A is a square matrix and the bars denote its determinant. Declared reader goal: audio-only, meaning; familiarity: linear algebra; detail: concise.</p></details>
+
+<details><summary>Research assessment (may reveal solutions)</summary><p>Identical visible bars can support a different interpretation. The explicitly defined notation licenses the authored intent.</p></details>
+<details><summary>Exact MathML passed to the engine</summary><pre>&lt;math xmlns=&quot;http://www.w3.org/1998/Math/MathML&quot; display=&quot;block&quot;&gt;&lt;mrow intent=&quot;determinant($a)&quot;&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;mi arg=&quot;a&quot;&gt;A&lt;/mi&gt;&lt;mo&gt;|&lt;/mo&gt;&lt;/mrow&gt;&lt;mo&gt;=&lt;/mo&gt;&lt;mn&gt;3&lt;/mn&gt;&lt;/math&gt;</pre></details>
+</section>
+<footer>🤖 AI author: Codex (OpenAI). MathCAT by Neil Soiffer and contributors. Figure equations from Maffia, Manolino and Miragliotta (2025). Recorded data; live engine available through the local CLI.</footer>
+</body></html>

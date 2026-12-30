@@ -124,11 +124,21 @@ Other directly relevant work includes #link("https://doi.org/10.5715/jnlp.31.114
 
 #strong[Next test --- M02-E07, proposed.] The #link("experiments/M02-E07-visual-object-transcription/README.md")[visual-object experiment plan] specifies chart, table and diagram comparisons. Use source objects and highlighted subregions, with raw images versus known underlying structure, target-only versus preceding-context conditions, reader modes and alternative text placements. Test a claim-level audit before measuring study-task usefulness. The #link("../../literature/visual-annotation.md")[visual annotation literature review] records the supporting sources, evidence scope and transfer hypotheses. No M02-E07 provider or learner study has been run.
 
+== 10. What can an established structural speech engine provide?
+<what-can-an-established-structural-speech-engine-provide>
+#strong[Intermediate result.] #link("experiments/M02-E08-mathcat-structure/README.md")[M02-E08] calls MathCAT 0.7.2 locally on eight MathML inputs with both SimpleSpeak and ClearSpeak. All sixteen calls succeed. The quadratic-formula reading explicitly announces nested fraction and root boundaries in SimpleSpeak. Both styles preserve parentheses in the algebra cases. Raw speech contains pronunciation-oriented spelling, digits and pause punctuation. In the matched bar-notation probes both styles choose determinant by default, while explicit cardinality intent changes their output.
+
+#link("https://doi.org/10.1007/s10649-025-10394-0")[Maffia, Manolino and Miragliotta (2025)], pp.~66--75, examine how one experienced blind solver reads and manipulates algebra through LaTeX, NVDA and a text editor. Their Figure 1 supplies four of the E08 formulas in LaTeX, Lambda and conventional notation. The study motivates distinguishing accessible expression reconstruction from identifying useful algebraic substructures. An optional hint about cancelling a repeated quantity can help a learner solve an equation, but might also disclose the reasoning the exercise asks the learner to discover.
+
+#strong[Expected allocation.] With validated MathML, a deterministic MathCAT stage provides a structural reading. Earlier evidence may justify explicit semantic intent. Reader-conditioned realization adapts language, specificity and insertion into prose. Derived hints or explanations are optional according to the reader's declared goal, and require claim checks.
+
+#strong[Next test.] Compare structural reconstruction, a plain-text realization and separately requested hints on matched algebraic tasks. Retain the original input, raw engine speech and final transcript. #link("experiments/M02-E08-mathcat-structure/index.html")[Formula comparison] · #link("../../core/mathcat.py")[Local adapter]. The engine stage is executed; automated document conversion, live semantic-model calls and learner outcomes remain untested.
+
 == Intermediate conclusion and next decision
 <intermediate-conclusion-and-next-decision>
 The project's present hypothesis is a reader-conditioned document-object-to-text transformation. The source object is located and structured, the mathematical meaning is grounded in prior evidence, the realization adapts to the reader and nearby prose, and deterministic tools assemble and verify the outputs. A separate model verifier handles semantic fidelity with automatic pass, repair or withholding. The formula prototype demonstrates the inspectable artifacts needed for this process.
 
-The immediate priority is executing controlled automatic grounding and realization runs for the current mathematical cases. The proposed visual-object comparison can then test which parts of the existing abstraction transfer to figures, graphs and tables and which require representation-specific acquisition and claim types.
+The immediate priority is integrating validated formula extraction with MathCAT structural speech and executing controlled automatic grounding and realization runs for the current mathematical cases. The proposed visual-object comparison can then test which parts of the existing abstraction transfer to figures, graphs and tables and which require representation-specific acquisition and claim types.
 
 #strong[Status.] Active development and interim research formulation. Independent model and learner evidence remains to be collected.
 

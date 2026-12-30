@@ -448,6 +448,13 @@
       "findings": "Structured math and alternative descriptions require appropriate format and actual reader support.",
       "relevance": "Keep source mathematical representation distinct from task-conditioned transcript; evaluate software behavior in M04.",
       "limitations_and_local_status": "Technical guide, not evidence of Zotero or learner behavior. No local implementation."
+    },
+    "maffia2025algebra": {
+      "question": "How does a blind individual manifest structure sense in instrumented algebraic equation solving?",
+      "approach": "Qualitative task-based case study of an experienced blind solver using NVDA and editable LaTeX; analyzed auditory reading, navigation and symbol manipulation.",
+      "findings": "The participant uses an initial overview, rereads groups, modifies code and recognizes useful repeated structures. Recognizing a repeated group changes the selected equation-solving procedure.",
+      "relevance": "Distinguish structural readability, navigability, independently discovering algebraic patterns and receiving task-specific hints. Figure 1 provides four useful matched structural equations.",
+      "limitations_and_local_status": "Single experienced solver, no comparative estimate of learning benefit. M02-E08 locally executes MathCAT speech on the four Figure 1 expressions; it does not reproduce the study's human observations."
     }
   }
 }

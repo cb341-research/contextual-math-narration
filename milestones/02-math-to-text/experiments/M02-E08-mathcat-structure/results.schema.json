@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E08 MathCAT structural speech comparison",
+  "description": "Codex (OpenAI), AI author. Exact MathML inputs, declared reader context, raw engine speech and separately authored candidate readings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["attribution", "engine_version", "language", "cases"],
+  "properties": {
+    "attribution": {"type": "string", "minLength": 1},
+    "engine_version": {"const": "0.7.2"},
+    "language": {"const": "en"},
+    "cases": {
+      "type": "array", "minItems": 8, "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "source", "mathml", "context", "authored_reading", "optional_hint", "assessment", "engine_outputs"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z]+(?:-[a-z]+)*$"},
+          "source": {"type": "string", "minLength": 1, "description": "Provenance of the formula, with locator when available."},
+          "mathml": {"type": "string", "pattern": "^<math[ >].*</math>$", "description": "Exact presentation MathML passed to the engine; optional explicit intent metadata."},
+          "context": {"type": "string", "minLength": 1, "description": "Authored preceding context if available, and declared reader task, modality, mathematical familiarity and detail."},
+          "authored_reading": {"type": "string", "minLength": 1, "description": "AI-authored comparison candidate for the declared reader task, independent of the engine output."},
+          "optional_hint": {"type": ["string", "null"], "minLength": 1, "description": "Derived pedagogical hint supplied only on request; null where no such hint was authored."},
+          "assessment": {"type": "string", "minLength": 1, "description": "Author assessment of fidelity, structural cues, and mathematical derivations; may expose a solution."},
+          "engine_outputs": {
+            "type": "array", "minItems": 2, "maxItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["style", "status", "transcript", "error"],
+              "properties": {
+                "style": {"enum": ["SimpleSpeak", "ClearSpeak"]},
+                "status": {"enum": ["ok", "error"]},
+                "transcript": {"type": ["string", "null"], "description": "Raw engine text after trimming outer whitespace; null on failure."},
+                "error": {"type": ["string", "null"], "description": "Failure message; null on success."}
+              },
+              "oneOf": [
+                {"properties": {"status": {"const": "ok"}, "transcript": {"type": "string", "minLength": 1}, "error": {"type": "null"}}},
+                {"properties": {"status": {"const": "error"}, "transcript": {"type": "null"}, "error": {"type": "string", "minLength": 1}}}
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

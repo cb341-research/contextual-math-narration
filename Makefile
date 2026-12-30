@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline m02-interim
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline m02-interim m02-mathcat
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -58,11 +58,20 @@ m02-reader-pipeline:
 	$(PYTHON) $(M02_READER)/build.py crops
 	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/pipeline.typ $(M02_READER)/pipeline.pdf
 	$(PYTHON) $(M02_READER)/build.py check
+M02_MATHCAT = milestones/02-math-to-text/experiments/M02-E08-mathcat-structure
+MATHCAT_PROJECT = reproductions/mathml-intent/mathcat
+MATHCAT_PROBE = $(MATHCAT_PROJECT)/target/debug/narration-mathcat-probe
+MATHCAT_BINARY ?= $(MATHCAT_PROBE)
+$(MATHCAT_PROBE): $(MATHCAT_PROJECT)/Cargo.toml $(MATHCAT_PROJECT)/Cargo.lock $(MATHCAT_PROJECT)/src/main.rs
+	cargo build --locked --manifest-path $(MATHCAT_PROJECT)/Cargo.toml
+m02-mathcat: $(MATHCAT_BINARY)
+	$(PYTHON) $(M02_MATHCAT)/run.py --binary "$(MATHCAT_BINARY)"
 check:
 	$(PYTHON) scripts/check.py
 	$(PYTHON) milestones/02-math-to-text/experiments/M02-E05-linear-algebra/check.py
 	$(PYTHON) $(M02_READER)/build.py check
 	$(PYTHON) $(M02_READER)/semantic.py --preflight
+	$(PYTHON) $(M02_MATHCAT)/run.py --check
 	node --check demos/demo.js
 run: demo
 	$(PYTHON) -m http.server 8765 --bind 127.0.0.1

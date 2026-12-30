@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active research formulation and exploratory comparison.** [Interim results and linear question chain](interim-results.md) · [Academic PDF](interim-results.pdf) · [Research metadata and prompts](meta/README.md). M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. Independent provider and learner studies are proposed.
+**Status: active research formulation and exploratory comparison.** [Interim results and linear question chain](interim-results.md) · [Academic PDF](interim-results.pdf) · [Research metadata and prompts](meta/README.md). M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. M02-E08 executes a local MathCAT structural speech baseline. Independent language-model and learner studies are proposed.
 
 ## Research question
 
@@ -85,6 +85,7 @@ M02 studies the transformation from the document's representation and earlier di
 | [M02-E05 · Context in linear algebra](experiments/M02-E05-linear-algebra/README.md) | How do target-only, adjacent and full preceding context affect grounding, warrants and purpose within a sustained exposition? |
 | [M02-E06 · Reader-aware contextual transcription](experiments/M02-E06-reader-aware-pipeline/README.md) | Can a located formula, preceding evidence and declared reader profile support inspectable context packets and distinct review/reading outputs? |
 | [M02-E07 · Visual-object transcription](experiments/M02-E07-visual-object-transcription/README.md) | Can the same source-grounded, reader-aware interface extend to plots, figures, diagrams and tables? Proposed. |
+| [M02-E08 · MathCAT and algebraic structure sense](experiments/M02-E08-mathcat-structure/README.md) | How far can a native structural speech engine support reconstruction, and what requires context, task-specific cues or interpretation? Executed 16 engine calls. |
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 

@@ -2,6 +2,23 @@
 
 A small, deterministic M01 prototype demonstrates how preceding definitions can change the linear reading of an otherwise identical expression. It returns an explicit transcript suitable for inspection or local synthesis. The active [M02 mathematical document-to-text milestone](../milestones/02-math-to-text/README.md) uses this implementation as an exploratory baseline while investigating a richer, grounded transcript contract.
 
+## MathCAT structural narration
+
+[M02-E08](../milestones/02-math-to-text/experiments/M02-E08-mathcat-structure/README.md) integrates the existing pinned native MathCAT harness through [mathcat.py](mathcat.py). Pass complete MathML to get a real deterministic structural speech string. It preserves engine punctuation and pronunciation spellings for inspection.
+
+```sh
+make m02-mathcat
+```
+
+```python
+from core.mathcat import MathCAT
+
+engine = MathCAT()
+print(engine.speak("<math><mfrac><mn>1</mn><mi>x</mi></mfrac></math>"))
+```
+
+Set `MATHCAT_BINARY` to an existing compatible binary when the Cargo build lives elsewhere. The command-line entry point `python3 -m core.mathcat` reads MathML from standard input or an optional file. The adapter supports both SimpleSpeak and ClearSpeak, validates XML, and raises on failed engine calls. Structural speech is available as a baseline for the contextual transformation. The acquisition of MathML from arbitrary PDFs and automatic semantic grounding remain separate work.
+
 ## Try the literal reader
 
 From the repository root, the same source always gives the same reading in a given language:
