@@ -19,6 +19,7 @@ The question sequence developed in conversation is:
 9. Can the same interface generalize to figures, graphs and tables?
 10. Which parts of structural transcription can an established speech engine provide, and where does mathematical structure sense require contextual interpretation or task-specific guidance?
 11. How can a single isolated equation request encode types, assumptions, previous statements, purpose hypotheses, neighboring text and reader parameters, and how does model latency change across formats and reasoning settings?
+12. Can we classify a mathematical object's structure, meaning, type, discourse role and source reference, then allocate deterministic tools, inexpensive ML and LLM reasoning according to the evidence and difficulty?
 
 The user's starting motivation, recorded on 27 December, was that formulas function as miniature presentations in prose, and that their non-linear content must be converted to text before an ordinary read-aloud system can speak it. The user subsequently proposed the chain of questions above and requested that the intermediate results and prompting process be retained.
 
@@ -33,9 +34,12 @@ The user's starting motivation, recorded on 27 December, was that formulas funct
 | M02 model pipeline | [Semantic contract](../experiments/M02-E06-reader-aware-pipeline/semantic-contract.md): model grounding, realization and automated verification prompts, local implementation, schema and preflight checks. No model was installed for live calls at the time of the preflight. |
 | M02 proposed object extension | [M02-E07](../experiments/M02-E07-visual-object-transcription/README.md): proposed matched visual-object comparisons. No provider or learner results yet. |
 | M02 isolated request | [M02-E09](../experiments/M02-E09-isolated-block/README.md): typed context and source anchors, XML/JSON conditions, measured Codex calls. |
+| M02 object classification | [M02-E10](../experiments/M02-E10-object-classification/README.md): 19 synthetic targets, actual mono and hybrid model calls, context-rule baseline and conditional replay. |
 | M02 local structural baseline | [M02-E08](../experiments/M02-E08-mathcat-structure/README.md): 16 MathCAT 0.7.2 outputs, exact MathML fixtures, raw structural readings, authored reconstruction and optional hints. |
 
 ## Prompt provenance
+
+- [Classification and routing pilot](../experiments/M02-E10-object-classification/results.json) — exact mono-model and tool-assisted classification prompts, evidence and timing.
 
 - [Isolated equation model experiment](../experiments/M02-E09-isolated-block/README.md) — source sketch direction, exact executable prompts, schemas and actual latency results.
 

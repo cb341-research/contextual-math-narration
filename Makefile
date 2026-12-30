@@ -3,7 +3,7 @@ PYTHON ?= python3
 TYPST ?= typst
 # Frozen Milestone 1 evidence commit; use its timestamp for reproducible PDF metadata.
 MILESTONE_TIMESTAMP = $(shell git show -s --format=%ct fc01ba8bbeada4e7bcde42e9c90d2543fcd32310)
-.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline m02-interim m02-mathcat m02-mathcat-report m02-isolated
+.PHONY: all setup check benchmark summary demo audio report figures intent-probe run milestone milestone-video m02-examples m02-catalogue m02-breadth m02-reader-pipeline m02-interim m02-mathcat m02-mathcat-report m02-isolated m02-classification
 all: demo report
 setup:
 	cd reproductions/speech-rule-engine && npm ci
@@ -76,6 +76,11 @@ m02-isolated:
 	$(PYTHON) $(M02_ISOLATED)/run.py --check
 	$(PYTHON) $(M02_ISOLATED)/run.py --assets
 	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_ISOLATED)/pipeline.typ $(M02_ISOLATED)/pipeline.pdf
+M02_CLASSIFICATION = milestones/02-math-to-text/experiments/M02-E10-object-classification
+m02-classification:
+	$(PYTHON) $(M02_CLASSIFICATION)/run.py --check
+	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_CLASSIFICATION)/classification.typ $(M02_CLASSIFICATION)/classification.pdf
+	$(PYTHON) docs/templates/check.py $(M02_CLASSIFICATION)/classification.pdf
 check:
 	$(PYTHON) scripts/check.py
 	$(PYTHON) milestones/02-math-to-text/experiments/M02-E05-linear-algebra/check.py
@@ -83,7 +88,8 @@ check:
 	$(PYTHON) $(M02_READER)/semantic.py --preflight
 	$(PYTHON) $(M02_MATHCAT)/run.py --check
 	$(PYTHON) $(M02_ISOLATED)/run.py --check
-	$(PYTHON) docs/templates/check.py $(M02_MATHCAT)/comparison.pdf milestones/02-math-to-text/interim-results.pdf $(M02_ISOLATED)/source.pdf
+	$(PYTHON) $(M02_CLASSIFICATION)/run.py --check
+	$(PYTHON) docs/templates/check.py $(M02_MATHCAT)/comparison.pdf milestones/02-math-to-text/interim-results.pdf $(M02_ISOLATED)/source.pdf $(M02_CLASSIFICATION)/classification.pdf
 	$(PYTHON) docs/templates/check.py --allow-diff $(M02_ISOLATED)/pipeline.pdf
 	node --check demos/demo.js
 run: demo

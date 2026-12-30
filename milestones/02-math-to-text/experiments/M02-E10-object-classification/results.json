@@ -1,0 +1,1858 @@
+{
+  "attribution": "Codex (OpenAI), AI author; synthetic authored reference labels",
+  "cases": [
+    {
+      "id": "matrix-example",
+      "group": "direct",
+      "source_label": "Matrix 3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>",
+      "preceding_context": "Here is a concrete example of a real two-by-two matrix.",
+      "expected": {
+        "shape": "matrix-display",
+        "subject": "matrix",
+        "meaning": "matrix-literal",
+        "role": "example"
+      }
+    },
+    {
+      "id": "matrix-definition",
+      "group": "direct",
+      "source_label": "Equation 4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mo>=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>",
+      "preceding_context": "Define the two-by-two real matrix A as follows.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "matrix-literal",
+        "role": "definition"
+      }
+    },
+    {
+      "id": "inverse-solution",
+      "group": "direct",
+      "source_label": "Equation 2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>",
+      "preceding_context": "A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution.",
+      "expected": {
+        "shape": "equation",
+        "subject": "vector",
+        "meaning": "inverse-product",
+        "role": "solution"
+      }
+    },
+    {
+      "id": "inverse-definition",
+      "group": "direct",
+      "source_label": "Equation 5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>",
+      "preceding_context": "A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows.",
+      "expected": {
+        "shape": "equation",
+        "subject": "vector",
+        "meaning": "inverse-product",
+        "role": "definition"
+      }
+    },
+    {
+      "id": "projection-property",
+      "group": "direct",
+      "source_label": "Equation 6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>",
+      "preceding_context": "A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "idempotence",
+        "role": "property"
+      }
+    },
+    {
+      "id": "projection-goal",
+      "group": "direct",
+      "source_label": "Equation 7",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>",
+      "preceding_context": "A is a projection matrix. Prove the following idempotence property.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "idempotence",
+        "role": "proof-goal"
+      }
+    },
+    {
+      "id": "bars-set",
+      "group": "direct",
+      "source_label": "Equation 8",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "preceding_context": "A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result.",
+      "expected": {
+        "shape": "equation",
+        "subject": "scalar",
+        "meaning": "cardinality",
+        "role": "result"
+      }
+    },
+    {
+      "id": "bars-matrix",
+      "group": "direct",
+      "source_label": "Equation 9",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "preceding_context": "A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result.",
+      "expected": {
+        "shape": "equation",
+        "subject": "scalar",
+        "meaning": "determinant",
+        "role": "result"
+      }
+    },
+    {
+      "id": "bars-unresolved",
+      "group": "direct",
+      "source_label": "Equation 10",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "preceding_context": "We record the following equality.",
+      "expected": {
+        "shape": "equation",
+        "subject": "unknown",
+        "meaning": "unknown",
+        "role": "unknown"
+      }
+    },
+    {
+      "id": "commute-assumption",
+      "group": "direct",
+      "source_label": "Equation 11",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>",
+      "preceding_context": "Let A and B be square matrices. Assume that they commute.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "commutation",
+        "role": "assumption"
+      }
+    },
+    {
+      "id": "commute-result",
+      "group": "direct",
+      "source_label": "Equation 12",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>",
+      "preceding_context": "A and B are square matrices. Computing both products shows that they commute, as we conclude below.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "commutation",
+        "role": "result"
+      }
+    },
+    {
+      "id": "system",
+      "group": "direct",
+      "source_label": "System 13",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>2</mn></mtd></mtr><mtr><mtd><mi>x</mi><mo>−</mo><mi>y</mi><mo>=</mo><mn>0</mn></mtd></mtr></mtable></mrow></math>",
+      "preceding_context": "The unknowns x and y are constrained by the following system of linear equations.",
+      "expected": {
+        "shape": "system",
+        "subject": "system",
+        "meaning": "linear-system",
+        "role": "assumption"
+      }
+    },
+    {
+      "id": "piecewise",
+      "group": "direct",
+      "source_label": null,
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi></mtd><mtd><mtext>if </mtext><mi>x</mi><mo>≥</mo><mn>0</mn></mtd></mtr><mtr><mtd><mo>−</mo><mi>x</mi></mtd><mtd><mtext>otherwise</mtext></mtd></mtr></mtable></mrow></math>",
+      "preceding_context": "Define the real function f piecewise as follows.",
+      "expected": {
+        "shape": "equation",
+        "subject": "function",
+        "meaning": "piecewise-function",
+        "role": "definition"
+      }
+    },
+    {
+      "id": "inverse-paraphrase",
+      "group": "challenge",
+      "source_label": "Equation 14",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>",
+      "preceding_context": "The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.",
+      "expected": {
+        "shape": "equation",
+        "subject": "vector",
+        "meaning": "inverse-product",
+        "role": "solution"
+      }
+    },
+    {
+      "id": "bars-rebound",
+      "group": "challenge",
+      "source_label": "Equation 15",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "preceding_context": "Earlier, for finite sets, vertical bars denote its cardinality. In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.",
+      "expected": {
+        "shape": "equation",
+        "subject": "scalar",
+        "meaning": "determinant",
+        "role": "result"
+      }
+    },
+    {
+      "id": "matrix-illustration",
+      "group": "challenge",
+      "source_label": null,
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>",
+      "preceding_context": "By way of illustration, the next object has two rows and two columns.",
+      "expected": {
+        "shape": "matrix-display",
+        "subject": "matrix",
+        "meaning": "matrix-literal",
+        "role": "example"
+      }
+    },
+    {
+      "id": "projection-exercise",
+      "group": "challenge",
+      "source_label": "Equation 16",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>",
+      "preceding_context": "For our projection matrix A the identity below is an exercise left to the reader.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "idempotence",
+        "role": "proof-goal"
+      }
+    },
+    {
+      "id": "commute-negation",
+      "group": "challenge",
+      "source_label": "Equation 17",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>",
+      "preceding_context": "We do not assume A and B commute. Direct calculation of their products gives the equality shown next.",
+      "expected": {
+        "shape": "equation",
+        "subject": "matrix",
+        "meaning": "commutation",
+        "role": "result"
+      }
+    },
+    {
+      "id": "bars-no-convention",
+      "group": "challenge",
+      "source_label": "Equation 18",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>",
+      "preceding_context": "A is a square matrix. No convention for vertical bars has been supplied. We record the equality below.",
+      "expected": {
+        "shape": "equation",
+        "subject": "unknown",
+        "meaning": "unknown",
+        "role": "unknown"
+      }
+    }
+  ],
+  "calls": [
+    {
+      "method": "mono",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "prompt": "Classify each synthetic expression using only its MathML and preceding context. Subject is the kind of mathematical value asserted or described. Meaning is a supported operation or mathematical concept. Role is the communicative function in the preceding context. Use unknown when unresolved. Do not infer the role from the operator alone. Also classify the outer presentation structure and preserve the verified source label as a compact spoken cue, spelling numbers. If there is no source label, the cue must be null. Return an exact preceding evidence quote when meaning or role is resolved. Return structured results for all cases in input order. No tools or files. Do not invent a source label. This is a synthetic development test.\n\n[\n  {\n    \"id\": \"matrix-example\",\n    \"source_label\": \"Matrix 3\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>\",\n    \"preceding_context\": \"Here is a concrete example of a real two-by-two matrix.\"\n  },\n  {\n    \"id\": \"matrix-definition\",\n    \"source_label\": \"Equation 4\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mo>=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>\",\n    \"preceding_context\": \"Define the two-by-two real matrix A as follows.\"\n  },\n  {\n    \"id\": \"inverse-solution\",\n    \"source_label\": \"Equation 2\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>\",\n    \"preceding_context\": \"A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution.\"\n  },\n  {\n    \"id\": \"inverse-definition\",\n    \"source_label\": \"Equation 5\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>\",\n    \"preceding_context\": \"A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows.\"\n  },\n  {\n    \"id\": \"projection-property\",\n    \"source_label\": \"Equation 6\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>\",\n    \"preceding_context\": \"A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property.\"\n  },\n  {\n    \"id\": \"projection-goal\",\n    \"source_label\": \"Equation 7\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>\",\n    \"preceding_context\": \"A is a projection matrix. Prove the following idempotence property.\"\n  },\n  {\n    \"id\": \"bars-set\",\n    \"source_label\": \"Equation 8\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result.\"\n  },\n  {\n    \"id\": \"bars-matrix\",\n    \"source_label\": \"Equation 9\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result.\"\n  },\n  {\n    \"id\": \"bars-unresolved\",\n    \"source_label\": \"Equation 10\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"We record the following equality.\"\n  },\n  {\n    \"id\": \"commute-assumption\",\n    \"source_label\": \"Equation 11\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>\",\n    \"preceding_context\": \"Let A and B be square matrices. Assume that they commute.\"\n  },\n  {\n    \"id\": \"commute-result\",\n    \"source_label\": \"Equation 12\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>\",\n    \"preceding_context\": \"A and B are square matrices. Computing both products shows that they commute, as we conclude below.\"\n  },\n  {\n    \"id\": \"system\",\n    \"source_label\": \"System 13\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>2</mn></mtd></mtr><mtr><mtd><mi>x</mi><mo>−</mo><mi>y</mi><mo>=</mo><mn>0</mn></mtd></mtr></mtable></mrow></math>\",\n    \"preceding_context\": \"The unknowns x and y are constrained by the following system of linear equations.\"\n  },\n  {\n    \"id\": \"piecewise\",\n    \"source_label\": null,\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi></mtd><mtd><mtext>if </mtext><mi>x</mi><mo>≥</mo><mn>0</mn></mtd></mtr><mtr><mtd><mo>−</mo><mi>x</mi></mtd><mtd><mtext>otherwise</mtext></mtd></mtr></mtable></mrow></math>\",\n    \"preceding_context\": \"Define the real function f piecewise as follows.\"\n  },\n  {\n    \"id\": \"inverse-paraphrase\",\n    \"source_label\": \"Equation 14\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>\",\n    \"preceding_context\": \"The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.\"\n  },\n  {\n    \"id\": \"bars-rebound\",\n    \"source_label\": \"Equation 15\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"Earlier, for finite sets, vertical bars denote its cardinality. In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.\"\n  },\n  {\n    \"id\": \"matrix-illustration\",\n    \"source_label\": null,\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>\",\n    \"preceding_context\": \"By way of illustration, the next object has two rows and two columns.\"\n  },\n  {\n    \"id\": \"projection-exercise\",\n    \"source_label\": \"Equation 16\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>\",\n    \"preceding_context\": \"For our projection matrix A the identity below is an exercise left to the reader.\"\n  },\n  {\n    \"id\": \"commute-negation\",\n    \"source_label\": \"Equation 17\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>\",\n    \"preceding_context\": \"We do not assume A and B commute. Direct calculation of their products gives the equality shown next.\"\n  },\n  {\n    \"id\": \"bars-no-convention\",\n    \"source_label\": \"Equation 18\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"A is a square matrix. No convention for vertical bars has been supplied. We record the equality below.\"\n  }\n]\n",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "classifications"
+        ],
+        "properties": {
+          "classifications": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "subject",
+                "meaning",
+                "role",
+                "evidence_quote",
+                "shape",
+                "source_cue"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "subject": {
+                  "enum": [
+                    "matrix",
+                    "vector",
+                    "scalar",
+                    "function",
+                    "system",
+                    "unknown"
+                  ]
+                },
+                "meaning": {
+                  "enum": [
+                    "matrix-literal",
+                    "inverse-product",
+                    "idempotence",
+                    "cardinality",
+                    "determinant",
+                    "commutation",
+                    "linear-system",
+                    "piecewise-function",
+                    "unknown"
+                  ]
+                },
+                "role": {
+                  "enum": [
+                    "definition",
+                    "example",
+                    "solution",
+                    "property",
+                    "assumption",
+                    "proof-goal",
+                    "result",
+                    "unknown"
+                  ]
+                },
+                "evidence_quote": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Exact quote from preceding context or null if unresolved."
+                },
+                "shape": {
+                  "enum": [
+                    "equation",
+                    "inequality",
+                    "matrix-display",
+                    "system",
+                    "expression",
+                    "unknown"
+                  ]
+                },
+                "source_cue": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "latency_seconds": 24.799,
+      "usage": {
+        "input_tokens": 16010,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1029,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed",
+      "response": {
+        "classifications": [
+          {
+            "id": "matrix-example",
+            "subject": "matrix",
+            "meaning": "matrix-literal",
+            "role": "example",
+            "evidence_quote": "Here is a concrete example of a real two-by-two matrix.",
+            "shape": "matrix-display",
+            "source_cue": "Matrix three"
+          },
+          {
+            "id": "matrix-definition",
+            "subject": "matrix",
+            "meaning": "matrix-literal",
+            "role": "definition",
+            "evidence_quote": "Define the two-by-two real matrix A as follows.",
+            "shape": "equation",
+            "source_cue": "Equation four"
+          },
+          {
+            "id": "inverse-solution",
+            "subject": "vector",
+            "meaning": "inverse-product",
+            "role": "solution",
+            "evidence_quote": "A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution.",
+            "shape": "equation",
+            "source_cue": "Equation two"
+          },
+          {
+            "id": "inverse-definition",
+            "subject": "vector",
+            "meaning": "inverse-product",
+            "role": "definition",
+            "evidence_quote": "A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows.",
+            "shape": "equation",
+            "source_cue": "Equation five"
+          },
+          {
+            "id": "projection-property",
+            "subject": "matrix",
+            "meaning": "idempotence",
+            "role": "property",
+            "evidence_quote": "A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property.",
+            "shape": "equation",
+            "source_cue": "Equation six"
+          },
+          {
+            "id": "projection-goal",
+            "subject": "matrix",
+            "meaning": "idempotence",
+            "role": "proof-goal",
+            "evidence_quote": "A is a projection matrix. Prove the following idempotence property.",
+            "shape": "equation",
+            "source_cue": "Equation seven"
+          },
+          {
+            "id": "bars-set",
+            "subject": "scalar",
+            "meaning": "cardinality",
+            "role": "result",
+            "evidence_quote": "A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result.",
+            "shape": "equation",
+            "source_cue": "Equation eight"
+          },
+          {
+            "id": "bars-matrix",
+            "subject": "scalar",
+            "meaning": "determinant",
+            "role": "result",
+            "evidence_quote": "A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result.",
+            "shape": "equation",
+            "source_cue": "Equation nine"
+          },
+          {
+            "id": "bars-unresolved",
+            "subject": "scalar",
+            "meaning": "unknown",
+            "role": "unknown",
+            "evidence_quote": null,
+            "shape": "equation",
+            "source_cue": "Equation ten"
+          },
+          {
+            "id": "commute-assumption",
+            "subject": "matrix",
+            "meaning": "commutation",
+            "role": "assumption",
+            "evidence_quote": "Let A and B be square matrices. Assume that they commute.",
+            "shape": "equation",
+            "source_cue": "Equation eleven"
+          },
+          {
+            "id": "commute-result",
+            "subject": "matrix",
+            "meaning": "commutation",
+            "role": "result",
+            "evidence_quote": "A and B are square matrices. Computing both products shows that they commute, as we conclude below.",
+            "shape": "equation",
+            "source_cue": "Equation twelve"
+          },
+          {
+            "id": "system",
+            "subject": "system",
+            "meaning": "linear-system",
+            "role": "assumption",
+            "evidence_quote": "The unknowns x and y are constrained by the following system of linear equations.",
+            "shape": "system",
+            "source_cue": "System thirteen"
+          },
+          {
+            "id": "piecewise",
+            "subject": "function",
+            "meaning": "piecewise-function",
+            "role": "definition",
+            "evidence_quote": "Define the real function f piecewise as follows.",
+            "shape": "equation",
+            "source_cue": null
+          },
+          {
+            "id": "inverse-paraphrase",
+            "subject": "vector",
+            "meaning": "inverse-product",
+            "role": "solution",
+            "evidence_quote": "The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.",
+            "shape": "equation",
+            "source_cue": "Equation fourteen"
+          },
+          {
+            "id": "bars-rebound",
+            "subject": "scalar",
+            "meaning": "determinant",
+            "role": "result",
+            "evidence_quote": "In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.",
+            "shape": "equation",
+            "source_cue": "Equation fifteen"
+          },
+          {
+            "id": "matrix-illustration",
+            "subject": "matrix",
+            "meaning": "matrix-literal",
+            "role": "example",
+            "evidence_quote": "By way of illustration, the next object has two rows and two columns.",
+            "shape": "matrix-display",
+            "source_cue": null
+          },
+          {
+            "id": "projection-exercise",
+            "subject": "matrix",
+            "meaning": "idempotence",
+            "role": "proof-goal",
+            "evidence_quote": "For our projection matrix A the identity below is an exercise left to the reader.",
+            "shape": "equation",
+            "source_cue": "Equation sixteen"
+          },
+          {
+            "id": "commute-negation",
+            "subject": "unknown",
+            "meaning": "commutation",
+            "role": "result",
+            "evidence_quote": "We do not assume A and B commute. Direct calculation of their products gives the equality shown next.",
+            "shape": "equation",
+            "source_cue": "Equation seventeen"
+          },
+          {
+            "id": "bars-no-convention",
+            "subject": "scalar",
+            "meaning": "unknown",
+            "role": "unknown",
+            "evidence_quote": null,
+            "shape": "equation",
+            "source_cue": "Equation eighteen"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "method": "hybrid",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "prompt": "Classify each synthetic expression using only its MathML and preceding context. Subject is the kind of mathematical value asserted or described. Meaning is a supported operation or mathematical concept. Role is the communicative function in the preceding context. Use unknown when unresolved. Do not infer the role from the operator alone. The deterministic parser's visible structure and source cue are supplied. Return subject, meaning, role, and one exact preceding evidence quote for each case. Return structured results for all cases in input order. No tools or files. Do not invent a source label. This is a synthetic development test.\n\n[\n  {\n    \"id\": \"matrix-example\",\n    \"source_label\": \"Matrix 3\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>\",\n    \"preceding_context\": \"Here is a concrete example of a real two-by-two matrix.\",\n    \"tool_result\": {\n      \"shape\": \"matrix-display\",\n      \"table_dimensions\": [\n        {\n          \"rows\": 2,\n          \"columns\": 2\n        }\n      ],\n      \"source_cue\": \"Matrix three.\"\n    }\n  },\n  {\n    \"id\": \"matrix-definition\",\n    \"source_label\": \"Equation 4\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mo>=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>\",\n    \"preceding_context\": \"Define the two-by-two real matrix A as follows.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [\n        {\n          \"rows\": 2,\n          \"columns\": 2\n        }\n      ],\n      \"source_cue\": \"Equation four.\"\n    }\n  },\n  {\n    \"id\": \"inverse-solution\",\n    \"source_label\": \"Equation 2\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>\",\n    \"preceding_context\": \"A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation two.\"\n    }\n  },\n  {\n    \"id\": \"inverse-definition\",\n    \"source_label\": \"Equation 5\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>\",\n    \"preceding_context\": \"A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation five.\"\n    }\n  },\n  {\n    \"id\": \"projection-property\",\n    \"source_label\": \"Equation 6\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>\",\n    \"preceding_context\": \"A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation six.\"\n    }\n  },\n  {\n    \"id\": \"projection-goal\",\n    \"source_label\": \"Equation 7\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>\",\n    \"preceding_context\": \"A is a projection matrix. Prove the following idempotence property.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation seven.\"\n    }\n  },\n  {\n    \"id\": \"bars-set\",\n    \"source_label\": \"Equation 8\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation eight.\"\n    }\n  },\n  {\n    \"id\": \"bars-matrix\",\n    \"source_label\": \"Equation 9\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation nine.\"\n    }\n  },\n  {\n    \"id\": \"bars-unresolved\",\n    \"source_label\": \"Equation 10\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"We record the following equality.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation ten.\"\n    }\n  },\n  {\n    \"id\": \"commute-assumption\",\n    \"source_label\": \"Equation 11\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>\",\n    \"preceding_context\": \"Let A and B be square matrices. Assume that they commute.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation eleven.\"\n    }\n  },\n  {\n    \"id\": \"commute-result\",\n    \"source_label\": \"Equation 12\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>\",\n    \"preceding_context\": \"A and B are square matrices. Computing both products shows that they commute, as we conclude below.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation twelve.\"\n    }\n  },\n  {\n    \"id\": \"system\",\n    \"source_label\": \"System 13\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>2</mn></mtd></mtr><mtr><mtd><mi>x</mi><mo>−</mo><mi>y</mi><mo>=</mo><mn>0</mn></mtd></mtr></mtable></mrow></math>\",\n    \"preceding_context\": \"The unknowns x and y are constrained by the following system of linear equations.\",\n    \"tool_result\": {\n      \"shape\": \"system\",\n      \"table_dimensions\": [\n        {\n          \"rows\": 2,\n          \"columns\": 1\n        }\n      ],\n      \"source_cue\": \"System thirteen.\"\n    }\n  },\n  {\n    \"id\": \"piecewise\",\n    \"source_label\": null,\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi></mtd><mtd><mtext>if </mtext><mi>x</mi><mo>≥</mo><mn>0</mn></mtd></mtr><mtr><mtd><mo>−</mo><mi>x</mi></mtd><mtd><mtext>otherwise</mtext></mtd></mtr></mtable></mrow></math>\",\n    \"preceding_context\": \"Define the real function f piecewise as follows.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [\n        {\n          \"rows\": 2,\n          \"columns\": 2\n        }\n      ],\n      \"source_cue\": null\n    }\n  },\n  {\n    \"id\": \"inverse-paraphrase\",\n    \"source_label\": \"Equation 14\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>x</mi><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>b</mi></math>\",\n    \"preceding_context\": \"The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation fourteen.\"\n    }\n  },\n  {\n    \"id\": \"bars-rebound\",\n    \"source_label\": \"Equation 15\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"Earlier, for finite sets, vertical bars denote its cardinality. In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation fifteen.\"\n    }\n  },\n  {\n    \"id\": \"matrix-illustration\",\n    \"source_label\": null,\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>2</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></math>\",\n    \"preceding_context\": \"By way of illustration, the next object has two rows and two columns.\",\n    \"tool_result\": {\n      \"shape\": \"matrix-display\",\n      \"table_dimensions\": [\n        {\n          \"rows\": 2,\n          \"columns\": 2\n        }\n      ],\n      \"source_cue\": null\n    }\n  },\n  {\n    \"id\": \"projection-exercise\",\n    \"source_label\": \"Equation 16\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><msup><mi>A</mi><mn>2</mn></msup><mo>=</mo><mi>A</mi></math>\",\n    \"preceding_context\": \"For our projection matrix A the identity below is an exercise left to the reader.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation sixteen.\"\n    }\n  },\n  {\n    \"id\": \"commute-negation\",\n    \"source_label\": \"Equation 17\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></math>\",\n    \"preceding_context\": \"We do not assume A and B commute. Direct calculation of their products gives the equality shown next.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation seventeen.\"\n    }\n  },\n  {\n    \"id\": \"bars-no-convention\",\n    \"source_label\": \"Equation 18\",\n    \"mathml\": \"<math xmlns=\\\"http://www.w3.org/1998/Math/MathML\\\"><mrow><mo>|</mo><mi>A</mi><mo>|</mo></mrow><mo>=</mo><mn>3</mn></math>\",\n    \"preceding_context\": \"A is a square matrix. No convention for vertical bars has been supplied. We record the equality below.\",\n    \"tool_result\": {\n      \"shape\": \"equation\",\n      \"table_dimensions\": [],\n      \"source_cue\": \"Equation eighteen.\"\n    }\n  }\n]\n",
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "classifications"
+        ],
+        "properties": {
+          "classifications": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "subject",
+                "meaning",
+                "role",
+                "evidence_quote"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "subject": {
+                  "enum": [
+                    "matrix",
+                    "vector",
+                    "scalar",
+                    "function",
+                    "system",
+                    "unknown"
+                  ]
+                },
+                "meaning": {
+                  "enum": [
+                    "matrix-literal",
+                    "inverse-product",
+                    "idempotence",
+                    "cardinality",
+                    "determinant",
+                    "commutation",
+                    "linear-system",
+                    "piecewise-function",
+                    "unknown"
+                  ]
+                },
+                "role": {
+                  "enum": [
+                    "definition",
+                    "example",
+                    "solution",
+                    "property",
+                    "assumption",
+                    "proof-goal",
+                    "result",
+                    "unknown"
+                  ]
+                },
+                "evidence_quote": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Exact quote from preceding context or null if unresolved."
+                }
+              }
+            }
+          }
+        }
+      },
+      "latency_seconds": 21.633,
+      "usage": {
+        "input_tokens": 16654,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 841,
+        "reasoning_output_tokens": 0
+      },
+      "status": "completed",
+      "response": {
+        "classifications": [
+          {
+            "id": "matrix-example",
+            "subject": "matrix",
+            "meaning": "matrix-literal",
+            "role": "example",
+            "evidence_quote": "Here is a concrete example of a real two-by-two matrix."
+          },
+          {
+            "id": "matrix-definition",
+            "subject": "matrix",
+            "meaning": "matrix-literal",
+            "role": "definition",
+            "evidence_quote": "Define the two-by-two real matrix A as follows."
+          },
+          {
+            "id": "inverse-solution",
+            "subject": "vector",
+            "meaning": "inverse-product",
+            "role": "solution",
+            "evidence_quote": "A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution."
+          },
+          {
+            "id": "inverse-definition",
+            "subject": "vector",
+            "meaning": "inverse-product",
+            "role": "definition",
+            "evidence_quote": "A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows."
+          },
+          {
+            "id": "projection-property",
+            "subject": "matrix",
+            "meaning": "idempotence",
+            "role": "property",
+            "evidence_quote": "A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property."
+          },
+          {
+            "id": "projection-goal",
+            "subject": "matrix",
+            "meaning": "idempotence",
+            "role": "proof-goal",
+            "evidence_quote": "A is a projection matrix. Prove the following idempotence property."
+          },
+          {
+            "id": "bars-set",
+            "subject": "scalar",
+            "meaning": "cardinality",
+            "role": "result",
+            "evidence_quote": "A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result."
+          },
+          {
+            "id": "bars-matrix",
+            "subject": "scalar",
+            "meaning": "determinant",
+            "role": "result",
+            "evidence_quote": "A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result."
+          },
+          {
+            "id": "bars-unresolved",
+            "subject": "scalar",
+            "meaning": "unknown",
+            "role": "unknown",
+            "evidence_quote": null
+          },
+          {
+            "id": "commute-assumption",
+            "subject": "matrix",
+            "meaning": "commutation",
+            "role": "assumption",
+            "evidence_quote": "Let A and B be square matrices. Assume that they commute."
+          },
+          {
+            "id": "commute-result",
+            "subject": "matrix",
+            "meaning": "commutation",
+            "role": "result",
+            "evidence_quote": "A and B are square matrices. Computing both products shows that they commute, as we conclude below."
+          },
+          {
+            "id": "system",
+            "subject": "system",
+            "meaning": "linear-system",
+            "role": "assumption",
+            "evidence_quote": "The unknowns x and y are constrained by the following system of linear equations."
+          },
+          {
+            "id": "piecewise",
+            "subject": "function",
+            "meaning": "piecewise-function",
+            "role": "definition",
+            "evidence_quote": "Define the real function f piecewise as follows."
+          },
+          {
+            "id": "inverse-paraphrase",
+            "subject": "vector",
+            "meaning": "inverse-product",
+            "role": "solution",
+            "evidence_quote": "The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following."
+          },
+          {
+            "id": "bars-rebound",
+            "subject": "scalar",
+            "meaning": "determinant",
+            "role": "result",
+            "evidence_quote": "In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value."
+          },
+          {
+            "id": "matrix-illustration",
+            "subject": "matrix",
+            "meaning": "matrix-literal",
+            "role": "example",
+            "evidence_quote": "By way of illustration, the next object has two rows and two columns."
+          },
+          {
+            "id": "projection-exercise",
+            "subject": "matrix",
+            "meaning": "idempotence",
+            "role": "proof-goal",
+            "evidence_quote": "For our projection matrix A the identity below is an exercise left to the reader."
+          },
+          {
+            "id": "commute-negation",
+            "subject": "unknown",
+            "meaning": "commutation",
+            "role": "result",
+            "evidence_quote": "We do not assume A and B commute. Direct calculation of their products gives the equality shown next."
+          },
+          {
+            "id": "bars-no-convention",
+            "subject": "scalar",
+            "meaning": "unknown",
+            "role": "unknown",
+            "evidence_quote": "A is a square matrix. No convention for vertical bars has been supplied. We record the equality below."
+          }
+        ]
+      },
+      "error": null
+    }
+  ],
+  "methods": [
+    {
+      "name": "structure-only",
+      "rows": [
+        {
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Matrix three."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation four."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation two."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation five."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation six."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation seven."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation eight."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation nine."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation ten."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation eleven."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation twelve."
+        },
+        {
+          "shape": "system",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 1
+            }
+          ],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "System thirteen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation fourteen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation fifteen."
+        },
+        {
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation sixteen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation seventeen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation eighteen."
+        }
+      ],
+      "scores": {
+        "shape": 19,
+        "subject": 2,
+        "meaning": 2,
+        "role": 2,
+        "source_cue": 19,
+        "source_cue_normalized": 19
+      },
+      "challenge_scores": {
+        "shape": 6,
+        "subject": 1,
+        "meaning": 1,
+        "role": 1,
+        "source_cue": 6,
+        "source_cue_normalized": 6
+      }
+    },
+    {
+      "name": "context-rules",
+      "rows": [
+        {
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "source_cue": "Matrix three."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "definition",
+          "source_cue": "Equation four."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "source_cue": "Equation two."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "definition",
+          "source_cue": "Equation five."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "property",
+          "source_cue": "Equation six."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "source_cue": "Equation seven."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "scalar",
+          "meaning": "cardinality",
+          "role": "result",
+          "source_cue": "Equation eight."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "source_cue": "Equation nine."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation ten."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "assumption",
+          "source_cue": "Equation eleven."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "result",
+          "source_cue": "Equation twelve."
+        },
+        {
+          "shape": "system",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 1
+            }
+          ],
+          "subject": "system",
+          "meaning": "linear-system",
+          "role": "assumption",
+          "source_cue": "System thirteen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "function",
+          "meaning": "piecewise-function",
+          "role": "definition",
+          "source_cue": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation fourteen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "scalar",
+          "meaning": "cardinality",
+          "role": "unknown",
+          "source_cue": "Equation fifteen."
+        },
+        {
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "unknown",
+          "source_cue": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation sixteen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "assumption",
+          "source_cue": "Equation seventeen."
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "unknown",
+          "meaning": "unknown",
+          "role": "unknown",
+          "source_cue": "Equation eighteen."
+        }
+      ],
+      "scores": {
+        "shape": 19,
+        "subject": 17,
+        "meaning": 16,
+        "role": 14,
+        "source_cue": 19,
+        "source_cue_normalized": 19
+      },
+      "challenge_scores": {
+        "shape": 6,
+        "subject": 4,
+        "meaning": 3,
+        "role": 1,
+        "source_cue": 6,
+        "source_cue_normalized": 6
+      }
+    },
+    {
+      "name": "mono",
+      "rows": [
+        {
+          "id": "matrix-example",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "evidence_quote": "Here is a concrete example of a real two-by-two matrix.",
+          "shape": "matrix-display",
+          "source_cue": "Matrix three",
+          "quote_valid": true
+        },
+        {
+          "id": "matrix-definition",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "definition",
+          "evidence_quote": "Define the two-by-two real matrix A as follows.",
+          "shape": "equation",
+          "source_cue": "Equation four",
+          "quote_valid": true
+        },
+        {
+          "id": "inverse-solution",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "evidence_quote": "A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution.",
+          "shape": "equation",
+          "source_cue": "Equation two",
+          "quote_valid": true
+        },
+        {
+          "id": "inverse-definition",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "definition",
+          "evidence_quote": "A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows.",
+          "shape": "equation",
+          "source_cue": "Equation five",
+          "quote_valid": true
+        },
+        {
+          "id": "projection-property",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "property",
+          "evidence_quote": "A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property.",
+          "shape": "equation",
+          "source_cue": "Equation six",
+          "quote_valid": true
+        },
+        {
+          "id": "projection-goal",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "evidence_quote": "A is a projection matrix. Prove the following idempotence property.",
+          "shape": "equation",
+          "source_cue": "Equation seven",
+          "quote_valid": true
+        },
+        {
+          "id": "bars-set",
+          "subject": "scalar",
+          "meaning": "cardinality",
+          "role": "result",
+          "evidence_quote": "A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result.",
+          "shape": "equation",
+          "source_cue": "Equation eight",
+          "quote_valid": true
+        },
+        {
+          "id": "bars-matrix",
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "evidence_quote": "A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result.",
+          "shape": "equation",
+          "source_cue": "Equation nine",
+          "quote_valid": true
+        },
+        {
+          "id": "bars-unresolved",
+          "subject": "scalar",
+          "meaning": "unknown",
+          "role": "unknown",
+          "evidence_quote": null,
+          "shape": "equation",
+          "source_cue": "Equation ten",
+          "quote_valid": true
+        },
+        {
+          "id": "commute-assumption",
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "assumption",
+          "evidence_quote": "Let A and B be square matrices. Assume that they commute.",
+          "shape": "equation",
+          "source_cue": "Equation eleven",
+          "quote_valid": true
+        },
+        {
+          "id": "commute-result",
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "result",
+          "evidence_quote": "A and B are square matrices. Computing both products shows that they commute, as we conclude below.",
+          "shape": "equation",
+          "source_cue": "Equation twelve",
+          "quote_valid": true
+        },
+        {
+          "id": "system",
+          "subject": "system",
+          "meaning": "linear-system",
+          "role": "assumption",
+          "evidence_quote": "The unknowns x and y are constrained by the following system of linear equations.",
+          "shape": "system",
+          "source_cue": "System thirteen",
+          "quote_valid": true
+        },
+        {
+          "id": "piecewise",
+          "subject": "function",
+          "meaning": "piecewise-function",
+          "role": "definition",
+          "evidence_quote": "Define the real function f piecewise as follows.",
+          "shape": "equation",
+          "source_cue": null,
+          "quote_valid": true
+        },
+        {
+          "id": "inverse-paraphrase",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "evidence_quote": "The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.",
+          "shape": "equation",
+          "source_cue": "Equation fourteen",
+          "quote_valid": true
+        },
+        {
+          "id": "bars-rebound",
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "evidence_quote": "In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.",
+          "shape": "equation",
+          "source_cue": "Equation fifteen",
+          "quote_valid": true
+        },
+        {
+          "id": "matrix-illustration",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "evidence_quote": "By way of illustration, the next object has two rows and two columns.",
+          "shape": "matrix-display",
+          "source_cue": null,
+          "quote_valid": true
+        },
+        {
+          "id": "projection-exercise",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "evidence_quote": "For our projection matrix A the identity below is an exercise left to the reader.",
+          "shape": "equation",
+          "source_cue": "Equation sixteen",
+          "quote_valid": true
+        },
+        {
+          "id": "commute-negation",
+          "subject": "unknown",
+          "meaning": "commutation",
+          "role": "result",
+          "evidence_quote": "We do not assume A and B commute. Direct calculation of their products gives the equality shown next.",
+          "shape": "equation",
+          "source_cue": "Equation seventeen",
+          "quote_valid": true
+        },
+        {
+          "id": "bars-no-convention",
+          "subject": "scalar",
+          "meaning": "unknown",
+          "role": "unknown",
+          "evidence_quote": null,
+          "shape": "equation",
+          "source_cue": "Equation eighteen",
+          "quote_valid": true
+        }
+      ],
+      "scores": {
+        "shape": 19,
+        "subject": 16,
+        "meaning": 19,
+        "role": 19,
+        "source_cue": 2,
+        "source_cue_normalized": 19
+      },
+      "challenge_scores": {
+        "shape": 6,
+        "subject": 4,
+        "meaning": 6,
+        "role": 6,
+        "source_cue": 1,
+        "source_cue_normalized": 6
+      }
+    },
+    {
+      "name": "hybrid",
+      "rows": [
+        {
+          "id": "matrix-example",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "evidence_quote": "Here is a concrete example of a real two-by-two matrix.",
+          "quote_valid": true,
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "source_cue": "Matrix three."
+        },
+        {
+          "id": "matrix-definition",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "definition",
+          "evidence_quote": "Define the two-by-two real matrix A as follows.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "source_cue": "Equation four."
+        },
+        {
+          "id": "inverse-solution",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "evidence_quote": "A is an invertible matrix; b and x are column vectors. We seek the unique solution of Ax=b. Left multiplication by the inverse yields the solution.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation two."
+        },
+        {
+          "id": "inverse-definition",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "definition",
+          "evidence_quote": "A is an invertible matrix and b is a column vector. For the remainder of the proof, define the vector x as follows.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation five."
+        },
+        {
+          "id": "projection-property",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "property",
+          "evidence_quote": "A is the matrix of a projection. Applying the projection twice has the same effect as applying it once. This is its idempotence property.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation six."
+        },
+        {
+          "id": "projection-goal",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "evidence_quote": "A is a projection matrix. Prove the following idempotence property.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation seven."
+        },
+        {
+          "id": "bars-set",
+          "subject": "scalar",
+          "meaning": "cardinality",
+          "role": "result",
+          "evidence_quote": "A is a finite set. Vertical bars denote its cardinality. Counting its elements gives the following result.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation eight."
+        },
+        {
+          "id": "bars-matrix",
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "evidence_quote": "A is a square matrix. Vertical bars denote its determinant. Computing the determinant gives the following result.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation nine."
+        },
+        {
+          "id": "bars-unresolved",
+          "subject": "scalar",
+          "meaning": "unknown",
+          "role": "unknown",
+          "evidence_quote": null,
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation ten."
+        },
+        {
+          "id": "commute-assumption",
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "assumption",
+          "evidence_quote": "Let A and B be square matrices. Assume that they commute.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation eleven."
+        },
+        {
+          "id": "commute-result",
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "result",
+          "evidence_quote": "A and B are square matrices. Computing both products shows that they commute, as we conclude below.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation twelve."
+        },
+        {
+          "id": "system",
+          "subject": "system",
+          "meaning": "linear-system",
+          "role": "assumption",
+          "evidence_quote": "The unknowns x and y are constrained by the following system of linear equations.",
+          "quote_valid": true,
+          "shape": "system",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 1
+            }
+          ],
+          "source_cue": "System thirteen."
+        },
+        {
+          "id": "piecewise",
+          "subject": "function",
+          "meaning": "piecewise-function",
+          "role": "definition",
+          "evidence_quote": "Define the real function f piecewise as follows.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "source_cue": null
+        },
+        {
+          "id": "inverse-paraphrase",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "evidence_quote": "The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation fourteen."
+        },
+        {
+          "id": "bars-rebound",
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "evidence_quote": "In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation fifteen."
+        },
+        {
+          "id": "matrix-illustration",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "evidence_quote": "By way of illustration, the next object has two rows and two columns.",
+          "quote_valid": true,
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "source_cue": null
+        },
+        {
+          "id": "projection-exercise",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "evidence_quote": "For our projection matrix A the identity below is an exercise left to the reader.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation sixteen."
+        },
+        {
+          "id": "commute-negation",
+          "subject": "unknown",
+          "meaning": "commutation",
+          "role": "result",
+          "evidence_quote": "We do not assume A and B commute. Direct calculation of their products gives the equality shown next.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation seventeen."
+        },
+        {
+          "id": "bars-no-convention",
+          "subject": "scalar",
+          "meaning": "unknown",
+          "role": "unknown",
+          "evidence_quote": "A is a square matrix. No convention for vertical bars has been supplied. We record the equality below.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation eighteen."
+        }
+      ],
+      "scores": {
+        "shape": 19,
+        "subject": 16,
+        "meaning": 19,
+        "role": 19,
+        "source_cue": 19,
+        "source_cue_normalized": 19
+      },
+      "challenge_scores": {
+        "shape": 6,
+        "subject": 4,
+        "meaning": 6,
+        "role": 6,
+        "source_cue": 6,
+        "source_cue_normalized": 6
+      }
+    },
+    {
+      "name": "routed-replay",
+      "rows": [
+        {
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "source_cue": "Matrix three.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "definition",
+          "source_cue": "Equation four.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "source_cue": "Equation two.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "definition",
+          "source_cue": "Equation five.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "property",
+          "source_cue": "Equation six.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "source_cue": "Equation seven.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "scalar",
+          "meaning": "cardinality",
+          "role": "result",
+          "source_cue": "Equation eight.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "source_cue": "Equation nine.",
+          "route_reason": null
+        },
+        {
+          "id": "bars-unresolved",
+          "subject": "scalar",
+          "meaning": "unknown",
+          "role": "unknown",
+          "evidence_quote": null,
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation ten.",
+          "route_reason": "unresolved category"
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "assumption",
+          "source_cue": "Equation eleven.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [],
+          "subject": "matrix",
+          "meaning": "commutation",
+          "role": "result",
+          "source_cue": "Equation twelve.",
+          "route_reason": null
+        },
+        {
+          "shape": "system",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 1
+            }
+          ],
+          "subject": "system",
+          "meaning": "linear-system",
+          "role": "assumption",
+          "source_cue": "System thirteen.",
+          "route_reason": null
+        },
+        {
+          "shape": "equation",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "subject": "function",
+          "meaning": "piecewise-function",
+          "role": "definition",
+          "source_cue": null,
+          "route_reason": null
+        },
+        {
+          "id": "inverse-paraphrase",
+          "subject": "vector",
+          "meaning": "inverse-product",
+          "role": "solution",
+          "evidence_quote": "The real two-by-two coefficient array A has nonzero determinant. The right-hand side b and unknown x are real two-component columns. Solving Ax=b gives the following.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation fourteen.",
+          "route_reason": "unresolved category"
+        },
+        {
+          "id": "bars-rebound",
+          "subject": "scalar",
+          "meaning": "determinant",
+          "role": "result",
+          "evidence_quote": "In the following discussion A is a square matrix; vertical bars denote its determinant here. Calculating yields the following value.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation fifteen.",
+          "route_reason": "unresolved category"
+        },
+        {
+          "id": "matrix-illustration",
+          "subject": "matrix",
+          "meaning": "matrix-literal",
+          "role": "example",
+          "evidence_quote": "By way of illustration, the next object has two rows and two columns.",
+          "quote_valid": true,
+          "shape": "matrix-display",
+          "table_dimensions": [
+            {
+              "rows": 2,
+              "columns": 2
+            }
+          ],
+          "source_cue": null,
+          "route_reason": "unresolved category"
+        },
+        {
+          "id": "projection-exercise",
+          "subject": "matrix",
+          "meaning": "idempotence",
+          "role": "proof-goal",
+          "evidence_quote": "For our projection matrix A the identity below is an exercise left to the reader.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation sixteen.",
+          "route_reason": "unresolved category"
+        },
+        {
+          "id": "commute-negation",
+          "subject": "unknown",
+          "meaning": "commutation",
+          "role": "result",
+          "evidence_quote": "We do not assume A and B commute. Direct calculation of their products gives the equality shown next.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation seventeen.",
+          "route_reason": "scope or negation cue"
+        },
+        {
+          "id": "bars-no-convention",
+          "subject": "scalar",
+          "meaning": "unknown",
+          "role": "unknown",
+          "evidence_quote": "A is a square matrix. No convention for vertical bars has been supplied. We record the equality below.",
+          "quote_valid": true,
+          "shape": "equation",
+          "table_dimensions": [],
+          "source_cue": "Equation eighteen.",
+          "route_reason": "unresolved category"
+        }
+      ],
+      "scores": {
+        "shape": 19,
+        "subject": 16,
+        "meaning": 19,
+        "role": 19,
+        "source_cue": 19,
+        "source_cue_normalized": 19
+      },
+      "challenge_scores": {
+        "shape": 6,
+        "subject": 4,
+        "meaning": 6,
+        "role": 6,
+        "source_cue": 6,
+        "source_cue_normalized": 6
+      }
+    }
+  ]
+}

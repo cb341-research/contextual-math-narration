@@ -82,6 +82,12 @@ Extend the contextual formula packet to visual objects and table regions. Match 
 
 [Five-stage pipeline (PDF)](M02-E09-isolated-block/pipeline.pdf) · [Exact XML request](M02-E09-isolated-block/request.xml) · [Experiment record](M02-E09-isolated-block/README.md)
 
+## M02-E10 — Classification and hybrid routing
+
+**Status: executed a 19-case synthetic development pilot.** Compare a structural parser, transparent context rules, a mono-model classification call and a hybrid tool-assisted classification call. Classify source reference, presentation structure, mathematical subject and meaning, and the discourse role. On six added challenge fixtures the context rules match three meanings and one role, while both model conditions match all six meanings and roles. A retrospective routing policy escalates seven cases and retains the hybrid's reference scores. No routed execution or independent evaluation was measured.
+
+[Academic report](M02-E10-object-classification/classification.pdf) · [Experiment record](M02-E10-object-classification/README.md) · [Exact model evidence and scores](M02-E10-object-classification/results.json)
+
 ## Record the results
 
 Each executed experiment gets its own reader-facing record, linked exact inputs and outputs, claim rubric, actual commands or prompts, analysis, limitations and reviewer decision. Store reusable implementations and corpora in the top-level project directories and explicitly link to their versions.

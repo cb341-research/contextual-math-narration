@@ -133,6 +133,14 @@ The three realization calls (GPT-6.2-Sol) produced schema-conforming candidate b
 
 #strong[Next test.] Compare compact typed structures with an unstructured prefix on matched targets. Validate types, premise scope, claim grounding, output fidelity and editorial fit; repeat latency measurements with controlled caching and model effort.
 
+== 12. Which mathematical object is being transcribed, and which method should classify it?
+<which-mathematical-object-is-being-transcribed-and-which-method-should-classify-it>
+#strong[Intermediate result.] #link("experiments/M02-E10-object-classification/classification.pdf")[M02-E10] distinguishes the verified source reference, outer presentation structure, mathematical type and meaning, and discourse role. "Matrix three" is appropriate when Matrix 3 is the source label. An equation about a matrix can retain its equation reference while its description explains the matrix definition, property, or proof goal.
+
+In a 19-case synthetic development pilot the deterministic MathML parser identifies all outer structures. On the six added challenges, context keyword rules match three meanings and one discourse role, while both actual Codex model conditions match all six meanings and roles. All source cues match after normalization; the mono model varied terminal punctuation. Three subject-type disagreements expose the need to distinguish the operand, result type and referenced object. The observed batch wall times are 24.799 s (mono) and 21.633 s (hybrid). A retrospective rule-first routing replay escalates 7 of 19 cases and preserves the hybrid scores. Repeated timing and actual conditional execution remain pending.
+
+#strong[Expected allocation.] Deterministic geometry, layout and structural analysis can establish reference and presentation categories. Scoped declarations, symbolic rules and inexpensive supervised classifiers may handle direct definitions and common discourse roles. Escalate uncertain grounding, rebinding, implicit mathematical warrants and purpose-sensitive synthesis. A mono-model baseline captures joint context with few handoffs; a hybrid design offers inspectability, stable labels and scoped validation but may introduce cascading errors or sequential latency. Compare total claim fidelity, cost, coverage and reconstruction on held-out targets before selecting the architecture.
+
 == Intermediate conclusion and next decision
 <intermediate-conclusion-and-next-decision>
 The project's present hypothesis is a reader-conditioned document-object-to-text transformation. The source object is located and structured, the mathematical meaning is grounded in prior evidence, the realization adapts to the reader and nearby prose, and deterministic tools assemble and verify the outputs. A separate model verifier handles semantic fidelity with automatic pass, repair or withholding. The formula prototype demonstrates the inspectable artifacts needed for this process.

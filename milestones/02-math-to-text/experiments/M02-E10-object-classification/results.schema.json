@@ -1,0 +1,549 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E10 object classification pilot",
+  "description": "AI author: Codex (OpenAI). Synthetic fixtures, explicit reference classifications, actual model calls and scores.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "attribution",
+    "cases",
+    "calls",
+    "methods"
+  ],
+  "properties": {
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "group",
+          "source_label",
+          "mathml",
+          "preceding_context",
+          "expected"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+(?:-[a-z]+)*$"
+          },
+          "group": {
+            "enum": [
+              "direct",
+              "challenge"
+            ]
+          },
+          "source_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mathml": {
+            "type": "string",
+            "minLength": 1
+          },
+          "preceding_context": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "shape",
+              "subject",
+              "meaning",
+              "role"
+            ],
+            "properties": {
+              "shape": {
+                "enum": [
+                  "equation",
+                  "inequality",
+                  "matrix-display",
+                  "system",
+                  "expression",
+                  "unknown"
+                ]
+              },
+              "subject": {
+                "enum": [
+                  "matrix",
+                  "vector",
+                  "scalar",
+                  "function",
+                  "system",
+                  "unknown"
+                ]
+              },
+              "meaning": {
+                "enum": [
+                  "matrix-literal",
+                  "inverse-product",
+                  "idempotence",
+                  "cardinality",
+                  "determinant",
+                  "commutation",
+                  "linear-system",
+                  "piecewise-function",
+                  "unknown"
+                ]
+              },
+              "role": {
+                "enum": [
+                  "definition",
+                  "example",
+                  "solution",
+                  "property",
+                  "assumption",
+                  "proof-goal",
+                  "result",
+                  "unknown"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "calls": {
+      "type": "array",
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "method",
+          "model",
+          "effort",
+          "prompt",
+          "schema",
+          "latency_seconds",
+          "usage",
+          "status",
+          "response",
+          "error"
+        ],
+        "properties": {
+          "method": {
+            "enum": [
+              "mono",
+              "hybrid"
+            ]
+          },
+          "model": {
+            "type": "string",
+            "minLength": 1
+          },
+          "effort": {
+            "const": "low"
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "schema": {
+            "type": "object",
+            "description": "Exact schema passed to Codex for this call."
+          },
+          "latency_seconds": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "usage": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            ]
+          },
+          "status": {
+            "enum": [
+              "completed",
+              "failed"
+            ]
+          },
+          "response": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "classifications"
+                ],
+                "properties": {
+                  "classifications": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "id",
+                        "subject",
+                        "meaning",
+                        "role",
+                        "evidence_quote"
+                      ],
+                      "properties": {
+                        "shape": {
+                          "enum": [
+                            "equation",
+                            "inequality",
+                            "matrix-display",
+                            "system",
+                            "expression",
+                            "unknown"
+                          ]
+                        },
+                        "subject": {
+                          "enum": [
+                            "matrix",
+                            "vector",
+                            "scalar",
+                            "function",
+                            "system",
+                            "unknown"
+                          ]
+                        },
+                        "meaning": {
+                          "enum": [
+                            "matrix-literal",
+                            "inverse-product",
+                            "idempotence",
+                            "cardinality",
+                            "determinant",
+                            "commutation",
+                            "linear-system",
+                            "piecewise-function",
+                            "unknown"
+                          ]
+                        },
+                        "role": {
+                          "enum": [
+                            "definition",
+                            "example",
+                            "solution",
+                            "property",
+                            "assumption",
+                            "proof-goal",
+                            "result",
+                            "unknown"
+                          ]
+                        },
+                        "id": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_cue": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "evidence_quote": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "error": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "oneOf": [
+          {
+            "properties": {
+              "status": {
+                "const": "completed"
+              },
+              "error": {
+                "type": "null"
+              },
+              "response": {
+                "type": "object"
+              }
+            }
+          },
+          {
+            "properties": {
+              "status": {
+                "const": "failed"
+              },
+              "error": {
+                "type": "string",
+                "minLength": 1
+              },
+              "response": {
+                "type": "null"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "methods": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "rows",
+          "scores",
+          "challenge_scores"
+        ],
+        "properties": {
+          "name": {
+            "enum": [
+              "structure-only",
+              "context-rules",
+              "mono",
+              "hybrid",
+              "routed-replay"
+            ]
+          },
+          "rows": {
+            "type": "array",
+            "minItems": 19,
+            "maxItems": 19,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "shape",
+                "subject",
+                "meaning",
+                "role",
+                "source_cue"
+              ],
+              "properties": {
+                "shape": {
+                  "enum": [
+                    "equation",
+                    "inequality",
+                    "matrix-display",
+                    "system",
+                    "expression",
+                    "unknown"
+                  ]
+                },
+                "subject": {
+                  "enum": [
+                    "matrix",
+                    "vector",
+                    "scalar",
+                    "function",
+                    "system",
+                    "unknown"
+                  ]
+                },
+                "meaning": {
+                  "enum": [
+                    "matrix-literal",
+                    "inverse-product",
+                    "idempotence",
+                    "cardinality",
+                    "determinant",
+                    "commutation",
+                    "linear-system",
+                    "piecewise-function",
+                    "unknown"
+                  ]
+                },
+                "role": {
+                  "enum": [
+                    "definition",
+                    "example",
+                    "solution",
+                    "property",
+                    "assumption",
+                    "proof-goal",
+                    "result",
+                    "unknown"
+                  ]
+                },
+                "source_cue": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "table_dimensions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "rows",
+                      "columns"
+                    ],
+                    "properties": {
+                      "rows": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "columns": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "minimum": 0
+                      }
+                    }
+                  },
+                  "description": "Observed MathML table geometry; not semantic matrix dimensions unless supported."
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_quote": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "quote_valid": {
+                  "type": "boolean"
+                },
+                "route_reason": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "unresolved category",
+                    "scope or negation cue",
+                    null
+                  ]
+                }
+              }
+            }
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "shape",
+              "subject",
+              "meaning",
+              "role",
+              "source_cue",
+              "source_cue_normalized"
+            ],
+            "properties": {
+              "shape": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 19
+              },
+              "subject": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 19
+              },
+              "meaning": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 19
+              },
+              "role": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 19
+              },
+              "source_cue": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 19
+              },
+              "source_cue_normalized": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 19
+              }
+            }
+          },
+          "challenge_scores": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "shape",
+              "subject",
+              "meaning",
+              "role",
+              "source_cue",
+              "source_cue_normalized"
+            ],
+            "properties": {
+              "shape": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "subject": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "meaning": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "role": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "source_cue": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "source_cue_normalized": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

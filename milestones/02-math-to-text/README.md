@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active research formulation and exploratory comparison.** [Interim results and linear question chain](interim-results.md) · [Academic PDF](interim-results.pdf) · [Research metadata and prompts](meta/README.md). M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. M02-E08 executes a local MathCAT structural speech baseline. M02-E09 executes a structured OpenAI model pilot on one synthetic linear-algebra target. Independent validation and learner studies are proposed.
+**Status: active research formulation and exploratory comparison.** [Interim results and linear question chain](interim-results.md) · [Academic PDF](interim-results.pdf) · [Research metadata and prompts](meta/README.md). M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. M02-E08 executes a local MathCAT structural speech baseline. M02-E09 executes a structured OpenAI model pilot on one synthetic linear-algebra target. M02-E10 compares structural, context-rule, mono-model and hybrid object classification. Independent validation and learner studies are proposed.
 
 ## Research question
 
@@ -87,6 +87,7 @@ M02 studies the transformation from the document's representation and earlier di
 | [M02-E07 · Visual-object transcription](experiments/M02-E07-visual-object-transcription/README.md) | Can the same source-grounded, reader-aware interface extend to plots, figures, diagrams and tables? Proposed. |
 | [M02-E08 · MathCAT and algebraic structure sense](experiments/M02-E08-mathcat-structure/README.md) | How far can a native structural speech engine support reconstruction, and what requires context, task-specific cues or interpretation? Executed 16 engine calls. |
 | [M02-E09 · Isolated structured equation request](experiments/M02-E09-isolated-block/README.md) | Can schema-constrained extraction and realization process a self-contained equation block, and how do XML, JSON and reasoning effort affect latency? Executed synthetic pilot. |
+| [M02-E10 · Mathematical object classification](experiments/M02-E10-object-classification/README.md) | Which presentation, type, meaning, discourse-role and reference categories can be extracted with tools, and which benefit from contextual reasoning? Nineteen-case executed pilot. |
 
 M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
 
