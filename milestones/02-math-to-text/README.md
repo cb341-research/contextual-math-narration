@@ -44,7 +44,7 @@ A reference to the right side of a displayed formula can help a visually followi
 
 [M02-E06](experiments/M02-E06-reader-aware-pipeline/README.md) implements a bounded prototype: PDF formula selection and prior-region extraction, a review packet containing assumptions, other context, writer-intention status, reader preferences, the reference formula, and alternative transcripts, followed by a clean text-only export. The pipeline diagram uses the actual PDF crops.
 
-[Pipeline flowchart](experiments/M02-E06-reader-aware-pipeline/pipeline.pdf) · [Inline review PDF](experiments/M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript](experiments/M02-E06-reader-aware-pipeline/clean.pdf)
+[Pipeline flowchart and reasoning allocation](experiments/M02-E06-reader-aware-pipeline/pipeline.pdf) · [Formula-to-transcript diff](experiments/M02-E06-reader-aware-pipeline/diff.pdf) · [Inline review PDF](experiments/M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript](experiments/M02-E06-reader-aware-pipeline/clean.pdf)
 
 ## What counts as mathematical document content?
 

@@ -29,9 +29,28 @@ The success conditions are two located regions, exact source provenance, context
 | [Pipeline flowchart](pipeline.pdf) | Actual PDF screenshots for selection, context packet, inline and clean reading outputs |
 | [Original source PDF](source.pdf) | One-page beginner lesson |
 | [Selected source PDF](selected.pdf) | Two native PDFKit rectangle annotations on the original formulas |
+| [Formula-to-transcript diff](diff.pdf) | Red minus shows each original formula and green plus shows its exact selected replacement within the unchanged prose |
 | [Inline review PDF](inline.pdf) | Two formula packets with assumptions, other context, writer intention, reader preferences, boxed formula and the three alternative scripts |
 | [Clean reading PDF](clean.pdf) and [plain text](clean.txt) | One continuous audio-only beginner reading. The PDF boxes the formula replacements in the prose, and the plain-text export contains the same words without visual styling or review metadata. |
 | [Data](packets.json) and [Draft 2020-12 JSON Schema](packets.schema.json) | Source hash, PDF-point rectangles, actual preceding evidence, authored context claims with provenance, profiles and exact transcript text |
+
+## Division of work and proposed reasoning weight
+
+The [pipeline flowchart](pipeline.pdf) labels the executing component and the expected model reasoning demand. The following levels are qualitative design hypotheses for routing future model calls. They are not observed model performance, token budgets or configured provider reasoning settings.
+
+| Stage | Algorithm, tool or reader input | Proposed LLM reasoning weight | Evidence status |
+| --- | --- | --- | --- |
+| PDF acquisition and formula localization | PDF parsing, text coordinates, numbered-region selection and PDFKit annotations | None for this fixture. Potential model assistance for ambiguous or scanned material | Executed for two numbered displays |
+| Collect available context | Page/reading-order extraction, previous-region index and source IDs | None for an ordered prefix | Executed for P1 and P1, F1, P2 |
+| Recover formula structure | Structured mathematical source or layout parser when available | Low for straightforward structure, high when grouping or binding is unresolved | Authored structure retained with actual extracted fragments |
+| Ground assumptions, symbol meanings and dependencies | Rules or definition indexes can nominate earlier candidates and restrict scope | Low for explicit definitions and directly stated conditions. High for semantic relevance, conflicting scope or multi-step dependencies | Candidate claims and evidence links authored |
+| Identify writer intention | Preserve explicit author annotations or stated goals; record unresolved hypotheses | Low for an explicit stated purpose. High for inference from discourse | Explicit purpose authored from P1 and P2 |
+| Reader preferences | Reader declares visual access, background, desired explanations, goal and detail | None for profile input and validation | Three illustrative profiles recorded |
+| Generate reading | Deterministic rendering can verbalize known glyphs and operators | Low for direct verbalization of a resolved packet. Medium for adaptation to a learner. High for complex proof or teaching explanation | Six authored candidates; model routing remains untested |
+| Verify fidelity | Schema, prefix-order constraints, exact arithmetic, symbol-policy and output-order checks | None for deterministic checks. High for independent semantic review when needed, with human review possible | Tool checks executed; independent semantic review pending |
+| Produce review diff, inline and clean copies | Render preselected text and formula references, apply visual styling, assemble PDF and text | None | Executed |
+
+For a successful low-effort verbalization, the generator can take a resolved context packet and a reader profile as input. An unresolved symbol, ambiguous intent or missing dependency should be handled by the grounding stage or flagged explicitly, so the rendering stage does not silently invent a meaning. An independent semantic review remains separate from successful PDF production.
 
 ## Execution and observed results
 

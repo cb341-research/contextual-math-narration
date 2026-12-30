@@ -51,6 +51,7 @@ m02-reader-pipeline:
 	$(PYTHON) $(M02_READER)/build.py prepare
 	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/inline.typ $(M02_READER)/inline.pdf
 	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/clean.typ $(M02_READER)/clean.pdf
+	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/diff.typ $(M02_READER)/diff.pdf
 	$(PYTHON) $(M02_READER)/build.py crops
 	$(TYPST) compile --root . --creation-timestamp 1798588800 $(M02_READER)/pipeline.typ $(M02_READER)/pipeline.pdf
 	$(PYTHON) $(M02_READER)/build.py check

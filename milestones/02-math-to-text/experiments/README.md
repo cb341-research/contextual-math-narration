@@ -60,7 +60,7 @@ Compare four targets in a sustained least-squares and change-of-basis exposition
 
 A beginner-level PDF with two formulas supports a three-profile comparison. Poppler locates the displayed formulas and extracts their ordered earlier evidence, PDFKit adds boxed annotations, and the authored context packets distinguish assumptions, relevant discourse, writer intention and reader preferences. Both an inline review document and a clean nonvisual text export are generated. The visual PDF flowchart embeds real source and result screenshots.
 
-[Experiment record](M02-E06-reader-aware-pipeline/README.md) · [Pipeline flowchart (PDF)](M02-E06-reader-aware-pipeline/pipeline.pdf) · [Inline sample (PDF)](M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript (PDF)](M02-E06-reader-aware-pipeline/clean.pdf)
+[Experiment record](M02-E06-reader-aware-pipeline/README.md) · [Pipeline flowchart (PDF)](M02-E06-reader-aware-pipeline/pipeline.pdf) · [Formula-to-transcript diff (PDF)](M02-E06-reader-aware-pipeline/diff.pdf) · [Inline sample (PDF)](M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript (PDF)](M02-E06-reader-aware-pipeline/clean.pdf)
 
 ## Record the results
 

@@ -155,6 +155,15 @@ def crops():
     next_prose = next(line for line in clean_page.findall(".//pdf:line", NS)
                       if " ".join(w.text or "" for w in line.findall("pdf:word", NS)).startswith(next_prose_anchor))
     clean_crop_bottom = float(next_prose.attrib["yMin"]) - 2
+    # Crop the full first source/replacement pair, including its visual borders.
+    diff_page = pdf_pages(HERE / "diff.pdf")[0]
+    diff_lines = diff_page.findall(".//pdf:line", NS)
+    formula_label = next(line for line in diff_lines
+                         if "Original formula" in " ".join(w.text or "" for w in line.findall("pdf:word", NS)))
+    diff_next_prose = next(line for line in diff_lines
+                          if " ".join(w.text or "" for w in line.findall("pdf:word", NS)).startswith(next_prose_anchor))
+    diff_top = float(formula_label.attrib["yMin"]) - 6
+    diff_bottom = float(diff_next_prose.attrib["yMin"]) - 2
     # Crops are taken from the actual rendered PDF pages. Coordinates in PDF points.
     regions = {
         "source": ("source.pdf", 1, (105, 135, 490, 342)),
@@ -162,6 +171,7 @@ def crops():
         "packet": ("inline.pdf", 1, (108, 205, 488, 439)),
         "inline": ("inline.pdf", 1, (108, 437, 488, 700)),
         "clean": ("clean.pdf", 1, (108, 117, 488, clean_crop_bottom)),
+        "diff": ("diff.pdf", 1, (108, diff_top, 488, diff_bottom)),
     }
     with tempfile.TemporaryDirectory(prefix="m02-packet-crops-") as temp:
         for name, (file, page, rect) in regions.items():
@@ -195,6 +205,16 @@ def check():
             assert " ".join(t["text"].split()) in " ".join(inline.split()), (b["id"], t["profile"])
     for label in ("Assumptions", "Other context", "Writer intention", "Reader preferences", "Formula", "Transcript"):
         assert inline.count(label) >= 2, label
+    diff = " ".join(pdf_text(HERE / "diff.pdf").split())
+    assert diff.count("Original formula") == len(data["blocks"])
+    assert diff.count("Replacement transcript") == len(data["blocks"])
+    for b in data["blocks"]:
+        chosen = next(t["text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])
+        assert " ".join(chosen.split()) in diff
+        assert " ".join(b["prose"].split()) in diff
+    pipeline = pdf_text(HERE / "pipeline.pdf")
+    for label in ("TOOL", "LLM", "READER", "no model", "high", "low"):
+        assert label in pipeline, label
     assert (HERE / "pipeline.pdf").read_bytes().startswith(b"%PDF-")
     print("Validated two formula packets, preceding evidence, three profiles, six readings and clean text.")
 
