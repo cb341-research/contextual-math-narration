@@ -14,7 +14,7 @@
 - In academic documents, identify cited authors and years explicitly in prose where relevant. Make in-text citations and bibliography DOI, publisher or open-access links clickable in the generated PDF, while retaining restrained black-and-white typography.
 - Use LaTeX Beamer for academic presentations with a restrained theme, conventional slide titles, readable equations and figures, concise content, and minimal navigation. Prefer black text on white backgrounds and grayscale graphics. Retain the editable `.tex` source and a reproducible local PDF build.
 - Document source versions, exact prompts, parameters and actual results. Flag unavailable evidence and unrun methods.
-- Keep extraction, verbalization and synthesis independently inspectable. Preserve hypotheses, quantifier scope and mathematical distinctions. Use preceding context only.
+- Keep extraction, verbalization and synthesis independently inspectable. Preserve hypotheses, quantifier scope and mathematical distinctions. Use preceding context only for mathematical grounding. Inspect immediately following prose solely for editorial coherence and avoidance of repeated definitions. A formula replacement should fit the source prose as an insertion, with no repeated explanation already supplied by nearby text.
 - The active research question concerns mathematical document-to-text and transcript fidelity. Text-to-speech and Zotero playback are downstream reader-application work in M04.
 - Keep document processing local by default. Obtain explicit approval before sending document content to cloud services.
 - Use Swiss High German for authored German prose.

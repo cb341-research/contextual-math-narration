@@ -30,6 +30,13 @@
     #field("Assumptions", claims(b.assumptions))
     #field("Other context", claims(b.other_context))
     #field("Writer intention", [#b.writer_intention.text #text(size: 9pt, style: "italic")[Explicit author purpose, #b.writer_intention.evidence.join(", ")]])
+    #field("Editorial context", [
+      #emph[Before:] “#b.editorial_context.preceding_sentence”
+      #linebreak()
+      #emph[After:] #if b.editorial_context.following_sentence == none { [End of passage.] } else { [“#b.editorial_context.following_sentence”] }
+      #linebreak()
+      #text(size: 9pt)[Use the adjacent prose for a natural transition and remove repeated definitions. Ground all mathematical claims in earlier evidence.]
+    ])
     #field("Reader preferences", [
       #for p in data.profiles {
         [#p.label — #p.goal. #p.detail, #if p.allow_page_cues { [page cues permitted] } else { [independent of page position] }.]
@@ -43,7 +50,7 @@
     *Formula #b.id* #h(1fr) #text(size: 9pt)[Source equation (#b.equation_number)]
     #align(center, math-body(b))
   ]
-  [*Transcript alternatives*]
+  [*Transcript alternatives · insertions in source prose*]
   for profile in data.profiles {
     speech(profile, transcript(b, profile.id))
   }

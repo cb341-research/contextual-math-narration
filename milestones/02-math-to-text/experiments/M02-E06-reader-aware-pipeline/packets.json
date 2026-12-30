@@ -122,15 +122,15 @@
       "transcripts": [
         {
           "profile": "visual-beginner",
-          "text": "Look at the fraction. Above the bar are the three counts, two, four and six. Below the bar is three, one for each friend. Add the counts to get twelve, then share that total equally among three friends. Each share is four books. The letter mu names this average."
+          "text": "Above the bar, two plus four plus six gives twelve. Divide by the three below the bar to obtain four books per friend."
         },
         {
           "profile": "audio-beginner",
-          "text": "The arithmetic mean is the equal-share amount. Add two, four and six books to get twelve books. Share those twelve books equally among three friends. Each share contains four books. The Greek letter mu names this average."
+          "text": "The total is twelve books. Sharing those twelve books equally among three friends gives four books per friend."
         },
         {
           "profile": "audio-familiar",
-          "text": "Mu is the arithmetic mean of the three counts: their sum divided by three, which is four books per friend."
+          "text": "The mean is twelve divided by three, or four books per friend."
         }
       ],
       "preceding_evidence": [
@@ -146,7 +146,25 @@
           ],
           "extracted_text": "Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends."
         }
-      ]
+      ],
+      "editorial_context": {
+        "scope": "editorial-cohesion-only",
+        "preceding_prose_id": "P1",
+        "preceding_sentence": "Add the counts and divide by the number of friends.",
+        "following_prose": {
+          "id": "P2",
+          "kind": "prose",
+          "page": 1,
+          "bbox_pt": [
+            113.3858,
+            250.4167,
+            481.8898,
+            320.0687
+          ],
+          "extracted_text": "We can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average."
+        },
+        "following_sentence": "We can now compare Cleo's count with the mean."
+      }
     },
     {
       "id": "F2",
@@ -212,15 +230,15 @@
       "transcripts": [
         {
           "profile": "visual-beginner",
-          "text": "The expression after the first equals sign subtracts mu, the average of four, from Cleo's six. Follow the equation to the final two. The letter delta names the difference. Positive two means Cleo read two books more than the average."
+          "text": "In the middle expression, substitute four for mu. Six minus four gives two, so Cleo read two books more than the average."
         },
         {
           "profile": "audio-beginner",
-          "text": "Cleo read six books. The average was four. Take four away from six, leaving two. The Greek letter delta names the difference. It is positive because six is larger than four. Cleo read two books more than the average."
+          "text": "Taking four away from six leaves two. Cleo read two books more than the average."
         },
         {
           "profile": "audio-familiar",
-          "text": "Delta is Cleo's count minus the mean, six minus four, which equals two books above the mean."
+          "text": "Six minus four gives two books above the mean."
         }
       ],
       "preceding_evidence": [
@@ -260,7 +278,14 @@
           ],
           "extracted_text": "We can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average."
         }
-      ]
+      ],
+      "editorial_context": {
+        "scope": "editorial-cohesion-only",
+        "preceding_prose_id": "P2",
+        "preceding_sentence": "We want to determine by how many books Cleo differs from the average.",
+        "following_prose": null,
+        "following_sentence": null
+      }
     }
   ],
   "selected_clean_profile": "audio-beginner"

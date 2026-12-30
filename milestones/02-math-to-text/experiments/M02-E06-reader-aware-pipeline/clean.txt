@@ -4,8 +4,8 @@ AI author: Codex (OpenAI).
 
 Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six. We want one number that represents how many books each friend would have read on average if the total were shared equally among the three. The Greek letter mu names this arithmetic mean. Add the counts and divide by the number of friends.
 
-The arithmetic mean is the equal-share amount. Add two, four and six books to get twelve books. Share those twelve books equally among three friends. Each share contains four books. The Greek letter mu names this average.
+The total is twelve books. Sharing those twelve books equally among three friends gives four books per friend.
 
 We can now compare Cleo's count with the mean. The Greek letter delta names the difference, defined as Cleo's count minus the mean. A positive difference means Cleo read more than the average. A negative difference would mean fewer. We want to determine by how many books Cleo differs from the average.
 
-Cleo read six books. The average was four. Take four away from six, leaving two. The Greek letter delta names the difference. It is positive because six is larger than four. Cleo read two books more than the average.
+Taking four away from six leaves two. Cleo read two books more than the average.

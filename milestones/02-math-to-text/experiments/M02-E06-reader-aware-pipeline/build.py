@@ -78,6 +78,25 @@ def gather_prefix(page, blocks):
         evidence.append({"id": b["id"], "kind": "formula", "page": formula["page"],
                          "bbox_pt": formula["bbox_pt"], "extracted_text": formula["extracted_text"]})
 
+
+def editorial_contexts(prefixes):
+    """Extract neighboring prose sentences for editorial fit, independently of grounding."""
+    for index, prefix in enumerate(prefixes):
+        before = prefix[-1]
+        after = prefixes[index + 1][-1] if index + 1 < len(prefixes) else None
+        assert before["kind"] == "prose"
+        assert after is None or after["kind"] == "prose"
+        before_sentences = re.split(r"(?<=[.!?])\s+", before["extracted_text"])
+        after_sentences = re.split(r"(?<=[.!?])\s+", after["extracted_text"]) if after else []
+        yield {
+            "scope": "editorial-cohesion-only",
+            "preceding_prose_id": before["id"],
+            "preceding_sentence": before_sentences[-1],
+            "following_prose": after,
+            "following_sentence": after_sentences[0] if after else None,
+        }
+
+
 def pdf_text(path):
     return subprocess.check_output(["pdftotext", str(path), "-"], text=True)
 
@@ -101,10 +120,17 @@ def validate(data):
     pages = pdf_pages(HERE / "source.pdf")
     assert len(pages) == 1
     prefixes = list(gather_prefix(pages[0], data["blocks"]))
+    editorial = list(editorial_contexts(prefixes))
     for index, b in enumerate(data["blocks"], 1):
         assert b["id"] == f"F{index}" and b["prose_id"] == f"P{index}"
         permitted = previous | {b["prose_id"]}
         assert b["preceding_evidence"] == prefixes[index - 1]
+        assert b["editorial_context"] == editorial[index - 1]
+        following = b["editorial_context"]["following_prose"]
+        if following is not None:
+            assert following["id"] not in permitted
+            assert following["page"] == b["locator"]["page"]
+            assert following["bbox_pt"][1] > b["locator"]["bbox_pt"][3]
         assert {item["id"] for item in b["preceding_evidence"]} == permitted
         claims = b["assumptions"] + b["other_context"] + [b["writer_intention"]]
         assert all(set(c["evidence"]) <= permitted for c in claims)
@@ -121,6 +147,12 @@ def validate(data):
                 assert not re.search(r"\b(look at|above the bar|below the bar|on the right|on the left|follow the equation)\b", t["text"].lower())
         previous = permitted | {b["id"]}
     assert len(data["blocks"]) == 2
+    # Each reading is a replacement inside source prose, not an isolated explanation.
+    for profile in profiles:
+        assembled = " ".join(b["prose"] + " " + next(t["text"] for t in b["transcripts"]
+                               if t["profile"] == profile) for b in data["blocks"]).lower()
+        for definition in ("the greek letter mu names", "the greek letter delta names"):
+            assert assembled.count(definition) == 1, (profile, definition)
     extracted = [unicodedata.normalize("NFKC", b["locator"]["extracted_text"]).replace(" ", "") for b in data["blocks"]]
     assert extracted == ["2+4+6μ==43", "δ=6−μ=2"], extracted
     assert (2 + 4 + 6) / 3 == 4 and 6 - 4 == 2
@@ -135,8 +167,10 @@ def prepare():
     data["source"]["sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
     for b in data["blocks"]:
         b["locator"] = locate(pages[0], b["equation_number"])
-    for b, prefix in zip(data["blocks"], gather_prefix(pages[0], data["blocks"])):
+    prefixes = list(gather_prefix(pages[0], data["blocks"]))
+    for b, prefix, editorial in zip(data["blocks"], prefixes, editorial_contexts(prefixes)):
         b["preceding_evidence"] = prefix
+        b["editorial_context"] = editorial
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     (HERE / "clean.txt").write_text(plain_text(data))
     validate(data)
@@ -164,12 +198,24 @@ def crops():
                           if " ".join(w.text or "" for w in line.findall("pdf:word", NS)).startswith(next_prose_anchor))
     diff_top = float(formula_label.attrib["yMin"]) - 6
     diff_bottom = float(diff_next_prose.attrib["yMin"]) - 2
+    # Locate the packet and first inline formula dynamically after editorial fields are added.
+    inline_page = pdf_pages(HERE / "inline.pdf")[0]
+    inline_lines = inline_page.findall(".//pdf:line", NS)
+    assumption_line = next(line for line in inline_lines
+                           if " ".join(w.text or "" for w in line.findall("pdf:word", NS)).startswith("Assumptions."))
+    inline_formula = next(line for line in inline_lines
+                          if " ".join(w.text or "" for w in line.findall("pdf:word", NS)).startswith("Formula F1"))
+    packet_top = float(assumption_line.attrib["yMin"]) - 6
+    inline_top = float(inline_formula.attrib["yMin"]) - 7
+    packet_bottom = inline_top - 2
+    inline_bottom = max(float(line.attrib["yMax"]) for line in inline_lines
+                        if float(line.attrib["yMin"]) < 750) + 6
     # Crops are taken from the actual rendered PDF pages. Coordinates in PDF points.
     regions = {
         "source": ("source.pdf", 1, (105, 135, 490, 342)),
         "selected": ("selected.pdf", 1, (105, 135, 490, 342)),
-        "packet": ("inline.pdf", 1, (108, 205, 488, 439)),
-        "inline": ("inline.pdf", 1, (108, 437, 488, 700)),
+        "packet": ("inline.pdf", 1, (108, packet_top, 488, packet_bottom)),
+        "inline": ("inline.pdf", 1, (108, inline_top, 488, inline_bottom)),
         "clean": ("clean.pdf", 1, (108, 117, 488, clean_crop_bottom)),
         "diff": ("diff.pdf", 1, (108, diff_top, 488, diff_bottom)),
     }
@@ -196,6 +242,9 @@ def check():
     assert not re.search(r"[\u0370-\u03ff\u1f00-\u1fff\U0001d400-\U0001d7ff=+*/<>]", clean)
     normalized = " ".join(clean.split())
     assert normalized == " ".join((HERE / "clean.txt").read_text().split())
+    # Fixture-specific regression check: the source introduces these names once.
+    for definition in ("the greek letter mu names", "the greek letter delta names"):
+        assert normalized.lower().count(definition) == 1, definition
     for b in data["blocks"]:
         t = next(t["text"] for t in b["transcripts"] if t["profile"] == data["selected_clean_profile"])
         assert " ".join(t.split()) in normalized
@@ -203,7 +252,7 @@ def check():
     for b in data["blocks"]:
         for t in b["transcripts"]:
             assert " ".join(t["text"].split()) in " ".join(inline.split()), (b["id"], t["profile"])
-    for label in ("Assumptions", "Other context", "Writer intention", "Reader preferences", "Formula", "Transcript"):
+    for label in ("Assumptions", "Other context", "Writer intention", "Reader preferences", "Editorial context", "Formula", "Transcript"):
         assert inline.count(label) >= 2, label
     diff = " ".join(pdf_text(HERE / "diff.pdf").split())
     assert diff.count("Original formula") == len(data["blocks"])

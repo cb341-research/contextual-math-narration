@@ -98,7 +98,7 @@
       }
     },
     "prefixItem": {
-      "description": "An actual extracted preceding PDF region in source order. Formula text is the flat PDF extraction, with its validated authored structure retained in the corresponding source block.",
+      "description": "An actual extracted PDF evidence region in source order. Formula text is the flat PDF extraction, with its validated authored structure retained in the corresponding source block.",
       "type": "object",
       "additionalProperties": false,
       "required": ["id", "kind", "page", "bbox_pt", "extracted_text"],
@@ -113,19 +113,41 @@
         {"if": {"properties": {"kind": {"const": "prose"}}}, "then": {"properties": {"id": {"pattern": "^P[1-9][0-9]*$"}}}, "else": {"properties": {"id": {"pattern": "^F[1-9][0-9]*$"}}}}
       ]
     },
+    "editorialContext": {
+      "description": "The local prose boundaries for reading the replacement inside its document. The following evidence is only for continuity and avoiding duplication, never for grounding the current mathematical claim.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scope", "preceding_prose_id", "preceding_sentence", "following_prose", "following_sentence"],
+      "properties": {
+        "scope": {"const": "editorial-cohesion-only"},
+        "preceding_prose_id": {"type": "string", "pattern": "^P[1-9][0-9]*$"},
+        "preceding_sentence": {"$ref": "#/$defs/text", "description": "Exact last sentence of the preceding prose region."},
+        "following_prose": {
+          "oneOf": [
+            {"allOf": [{"$ref": "#/$defs/prefixItem"}, {"properties": {"kind": {"const": "prose"}}}]},
+            {"type": "null"}
+          ],
+          "description": "Actual next PDF prose region, or null at the end of the source passage."
+        },
+        "following_sentence": {"type": ["string", "null"], "minLength": 1, "description": "Exact first sentence of the following prose, or null at document end."}
+      },
+      "allOf": [
+        {"if": {"properties": {"following_prose": {"type": "null"}}}, "then": {"properties": {"following_sentence": {"type": "null"}}}, "else": {"properties": {"following_sentence": {"type": "string"}}}}
+      ]
+    },
     "transcript": {
       "type": "object",
       "additionalProperties": false,
       "required": ["profile", "text"],
       "properties": {
         "profile": {"$ref": "#/$defs/identifier"},
-        "text": {"$ref": "#/$defs/text", "description": "Exact spoken output, without formulas, Greek glyphs, mathematical operators or profile metadata."}
+        "text": {"$ref": "#/$defs/text", "description": "Exact spoken insertion intended to fit between adjacent source prose, without formulas, Greek glyphs, mathematical operators or profile metadata."}
       }
     },
     "block": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "prose_id", "prose", "formula_typst", "equation_number", "locator", "preceding_evidence", "assumptions", "other_context", "writer_intention", "transcripts"],
+      "required": ["id", "prose_id", "prose", "formula_typst", "equation_number", "locator", "preceding_evidence", "editorial_context", "assumptions", "other_context", "writer_intention", "transcripts"],
       "properties": {
         "id": {"type": "string", "pattern": "^F[1-9][0-9]*$"},
         "prose_id": {"type": "string", "pattern": "^P[1-9][0-9]*$"},
@@ -134,6 +156,7 @@
         "equation_number": {"type": "integer", "minimum": 1},
         "locator": {"$ref": "#/$defs/locator"},
         "preceding_evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/prefixItem"}, "description": "Actual extracted prefix regions ordered by source occurrence, excluding the target formula and all later material."},
+        "editorial_context": {"$ref": "#/$defs/editorialContext"},
         "assumptions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/claim"}},
         "other_context": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
         "writer_intention": {"$ref": "#/$defs/intent"},

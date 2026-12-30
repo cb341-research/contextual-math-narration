@@ -41,13 +41,13 @@ The [pipeline flowchart](pipeline.pdf) labels the executing component and the ex
 | Stage | Algorithm, tool or reader input | Proposed LLM reasoning weight | Evidence status |
 | --- | --- | --- | --- |
 | PDF acquisition and formula localization | PDF parsing, text coordinates, numbered-region selection and PDFKit annotations | None for this fixture. Potential model assistance for ambiguous or scanned material | Executed for two numbered displays |
-| Collect available context | Page/reading-order extraction, previous-region index and source IDs | None for an ordered prefix | Executed for P1 and P1, F1, P2 |
+| Collect available context | Page/reading-order extraction, prior-region index, source IDs and adjacent prose | None for an ordered prefix or adjacent prose extraction | Executed for prefixes P1 and P1, F1, P2 and both local prose boundaries |
 | Recover formula structure | Structured mathematical source or layout parser when available | Low for straightforward structure, high when grouping or binding is unresolved | Authored structure retained with actual extracted fragments |
 | Ground assumptions, symbol meanings and dependencies | Rules or definition indexes can nominate earlier candidates and restrict scope | Low for explicit definitions and directly stated conditions. High for semantic relevance, conflicting scope or multi-step dependencies | Candidate claims and evidence links authored |
 | Identify writer intention | Preserve explicit author annotations or stated goals; record unresolved hypotheses | Low for an explicit stated purpose. High for inference from discourse | Explicit purpose authored from P1 and P2 |
 | Reader preferences | Reader declares visual access, background, desired explanations, goal and detail | None for profile input and validation | Three illustrative profiles recorded |
-| Generate reading | Deterministic rendering can verbalize known glyphs and operators | Low for direct verbalization of a resolved packet. Medium for adaptation to a learner. High for complex proof or teaching explanation | Six authored candidates; model routing remains untested |
-| Verify fidelity | Schema, prefix-order constraints, exact arithmetic, symbol-policy and output-order checks | None for deterministic checks. High for independent semantic review when needed, with human review possible | Tool checks executed; independent semantic review pending |
+| Generate reading | Deterministic rendering can verbalize known glyphs and operators | Low for direct verbalization of a resolved packet. Medium for adapting to the reader and neighboring prose. High for complex proof or teaching explanation | Six authored in-place candidates. Model routing remains untested |
+| Verify fidelity | Schema, prefix-order constraints, exact arithmetic, symbol-policy, repeated-definition regression and output-order checks | None for deterministic checks. High for independent semantic review when needed, with human review possible | Tool checks executed; independent semantic review pending |
 | Produce review diff, inline and clean copies | Render preselected text and formula references, apply visual styling, assemble PDF and text | None | Executed |
 
 For a successful low-effort verbalization, the generator can take a resolved context packet and a reader profile as input. An unresolved symbol, ambiguous intent or missing dependency should be handled by the grounding stage or flagged explicitly, so the rendering stage does not silently invent a meaning. An independent semantic review remains separate from successful PDF production.
@@ -66,6 +66,35 @@ The selector uses each displayed equation number and the centered line geometry 
 The matched beginner profiles differ in page access only. The visual reading refers to the numerator and denominator as locations in the displayed fraction. The nonvisual reading expresses the same arithmetic operation in execution order without relying on the display. A compact third profile varies mathematical familiarity and requested detail. Spatial concepts are part of mathematics and can be stated in a self-contained way. Visual page-dependent directions are a choice conditioned on access. The profile is an input to the generator, while only the selected spoken text enters the clean export. This separation also allows user preference changes without modifying the PDF or its mathematical evidence.
 
 The clean text is checked for absence of Greek or mathematical glyphs and operators, and against the two chosen scripts in source order. The six readings were verified as text records and the PDF displays inspected. The fixture has explicit writer goals in P1 and P2. The schema also supports inferred or unknown purpose with separately marked evidence.
+
+## Revision: fit each replacement into the surrounding prose
+
+The prior version (commit `e17819e`) treated the selected formula's spoken output too much like a standalone explanation. In F1 the preceding paragraph already says the Greek letter mu names the arithmetic mean. The earlier audio-beginner transcript repeated the symbol definition at its end. The next paragraph introduced the new symbol delta, making the transition redundant. The same issue repeated the delta definition in F2.
+
+The revised packet includes the `editorial_context` field, derived from actual neighboring PDF regions. It stores the last preceding sentence, the first following sentence and the extracted following prose region when one exists. This field has the explicitly restricted scope `editorial-cohesion-only`. The next paragraph can constrain phrasing, transition and duplication. The mathematical assumptions, symbol bindings and proof claims still use only permitted preceding evidence. Fixture-specific sentence splitting handles the simple sentence punctuation in this original passage.
+
+The drafting instruction for the revised candidates is to replace the formula as if writing the next natural part of the author's paragraph, preserve the mathematical claim, avoid restating concepts and notation already defined in the surrounding prose, and keep the transition into the following sentence natural. Distinguish the visual and audio-only profiles where a page cue actually helps.
+
+| Target / profile | Previous words | Revised words |
+| --- | ---: | ---: |
+| F1 visual beginner | 49 | 23 |
+| F1 audio beginner | 37 | 18 |
+| F1 familiar audio | 20 | 12 |
+| F2 visual beginner | 40 | 22 |
+| F2 audio beginner | 39 | 15 |
+| F2 familiar audio | 17 | 9 |
+
+In the audio-beginner clean copy, the actual transition now reads:
+
+> Add the counts and divide by the number of friends.
+>
+> **The total is twelve books. Sharing those twelve books equally among three friends gives four books per friend.**
+>
+> We can now compare Cleo's count with the mean.
+
+F2 likewise follows its existing definition and question with the calculation and conclusion. Its replacement is “Taking four away from six leaves two. Cleo read two books more than the average.”
+
+The original source prose and formula are preserved. The selected clean reading falls from 76 to 33 replacement words in the two formulas. The regression check now verifies that the two symbol-introduction phrases occur exactly once in each assembled reading profile. This checks the observed duplication specifically. General editorial fluency and mathematical fidelity require separate review. All revised outputs are authored, and quantitative learner benefit remains untested.
 
 ## Research decision pending
 

@@ -32,10 +32,10 @@
   align: top,
   stage("1. Source PDF", "INPUT · no model", "source", [The mathematical document and its written expressions.]),
   arrow,
-  stage("2. Locate and collect prefix", "TOOL · no model · executed", "selected", [Poppler extracts formula bounds and preceding content. PDFKit adds review annotations.]),
+  stage("2. Locate and collect context", "TOOL · no model · executed", "selected", [Poppler extracts formula bounds, prefix and adjacent prose. PDFKit marks the formulas.]),
   arrow,
   stage("3. Ground the context packet", "LLM · low–high · authored illustration", "packet", [
-    Low for explicit definitions. High for dependencies or inferred intent.
+    Ground meaning in earlier evidence. Low for explicit definitions, high for dependencies or inferred intent.
     #strong[READER · no model.] Profile preferences.
   ]),
 )
@@ -49,9 +49,9 @@
 #grid(
   columns: (1fr, 8mm, 1fr),
   align: top,
-  process("4. Generate the selected reading", "LLM · low–medium · authored illustration", [Low for resolved expressions, medium for reader adaptation, high for complex proof explanations. Unresolved meaning returns to grounding.]),
+  process("4. Generate an in-place reading", "LLM · low–medium · authored illustration", [Low for resolved expressions, medium for adaptation, high for proofs. Use surrounding prose to avoid repetitive definitions and improve continuity.]),
   arrow,
-  process("5. Check and verify", "TOOL · no model · executed checks", [Schema, evidence order, exact arithmetic and text checks. Independent semantic review by human or LLM (high) remains pending.]),
+  process("5. Check and verify", "TOOL · no model · executed checks", [Schema, evidence order, arithmetic and duplicate-definition checks. Independent semantic review by human or LLM (high) remains pending.]),
 )
 #block(width: 100%, height: 8mm)[
   #place(top + left, dx: 194.75mm, line(end: (0mm, 3mm), stroke: 0.7pt))
