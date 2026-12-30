@@ -2,7 +2,7 @@
 
 **Status:** 16 actual local MathCAT calls on eight inputs, with separately authored reading candidates. No automatic parsing of the source paper, live language-model calls or learner evaluation.
 
-[Open the formula-by-formula comparison](index.html) · [Exact MathML and recorded transcripts](results.json) · [Official MathCAT demo](https://daisy.github.io/MathCATDemo/)
+[Academic comparison (PDF)](comparison.pdf) · [Editable Typst source](comparison.typ) · [Open the formula-by-formula comparison](index.html) · [Exact MathML and recorded transcripts](results.json) · [Official MathCAT demo](https://daisy.github.io/MathCATDemo/)
 
 Research direction and supplied example: Dani Bengl, 30 December 2026. 🤖 AI author: Codex (OpenAI). MathCAT by Neil Soiffer and contributors.
 
@@ -64,7 +64,7 @@ $$\frac14-\frac{x}{x-1}-x=5+\left(\frac14-\frac{x}{x-1}\right).$$
 
 The structural transcript offers the opportunity to discover the repeated quantity. The hint explicitly directs attention to it. An explanation would go further and derive the solution, with the denominator restriction. During an independent exercise that could disclose the answer. The declared task therefore matters even when the mathematical source is perfectly recognized.
 
-The [comparison page](index.html) retains all four equations in the order in the supplied screenshot (A, C, Y, X), the quadratic formula, and three matched interpretation probes. It uses source-ordered formulas and exact raw engine outputs. The authored hints and solution assessments are expandable separately.
+The [academic PDF](comparison.pdf) uses the shared article template with A4 margins and an unbroken reading-row grid. The [comparison page](index.html) retains all four equations in the order in the supplied screenshot (A, C, Y, X), the quadratic formula, and three matched interpretation probes. It uses source-ordered formulas and exact raw engine outputs. The authored hints and solution assessments are expandable separately.
 
 ## 4. What the baseline establishes
 
@@ -112,7 +112,7 @@ python3 -m core.mathcat --style SimpleSpeak <<'MATHML'
 MATHML
 ```
 
-For an existing binary, use `make m02-mathcat MATHCAT_BINARY=/absolute/path/to/narration-mathcat-probe`. The adapter can also read a MathML file, or be called as a Python function (`MathCAT().speak(mathml, language="en", style="ClearSpeak")`). The actual run used the existing cached MathCAT 0.7.2 binary under `/private/tmp/narration-mathcat-target/debug/`, using the existing Cargo.lock and embedded rules. No web service or model was called. All MathML inputs were manually prepared from the visible source formulas. The [runner](run.py) records the fixture definitions and exact style calls. [Schema](results.schema.json) validation and generated HTML identity checks are included in `make check`.
+For an existing binary, use `make m02-mathcat MATHCAT_BINARY=/absolute/path/to/narration-mathcat-probe`. The adapter can also read a MathML file, or be called as a Python function (`MathCAT().speak(mathml, language="en", style="ClearSpeak")`). The actual run used the existing cached MathCAT 0.7.2 binary under `/private/tmp/narration-mathcat-target/debug/`, using the existing Cargo.lock and embedded rules. No web service or model was called. Run `make m02-mathcat-report` to regenerate both the HTML and the PDF from recorded outputs alone. All MathML inputs were manually prepared from the visible source formulas. The [runner](run.py) records the fixture definitions and exact style calls. [Schema](results.schema.json) validation and generated HTML identity checks are included in `make check`.
 
 ## 7. Next experiment
 

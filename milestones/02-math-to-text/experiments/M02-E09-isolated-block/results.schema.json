@@ -1,0 +1,1128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E09 isolated context experiment",
+  "description": "AI author: Codex (OpenAI). Actual prompts and structured responses; wall-clock latency in seconds.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "attribution",
+    "input",
+    "grounding",
+    "packet",
+    "xml",
+    "realizations"
+  ],
+  "properties": {
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attribution",
+        "source_sha256",
+        "target",
+        "preceding",
+        "editorial",
+        "reader"
+      ],
+      "properties": {
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "target": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "latex",
+            "pdf_text",
+            "locator"
+          ],
+          "properties": {
+            "id": {
+              "const": "F2"
+            },
+            "latex": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pdf_text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "locator": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "page",
+                "page_height_pt",
+                "bbox_pt"
+              ],
+              "properties": {
+                "page": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "page_height_pt": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "bbox_pt": {
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "description": "Top-left PDF points, xMin yMin xMax yMax."
+                }
+              }
+            }
+          }
+        },
+        "preceding": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "kind",
+                  "text"
+                ],
+                "properties": {
+                  "id": {
+                    "pattern": "^P[1-9][0-9]*$",
+                    "type": "string"
+                  },
+                  "kind": {
+                    "const": "prose"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "kind",
+                  "text",
+                  "latex"
+                ],
+                "properties": {
+                  "id": {
+                    "pattern": "^F[1-9][0-9]*$",
+                    "type": "string"
+                  },
+                  "kind": {
+                    "const": "formula"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "latex": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "editorial": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "before",
+            "after",
+            "scope"
+          ],
+          "properties": {
+            "before": {
+              "type": "string",
+              "minLength": 1
+            },
+            "after": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scope": {
+              "const": "cohesion_only"
+            }
+          }
+        },
+        "reader": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "delivery_mode",
+            "visual_access",
+            "math_familiarity",
+            "goal",
+            "detail",
+            "symbol_policy",
+            "boundary_cue"
+          ],
+          "properties": {
+            "delivery_mode": {
+              "const": "audio-only"
+            },
+            "visual_access": {
+              "const": "none"
+            },
+            "math_familiarity": {
+              "type": "string",
+              "minLength": 1
+            },
+            "goal": {
+              "type": "string",
+              "minLength": 1
+            },
+            "detail": {
+              "const": "concise"
+            },
+            "symbol_policy": {
+              "const": "spoken words"
+            },
+            "boundary_cue": {
+              "const": "start"
+            }
+          }
+        }
+      }
+    },
+    "grounding": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/call"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "packet": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "equation",
+            "context",
+            "reader_preferences"
+          ],
+          "properties": {
+            "equation": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "latex",
+                "pdf_text",
+                "locator"
+              ],
+              "properties": {
+                "id": {
+                  "const": "F2"
+                },
+                "latex": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "pdf_text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "page",
+                    "page_height_pt",
+                    "bbox_pt"
+                  ],
+                  "properties": {
+                    "page": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "page_height_pt": {
+                      "type": "number",
+                      "exclusiveMinimum": 0
+                    },
+                    "bbox_pt": {
+                      "type": "array",
+                      "minItems": 4,
+                      "maxItems": 4,
+                      "items": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "description": "Top-left PDF points, xMin yMin xMax yMax."
+                    }
+                  }
+                }
+              }
+            },
+            "context": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "assumptions",
+                "previous_statements",
+                "purpose_hypotheses",
+                "preceding_source",
+                "surrounding_text"
+              ],
+              "properties": {
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "kind",
+                      "symbol",
+                      "field",
+                      "rows",
+                      "columns",
+                      "dimension",
+                      "property",
+                      "expression",
+                      "status",
+                      "evidence_id",
+                      "quote"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "description": "Unique A-number identifier."
+                      },
+                      "kind": {
+                        "enum": [
+                          "field",
+                          "matrix_type",
+                          "vector_type",
+                          "property"
+                        ]
+                      },
+                      "symbol": {
+                        "type": "string"
+                      },
+                      "field": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Underlying field name or symbol, null if not applicable or unknown."
+                      },
+                      "rows": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Matrix row count if applicable."
+                      },
+                      "columns": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Matrix column count if applicable."
+                      },
+                      "dimension": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Vector dimension if applicable."
+                      },
+                      "property": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Asserted mathematical property or null."
+                      },
+                      "expression": {
+                        "type": "string",
+                        "description": "Normalized mathematical declaration in LaTeX."
+                      },
+                      "status": {
+                        "enum": [
+                          "source_stated",
+                          "derived",
+                          "unresolved"
+                        ]
+                      },
+                      "evidence_id": {
+                        "type": "string",
+                        "description": "Preceding source region identifier."
+                      },
+                      "quote": {
+                        "type": "string",
+                        "description": "Exact substring of extracted region, including source glyphs."
+                      }
+                    }
+                  }
+                },
+                "previous_statements": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "expression",
+                      "role",
+                      "evidence_id",
+                      "quote"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "expression": {
+                        "type": "string"
+                      },
+                      "role": {
+                        "enum": [
+                          "equation",
+                          "definition",
+                          "warrant",
+                          "goal"
+                        ]
+                      },
+                      "evidence_id": {
+                        "type": "string"
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "purpose_hypotheses": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "hypothesis",
+                      "evidence_id",
+                      "quote",
+                      "status"
+                    ],
+                    "properties": {
+                      "hypothesis": {
+                        "type": "string"
+                      },
+                      "evidence_id": {
+                        "type": "string"
+                      },
+                      "quote": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "enum": [
+                          "hypothesis",
+                          "unknown"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "preceding_source": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "id",
+                          "kind",
+                          "text"
+                        ],
+                        "properties": {
+                          "id": {
+                            "pattern": "^P[1-9][0-9]*$",
+                            "type": "string"
+                          },
+                          "kind": {
+                            "const": "prose"
+                          },
+                          "text": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        }
+                      },
+                      {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "id",
+                          "kind",
+                          "text",
+                          "latex"
+                        ],
+                        "properties": {
+                          "id": {
+                            "pattern": "^F[1-9][0-9]*$",
+                            "type": "string"
+                          },
+                          "kind": {
+                            "const": "formula"
+                          },
+                          "text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "latex": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "surrounding_text": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "before",
+                    "after",
+                    "scope"
+                  ],
+                  "properties": {
+                    "before": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "after": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "scope": {
+                      "const": "cohesion_only"
+                    }
+                  }
+                }
+              }
+            },
+            "reader_preferences": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "delivery_mode",
+                "visual_access",
+                "math_familiarity",
+                "goal",
+                "detail",
+                "symbol_policy",
+                "boundary_cue"
+              ],
+              "properties": {
+                "delivery_mode": {
+                  "const": "audio-only"
+                },
+                "visual_access": {
+                  "const": "none"
+                },
+                "math_familiarity": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "goal": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "detail": {
+                  "const": "concise"
+                },
+                "symbol_policy": {
+                  "const": "spoken words"
+                },
+                "boundary_cue": {
+                  "const": "start"
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "xml": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "realizations": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/call"
+      }
+    }
+  },
+  "$defs": {
+    "call": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage",
+        "model",
+        "effort",
+        "prompt",
+        "schema",
+        "latency_seconds",
+        "usage",
+        "status",
+        "response",
+        "error"
+      ],
+      "properties": {
+        "stage": {
+          "enum": [
+            "ground",
+            "realize-xml",
+            "realize-json",
+            "realize-xml-high"
+          ]
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effort": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schema": {
+          "enum": [
+            "grounding.schema.json",
+            "realization.schema.json"
+          ]
+        },
+        "latency_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "usage": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "description": "CLI-reported token counts; null if unavailable."
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "completed",
+            "failed"
+          ]
+        },
+        "response": {
+          "oneOf": [
+            {
+              "title": "Equation context extraction",
+              "description": "AI author: Codex (OpenAI). Active type declarations, properties, dependencies and writer-purpose hypotheses.",
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "assumptions",
+                "previous_statements",
+                "purpose_hypotheses"
+              ],
+              "properties": {
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "kind",
+                      "symbol",
+                      "field",
+                      "rows",
+                      "columns",
+                      "dimension",
+                      "property",
+                      "expression",
+                      "status",
+                      "evidence_id",
+                      "quote"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "description": "Unique A-number identifier."
+                      },
+                      "kind": {
+                        "enum": [
+                          "field",
+                          "matrix_type",
+                          "vector_type",
+                          "property"
+                        ]
+                      },
+                      "symbol": {
+                        "type": "string"
+                      },
+                      "field": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Underlying field name or symbol, null if not applicable or unknown."
+                      },
+                      "rows": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Matrix row count if applicable."
+                      },
+                      "columns": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Matrix column count if applicable."
+                      },
+                      "dimension": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ],
+                        "description": "Vector dimension if applicable."
+                      },
+                      "property": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Asserted mathematical property or null."
+                      },
+                      "expression": {
+                        "type": "string",
+                        "description": "Normalized mathematical declaration in LaTeX."
+                      },
+                      "status": {
+                        "enum": [
+                          "source_stated",
+                          "derived",
+                          "unresolved"
+                        ]
+                      },
+                      "evidence_id": {
+                        "type": "string",
+                        "description": "Preceding source region identifier."
+                      },
+                      "quote": {
+                        "type": "string",
+                        "description": "Exact substring of extracted region, including source glyphs."
+                      }
+                    }
+                  }
+                },
+                "previous_statements": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "expression",
+                      "role",
+                      "evidence_id",
+                      "quote"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "expression": {
+                        "type": "string"
+                      },
+                      "role": {
+                        "enum": [
+                          "equation",
+                          "definition",
+                          "warrant",
+                          "goal"
+                        ]
+                      },
+                      "evidence_id": {
+                        "type": "string"
+                      },
+                      "quote": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "purpose_hypotheses": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "hypothesis",
+                      "evidence_id",
+                      "quote",
+                      "status"
+                    ],
+                    "properties": {
+                      "hypothesis": {
+                        "type": "string"
+                      },
+                      "evidence_id": {
+                        "type": "string"
+                      },
+                      "quote": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "enum": [
+                          "hypothesis",
+                          "unknown"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "title": "Reader-aware formula replacement",
+              "description": "AI author: Codex (OpenAI). A candidate body and source-grounded claim references.",
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "status",
+                "transcript",
+                "used_claim_ids",
+                "reason"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "candidate",
+                    "withhold"
+                  ]
+                },
+                "transcript": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Plain natural-language replacement body; null if withheld. No equation reference cue."
+                },
+                "used_claim_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "Brief public justification of supported content or reason for withholding."
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "status": {
+              "const": "completed"
+            },
+            "response": {
+              "oneOf": [
+                {
+                  "title": "Equation context extraction",
+                  "description": "AI author: Codex (OpenAI). Active type declarations, properties, dependencies and writer-purpose hypotheses.",
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "assumptions",
+                    "previous_statements",
+                    "purpose_hypotheses"
+                  ],
+                  "properties": {
+                    "assumptions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "id",
+                          "kind",
+                          "symbol",
+                          "field",
+                          "rows",
+                          "columns",
+                          "dimension",
+                          "property",
+                          "expression",
+                          "status",
+                          "evidence_id",
+                          "quote"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "description": "Unique A-number identifier."
+                          },
+                          "kind": {
+                            "enum": [
+                              "field",
+                              "matrix_type",
+                              "vector_type",
+                              "property"
+                            ]
+                          },
+                          "symbol": {
+                            "type": "string"
+                          },
+                          "field": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Underlying field name or symbol, null if not applicable or unknown."
+                          },
+                          "rows": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ],
+                            "description": "Matrix row count if applicable."
+                          },
+                          "columns": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ],
+                            "description": "Matrix column count if applicable."
+                          },
+                          "dimension": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ],
+                            "description": "Vector dimension if applicable."
+                          },
+                          "property": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Asserted mathematical property or null."
+                          },
+                          "expression": {
+                            "type": "string",
+                            "description": "Normalized mathematical declaration in LaTeX."
+                          },
+                          "status": {
+                            "enum": [
+                              "source_stated",
+                              "derived",
+                              "unresolved"
+                            ]
+                          },
+                          "evidence_id": {
+                            "type": "string",
+                            "description": "Preceding source region identifier."
+                          },
+                          "quote": {
+                            "type": "string",
+                            "description": "Exact substring of extracted region, including source glyphs."
+                          }
+                        }
+                      }
+                    },
+                    "previous_statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "id",
+                          "expression",
+                          "role",
+                          "evidence_id",
+                          "quote"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "expression": {
+                            "type": "string"
+                          },
+                          "role": {
+                            "enum": [
+                              "equation",
+                              "definition",
+                              "warrant",
+                              "goal"
+                            ]
+                          },
+                          "evidence_id": {
+                            "type": "string"
+                          },
+                          "quote": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "purpose_hypotheses": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "hypothesis",
+                          "evidence_id",
+                          "quote",
+                          "status"
+                        ],
+                        "properties": {
+                          "hypothesis": {
+                            "type": "string"
+                          },
+                          "evidence_id": {
+                            "type": "string"
+                          },
+                          "quote": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "enum": [
+                              "hypothesis",
+                              "unknown"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "title": "Reader-aware formula replacement",
+                  "description": "AI author: Codex (OpenAI). A candidate body and source-grounded claim references.",
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "status",
+                    "transcript",
+                    "used_claim_ids",
+                    "reason"
+                  ],
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "candidate",
+                        "withhold"
+                      ]
+                    },
+                    "transcript": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Plain natural-language replacement body; null if withheld. No equation reference cue."
+                    },
+                    "used_claim_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "reason": {
+                      "type": "string",
+                      "description": "Brief public justification of supported content or reason for withholding."
+                    }
+                  }
+                }
+              ]
+            },
+            "error": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "properties": {
+            "status": {
+              "const": "failed"
+            },
+            "response": {
+              "type": "null"
+            },
+            "error": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -115,46 +115,69 @@ def validate(report):
 
 def render(report):
     e = html.escape
+    groups = {
+        "quadratic": ("1. Nested mathematical structure", "Quadratic formula"),
+        "figure-a": ("2. Algebraic structure sense", "Equation A"),
+        "figure-c": (None, "Equation C"),
+        "figure-y": (None, "Equation Y"),
+        "figure-x": (None, "Equation X"),
+        "bars-unresolved": ("3. Context-dependent notation", "Unresolved meaning"),
+        "bars-set": (None, "Set context"),
+        "bars-matrix": (None, "Matrix context"),
+    }
     sections = []
     for record in report["cases"]:
+        group, label = groups[record["id"]]
+        if group:
+            sections.append(f'<h2>{e(group)}</h2>')
         speeches = "".join(
-            f'<h3>{e(output["style"])} · MathCAT {e(report["engine_version"])}</h3>'
-            f'<blockquote>{e(output["transcript"] or output["error"])}</blockquote>'
+            f'<div class="reading-row"><dt>{e(output["style"])}</dt>'
+            f'<dd><blockquote>{e(output["transcript"] or output["error"])}</blockquote></dd></div>'
             for output in record["engine_outputs"]
         )
         hint = (f'<details><summary>Optional algebra hint</summary><p>{e(record["optional_hint"])}</p></details>'
                 if record["optional_hint"] else "")
         sections.append(f"""<section id="{e(record['id'])}">
-<h2>{e(record['id'].replace('-', ' ').title())}</h2>
-<p class="source">{e(record['source'])}</p>
-{record['mathml']}
+<h3>{e(label)}</h3>
+<figure>
+<div class="formula">{record['mathml']}</div>
+<figcaption>{e(record['source'])}</figcaption>
+</figure>
+<dl class="readings">
 {speeches}
-<h3>Authored reader-aware transcript</h3>
-<blockquote>{e(record['authored_reading'])}</blockquote>
+<div class="reading-row"><dt>Reader-aware</dt><dd><blockquote>{e(record['authored_reading'])}</blockquote></dd></div>
+</dl>
 <details><summary>Reader context and task</summary><p>{e(record['context'])}</p></details>
 {hint}
 <details><summary>Research assessment (may reveal solutions)</summary><p>{e(record['assessment'])}</p></details>
 <details><summary>Exact MathML passed to the engine</summary><pre>{e(record['mathml'])}</pre></details>
 </section>""")
-    links = " · ".join(f'<a href="#{record["id"]}">{e(record["id"])}</a>' for record in report["cases"])
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MathCAT structural narration — M02-E08</title>
+<title>Structural speech and algebraic structure sense — M02-E08</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23222222'/%3E%3Ctext x='32' y='47' fill='white' text-anchor='middle' font-size='44'%3EΣ%3C/text%3E%3C/svg%3E">
-<style>
-body{{max-width:44rem;margin:2rem auto;padding:0 1.25rem;font:1.05rem/1.65 Georgia,serif;color:#181818;background:white}}
-h1,h2,h3{{line-height:1.3}}h1{{font-size:1.9rem}}h2{{font-size:1.4rem}}h3{{font-size:1.05rem;margin-bottom:.3rem}}
-section{{border-top:1px solid #bbb;padding:1.4rem 0}}math{{font-size:1.35rem;margin:1.1rem 0;max-width:100%;overflow:auto}}
-blockquote{{margin:.25rem 0 .8rem;padding:.45rem .9rem;border-left:2px solid #777;background:#f5f5f5}}
-.source,footer{{font-size:.9rem}}details{{margin:.55rem 0}}summary{{cursor:pointer}}pre{{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem}}
-a{{color:#222;text-underline-offset:.18em}}a:focus-visible,summary:focus-visible{{outline:2px solid #333}}nav{{margin:1rem 0}}
-</style></head><body>
-<h1>MathCAT as a structural baseline</h1>
-<p>Recorded local engine outputs and authored task-conditioned candidates. The comparisons retain the engine's pronunciation spellings and punctuation. Hints and solution assessments can be opened independently.</p>
-<p><a href="{DEMO}">Official interactive MathCAT demo</a> · <a href="{PAPER}">Maffia, Manolino and Miragliotta (2025), Figures 1–2</a> · <a href="README.md">Experiment record</a></p>
-<nav aria-label="Examples">{links}</nav>
+<link rel="stylesheet" href="../../../../docs/templates/academic-article.css">
+</head><body>
+<header>
+<h1>Structural speech and algebraic structure sense</h1>
+<p>MathCAT as a baseline for contextual mathematical transcription</p>
+<p>Dani Bengl (research direction)<br>Codex (OpenAI) (AI author)<br>M02-E08 · 30 December 2026</p>
+<p class="screen-only"><a href="comparison.pdf">Academic PDF</a> · <a href="README.md">Experiment record</a></p>
+</header>
+<main>
+<div class="abstract"><h2>Abstract</h2>
+<p>Sixteen local MathCAT 0.7.2 calls compare SimpleSpeak and ClearSpeak across eight MathML inputs. The comparisons retain engine pronunciation spellings and punctuation. Reader-aware readings are authored candidates. Hints and solution assessments can be opened independently.</p></div>
+<nav aria-label="Contents"><ol>
+<li><a href="#quadratic">Nested mathematical structure</a></li>
+<li><a href="#figure-a">Algebraic structure sense</a></li>
+<li><a href="#bars-unresolved">Context-dependent notation</a></li>
+</ol></nav>
 {''.join(sections)}
-<footer>🤖 AI author: Codex (OpenAI). MathCAT by Neil Soiffer and contributors. Figure equations from Maffia, Manolino and Miragliotta (2025). Recorded data; live engine available through the local CLI.</footer>
+<h2>References</h2>
+<p>Maffia, A., Manolino, C., and Miragliotta, E. (2025). There is more to algebra than meets the eye: the case of blindness. <i>Educational Studies in Mathematics</i>, 119(1), 63–77. <a href="{PAPER}">DOI: 10.1007/s10649-025-10394-0</a>.</p>
+<p>Soiffer, N., and MathCAT contributors. MathCAT 0.7.2. <a href="{DEMO}">Official interactive demo</a>. <a href="https://daisy.github.io/MathCAT/users.html">User guide</a>.</p>
+</main>
+<footer><a href="results.json">Exact MathML and recorded transcripts</a> · <a href="comparison.typ">Typst source</a></footer>
 </body></html>
 """
 
@@ -163,11 +186,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--binary", type=Path)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--render-only", action="store_true", help="Regenerate HTML from recorded results without rerunning MathCAT")
     args = parser.parse_args()
-    if args.check:
+    if args.check or args.render_only:
         report = json.loads((HERE / "results.json").read_text())
         validate(report)
-        assert (HERE / "index.html").read_text() == render(report)
+        if args.render_only:
+            (HERE / "index.html").write_text(render(report))
+        else:
+            assert (HERE / "index.html").read_text() == render(report)
         print("Validated M02-E08 results, fixture identities and HTML.")
         return
     engine = MathCAT(args.binary)

@@ -1,16 +1,7 @@
-// AI author: Codex (OpenAI). Academic rendering template for the interim research record.
-#set document(title: "M02 — Interim results and research question chain", author: "Codex (OpenAI)")
-#set page(paper: "a4", margin: (x: 40mm, top: 30mm, bottom: 35mm), numbering: "1",
-  footer: context align(center, text(size: 9pt, counter(page).display("1"))))
-#set text(font: "New Computer Modern", size: 11pt, lang: "en", fill: black, fallback: false)
-#set par(justify: true, leading: 0.65em, spacing: 0.5em)
-#set heading(numbering: none)
-#show heading: set par(justify: false)
-#show heading.where(level: 1): it => align(center, text(size: 14pt, weight: "bold", it.body))
-#show heading.where(level: 2): set text(size: 14pt, weight: "bold")
-#show math.equation: set text(font: "New Computer Modern Math")
-#show link: underline
-#show raw: set text(font: "DejaVu Sans Mono", size: 9pt)
+// AI author: Codex (OpenAI). Shared academic rendering template for the interim review.
+#import "/docs/templates/academic-article.typ": academic-article, article-title
+#show: academic-article.with(title: "M02 — Interim results and research question chain", numbering: none)
+#show heading.where(level: 1): it => article-title(it.body)
 
 = M02 --- Interim results and research question chain
 <m02-interim-results-and-research-question-chain>
@@ -133,6 +124,14 @@ Other directly relevant work includes #link("https://doi.org/10.5715/jnlp.31.114
 #strong[Expected allocation.] With validated MathML, a deterministic MathCAT stage provides a structural reading. Earlier evidence may justify explicit semantic intent. Reader-conditioned realization adapts language, specificity and insertion into prose. Derived hints or explanations are optional according to the reader's declared goal, and require claim checks.
 
 #strong[Next test.] Compare structural reconstruction, a plain-text realization and separately requested hints on matched algebraic tasks. Retain the original input, raw engine speech and final transcript. #link("experiments/M02-E08-mathcat-structure/index.html")[Formula comparison] · #link("../../core/mathcat.py")[Local adapter]. The engine stage is executed; automated document conversion, live semantic-model calls and learner outcomes remain untested.
+
+== 11. How can an isolated equation request be structured and measured?
+<how-can-an-isolated-equation-request-be-structured-and-measured>
+#strong[Intermediate result.] #link("experiments/M02-E09-isolated-block/pipeline.pdf")[M02-E09] shows five consecutive stages: source, highlight, isolated extraction, LLM output and optional diff. The synthetic linear algebra source explicitly defines a field, a two-by-two invertible matrix and two column vectors. The target is the inverse-matrix solution formula. The tool recovers earlier source regions and the adjacent editorial text. The low-effort OpenAI Codex grounding call extracts seven typed assumptions, four previous statements and two writer-intention hypotheses. Exact quote validation succeeds. A deterministic tool creates a single equation request in XML and JSON.
+
+The three realization calls (GPT-6.2-Sol) produced schema-conforming candidate bodies. Measured end-to-end wall times in seconds: grounding 23.695, XML/low 7.292, JSON/low 7.762, XML/high 12.987. These are single observations with differing runtime cache hits and concurrent realization calls. The #link("experiments/M02-E09-isolated-block/results.json")[exact prompts, schema and output record] retains measured tokens and latency per call. The author selected JSON/low for its explicit product order and vector terminology. Independent semantic review and repeated controlled timing remain to be tested.
+
+#strong[Next test.] Compare compact typed structures with an unstructured prefix on matched targets. Validate types, premise scope, claim grounding, output fidelity and editorial fit; repeat latency measurements with controlled caching and model effort.
 
 == Intermediate conclusion and next decision
 <intermediate-conclusion-and-next-decision>

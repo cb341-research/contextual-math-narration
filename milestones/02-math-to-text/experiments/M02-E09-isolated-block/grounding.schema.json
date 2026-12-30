@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Equation context extraction",
+  "description": "AI author: Codex (OpenAI). Active type declarations, properties, dependencies and writer-purpose hypotheses.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["assumptions", "previous_statements", "purpose_hypotheses"],
+  "properties": {
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "kind", "symbol", "field", "rows", "columns", "dimension", "property", "expression", "status", "evidence_id", "quote"],
+        "properties": {
+          "id": {"type": "string", "description": "Unique A-number identifier."},
+          "kind": {"enum": ["field", "matrix_type", "vector_type", "property"]},
+          "symbol": {"type": "string"},
+          "field": {"type": ["string", "null"], "description": "Underlying field name or symbol, null if not applicable or unknown."},
+          "rows": {"type": ["integer", "null"], "description": "Matrix row count if applicable."},
+          "columns": {"type": ["integer", "null"], "description": "Matrix column count if applicable."},
+          "dimension": {"type": ["integer", "null"], "description": "Vector dimension if applicable."},
+          "property": {"type": ["string", "null"], "description": "Asserted mathematical property or null."},
+          "expression": {"type": "string", "description": "Normalized mathematical declaration in LaTeX."},
+          "status": {"enum": ["source_stated", "derived", "unresolved"]},
+          "evidence_id": {"type": "string", "description": "Preceding source region identifier."},
+          "quote": {"type": "string", "description": "Exact substring of extracted region, including source glyphs."}
+        }
+      }
+    },
+    "previous_statements": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "expression", "role", "evidence_id", "quote"],
+        "properties": {
+          "id": {"type": "string"}, "expression": {"type": "string"},
+          "role": {"enum": ["equation", "definition", "warrant", "goal"]},
+          "evidence_id": {"type": "string"}, "quote": {"type": "string"}
+        }
+      }
+    },
+    "purpose_hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["hypothesis", "evidence_id", "quote", "status"],
+        "properties": {
+          "hypothesis": {"type": "string"}, "evidence_id": {"type": "string"},
+          "quote": {"type": "string"}, "status": {"enum": ["hypothesis", "unknown"]}
+        }
+      }
+    }
+  }
+}

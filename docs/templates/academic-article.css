@@ -1,0 +1,80 @@
+/* AI author: Codex (OpenAI). Academic screen and print layout. */
+:root {
+  color-scheme: light;
+  font-family: "New Computer Modern", "STIX Two Text", "Times New Roman", serif;
+  font-size: 11pt;
+  line-height: 1.34;
+  color: black;
+  background: white;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body {
+  max-width: 130mm;
+  margin: 30mm auto 35mm;
+  padding: 0;
+  overflow-wrap: break-word;
+}
+header { text-align: center; margin-bottom: 1.4em; }
+h1 { font-size: 14pt; font-weight: bold; line-height: 1.25; margin: 0 0 .7em; }
+h2, h3 { font-size: 11pt; line-height: 1.34; font-weight: bold; margin: 1.35em 0 .6em; }
+p { margin: 0 0 .8em; }
+main p { text-align: justify; }
+.abstract { margin: 0 5mm 1.3em; }
+.caption, figcaption, small, .source, footer { font-size: 9pt; }
+nav { line-height: 1.5; margin: 1em 0 1.4em; }
+nav ol { margin: .4em 0 0; padding-left: 1.4em; }
+nav li { margin: .2em 0; }
+section { margin: 0 0 1.5em; }
+figure { margin: .6em 0 .8em; }
+figcaption { text-align: center; margin-top: .5em; }
+.abstract h2 { text-align: center; }
+math {
+  font-family: "New Computer Modern Math", "STIX Two Math", math;
+  font-size: 14pt;
+}
+.formula { display: block; overflow-x: auto; padding: .45em 0; text-align: center; }
+.formula math { margin: 0 auto; }
+.readings { border-top: .5pt solid black; border-bottom: .5pt solid black; margin: .65em 0 .8em; }
+.reading-row {
+  display: grid;
+  grid-template-columns: 32mm minmax(0, 1fr);
+  gap: 4mm;
+  margin: .5em 0;
+  align-items: start;
+  break-inside: avoid;
+}
+.reading-row dt { font-weight: bold; margin: .25em 0 0; }
+.reading-row dd { margin: 0; min-width: 0; }
+.reading-row blockquote {
+  white-space: pre-wrap;
+  margin: 0;
+  background: #f5f5f5;
+  border-left: .5pt solid black;
+  padding: .35em .5em;
+}
+details { margin: .5em 0; }
+summary { cursor: pointer; font-weight: bold; }
+details p { margin-top: .35em; }
+pre {
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 9pt;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+a { color: black; text-decoration: underline; text-underline-offset: .12em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid black; outline-offset: 2px; }
+footer { margin: 1.5em 0 0; }
+@media screen and (max-width: 150mm) {
+  body { margin: 8mm 6mm 12mm; max-width: none; }
+  .reading-row { grid-template-columns: 1fr; gap: .25em; }
+  main p { text-align: start; }
+}
+@page { size: A4; margin: 30mm 40mm 35mm; }
+@media print {
+  body { margin: 0; max-width: none; }
+  nav, .screen-only { display: none; }
+  h2, h3, figure { break-after: avoid; }
+  .reading-row { break-inside: avoid; }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reader-aware formula replacement",
+  "description": "AI author: Codex (OpenAI). A candidate body and source-grounded claim references.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "transcript", "used_claim_ids", "reason"],
+  "properties": {
+    "status": {"enum": ["candidate", "withhold"]},
+    "transcript": {"type": ["string", "null"], "description": "Plain natural-language replacement body; null if withheld. No equation reference cue."},
+    "used_claim_ids": {"type": "array", "items": {"type": "string"}},
+    "reason": {"type": "string", "description": "Brief public justification of supported content or reason for withholding."}
+  }
+}

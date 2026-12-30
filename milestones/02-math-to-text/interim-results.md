@@ -121,6 +121,14 @@ Other directly relevant work includes [SciCap+ (Yang et al., 2024)](https://doi.
 
 **Next test.** Compare structural reconstruction, a plain-text realization and separately requested hints on matched algebraic tasks. Retain the original input, raw engine speech and final transcript. [Formula comparison](experiments/M02-E08-mathcat-structure/index.html) · [Local adapter](../../core/mathcat.py). The engine stage is executed; automated document conversion, live semantic-model calls and learner outcomes remain untested.
 
+## 11. How can an isolated equation request be structured and measured?
+
+**Intermediate result.** [M02-E09](experiments/M02-E09-isolated-block/pipeline.pdf) shows five consecutive stages: source, highlight, isolated extraction, LLM output and optional diff. The synthetic linear algebra source explicitly defines a field, a two-by-two invertible matrix and two column vectors. The target is the inverse-matrix solution formula. The tool recovers earlier source regions and the adjacent editorial text. The low-effort OpenAI Codex grounding call extracts seven typed assumptions, four previous statements and two writer-intention hypotheses. Exact quote validation succeeds. A deterministic tool creates a single equation request in XML and JSON.
+
+The three realization calls (GPT-6.2-Sol) produced schema-conforming candidate bodies. Measured end-to-end wall times in seconds: grounding 23.695, XML/low 7.292, JSON/low 7.762, XML/high 12.987. These are single observations with differing runtime cache hits and concurrent realization calls. The [exact prompts, schema and output record](experiments/M02-E09-isolated-block/results.json) retains measured tokens and latency per call. The author selected JSON/low for its explicit product order and vector terminology. Independent semantic review and repeated controlled timing remain to be tested.
+
+**Next test.** Compare compact typed structures with an unstructured prefix on matched targets. Validate types, premise scope, claim grounding, output fidelity and editorial fit; repeat latency measurements with controlled caching and model effort.
+
 ## Intermediate conclusion and next decision
 
 The project's present hypothesis is a reader-conditioned document-object-to-text transformation. The source object is located and structured, the mathematical meaning is grounded in prior evidence, the realization adapts to the reader and nearby prose, and deterministic tools assemble and verify the outputs. A separate model verifier handles semantic fidelity with automatic pass, repair or withholding. The formula prototype demonstrates the inspectable artifacts needed for this process.

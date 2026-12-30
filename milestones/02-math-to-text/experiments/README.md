@@ -74,7 +74,13 @@ Extend the contextual formula packet to visual objects and table regions. Match 
 
 **Status: 16 local engine calls completed.** Eight prepared MathML fixtures compare SimpleSpeak and ClearSpeak, including the quadratic formula from the MathCAT demo and the four equations in [Maffia et al. (2025), Figure 1](https://doi.org/10.1007/s10649-025-10394-0). Matched intent probes contrast default speech with explicit source-grounded meanings. Authored text readings and optional algebra hints illustrate task-conditioned alternatives. The [local adapter](../../../core/mathcat.py) provides a reusable deterministic MathML-to-speech-text stage.
 
-[Experiment record](M02-E08-mathcat-structure/README.md) · [Formula comparison](M02-E08-mathcat-structure/index.html) · [Exact MathML and engine outputs](M02-E08-mathcat-structure/results.json)
+[Experiment record](M02-E08-mathcat-structure/README.md) · [Academic PDF](M02-E08-mathcat-structure/comparison.pdf) · [Formula comparison](M02-E08-mathcat-structure/index.html) · [Exact MathML and engine outputs](M02-E08-mathcat-structure/results.json)
+
+## M02-E09 — Isolated structured equation request
+
+**Status: executed a synthetic one-target pilot with authenticated OpenAI Codex.** An original invertible linear system declares its field, matrix shape, vector types and hypotheses. The tool selects equation (2), extracts earlier regions and surrounding prose, and persists a PDF annotation. A schema-constrained model extracts seven assumptions, four statements and two possible writer intentions. Three realization conditions test XML/low, JSON/low and XML/high using the same grounding. Call latency, token usage, exact prompts and outputs are retained.
+
+[Five-stage pipeline (PDF)](M02-E09-isolated-block/pipeline.pdf) · [Exact XML request](M02-E09-isolated-block/request.xml) · [Experiment record](M02-E09-isolated-block/README.md)
 
 ## Record the results
 

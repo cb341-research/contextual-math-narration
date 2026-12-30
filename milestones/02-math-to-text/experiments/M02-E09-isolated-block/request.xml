@@ -1,0 +1,91 @@
+<transcription-request null-fields="named fields have null values">
+  <equation id="F2">
+    <latex>x=A^{-1}b</latex>
+    <pdf_text>𝑥 = 𝐴 −1 𝑏</pdf_text>
+    <locator page="1" page_height_pt="841.8898">
+      <bbox_pt>
+        <item>268.9556</item>
+        <item>257.5078</item>
+        <item>326.12398</item>
+        <item>273.20455</item>
+      </bbox_pt>
+    </locator>
+  </equation>
+  <context>
+    <assumptions>
+      <assumption id="A1" kind="field" symbol="K" field="\mathbb{R}" status="source_stated" evidence_id="P1" null-fields="rows columns dimension property">
+        <expression>K=\mathbb{R}</expression>
+        <quote>Let 𝐾 = ℝ be the field of real numbers.</quote>
+      </assumption>
+      <assumption id="A2" kind="matrix_type" symbol="A" field="K" rows="2" columns="2" status="source_stated" evidence_id="P1" null-fields="dimension property">
+        <expression>A\in M_{2\times 2}(K)</expression>
+        <quote>𝐴 ∈ 𝑀 2×2 (𝐾)</quote>
+      </assumption>
+      <assumption id="A3" kind="property" symbol="A" property="invertible" status="source_stated" evidence_id="P1" null-fields="field rows columns dimension">
+        <expression>A\text{ is invertible}</expression>
+        <quote>𝐴 ∈ 𝑀 2×2 (𝐾) be an invertible matrix</quote>
+      </assumption>
+      <assumption id="A4" kind="vector_type" symbol="b" field="K" dimension="2" property="column vector" status="source_stated" evidence_id="P1" null-fields="rows columns">
+        <expression>b\in K^2</expression>
+        <quote>𝑏, 𝑥 ∈ 𝐾 2 be column vectors</quote>
+      </assumption>
+      <assumption id="A5" kind="vector_type" symbol="x" field="K" dimension="2" property="column vector" status="source_stated" evidence_id="P1" null-fields="rows columns">
+        <expression>x\in K^2</expression>
+        <quote>𝑏, 𝑥 ∈ 𝐾 2 be column vectors</quote>
+      </assumption>
+      <assumption id="A6" kind="property" symbol="A^{-1}" property="exists" status="source_stated" evidence_id="P2" null-fields="field rows columns dimension">
+        <expression>\exists A^{-1}</expression>
+        <quote>The inverse matrix 𝐴 −1 exists because 𝐴 is invertible.</quote>
+      </assumption>
+      <assumption id="A7" kind="matrix_type" symbol="A^{-1}" field="K" rows="2" columns="2" status="derived" evidence_id="P2" null-fields="dimension property">
+        <expression>A^{-1}\in M_{2\times 2}(K)</expression>
+        <quote>The inverse matrix 𝐴 −1 exists because 𝐴 is invertible.</quote>
+      </assumption>
+    </assumptions>
+    <previous_statements>
+      <statement id="S1" role="goal" evidence_id="P1">
+        <expression>\text{Find the unique }x\in K^2\text{ satisfying }Ax=b</expression>
+        <quote>We seek the unique vector 𝑥 satisfying the following equation.</quote>
+      </statement>
+      <statement id="S2" role="equation" evidence_id="F1">
+        <expression>Ax=b</expression>
+        <quote>𝐴𝑥 = 𝑏</quote>
+      </statement>
+      <statement id="S3" role="warrant" evidence_id="P2">
+        <expression>A\text{ is invertible}\implies A^{-1}\text{ exists}</expression>
+        <quote>The inverse matrix 𝐴 −1 exists because 𝐴 is invertible.</quote>
+      </statement>
+      <statement id="S4" role="warrant" evidence_id="P2">
+        <expression>A^{-1}(Ax)=A^{-1}b\implies (A^{-1}A)x=A^{-1}b\implies I_2x=A^{-1}b\implies x=A^{-1}b</expression>
+        <quote>Multiplying the equation by this inverse from the left yields the solution.</quote>
+      </statement>
+    </previous_statements>
+    <purpose_hypotheses>
+      <hypothesis evidence_id="P1" status="hypothesis">
+        <hypothesis>The writer intends to obtain an explicit expression for the unique solution of the linear system Ax=b over the real numbers.</hypothesis>
+        <quote>We seek the unique vector 𝑥 satisfying the following equation.</quote>
+      </hypothesis>
+      <hypothesis evidence_id="P2" status="hypothesis">
+        <hypothesis>The writer intends to justify the solution formula by left multiplication with the inverse matrix and application of the matrix inverse identity.</hypothesis>
+        <quote>Multiplying the equation by this inverse from the left yields the solution.</quote>
+      </hypothesis>
+    </purpose_hypotheses>
+    <preceding_source>
+      <region id="P1" kind="prose">
+        <text>Let 𝐾 = ℝ be the field of real numbers. Let 𝐴 ∈ 𝑀 2×2 (𝐾) be an invertible matrix, and let 𝑏, 𝑥 ∈ 𝐾 2 be column vectors. We seek the unique vector 𝑥 satisfying the following equation.</text>
+      </region>
+      <region id="F1" kind="formula">
+        <text>𝐴𝑥 = 𝑏</text>
+        <latex>Ax=b</latex>
+      </region>
+      <region id="P2" kind="prose">
+        <text>The inverse matrix 𝐴 −1 exists because 𝐴 is invertible. Multiplying the equation by this inverse from the left yields the solution.</text>
+      </region>
+    </preceding_source>
+    <surrounding_text scope="cohesion_only">
+      <before>The inverse matrix 𝐴 −1 exists because 𝐴 is invertible. Multiplying the equation by this inverse from the left yields the solution.</before>
+      <after>We can now use the solution to calculate the two unknown coordinates.</after>
+    </surrounding_text>
+  </context>
+  <reader_preferences delivery_mode="audio-only" visual_access="none" math_familiarity="first linear algebra course" goal="understand the solution expression while following source prose" detail="concise" symbol_policy="spoken words" boundary_cue="start" />
+</transcription-request>

@@ -18,6 +18,7 @@ The question sequence developed in conversation is:
 8. How should mathematical fidelity, editorial fit and learning benefit be assessed?
 9. Can the same interface generalize to figures, graphs and tables?
 10. Which parts of structural transcription can an established speech engine provide, and where does mathematical structure sense require contextual interpretation or task-specific guidance?
+11. How can a single isolated equation request encode types, assumptions, previous statements, purpose hypotheses, neighboring text and reader parameters, and how does model latency change across formats and reasoning settings?
 
 The user's starting motivation, recorded on 27 December, was that formulas function as miniature presentations in prose, and that their non-linear content must be converted to text before an ordinary read-aloud system can speak it. The user subsequently proposed the chain of questions above and requested that the intermediate results and prompting process be retained.
 
@@ -31,9 +32,12 @@ The user's starting motivation, recorded on 27 December, was that formulas funct
 | M02 contextual packets | [M02-E06](../experiments/M02-E06-reader-aware-pipeline/README.md): two PDF-located formulas, three profiles, six authored readings, deterministic source-reference cues, validated typed assumption claims and exact quotes, and clean output. |
 | M02 model pipeline | [Semantic contract](../experiments/M02-E06-reader-aware-pipeline/semantic-contract.md): model grounding, realization and automated verification prompts, local implementation, schema and preflight checks. No model was installed for live calls at the time of the preflight. |
 | M02 proposed object extension | [M02-E07](../experiments/M02-E07-visual-object-transcription/README.md): proposed matched visual-object comparisons. No provider or learner results yet. |
+| M02 isolated request | [M02-E09](../experiments/M02-E09-isolated-block/README.md): typed context and source anchors, XML/JSON conditions, measured Codex calls. |
 | M02 local structural baseline | [M02-E08](../experiments/M02-E08-mathcat-structure/README.md): 16 MathCAT 0.7.2 outputs, exact MathML fixtures, raw structural readings, authored reconstruction and optional hints. |
 
 ## Prompt provenance
+
+- [Isolated equation model experiment](../experiments/M02-E09-isolated-block/README.md) — source sketch direction, exact executable prompts, schemas and actual latency results.
 
 - [MathCAT integration and limitations](../experiments/M02-E08-mathcat-structure/README.md#1-research-question) — exact user research prompt, Figure 1 source and executable comparison.
 - [Visual-object literature research prompt](visual-literature-prompt.md) — exact prompt dispatched to the research subagent on 30 December 2026.
