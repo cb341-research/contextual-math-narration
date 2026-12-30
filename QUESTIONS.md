@@ -93,6 +93,18 @@ First check technical discoverability, keyboard navigation, source linkage and a
 
 A successful annotation-only condition would establish an independently useful reader feature for its tested task and users. A benefit from continuous narration would justify additional delivery engineering. Both outcomes support the primary research into faithful mathematical document-to-text.
 
+## 30 December 2026 — Where task-specific machine learning may help
+
+**Working decision (Q04–Q06).** Start with an LLM-first implementation of contextual mathematical annotation, retaining a whole-document prompt as the primary baseline. Investigate smaller trained models as independently measurable components where there is a clear bottleneck. Current results justify exploring that route but do not establish its end-to-end advantage.
+
+- [M02-E12](milestones/02-math-to-text/experiments/M02-E12-prompt-batching/README.md) found no demonstrated fidelity improvement over the whole-document LLM on its short fixture. The next comparison must use longer, unfamiliar material with local scopes and ambiguity.
+- [M02-E13](milestones/02-math-to-text/experiments/M02-E13-assumption-classifier/README.md) found that the initial trained statement-role classifier underperformed transparent rules on the synthetic split. More examples and stronger baselines are needed before adopting a learned extractor.
+- [M02-E15](milestones/02-math-to-text/experiments/M02-E15-real-context-data/README.md) provides positive evidence for a lightweight variable-to-type candidate scorer on real labelled mathematical sentences. It starts with supplied candidate spans, so PDF acquisition and active mathematical scope still need their own evaluation.
+
+The most promising small-model objectives are statement candidate nomination, symbol-to-definition linking, evidence ranking and ambiguity detection. Use deterministic extraction for source locators and explicit structure where available. The LLM can reason over the selected evidence, resolve difficult mathematical meanings and generate context-sensitive annotations for different reader tasks. Training a dedicated annotation generator would require a reliable, sufficiently varied reference dataset and a measured failure of the existing LLM baseline.
+
+For the longer-document comparison, add a condition with oracle evidence to distinguish failures of retrieval from failures of realization. Compare whole-document LLM, full-prefix isolated LLM, rule-based retrieval and trained retrieval with the same realization model. Keep an independent held-out split. Measure evidence recall, incorrect scope or binding, missing claims, appropriate abstention, end-to-end latency and cost. The trained component is useful only if it improves this task or substantially reduces cost at comparable fidelity. A lightweight candidate ranker is the first training target; LLM-produced evidence labels can support data collection, with independent review of the evaluation set and licensing checks before reuse.
+
 ## Current priorities
 
 Continue with the difficult held-out whole-document comparison (Q03–Q06). In parallel, treat contextual notes as a concrete intermediate application of the output and design the matched comparison of annotation and inline realization (Q07–Q08). Keep speech synthesis and reader integration downstream of the content-generation research.
