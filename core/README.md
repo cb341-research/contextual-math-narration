@@ -19,6 +19,10 @@ print(engine.speak("<math><mfrac><mn>1</mn><mi>x</mi></mfrac></math>"))
 
 Set `MATHCAT_BINARY` to an existing compatible binary when the Cargo build lives elsewhere. The command-line entry point `python3 -m core.mathcat` reads MathML from standard input or an optional file. The adapter supports both SimpleSpeak and ClearSpeak, validates XML, and raises on failed engine calls. Structural speech is available as a baseline for the contextual transformation. The acquisition of MathML from arbitrary PDFs and automatic semantic grounding remain separate work.
 
+## Model calls
+
+[codex_exec.py](codex_exec.py) runs one isolated Codex CLI call and returns a [run record](run-record.schema.json) with prompt, raw response, usage, latency and status. E09, E10 and E11 use it. Records made before it was introduced lack `raw_text` in E09 and E10.
+
 ## Try the literal reader
 
 From the repository root, the same source always gives the same reading in a given language:

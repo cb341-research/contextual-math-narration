@@ -28,10 +28,10 @@ The success conditions are two located regions, exact source provenance, context
 | --- | --- |
 | [Pipeline flowchart](pipeline.pdf) | Actual PDF screenshots for selection, context packet, inline and clean reading outputs |
 | [Original source PDF](source.pdf) | One-page beginner lesson |
-| [Selected source PDF](selected.pdf) | Two native PDFKit rectangle annotations on the original formulas |
-| [Formula-to-transcript diff](diff.pdf) | Red minus shows each original formula and green plus shows its exact selected replacement within the unchanged prose |
-| [Inline review PDF](inline.pdf) | Two formula packets with assumptions, other context, writer intention, reader preferences, boxed formula and the three alternative scripts |
-| [Clean reading PDF](clean.pdf) and [plain text](clean.txt) | One continuous audio-only beginner reading. The PDF boxes the formula replacements in the prose, and the plain-text export contains the same words without visual styling or review metadata. |
+| Selected source PDF (`selected.pdf`, built locally) | Two native PDFKit rectangle annotations on the original formulas |
+| Formula-to-transcript diff (`diff.pdf`, built locally) | Red minus shows each original formula and green plus shows its exact selected replacement within the unchanged prose |
+| Inline review PDF (`inline.pdf`, built locally) | Two formula packets with assumptions, other context, writer intention, reader preferences, boxed formula and the three alternative scripts |
+| Clean reading PDF (`clean.pdf`, built locally) and [plain text](clean.txt) | One continuous audio-only beginner reading. The PDF boxes the formula replacements in the prose, and the plain-text export contains the same words without visual styling or review metadata. |
 | [Semantic pipeline contract](semantic-contract.md) | Explicit delivery parameters, typed assumptions with exact quotations, model prompts and automated release policy |
 | [Data](packets.json) and [Draft 2020-12 JSON Schema](packets.schema.json) | Source hash, PDF-point rectangles, actual preceding evidence, authored context claims with provenance, profiles and exact transcript text |
 

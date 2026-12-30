@@ -24,21 +24,6 @@ The question sequence developed in conversation is:
 
 The user's starting motivation, recorded on 27 December, was that formulas function as miniature presentations in prose, and that their non-linear content must be converted to text before an ordinary read-aloud system can speak it. The user subsequently proposed the chain of questions above and requested that the intermediate results and prompting process be retained.
 
-## What we have so far
-
-| Development | Evidence and status |
-| --- | --- |
-| M01 | [Feasibility review](../../01-narration-feasibility/README.md): documented extraction, narration and benchmark evidence. |
-| M02 representation scope | [Catalogue](../examples/catalogue.md): 43 example families and 152 bilingual candidate readings. [Earlier article](../examples/breadth.pdf): nine worked cases, 56 proposed readings and prompts. Authored development examples. |
-| M02 context | [M02-E05](../experiments/M02-E05-linear-algebra/README.md): actual 13 authored context responses, two full scripts and exact arithmetic checks. |
-| M02 contextual packets | [M02-E06](../experiments/M02-E06-reader-aware-pipeline/README.md): two PDF-located formulas, three profiles, six authored readings, deterministic source-reference cues, validated typed assumption claims and exact quotes, and clean output. |
-| M02 model pipeline | [Semantic contract](../experiments/M02-E06-reader-aware-pipeline/semantic-contract.md): model grounding, realization and automated verification prompts, local implementation, schema and preflight checks. No model was installed for live calls at the time of the preflight. |
-| M02 proposed object extension | [M02-E07](../experiments/M02-E07-visual-object-transcription/README.md): proposed matched visual-object comparisons. No provider or learner results yet. |
-| M02 isolated request | [M02-E09](../experiments/M02-E09-isolated-block/README.md): typed context and source anchors, XML/JSON conditions, measured Codex calls. |
-| M02 object classification | [M02-E10](../experiments/M02-E10-object-classification/README.md): 19 synthetic targets, actual mono and hybrid model calls, context-rule baseline and conditional replay. |
-| M02 whole-document baseline | [M02-E11](../experiments/M02-E11-whole-document-baseline/README.md): two actual one-call whole-document transcriptions, exact original inputs, shared prompt, raw text and latency. |
-| M02 local structural baseline | [M02-E08](../experiments/M02-E08-mathcat-structure/README.md): 16 MathCAT 0.7.2 outputs, exact MathML fixtures, raw structural readings, authored reconstruction and optional hints. |
-
 ## Prompt provenance
 
 - [Whole-document baseline](../experiments/M02-E11-whole-document-baseline/results.json) — exact shared instruction, complete page hashes, raw transcripts and measurements.

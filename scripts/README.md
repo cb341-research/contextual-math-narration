@@ -14,9 +14,8 @@ These Python scripts turn the recorded experiments into the static demo, figures
 | `make report` | Summary generation and Typst compilation | Three compiled [reports](../reports/README.md). |
 | `make milestone` | [milestone-review.py](milestone-review.py), Typst | Revision-pinned [milestone review](../reports/milestone-1/README.md) in JSON, plain text, report PDF and guided presentation PDF. |
 | `make milestone-video` | [milestone-video.py](milestone-video.py), Typst, Poppler, macOS say, ffmpeg | Narrated MP4 with captions and recorded EN/DE reference audio. |
-| `make m02-examples` | [m02-examples.py](m02-examples.py), Typst | [M02 task-oriented research article](../milestones/02-math-to-text/examples/README.md) and generated mathematical figures. |
-| `make m02-catalogue` | [m02-examples.py](m02-examples.py), Typst | Optional detailed [development catalogue](../milestones/02-math-to-text/examples/catalogue.md). |
-| `make check` | [check.py](check.py), JSON Schema validator, `node --check demos/demo.js` | Schema validation, case and result consistency, bibliography/manifest key consistency and JavaScript syntax validation. |
+| `make m02-examples` | [figures.py](../milestones/02-math-to-text/examples/figures.py), Typst | [M02 task-oriented research article](../milestones/02-math-to-text/examples/README.md) and generated mathematical figures. |
+| `make check` | The `check.py` or `run.py --check` beside each section, listed in the [Makefile](../Makefile) | Schemas, recorded evidence, bibliography consistency, PDF layout and JavaScript syntax. Requires Poppler. |
 | `make run` | Demo generation and Python HTTP server | Local browser access at `127.0.0.1:8765`. |
 
 Most scripts use the Python 3.9+ standard library. Schema validation in `make check` requires the pinned dependencies in [requirements-check.txt](../requirements-check.txt). Install them in the active project Python environment with `python3 -m pip install -r requirements-check.txt`. Some operations invoke Node, Typst, macOS `say` or optional `ffprobe`. The [Makefile](../Makefile) is the executable command reference. Data regeneration updates checked-in artifacts, so inspect the resulting Git diff when rerunning experiments.

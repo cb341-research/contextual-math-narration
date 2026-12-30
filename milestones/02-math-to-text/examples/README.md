@@ -24,7 +24,6 @@ The [earlier breadth-oriented paper](breadth.pdf) ([source and provenance](bread
 ```sh
 make m02-examples       # current linear algebra article
 make m02-breadth        # archived breadth-oriented article
-make m02-catalogue      # optional diagnostic catalogue
 make check              # numerical checks, schema and citation consistency
 ```
 

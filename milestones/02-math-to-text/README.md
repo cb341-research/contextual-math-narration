@@ -1,6 +1,6 @@
 # M02 — Mathematical document-to-text
 
-**Status: active research formulation and exploratory comparison.** [Interim results and linear question chain](interim-results.md) · [Academic PDF](interim-results.pdf) · [Research metadata and prompts](meta/README.md). M02-E05 contains authored contextual comparisons, and M02-E06 implements a bounded local PDF pipeline. M02-E08 executes a local MathCAT structural speech baseline. M02-E09 executes a structured OpenAI model pilot on one synthetic linear-algebra target. M02-E10 compares structural, context-rule, mono-model and hybrid object classification. M02-E11 executes a whole-document monolithic transcription baseline on both original synthetic source PDFs. Independent validation and learner studies are proposed.
+**Status: active.** [Decisions and open questions](interim-results.md) · [Experiment register](experiments/README.md) · [Protocol](protocol.md) · [Metadata and prompts](meta/README.md)
 
 ## Research question
 
@@ -42,9 +42,7 @@ The [earlier research article on transcription as a tool for reading mathematics
 
 A reference to the right side of a displayed formula can help a visually following reader. A nonvisual reading should communicate the relationship directly and may use spatial terms when the mathematical relationship itself requires them. Visual access, mathematical background, the learner's goal, and desired detail are separate reader-supplied variables. Unknown access defaults to a self-contained spoken reading. A beginner may need definitions and step-by-step reasoning, while a mathematically familiar reader may prefer concise structure or a proof warrant.
 
-[M02-E06](experiments/M02-E06-reader-aware-pipeline/README.md) implements a bounded prototype: PDF formula selection and prior-region extraction, a review packet containing assumptions, other context, writer-intention status, reader preferences, the reference formula, and alternative transcripts, followed by a clean text-only export. The pipeline diagram uses the actual PDF crops.
-
-[Pipeline flowchart and reasoning allocation](experiments/M02-E06-reader-aware-pipeline/pipeline.pdf) · [Formula-to-transcript diff](experiments/M02-E06-reader-aware-pipeline/diff.pdf) · [Inline review PDF](experiments/M02-E06-reader-aware-pipeline/inline.pdf) · [Clean transcript](experiments/M02-E06-reader-aware-pipeline/clean.pdf)
+[M02-E06](experiments/M02-E06-reader-aware-pipeline/README.md) prototypes this separation on one page ([pipeline figure](experiments/M02-E06-reader-aware-pipeline/pipeline.pdf)).
 
 ## What counts as mathematical document content?
 
@@ -74,31 +72,13 @@ flowchart LR
 
 M02 studies the transformation from the document's representation and earlier discourse to a faithful transcript. TTS is an existing infrastructure component. Reader-specific playback, caching, voice selection and speech generation belong to [M04](../04-reader-application/README.md).
 
-## Initial investigations
+## Experiments
 
-| Experiment | Research question |
-| --- | --- |
-| [M02-E01 · Structural linearization](experiments/README.md#m02-e01--structural-linearization) | Which information encoded in spatial or symbolic structure must surface in a linear transcript? |
-| [M02-E02 · Contextual grounding](experiments/README.md#m02-e02--contextual-grounding) | Can the transcript bind the correct meaning to an occurrence using earlier definitions, redefinitions and scope? |
-| [M02-E03 · Equivalent presentations](experiments/README.md#m02-e03--equivalent-presentations) | Can different representations of a mathematical claim or argument yield equally faithful transcripts? |
-| [M02-E04 · Task-conditioned usefulness](experiments/README.md#m02-e04--task-conditioned-usefulness) | Can a faithful transcript serve a specified mathematical reading objective, with an appropriate task assessment? |
-| [M02-E05 · Context in linear algebra](experiments/M02-E05-linear-algebra/README.md) | How do target-only, adjacent and full preceding context affect grounding, warrants and purpose within a sustained exposition? |
-| [M02-E06 · Reader-aware contextual transcription](experiments/M02-E06-reader-aware-pipeline/README.md) | Can a located formula, preceding evidence and declared reader profile support inspectable context packets and distinct review/reading outputs? |
-| [M02-E07 · Visual-object transcription](experiments/M02-E07-visual-object-transcription/README.md) | Can the same source-grounded, reader-aware interface extend to plots, figures, diagrams and tables? Proposed. |
-| [M02-E08 · MathCAT and algebraic structure sense](experiments/M02-E08-mathcat-structure/README.md) | How far can a native structural speech engine support reconstruction, and what requires context, task-specific cues or interpretation? Executed 16 engine calls. |
-| [M02-E09 · Isolated structured equation request](experiments/M02-E09-isolated-block/README.md) | Can schema-constrained extraction and realization process a self-contained equation block, and how do XML, JSON and reasoning effort affect latency? Executed synthetic pilot. |
-| [M02-E10 · Mathematical object classification](experiments/M02-E10-object-classification/README.md) | Which presentation, type, meaning, discourse-role and reference categories can be extracted with tools, and which benefit from contextual reasoning? Nineteen-case executed pilot. |
-| [M02-E11 · Whole-document baseline](experiments/M02-E11-whole-document-baseline/README.md) | How well does a single whole-document visual input and general narration prompt perform on the existing synthetic sources? Executed two complete document transcriptions. |
-
-M01's corpus and reproductions are the development evidence. The [M02 protocol](protocol.md) defines the proposed artifact contract, experimental controls and evaluation rubric. New observations and independently written fixtures will be documented per experiment.
+The [register](experiments/README.md) lists every experiment, its status and main observation. The [protocol](protocol.md) defines controls and the scoring rubric.
 
 The [transcript-result JSON Schema](transcript-result.schema.json) and [validated illustrative instance](transcript-result.example.json) formalize the typed transcript interface. The [atlas data schema](examples/examples.schema.json) supplies the shared representation types, including distinct formula, graph, plot and supplied-diagram shapes.
 
 Start with the [current linear algebra article](examples/examples.pdf) and [M02-E05 experiment record](experiments/M02-E05-linear-algebra/README.md). The controlled authored comparison varies context across a connected treatment of least squares, projection and change of basis. The [earlier article and interpretation catalogue](examples/README.md#prior-development-material) preserve prior development evidence.
-
-## Further steps
-
-[M02-E07](experiments/M02-E07-visual-object-transcription/README.md) proposes extending the located-object and context-packet interface to charts, diagrams and tables, with representation-specific evidence and claims. The [visual annotation literature review](../../literature/visual-annotation.md) records supporting benchmarks, reader studies and accessibility guidance. Work on automatic formula grounding and verification remains the immediate research priority.
 
 ## Exit criteria
 

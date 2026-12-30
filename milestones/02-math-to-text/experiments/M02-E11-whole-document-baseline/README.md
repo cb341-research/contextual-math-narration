@@ -2,7 +2,7 @@
 
 **Status: executed.** Two complete one-page synthetic source PDFs, one instruction and one actual GPT-6.2-Sol Codex call per document. There is no separate formula selection, classification, grounding, packet construction, realization or semantic verification stage in this baseline.
 
-[Academic baseline report](baseline.pdf) · [Average and difference, exact plain text](average.txt) · [Linear system, exact plain text](linear-system.txt) · [Exact prompts, outputs, page hashes and timings](results.json)
+[Average and difference, exact plain text](average.txt) · [Linear system, exact plain text](linear-system.txt) · [Exact prompts, outputs, page hashes and timings](results.json)
 
 Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
 
@@ -41,7 +41,7 @@ The observation is an exploratory author review; no independent fidelity evaluat
 
 ## Reproduction
 
-Rebuild the readable text exports and academic report from recorded results without remote calls:
+Rebuild the readable text exports from recorded results without remote calls:
 
 ```sh
 make m02-whole-document

@@ -2,7 +2,7 @@
 
 **Status:** executed a 19-case synthetic development pilot. Two actual Codex batch calls compare monolithic classification and tool-assisted classification. A third, conditional routing policy is evaluated by replaying the recorded results. The wider document-to-transcript pipeline and held-out evaluation remain open.
 
-[Academic report](classification.pdf) · [Exact fixtures, prompts, predictions and measurements](results.json) · [Reproduction code](run.py)
+[Exact fixtures, prompts, predictions and measurements](results.json) · [Reproduction code](run.py)
 
 Research direction: Dani Bengl. 🤖 AI author: Codex (OpenAI).
 
@@ -102,11 +102,11 @@ Test both end-to-end, with the same document targets and reader goals. Score cla
 ## 6. Reproduce
 
 ```sh
-make m02-classification
+python3 milestones/02-math-to-text/experiments/M02-E10-object-classification/run.py --check
 python3 milestones/02-math-to-text/experiments/M02-E10-object-classification/run.py \
   --live --model gpt-6.2-sol --output /tmp/m02-e10-replicate.json
 ```
 
-The first command validates stored evidence and rebuilds the academic report without model calls. The second requires an authenticated Codex CLI and makes two synthetic-model requests. Every input, output schema and latency record is retained in the new result file. The companion [schema](results.schema.json) validates the record. No data was transmitted from a private source document. The runner also supports an inexpensive local-only condition (omit `--live`).
+The first command validates stored evidence without model calls. The second requires an authenticated Codex CLI and makes two synthetic-model requests. Every input, output schema and latency record is retained in the new result file. The companion [schema](results.schema.json) validates the record. No data was transmitted from a private source document. The runner also supports an inexpensive local-only condition (omit `--live`).
 
 [Milestone overview](../../README.md) · [Experiment register](../README.md)

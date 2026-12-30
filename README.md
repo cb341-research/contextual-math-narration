@@ -13,7 +13,7 @@ Mathematical formulas can be understood as miniature presentations, communicatin
 | [M03 · Independent transcript validation](milestones/03-transcript-validation/README.md) | Proposed | Held-out bilingual evaluation and text-based reconstruction. |
 | [M04 · Reader application](milestones/04-reader-application/README.md) | Proposed | Integrating the transcript interface with a local Zotero reading application. |
 
-The [reader-aware formula pipeline](milestones/02-math-to-text/experiments/M02-E06-reader-aware-pipeline/pipeline.pdf) illustrates contextual packets, annotated source formulas and clean text-only narration. The [MathCAT structural comparison](milestones/02-math-to-text/experiments/M02-E08-mathcat-structure/index.html) uses the native MathCAT 0.7.2 engine on the quadratic formula and four source-paper equations, with separately authored reader-aware readings and hints. The [isolated equation pipeline (PDF)](milestones/02-math-to-text/experiments/M02-E09-isolated-block/pipeline.pdf) shows five stages and structured OpenAI model calls with measured latency. The [object classification and hybrid comparison (PDF)](milestones/02-math-to-text/experiments/M02-E10-object-classification/classification.pdf) compares structural and contextual categories across nineteen synthetic targets. The [whole-document baseline (PDF)](milestones/02-math-to-text/experiments/M02-E11-whole-document-baseline/baseline.pdf) records two single-model-call full-page transcriptions for direct comparison. The [milestone index](milestones/README.md) explains the research sequence and the evidence required to close each milestone. The M02 [protocol](milestones/02-math-to-text/protocol.md) and [experiment register](milestones/02-math-to-text/experiments/README.md) define the active research work. The [linear algebra context comparison](milestones/02-math-to-text/examples/examples.pdf) presents a sustained exposition with three preceding-context conditions and two complete narration scripts.
+Current work: [M02 decisions and open questions](milestones/02-math-to-text/interim-results.md) and [experiment register](milestones/02-math-to-text/experiments/README.md).
 
 ## Example of the research problem
 
@@ -78,7 +78,7 @@ The [reproduction index](reproductions/README.md) now records executable work or
 
 ## Reproduce the experiments
 
-To browse the checked-in HTML and PDF files, a web browser and PDF reader are sufficient. To regenerate the results, install Python 3.9+, Node.js with npm, Make and [Typst](https://typst.app/) 0.15.0. The experiment uses MathJax 3.2.2 and Speech Rule Engine 4.1.6, installed from a lockfile.
+To browse the checked-in HTML and PDF files, a web browser and PDF reader are sufficient. To regenerate the results, install Python 3.9+, Node.js with npm, Make, Poppler and [Typst](https://typst.app/) 0.15.0. The experiment uses MathJax 3.2.2 and Speech Rule Engine 4.1.6, installed from a lockfile.
 
 From the repository root:
 
@@ -87,7 +87,7 @@ make setup       # Install pinned Node dependencies
 python3 -m pip install -r requirements-check.txt  # Install schema validation dependencies in the active Python environment
 make benchmark   # Run deterministic baselines and include recorded model attempts
 make             # Regenerate the HTML demo data and all three PDF reports
-make check       # Validate data, bibliography keys and JavaScript syntax
+make check       # Run every section check (needs Poppler)
 ```
 
 For optional local playback and further experiments:
@@ -101,14 +101,6 @@ For optional local playback and further experiments:
 | [Qwen3 instructions](reproductions/ollama-qwen3/README.md) | Rerun the optional local-model pilot with an installed Ollama model. |
 
 `make benchmark` reuses recorded Ollama responses if their result file is present. Running the language model itself is a separate optional experiment. No cloud document processing is required.
-
-## Current research direction
-
-M01 demonstrates context responsiveness and specific limitations on development examples. In the milestone review, 88 of 132 contextual attempts used a fallback, and four of five targeted adversarial probes made unsupported interpretations. M02 studies mathematical document-to-text transformation itself through deliberately separated representation, grounding and transcript-generation comparisons. Independent validation follows in M03. The existing MIT-licensed [TTS for Math](reproductions/tts-for-math/README.md) plugin remains a candidate for the M04 reader application.
-
-The [research reframing record](metadata/research-reframing.md) documents the rationale and transition from the original brief. The previous reports preserve their historical recommendations and measured results.
-
-The Zotero Literature subcollection has 31 verified bibliographic records, 31 AI research notes, 14 locally stored PDFs and 40 actual PDF highlights. The [task-oriented M02 literature review](literature/pedagogy.md) adds 16 local references and the [visual annotation review](literature/visual-annotation.md) adds 17. The [algebraic structure-sense case study](https://doi.org/10.1007/s10649-025-10394-0) adds one reference for M02-E08. All 34 new references have local reading notes pending Zotero import. The [M02 interim question chain](milestones/02-math-to-text/interim-results.md) records the current decisions and next tests. See the [verified Zotero hierarchy and provenance](literature/zotero-status.md), [bibliography](references.bib) and [import manifest](literature/zotero-manifest.json).
 
 ## Authorship
 

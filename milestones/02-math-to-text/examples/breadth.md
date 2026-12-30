@@ -30,11 +30,10 @@ Dani Bengl supplied `/Users/cb341/Downloads/article.pdf` as a formatting referen
 
 ```sh
 make m02-breadth         # compile this archived article
-make m02-catalogue      # optional original case-by-case diagnostic catalogue
 make check              # schema checks, citation/manifest consistency and project checks
 ```
 
-The separate [catalogue Typst source](catalogue.typ) and [inline mathematical typesetting](inline-format.typ) retain the prior detailed case presentation. The article uses Typst 0.15.0, the project academic typography specification, and the shared [BibTeX bibliography](../../../references.bib). The bibliography is synchronized with the local citation-key manifest; the 16 new pedagogy references have local reading notes and are pending import into the Zotero application.
+The article uses Typst 0.15.0, the project academic typography specification, and the shared [BibTeX bibliography](../../../references.bib). The bibliography is synchronized with the local citation-key manifest; the 16 new pedagogy references have local reading notes and are pending import into the Zotero application.
 
 [Back to M02](../README.md) · [M02 protocol](../protocol.md) · [Milestone index](../../README.md)
 

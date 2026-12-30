@@ -2,7 +2,7 @@
 
 This M02 development atlas collects contrasting interpretations of the same mathematical notation or representation. It examines recoverable content, differences in mathematical meaning, and the author's potentially underspecified communicative purpose.
 
-**[Read the earlier task-oriented research article](breadth.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json) · [Diagnostic catalogue source](catalogue.typ) · [Inline mathematical typesetting](inline-format.typ)
+**[Read the earlier task-oriented research article](breadth.pdf)** · [Bilingual candidate data (JSON)](examples.json) · [JSON Schema](examples.schema.json)
 
 Forty-three example families contain 152 AI-authored candidate contrasts in English and Swiss High German. The original 11 families and 38 candidates retain their IDs. Cases flow across pages and can be located by their PDF headings and bookmarks. The 29 December 2026 extensions add 10 notation families, four structured expressions, 10 diagrams and eight programming examples. These are proposed development examples, including deliberate omissions, distortions and unsupported interpretations. Independent human transcripts and author-intent judgments have yet to be collected.
 
@@ -33,7 +33,7 @@ These representations also admit different faithful readings according to the in
 | G03 | [Function plot](figures/square-plot.svg), $f(x)=x^2$, $x\in[-2,2]$ | Upward-opening parabola through $(0,0)$ on $[-2,2]$. | Even symmetry, $f(-x)=f(x)$. | $\min_{x\in[-2,2]} f(x)=f(0)=0$. | Several supported mathematical features compete for explanatory focus. The author's priority remains unknown. |
 | G04 | [Set-distributivity proof tree](sources/proof-tree-user.png), $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$ | Follow premises, inference rules, branch assumptions and discharge. | Both cases, $x\in A\cap B$ and $x\in A\cap C$, establish $x\in A\cap(B\cup C)$. | Prove $\supseteq$ by cases, then combine $\subseteq$ and $\supseteq$ to obtain equality. | Compression loses individual inference details. The author may intend the symmetry, the theorem, or the full derivation. |
 
-The optional diagnostic catalogue (`make m02-catalogue`) expands each row into complete English candidates, explicit source evidence and a question for the author. The JSON includes their German versions. The main research article instead develops purposeful reading tasks.
+Complete English and German candidates, conditions and evidence are in [examples.json](examples.json).
 
 ## Extended collection
 
@@ -145,17 +145,7 @@ The [Draft 2020-12 schema](examples.schema.json) defines each source as one of s
 
 ## Regenerate
 
-From the repository root:
-
-```sh
-make m02-catalogue
-```
-
-The Python script renders the authored graph, plot and schematics from the JSON data, and Typst compiles the diagnostic catalogue. The [inline typesetting source](inline-format.typ) supplies mathematical notation and code identifiers for the exact English text fields while preserving the plain transcript data for generation and evaluation. When editing a displayed string, update its typesetting annotation as well. The typesetting source uses continuous pagination, 130 mm of text width, 11 pt body text and numbered captions. Run `make check` to verify the candidate data, source hashes, annotation keys and the other project evidence.
-
-### Layout verification
-
-The archived 29 December 2026 catalogue layout was compiled with Typst 0.15.0 and inspected using Poppler 26.02.0 (`pdfinfo`, `pdffonts`, `pdftotext -bbox-layout`, `pdftohtml -xml -i -zoom 1` and `pdftoppm`). The 37-page diagnostic catalogue contains all 43 case headings and 152 candidate rows; the status and difference of every row occur on the same page. The first body paragraph has 14.66 pt baseline intervals, measured horizontal bounds of 113.386 and 481.890 pt (130 mm), and 69–78 characters per line. Extracted non-math text uses only 9, 11 and 14 pt at black (`#000000`). Embedded fonts are New Computer Modern, its Math companion and DejaVu Sans Mono for code. There are 14 numbered figures and eight numbered listings; the supplied proof-tree crop is retained as a facsimile of the original evidence. All pages were rendered and reviewed at that revision. The JSON transcript wording remains the original data.
+`make m02-examples` redraws the figures from [examples.json](examples.json). The former 37-page diagnostic PDF and its Typst sources were removed on 30 December 2026; they remain in Git at `f5b46f9`.
 
 [Back to M02](../README.md) · [M02 protocol](../protocol.md) · [Milestone index](../../README.md)
 
