@@ -21,8 +21,16 @@ ALT = "formula-alt.pdf"
 ACTUAL = "span-actualtext.pdf"
 TAG_ACTUAL = "tag-span-actualtext.pdf"
 CLICK = "click-to-reveal.pdf"
+CONTEXT_CLICK = "click-to-reveal-contextual.pdf"
+# Authored popup readings for the same lesson, grounded in the preceding prose.
+CONTEXT_NOTES = (
+    "Equation one. The mean, mu, is four books per friend. Add Ada's two, "
+    "Ben's four and Cleo's six books, then divide by the three friends.",
+    "Equation two. Subtract the mean of four books, mu, from Cleo's six books. "
+    "Delta is the difference of two books above the average.",
+)
 SHADOW = "shadow-negative.pdf"
-FILES = (ALT, ACTUAL, TAG_ACTUAL, CLICK, SHADOW)
+FILES = (ALT, ACTUAL, TAG_ACTUAL, CLICK, SHADOW, CONTEXT_CLICK)
 
 
 def digest(path):
@@ -206,6 +214,7 @@ def generate():
         tree[NameObject("/ParentTreeNextKey")] = NumberObject(int(key) + 1)
     page[NameObject("/Tabs")] = NameObject("/S")
     click.write(HERE / CLICK)
+    generate_contextual()
 
     # Variant 4, negative control only: invisible text at each formula's
     # coordinate without suppressing the original glyphs or updating tags.
@@ -244,6 +253,24 @@ def generate():
     check_poppler()
 
 
+def generate_contextual():
+    """Keep the verified highlight geometry and swap only the note text."""
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import NameObject, TextStringObject
+
+    reader = PdfReader(HERE / CLICK)
+    writer = PdfWriter(clone_from=reader)
+    writer.pdf_header = reader.pdf_header
+    writer.add_metadata({"/Subject": "M04-E01 contextual notes · AI author: Codex (OpenAI)"})
+    notes = [ref.get_object() for ref in writer.pages[0]["/Annots"]
+             if ref.get_object()["/Subtype"] == "/Highlight"]
+    assert len(notes) == len(CONTEXT_NOTES)
+    for note, body in zip(notes, CONTEXT_NOTES):
+        note[NameObject("/Contents")] = TextStringObject(body)
+        note[NameObject("/Subj")] = TextStringObject("AI-authored contextual transcript")
+    writer.write(HERE / CONTEXT_CLICK)
+
+
 def check_objects():
     from pypdf import PdfReader
     from pypdf.generic import ContentStream
@@ -273,9 +300,10 @@ def check_objects():
             for span in spans:
                 for mcid in span["/K"]:
                     assert parent_array[int(mcid)] == span.indirect_reference
-        elif name == CLICK:
+        elif name in (CLICK, CONTEXT_CLICK):
+            expected = texts if name == CLICK else list(CONTEXT_NOTES)
             notes = [annotation.get_object() for annotation in page["/Annots"]]
-            assert [str(a["/Contents"]) for a in notes if a["/Subtype"] == "/Highlight"] == texts
+            assert [str(a["/Contents"]) for a in notes if a["/Subtype"] == "/Highlight"] == expected
             assert len([a for a in notes if a["/Subtype"] == "/Popup"]) == 2
             tags = [child.get_object() for child in document["/K"]]
             assert len([tag for tag in tags if tag["/S"] == "/Annot"]) == 2
@@ -332,10 +360,15 @@ def check_poppler():
             pixels = render(path, tmp / path.stem, no_annotations=True)
             assert pixels == baseline_pixels, f"Underlying rendering changed in {name}"
             observed[name] = (tuple(plain.count(text) for text in texts), plain, default, struct)
+        assert render(HERE / CLICK, tmp / "literal-popup") == render(
+            HERE / CONTEXT_CLICK, tmp / "contextual-popup"
+        ), "Closed-page highlight appearance changed"
 
     for name, (counts, plain, default, struct) in observed.items():
         print(name, "raw replacement occurrence counts", counts, "; structure tags:",
               struct.count("Formula"), "Formula,", struct.count("Annot"), "Annot")
+    assert observed[CONTEXT_CLICK][1] == baseline
+    assert all(body not in observed[CONTEXT_CLICK][1] for body in CONTEXT_NOTES)
     assert observed[ALT][0] == observed[CLICK][0] == observed[TAG_ACTUAL][0] == (0, 0)
     assert observed[ALT][1] == observed[CLICK][1] == observed[TAG_ACTUAL][1] == baseline
     assert observed[ACTUAL][0] == observed[SHADOW][0] == (1, 1)
@@ -355,8 +388,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Check stored artifacts using Poppler only")
     parser.add_argument("--check-objects", action="store_true", help="Inspect stored PDF object dictionaries (pypdf)")
+    parser.add_argument("--contextual", action="store_true", help="Build the contextual note derivative from the stored click-to-reveal PDF")
     args = parser.parse_args()
-    if args.check_objects:
+    if args.contextual:
+        generate_contextual()
+        check_objects()
+        check_poppler()
+    elif args.check_objects:
         check_objects()
     elif args.check:
         check_poppler()

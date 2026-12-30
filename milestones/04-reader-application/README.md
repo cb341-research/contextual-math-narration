@@ -18,7 +18,7 @@ Investigate existing [TTS for Math and Zotero reader tooling](../../literature/t
 
 ## Local PDF transport evidence
 
-[M04-E01](experiments/M04-E01-pdf-injection/README.md) compares tagged formula Alt, marked-content and structure-level ActualText, invisible-text negative control and an interactive annotation. [Open the formula notes](experiments/M04-E01-pdf-injection/click-to-reveal.pdf). PDF object, Poppler, PDF.js and PDFKit checks are completed; actual screen-reader speech and Zotero playback are pending. See also [reader access literature](../../literature/reader-access-math.md). The preferred application design retains the source and structural math, and lets the reader queue a verified contextual replacement or open an attached transcript on demand.
+[M04-E01](experiments/M04-E01-pdf-injection/README.md) compares tagged formula Alt, marked-content and structure-level ActualText, invisible-text negative control and an interactive annotation. [Open the contextual formula notes](experiments/M04-E01-pdf-injection/click-to-reveal-contextual.pdf). PDF object, Poppler, PDF.js and PDFKit checks are completed; actual screen-reader speech and Zotero playback are pending. See also [reader access literature](../../literature/reader-access-math.md). The preferred application design retains the source and structural math, and lets the reader queue a verified contextual replacement or open an attached transcript on demand.
 
 [M04-E02](experiments/M04-E02-mathml-associated/README.md) tests native PDF 2.0 MathML associated files alongside an optional contextual alternative. PDF.js, CoreGraphics and MathCAT can recover or process the associated MathML in the tested local libraries. Actual assistive-technology speech and PDF/UA conformance remain unverified.
 

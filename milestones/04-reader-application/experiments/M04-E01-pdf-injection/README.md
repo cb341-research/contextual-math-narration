@@ -4,7 +4,7 @@
 
 **Status:** executed local PDF-object, rendering, extraction and PDFKit hit-testing experiment. Actual screen reader speech, Braille output, keyboard navigation and Zotero playback remain untested. This is a downstream transport experiment; mathematical fidelity is evaluated in M02–M03.
 
-**Try it:** [Open the selectable formula notes](click-to-reveal.pdf) in a PDF viewer that supports markup comments. Select a highlighted formula, or double-click its highlight where the viewer requires that gesture, to inspect the attached transcript. The closed-page rendering retains the original formulas; the actual viewer popup gesture has not been tested here. Document-native editing and synchronization should operate on a separate derived copy rather than the original attachment.
+**Try it:** [Open the contextual formula notes](click-to-reveal-contextual.pdf) or the [literal reading baseline](click-to-reveal.pdf) in a PDF viewer that supports markup comments. Select a highlighted formula, or double-click its highlight where the viewer requires that gesture, to inspect the attached transcript. The closed-page rendering retains the original formulas; the actual viewer popup gesture has not been tested here. Document-native editing and synchronization should operate on a separate derived copy rather than the original attachment.
 
 ## 1. Question
 
@@ -58,6 +58,12 @@ The research contribution here is contextual choice and fidelity of a natural-la
 The project typography check passes for the Formula Alt, tag-level Span ActualText, and click-to-reveal PDFs. It flags the marked-content ActualText variant because Poppler reports the replacement for equation two at xMin=0 and xMax=1 points, outside the source text measure; it also flags the negative control's deliberately unembedded invisible Helvetica font. Direct rendered-page comparison still passes for each of these experimental variants. These failures are useful evidence about extracted text geometry and hidden content.
 
 In particular, a layout-aware extractor and a tag-aware consumer can respond differently to the same replacement even when rendering is pixel-identical. The successful raw-mode substitution is useful for a controlled clean-reading pipeline, but it is not evidence that a screen reader, PDF text-to-speech system or search index reads it in that order. No triggered PDF JavaScript, external links or network transfer has been added.
+
+### Contextual reading variant
+
+The original E11 notes are predominantly symbolic verbalizations, maintaining symbol bindings and operations. The [contextual popup derivative](click-to-reveal-contextual.pdf) provides independently understandable readings grounded in the same lesson. The authored notes identify the average as books per friend and the difference as Cleo's excess over the average, while retaining the variables, operands, operation and result. These are manually authored comparison readings by Codex (OpenAI); no new model experiment was performed. The same annotation transport and highlight geometry are used. At 120 DPI the closed-page raster is byte-identical to the original highlighted PDF, and both notes have been verified in the PDF object dictionaries. The contextual text is intended for an optional standalone note, where some repetition of the surrounding paragraph may aid interpretation.
+
+Build this derivative alone using the generation command below with `--contextual`.
 
 ### Reproduce
 
