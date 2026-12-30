@@ -149,13 +149,19 @@ def crops():
     from PIL import Image, ImageDraw, ImageFont
     out = HERE / "images"
     out.mkdir(exist_ok=True)
+    # End the clean crop before the next source paragraph so the entire spoken replacement is visible.
+    clean_page = pdf_pages(HERE / "clean.pdf")[0]
+    next_prose_anchor = " ".join(load()["blocks"][1]["prose"].split()[:4])
+    next_prose = next(line for line in clean_page.findall(".//pdf:line", NS)
+                      if " ".join(w.text or "" for w in line.findall("pdf:word", NS)).startswith(next_prose_anchor))
+    clean_crop_bottom = float(next_prose.attrib["yMin"]) - 2
     # Crops are taken from the actual rendered PDF pages. Coordinates in PDF points.
     regions = {
         "source": ("source.pdf", 1, (105, 135, 490, 342)),
         "selected": ("selected.pdf", 1, (105, 135, 490, 342)),
         "packet": ("inline.pdf", 1, (108, 205, 488, 439)),
         "inline": ("inline.pdf", 1, (108, 437, 488, 700)),
-        "clean": ("clean.pdf", 1, (108, 117, 488, 236)),
+        "clean": ("clean.pdf", 1, (108, 117, 488, clean_crop_bottom)),
     }
     with tempfile.TemporaryDirectory(prefix="m02-packet-crops-") as temp:
         for name, (file, page, rect) in regions.items():

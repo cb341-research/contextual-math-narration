@@ -30,7 +30,7 @@ The success conditions are two located regions, exact source provenance, context
 | [Original source PDF](source.pdf) | One-page beginner lesson |
 | [Selected source PDF](selected.pdf) | Two native PDFKit rectangle annotations on the original formulas |
 | [Inline review PDF](inline.pdf) | Two formula packets with assumptions, other context, writer intention, reader preferences, boxed formula and the three alternative scripts |
-| [Clean reading PDF](clean.pdf) and [plain text](clean.txt) | One continuous audio-only beginner reading with Greek names and calculations in words, without review metadata |
+| [Clean reading PDF](clean.pdf) and [plain text](clean.txt) | One continuous audio-only beginner reading. The PDF boxes the formula replacements in the prose, and the plain-text export contains the same words without visual styling or review metadata. |
 | [Data](packets.json) and [Draft 2020-12 JSON Schema](packets.schema.json) | Source hash, PDF-point rectangles, actual preceding evidence, authored context claims with provenance, profiles and exact transcript text |
 
 ## Execution and observed results

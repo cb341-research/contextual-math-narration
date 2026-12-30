@@ -40,7 +40,7 @@
   columns: (1fr, 8mm, 1fr),
   stage("4a. Inline review PDF", "inline", [Boxed original equation followed by the candidate readings. Context and profile metadata remain available for inspection.], h: 54mm),
   [],
-  stage("4b. Clean reading copy", "clean", [Choose a nonvisual profile and replace the equation with continuous spoken text. Greek letters and operators are rendered as words.], h: 54mm),
+  stage("4b. Clean reading copy", "clean", [Box each verbalized formula within the continuous prose. Greek letters and operators are rendered as words.], h: 54mm),
 )
 #v(1mm)
 #text(size: 9pt)[Figure 1. Actual PDF crops from the local prototype. Selection is executed against the source PDF. Context packets and transcripts are authored. General formula detection and automatic semantic context selection remain research tasks.]
