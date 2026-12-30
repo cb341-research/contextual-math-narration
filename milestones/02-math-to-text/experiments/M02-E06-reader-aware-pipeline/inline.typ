@@ -5,7 +5,7 @@
 
 #let claims(items) = {
   for c in items {
-    [#c.text #text(size: 9pt, style: "italic")[#c.evidence.join(", ")]]
+    [#text(size: 9pt, weight: "bold")[#c.claim_id · #c.kind · #c.status] #c.text #text(size: 9pt, style: "italic")[#c.evidence.join(", ")]]
     if c != items.last() { linebreak() }
   }
 }
@@ -23,13 +23,13 @@
 
 #for (i, b) in data.blocks.enumerate() {
   if i > 0 { pagebreak() }
-  title([Formula context packet #b.id], subtitle: [Inline review copy · source page #b.locator.page, equation (#b.equation_number)])
+  title([Formula context packet #b.id], subtitle: [Inspectable packet · source page #b.locator.page, equation (#b.equation_number)])
   v(1mm)
   [*Source prose #b.prose_id.* #b.prose]
   block(above: 0.8em, below: 0.8em, stroke: (top: 0.6pt, bottom: 0.6pt), inset: (y: 5pt))[
     #field("Assumptions", claims(b.assumptions))
     #field("Other context", claims(b.other_context))
-    #field("Writer intention", [#b.writer_intention.text #text(size: 9pt, style: "italic")[Explicit author purpose, #b.writer_intention.evidence.join(", ")]])
+    #field("Writer intention (LLM hypothesis)", [#b.writer_intention.text #text(size: 9pt, style: "italic")[Model interpretation of #b.writer_intention.cue cue, #b.writer_intention.evidence.join(", ")]])
     #field("Editorial context", [
       #emph[Before:] “#b.editorial_context.preceding_sentence”
       #linebreak()
@@ -37,13 +37,13 @@
       #linebreak()
       #text(size: 9pt)[Use the adjacent prose for a natural transition and remove repeated definitions. Ground all mathematical claims in earlier evidence.]
     ])
-    #field("Reader preferences", [
+    #field("Reader parameters", [
       #for p in data.profiles {
-        [#p.label — #p.goal. #p.detail, #if p.allow_page_cues { [page cues permitted] } else { [independent of page position] }.]
+        text(size: 9pt)[*#p.id*: mode=#p.delivery_mode, page-cues=#if p.allow_page_cues { [true] } else { [false] }, detail=#p.detail.]
         if p != data.profiles.last() { linebreak() }
       }
       #linebreak()
-      #text(size: 9pt)[English, symbols spoken. Beginners know counting and small whole-number addition; the familiar profile knows means and signed differences. Profiles are illustrative.]
+      #text(size: 9pt)[Common: context=#data.profiles.first().context_mode, language=en, symbols spoken. Audio-only means no visible page. Beginners know counting and addition and want to understand the calculation. The familiar reader knows means and signed differences and wants the relationship.]
     ])
   ]
   block(width: 100%, stroke: 0.9pt + black, fill: luma(97%), inset: 7pt, sticky: true)[

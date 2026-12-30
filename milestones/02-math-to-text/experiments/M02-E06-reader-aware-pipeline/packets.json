@@ -1,6 +1,6 @@
 {
   "$schema": "packets.schema.json",
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "attribution": "Codex (OpenAI), AI author. Research direction Dani Bengl.",
   "source": {
     "file": "source.pdf",
@@ -26,7 +26,10 @@
         "arithmetic mean as equal sharing",
         "subtraction as taking away",
         "signed difference as more or fewer"
-      ]
+      ],
+      "delivery_mode": "audio-with-visible-source",
+      "context_mode": "continuous-document",
+      "parameter_source": "demonstration"
     },
     {
       "id": "audio-beginner",
@@ -46,7 +49,10 @@
         "arithmetic mean as equal sharing",
         "subtraction as taking away",
         "signed difference as more or fewer"
-      ]
+      ],
+      "delivery_mode": "audio-only",
+      "context_mode": "continuous-document",
+      "parameter_source": "demonstration"
     },
     {
       "id": "audio-familiar",
@@ -62,7 +68,10 @@
         "arithmetic mean",
         "signed differences"
       ],
-      "explain_concepts": []
+      "explain_concepts": [],
+      "delivery_mode": "audio-only",
+      "context_mode": "continuous-document",
+      "parameter_source": "demonstration"
     }
   ],
   "blocks": [
@@ -89,12 +98,47 @@
           "text": "Exactly three friends. The counts are two, four and six books in the same period.",
           "evidence": [
             "P1"
+          ],
+          "claim_id": "F1-A1",
+          "scope_formula_id": "F1",
+          "kind": "given",
+          "status": "source-stated",
+          "normalized_expressions": [
+            "n = 3",
+            "counts(Ada, Ben, Cleo) = (2, 4, 6)",
+            "unit(counts) = books"
+          ],
+          "derivation": null,
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 0,
+              "end": 100,
+              "quote": "Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six."
+            }
           ]
         },
         {
           "text": "Each friend has equal weight. The divisor is three, which is nonzero.",
           "evidence": [
             "P1"
+          ],
+          "claim_id": "F1-A2",
+          "scope_formula_id": "F1",
+          "kind": "domain-constraint",
+          "status": "derived",
+          "normalized_expressions": [
+            "weights = (1/3, 1/3, 1/3)",
+            "n = 3 > 0"
+          ],
+          "derivation": "Equal sharing among three implies equal weights and a nonzero divisor.",
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 190,
+              "end": 239,
+              "quote": "if the total were shared equally among the three."
+            }
           ]
         }
       ],
@@ -103,20 +147,74 @@
           "text": "Mu denotes the arithmetic mean, measured in books per friend.",
           "evidence": [
             "P1"
+          ],
+          "claim_id": "F1-C1",
+          "scope_formula_id": "F1",
+          "kind": "definition",
+          "status": "source-stated",
+          "normalized_expressions": [
+            "mu = arithmetic_mean(counts)"
+          ],
+          "derivation": null,
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 240,
+              "end": 287,
+              "quote": "The Greek letter mu names this arithmetic mean."
+            },
+            {
+              "region_id": "P1",
+              "start": 101,
+              "end": 189,
+              "quote": "We want one number that represents how many books each friend would have read on average"
+            }
           ]
         },
         {
           "text": "Add the three counts before dividing. The numerator is their sum.",
           "evidence": [
             "P1"
+          ],
+          "claim_id": "F1-C2",
+          "scope_formula_id": "F1",
+          "kind": "procedure",
+          "status": "source-stated",
+          "normalized_expressions": [
+            "mu = (2 + 4 + 6) / 3"
+          ],
+          "derivation": null,
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 288,
+              "end": 339,
+              "quote": "Add the counts and divide by the number of friends."
+            },
+            {
+              "region_id": "P1",
+              "start": 54,
+              "end": 100,
+              "quote": "Ada read two, Ben read four and Cleo read six."
+            }
           ]
         }
       ],
       "writer_intention": {
-        "status": "explicit-author",
+        "status": "hypothesized",
         "text": "Explain the mean as an equal-share amount, followed by its calculation.",
         "evidence": [
           "P1"
+        ],
+        "method": "llm-inference",
+        "cue": "stated-goal",
+        "evidence_spans": [
+          {
+            "region_id": "P1",
+            "start": 101,
+            "end": 239,
+            "quote": "We want one number that represents how many books each friend would have read on average if the total were shared equally among the three."
+          }
         ]
       },
       "transcripts": [
@@ -188,7 +286,38 @@
         {
           "text": "The original three counts and equal weighting remain in force.",
           "evidence": [
-            "P1"
+            "P1",
+            "P2"
+          ],
+          "claim_id": "F2-A1",
+          "scope_formula_id": "F2",
+          "kind": "domain-constraint",
+          "status": "derived",
+          "normalized_expressions": [
+            "n = 3",
+            "counts(Ada, Ben, Cleo) = (2, 4, 6)",
+            "weights = (1/3, 1/3, 1/3)"
+          ],
+          "derivation": "The comparison uses the immediately preceding mean without a change of population or weighting.",
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 0,
+              "end": 100,
+              "quote": "Three friends counted the books they read last month. Ada read two, Ben read four and Cleo read six."
+            },
+            {
+              "region_id": "P1",
+              "start": 208,
+              "end": 239,
+              "quote": "shared equally among the three."
+            },
+            {
+              "region_id": "P2",
+              "start": 0,
+              "end": 46,
+              "quote": "We can now compare Cleo's count with the mean."
+            }
           ]
         },
         {
@@ -196,12 +325,51 @@
           "evidence": [
             "P1",
             "F1"
+          ],
+          "claim_id": "F2-A2",
+          "scope_formula_id": "F2",
+          "kind": "derived-fact",
+          "status": "derived",
+          "normalized_expressions": [
+            "count(Cleo) = 6",
+            "mu = 4"
+          ],
+          "derivation": "Combine Cleo’s given count with the computed mean in F1.",
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 86,
+              "end": 100,
+              "quote": "Cleo read six."
+            },
+            {
+              "region_id": "F1",
+              "start": 0,
+              "end": 13,
+              "quote": "2+4+6 𝜇= =4 3"
+            }
           ]
         },
         {
           "text": "The difference is Cleo's count minus the mean, so the order matters.",
           "evidence": [
             "P2"
+          ],
+          "claim_id": "F2-A3",
+          "scope_formula_id": "F2",
+          "kind": "definition",
+          "status": "source-stated",
+          "normalized_expressions": [
+            "delta = count(Cleo) - mu"
+          ],
+          "derivation": null,
+          "evidence_spans": [
+            {
+              "region_id": "P2",
+              "start": 47,
+              "end": 131,
+              "quote": "The Greek letter delta names the difference, defined as Cleo's count minus the mean."
+            }
           ]
         }
       ],
@@ -211,20 +379,69 @@
           "evidence": [
             "P1",
             "F1"
+          ],
+          "claim_id": "F2-C1",
+          "scope_formula_id": "F2",
+          "kind": "definition",
+          "status": "derived",
+          "normalized_expressions": [
+            "mu = arithmetic_mean(counts) = 4"
+          ],
+          "derivation": "Carry the previously defined and calculated mean into the current difference.",
+          "evidence_spans": [
+            {
+              "region_id": "P1",
+              "start": 240,
+              "end": 287,
+              "quote": "The Greek letter mu names this arithmetic mean."
+            },
+            {
+              "region_id": "F1",
+              "start": 0,
+              "end": 13,
+              "quote": "2+4+6 𝜇= =4 3"
+            }
           ]
         },
         {
           "text": "Delta denotes the signed difference in books. A positive value means above the mean.",
           "evidence": [
             "P2"
+          ],
+          "claim_id": "F2-C2",
+          "scope_formula_id": "F2",
+          "kind": "relationship",
+          "status": "source-stated",
+          "normalized_expressions": [
+            "delta > 0 implies count(Cleo) > mu",
+            "delta < 0 implies count(Cleo) < mu"
+          ],
+          "derivation": null,
+          "evidence_spans": [
+            {
+              "region_id": "P2",
+              "start": 132,
+              "end": 232,
+              "quote": "A positive difference means Cleo read more than the average. A negative difference would mean fewer."
+            }
           ]
         }
       ],
       "writer_intention": {
-        "status": "explicit-author",
+        "status": "hypothesized",
         "text": "Explain how many books more or fewer Cleo read relative to the mean.",
         "evidence": [
           "P2"
+        ],
+        "method": "llm-inference",
+        "cue": "stated-goal",
+        "evidence_spans": [
+          {
+            "region_id": "P2",
+            "start": 233,
+            "end": 302,
+            "quote": "We want to determine by how many books Cleo differs from the average."
+          }
         ]
       },
       "transcripts": [
@@ -288,5 +505,14 @@
       }
     }
   ],
-  "selected_clean_profile": "audio-beginner"
+  "selected_clean_profile": "audio-beginner",
+  "automated_review_policy": {
+    "mandatory_human_review": false,
+    "semantic_verifier": "separate-llm-call",
+    "reasoning_demand": "high",
+    "max_repair_attempts": 2,
+    "on_failure": "verified-structural-fallback-or-withhold",
+    "fixture_model_review_status": "not-run",
+    "fixture_checks": "deterministic-validation"
+  }
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "M02-E06 reader-aware formula context packet, v1",
+  "title": "M02-E06 reader-aware formula context packet, v2",
   "description": "AI author: Codex (OpenAI). Records an original PDF lesson, extracted formula locators, preceding evidence and reader-conditioned natural-language outputs.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["$schema", "schema_version", "attribution", "source", "profiles", "blocks", "selected_clean_profile"],
+  "required": ["$schema", "schema_version", "attribution", "source", "profiles", "blocks", "selected_clean_profile", "automated_review_policy"],
   "properties": {
     "$schema": {"const": "packets.schema.json"},
-    "schema_version": {"const": "1.0.0"},
+    "schema_version": {"const": "2.0.0"},
     "attribution": {"type": "string", "minLength": 1},
     "source": {
       "type": "object",
@@ -25,6 +25,7 @@
       "items": {"$ref": "#/$defs/profile"}
     },
     "selected_clean_profile": {"$ref": "#/$defs/identifier", "description": "ID of the declared nonvisual-safe profile selected for the independent text-only export."},
+    "automated_review_policy": {"$ref": "#/$defs/reviewPolicy"},
     "blocks": {
       "type": "array",
       "minItems": 1,
@@ -41,48 +42,457 @@
       "uniqueItems": true,
       "items": {"type": "string", "pattern": "^[PF][1-9][0-9]*$"}
     },
+    "evidenceSpan": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Exact quote and half-open offsets in the preceding PDF region extracted_text (Unicode code-point indices). Its region ID resolves to page and bounding box.",
+      "required": [
+        "region_id",
+        "start",
+        "end",
+        "quote"
+      ],
+      "properties": {
+        "region_id": {
+          "type": "string",
+          "pattern": "^[PF][1-9][0-9]*$"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
     "claim": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["text", "evidence"],
+      "description": "LLM-normalized candidate mathematical claim, scoped to one target and grounded only in preceding evidence. Symbolic expressions are human/LLM-readable normalization, not executable proof objects.",
+      "required": [
+        "claim_id",
+        "scope_formula_id",
+        "kind",
+        "status",
+        "text",
+        "normalized_expressions",
+        "derivation",
+        "evidence",
+        "evidence_spans"
+      ],
       "properties": {
-        "text": {"$ref": "#/$defs/text", "description": "Mathematical assumption or relevant established context expressed in ordinary language."},
-        "evidence": {"$ref": "#/$defs/evidence"}
-      }
+        "claim_id": {
+          "type": "string",
+          "pattern": "^F[1-9][0-9]*-[AC][1-9][0-9]*$"
+        },
+        "scope_formula_id": {
+          "type": "string",
+          "pattern": "^F[1-9][0-9]*$"
+        },
+        "kind": {
+          "enum": [
+            "given",
+            "domain-constraint",
+            "definition",
+            "derived-fact",
+            "procedure",
+            "relationship"
+          ]
+        },
+        "status": {
+          "enum": [
+            "source-stated",
+            "derived",
+            "unresolved"
+          ]
+        },
+        "text": {
+          "$ref": "#/$defs/text",
+          "description": "Natural-language normalization of the claim or unresolved issue."
+        },
+        "normalized_expressions": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "ASCII mathematical notation whose symbols and units are explained by text and the preceding source. Empty if unresolved or no symbolic form is available."
+        },
+        "derivation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Short reasoning warrant for a derived claim, otherwise null."
+        },
+        "evidence": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[PF][1-9][0-9]*$"
+          }
+        },
+        "evidence_spans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceSpan"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "derived"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "derivation": {
+                "type": "string"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "derivation": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unresolved"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "normalized_expressions": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              },
+              "evidence_spans": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
     },
     "intent": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["status", "text", "evidence"],
+      "description": "LLM hypothesis about communicative purpose, distinct from mathematical truth or a verbatim author goal. A stated goal is a supporting cue, not a verified mind-state.",
+      "required": [
+        "status",
+        "method",
+        "cue",
+        "text",
+        "evidence",
+        "evidence_spans"
+      ],
       "properties": {
-        "status": {"enum": ["explicit-author", "inferred", "unknown"]},
-        "text": {"type": ["string", "null"], "minLength": 1, "description": "Author's evidenced purpose or a labelled hypothesis. Null when unknown."},
-        "evidence": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[PF][1-9][0-9]*$"}}
+        "status": {
+          "enum": [
+            "hypothesized",
+            "unknown"
+          ]
+        },
+        "method": {
+          "const": "llm-inference"
+        },
+        "cue": {
+          "enum": [
+            "stated-goal",
+            "implicit-discourse",
+            "none"
+          ]
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Inferred purpose, or null if the available evidence is insufficient."
+        },
+        "evidence": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[PF][1-9][0-9]*$"
+          }
+        },
+        "evidence_spans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceSpan"
+          }
+        }
       },
       "allOf": [
-        {"if": {"properties": {"status": {"const": "unknown"}}}, "then": {"properties": {"text": {"type": "null"}, "evidence": {"maxItems": 0}}}, "else": {"properties": {"text": {"type": "string"}, "evidence": {"minItems": 1}}}}
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "text": {
+                "type": "null"
+              },
+              "cue": {
+                "const": "none"
+              },
+              "evidence": {
+                "maxItems": 0
+              },
+              "evidence_spans": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "cue": {
+                "enum": [
+                  "stated-goal",
+                  "implicit-discourse"
+                ]
+              },
+              "evidence": {
+                "minItems": 1
+              },
+              "evidence_spans": {
+                "minItems": 1
+              }
+            }
+          }
+        }
       ]
     },
     "profile": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "label", "visual_access", "math_familiarity", "goal", "detail", "allow_page_cues", "symbol_policy", "language", "assumed_knowledge", "explain_concepts"],
+      "required": [
+        "id",
+        "label",
+        "visual_access",
+        "math_familiarity",
+        "goal",
+        "detail",
+        "allow_page_cues",
+        "symbol_policy",
+        "language",
+        "assumed_knowledge",
+        "explain_concepts",
+        "delivery_mode",
+        "context_mode",
+        "parameter_source"
+      ],
       "properties": {
-        "id": {"$ref": "#/$defs/identifier"},
-        "label": {"$ref": "#/$defs/text"},
-        "visual_access": {"enum": ["visual", "nonvisual", "unknown"]},
-        "math_familiarity": {"enum": ["beginner", "familiar", "unknown"]},
-        "goal": {"$ref": "#/$defs/text", "description": "Reader-declared or demonstration-specific study goal."},
-        "detail": {"enum": ["step-by-step", "concise"]},
-        "allow_page_cues": {"type": "boolean"},
-        "symbol_policy": {"const": "speak-symbol-names"},
-        "language": {"const": "en", "description": "Spoken output language for this fixture."},
-        "assumed_knowledge": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}, "description": "Specific concepts already familiar to the declared profile, independently of page access. Empty for none declared."},
-        "explain_concepts": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}, "description": "Concepts the reader requests to have expanded in the spoken output."}
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "label": {
+          "$ref": "#/$defs/text"
+        },
+        "visual_access": {
+          "enum": [
+            "visual",
+            "nonvisual",
+            "unknown"
+          ]
+        },
+        "math_familiarity": {
+          "enum": [
+            "beginner",
+            "familiar",
+            "unknown"
+          ]
+        },
+        "goal": {
+          "$ref": "#/$defs/text",
+          "description": "Reader-declared or demonstration-specific study goal."
+        },
+        "detail": {
+          "enum": [
+            "step-by-step",
+            "concise"
+          ]
+        },
+        "allow_page_cues": {
+          "type": "boolean"
+        },
+        "symbol_policy": {
+          "const": "speak-symbol-names"
+        },
+        "language": {
+          "const": "en",
+          "description": "Spoken output language for this fixture."
+        },
+        "assumed_knowledge": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "Specific concepts already familiar to the declared profile, independently of page access. Empty for none declared."
+        },
+        "explain_concepts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "description": "Concepts the reader requests to have expanded in the spoken output."
+        },
+        "delivery_mode": {
+          "enum": [
+            "audio-only",
+            "audio-with-visible-source"
+          ],
+          "description": "Audio-only means the assembled document is heard without access to the visual page. Audio-with-visible-source means the reader can follow the original page while listening."
+        },
+        "context_mode": {
+          "const": "continuous-document",
+          "description": "The selected transcript is inserted into preceding and following spoken prose, so prior definitions are available to the listener."
+        },
+        "parameter_source": {
+          "enum": [
+            "demonstration",
+            "reader-selected",
+            "default"
+          ],
+          "description": "Declared configuration source. Never inferred from disability."
+        }
       },
       "allOf": [
-        {"if": {"properties": {"visual_access": {"enum": ["nonvisual", "unknown"]}}}, "then": {"properties": {"allow_page_cues": {"const": false}}}}
+        {
+          "if": {
+            "properties": {
+              "visual_access": {
+                "enum": [
+                  "nonvisual",
+                  "unknown"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "allow_page_cues": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "delivery_mode": {
+                "const": "audio-only"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "allow_page_cues": {
+                "const": false
+              },
+              "visual_access": {
+                "enum": [
+                  "nonvisual",
+                  "unknown"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "delivery_mode": {
+                "const": "audio-with-visible-source"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "visual_access": {
+                "const": "visual"
+              }
+            }
+          }
+        }
       ]
+    },
+    "reviewPolicy": {
+      "description": "Automated release policy for the proposed generalized pipeline, with explicit execution status for this fixture.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mandatory_human_review",
+        "semantic_verifier",
+        "reasoning_demand",
+        "max_repair_attempts",
+        "on_failure",
+        "fixture_model_review_status",
+        "fixture_checks"
+      ],
+      "properties": {
+        "mandatory_human_review": {
+          "const": false
+        },
+        "semantic_verifier": {
+          "const": "separate-llm-call"
+        },
+        "reasoning_demand": {
+          "const": "high"
+        },
+        "max_repair_attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "on_failure": {
+          "const": "verified-structural-fallback-or-withhold"
+        },
+        "fixture_model_review_status": {
+          "enum": [
+            "not-run"
+          ]
+        },
+        "fixture_checks": {
+          "const": "deterministic-validation"
+        }
+      }
     },
     "locator": {
       "description": "Physical page and Poppler PDF-text rectangle from the actual source PDF. All coordinates are PDF points measured from the upper-left page corner.",

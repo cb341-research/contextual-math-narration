@@ -59,6 +59,7 @@ check:
 	$(PYTHON) scripts/check.py
 	$(PYTHON) milestones/02-math-to-text/experiments/M02-E05-linear-algebra/check.py
 	$(PYTHON) $(M02_READER)/build.py check
+	$(PYTHON) $(M02_READER)/semantic.py --preflight
 	node --check demos/demo.js
 run: demo
 	$(PYTHON) -m http.server 8765 --bind 127.0.0.1

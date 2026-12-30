@@ -35,8 +35,8 @@
   stage("2. Locate and collect context", "TOOL · no model · executed", "selected", [Poppler extracts formula bounds, prefix and adjacent prose. PDFKit marks the formulas.]),
   arrow,
   stage("3. Ground the context packet", "LLM · low–high · authored illustration", "packet", [
-    Ground meaning in earlier evidence. Low for explicit definitions, high for dependencies or inferred intent.
-    #strong[READER · no model.] Profile preferences.
+    Extract typed claims with exact quotes. Low for direct definitions, high for dependencies and intent hypotheses.
+    #strong[READER PARAMETERS · no model.] Delivery mode, knowledge, goal.
   ]),
 )
 #block(width: 100%, height: 8mm)[
@@ -51,7 +51,7 @@
   align: top,
   process("4. Generate an in-place reading", "LLM · low–medium · authored illustration", [Low for resolved expressions, medium for adaptation, high for proofs. Use surrounding prose to avoid repetitive definitions and improve continuity.]),
   arrow,
-  process("5. Check and verify", "TOOL · no model · executed checks", [Schema, evidence order, arithmetic and duplicate-definition checks. Independent semantic review by human or LLM (high) remains pending.]),
+  process("5. Automated verification gate", "TOOL · no model + LLM · high", [Tool validates quotes, scope, arithmetic and text. Separate model checks semantics and fit, then passes, retries or withholds. No manual gate.]),
 )
 #block(width: 100%, height: 8mm)[
   #place(top + left, dx: 194.75mm, line(end: (0mm, 3mm), stroke: 0.7pt))
@@ -70,4 +70,4 @@
   stage("6b. Clean reading copy", "TOOL · no model · executed", "clean", [Box the selected verbalized formulas within continuous prose. Greek letters and operators become words.], h: 35mm),
 )
 #v(0.5mm)
-#text(size: 9pt)[Figure 1. Actual PDF crops. Reasoning weights are proposed estimates. Tools executed formula selection, prefix extraction, checks and formatting. Semantic grounding and narration are authored examples.]
+#text(size: 9pt)[Figure 1. Actual PDF crops. Tools executed selection, prefix extraction and fixture checks. Semantic runner preflight passes. No local model is installed, so the semantic examples are authored. Reasoning weights are proposed.]

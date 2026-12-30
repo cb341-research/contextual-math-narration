@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "M02-E06 automatic semantic run report",
+  "description": "AI author: Codex (OpenAI). An independently replayable local model run with automated accept/withhold decisions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "attribution", "source_sha256", "model", "reviewer", "profile_id", "results", "clean_text"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "attribution": {"type": "string", "minLength": 1},
+    "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "model": {"type": "string", "minLength": 1},
+    "reviewer": {"type": "string", "minLength": 1},
+    "profile_id": {"type": "string", "pattern": "^[a-z][a-z0-9-]+$"},
+    "clean_text": {"type": ["string", "null"], "description": "Complete ordered reading with accepted replacements or explicit withheld-formula placeholders. Null until all formula decisions are complete."},
+    "results": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["formula_id", "status", "transcript", "attempts"],
+        "properties": {
+          "formula_id": {"type": "string", "pattern": "^F[1-9][0-9]*$"},
+          "status": {"enum": ["accepted", "withheld"]},
+          "transcript": {"type": ["string", "null"], "minLength": 1},
+          "attempts": {"type": "array", "minItems": 1, "maxItems": 6, "items": {"$ref": "#/$defs/attempt"}}
+        },
+        "allOf": [
+          {"if": {"properties": {"status": {"const": "accepted"}}}, "then": {"properties": {"transcript": {"type": "string"}}}, "else": {"properties": {"transcript": {"type": "null"}}}}
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "grade": {"enum": ["pass", "fail", "uncertain"]},
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "description": "Separate model-verifier decision. Acceptance requires all four checks to pass.",
+      "required": ["decision", "checks", "reason", "repair_instruction"],
+      "properties": {
+        "decision": {"enum": ["pass", "repair", "withhold"]},
+        "checks": {
+          "type": "object", "additionalProperties": false,
+          "required": ["math_fidelity", "assumption_grounding", "profile_compliance", "editorial_coherence"],
+          "properties": {
+            "math_fidelity": {"$ref": "#/$defs/grade"},
+            "assumption_grounding": {"$ref": "#/$defs/grade"},
+            "profile_compliance": {"$ref": "#/$defs/grade"},
+            "editorial_coherence": {"$ref": "#/$defs/grade"}
+          }
+        },
+        "reason": {"type": "string", "minLength": 1},
+        "repair_instruction": {"type": ["string", "null"], "minLength": 1}
+      },
+      "allOf": [
+        {"if": {"properties": {"decision": {"const": "pass"}}}, "then": {"properties": {"checks": {"properties": {"math_fidelity": {"const": "pass"}, "assumption_grounding": {"const": "pass"}, "profile_compliance": {"const": "pass"}, "editorial_coherence": {"const": "pass"}}}, "repair_instruction": {"type": "null"}}}}
+      ]
+    },
+    "call": {
+      "type": "object", "additionalProperties": false,
+      "required": ["stage", "model", "prompt", "raw_response"],
+      "properties": {
+        "stage": {"enum": ["ground", "realize", "verify"]},
+        "model": {"type": "string", "minLength": 1},
+        "prompt": {"type": "string", "minLength": 1},
+        "raw_response": {"type": ["string", "null"], "description": "Actual model text output, or null on failed call."}
+      }
+    },
+    "attempt": {
+      "type": "object", "additionalProperties": false,
+      "required": ["calls", "review", "error"],
+      "properties": {
+        "calls": {"type": "array", "maxItems": 3, "items": {"$ref": "#/$defs/call"}},
+        "review": {"oneOf": [{"$ref": "#/$defs/review"}, {"type": "null"}]},
+        "error": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

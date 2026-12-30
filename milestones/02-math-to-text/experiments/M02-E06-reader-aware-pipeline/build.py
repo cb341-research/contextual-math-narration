@@ -116,6 +116,7 @@ def validate(data):
     profiles = {p["id"]: p for p in data["profiles"]}
     assert len(profiles) == len(data["profiles"]) == 3
     assert not profiles[data["selected_clean_profile"]]["allow_page_cues"]
+    assert profiles[data["selected_clean_profile"]]["delivery_mode"] == "audio-only"
     previous = set()
     pages = pdf_pages(HERE / "source.pdf")
     assert len(pages) == 1
@@ -134,6 +135,18 @@ def validate(data):
         assert {item["id"] for item in b["preceding_evidence"]} == permitted
         claims = b["assumptions"] + b["other_context"] + [b["writer_intention"]]
         assert all(set(c["evidence"]) <= permitted for c in claims)
+        # Exact quotes returned by the extraction model are checked against actual PDF text.
+        regions = {item["id"]: item["extracted_text"] for item in b["preceding_evidence"]}
+        for claim in claims:
+            assert {span["region_id"] for span in claim["evidence_spans"]} == set(claim["evidence"])
+            for span in claim["evidence_spans"]:
+                text = regions[span["region_id"]]
+                assert 0 <= span["start"] < span["end"] <= len(text)
+                assert text[span["start"]:span["end"]] == span["quote"]
+        mathematical_claims = b["assumptions"] + b["other_context"]
+        assert len({c["claim_id"] for c in mathematical_claims}) == len(mathematical_claims)
+        assert all(c["scope_formula_id"] == b["id"] for c in mathematical_claims)
+        assert b["writer_intention"]["method"] == "llm-inference"
         assert b["locator"] == locate(pages[0], b["equation_number"])
         left, top, right, bottom = b["locator"]["bbox_pt"]
         assert 0 < left < right < b["locator"]["page_width_pt"]
@@ -171,6 +184,13 @@ def prepare():
     for b, prefix, editorial in zip(data["blocks"], prefixes, editorial_contexts(prefixes)):
         b["preceding_evidence"] = prefix
         b["editorial_context"] = editorial
+        regions = {item["id"]: item["extracted_text"] for item in prefix}
+        for claim in b["assumptions"] + b["other_context"] + [b["writer_intention"]]:
+            for span in claim["evidence_spans"]:
+                source_text = regions[span["region_id"]]
+                assert source_text.count(span["quote"]) == 1, span
+                span["start"] = source_text.index(span["quote"])
+                span["end"] = span["start"] + len(span["quote"])
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     (HERE / "clean.txt").write_text(plain_text(data))
     validate(data)
@@ -252,7 +272,7 @@ def check():
     for b in data["blocks"]:
         for t in b["transcripts"]:
             assert " ".join(t["text"].split()) in " ".join(inline.split()), (b["id"], t["profile"])
-    for label in ("Assumptions", "Other context", "Writer intention", "Reader preferences", "Editorial context", "Formula", "Transcript"):
+    for label in ("Assumptions", "Other context", "Writer intention (LLM hypothesis)", "Reader parameters", "Editorial context", "Formula", "Transcript"):
         assert inline.count(label) >= 2, label
     diff = " ".join(pdf_text(HERE / "diff.pdf").split())
     assert diff.count("Original formula") == len(data["blocks"])

@@ -32,6 +32,7 @@ The success conditions are two located regions, exact source provenance, context
 | [Formula-to-transcript diff](diff.pdf) | Red minus shows each original formula and green plus shows its exact selected replacement within the unchanged prose |
 | [Inline review PDF](inline.pdf) | Two formula packets with assumptions, other context, writer intention, reader preferences, boxed formula and the three alternative scripts |
 | [Clean reading PDF](clean.pdf) and [plain text](clean.txt) | One continuous audio-only beginner reading. The PDF boxes the formula replacements in the prose, and the plain-text export contains the same words without visual styling or review metadata. |
+| [Semantic pipeline contract](semantic-contract.md) | Explicit delivery parameters, typed assumptions with exact quotations, model prompts and automated release policy |
 | [Data](packets.json) and [Draft 2020-12 JSON Schema](packets.schema.json) | Source hash, PDF-point rectangles, actual preceding evidence, authored context claims with provenance, profiles and exact transcript text |
 
 ## Division of work and proposed reasoning weight
@@ -44,13 +45,13 @@ The [pipeline flowchart](pipeline.pdf) labels the executing component and the ex
 | Collect available context | Page/reading-order extraction, prior-region index, source IDs and adjacent prose | None for an ordered prefix or adjacent prose extraction | Executed for prefixes P1 and P1, F1, P2 and both local prose boundaries |
 | Recover formula structure | Structured mathematical source or layout parser when available | Low for straightforward structure, high when grouping or binding is unresolved | Authored structure retained with actual extracted fragments |
 | Ground assumptions, symbol meanings and dependencies | Rules or definition indexes can nominate earlier candidates and restrict scope | Low for explicit definitions and directly stated conditions. High for semantic relevance, conflicting scope or multi-step dependencies | Candidate claims and evidence links authored |
-| Identify writer intention | Preserve explicit author annotations or stated goals; record unresolved hypotheses | Low for an explicit stated purpose. High for inference from discourse | Explicit purpose authored from P1 and P2 |
-| Reader preferences | Reader declares visual access, background, desired explanations, goal and detail | None for profile input and validation | Three illustrative profiles recorded |
+| Identify writer intention | Preserve exact goal cues and evidence spans | Low for extracting a direct cue. High for hypothesizing intention from discourse | LLM-authored hypotheses supported by stated-goal cues in P1 and P2 |
+| Reader parameters | A declared or default delivery mode, visibility, page cues, continuous-document context, mathematical knowledge, goal, level of detail and symbol policy | None for profile input and validation | Three illustrative parameter sets recorded |
 | Generate reading | Deterministic rendering can verbalize known glyphs and operators | Low for direct verbalization of a resolved packet. Medium for adapting to the reader and neighboring prose. High for complex proof or teaching explanation | Six authored in-place candidates. Model routing remains untested |
-| Verify fidelity | Schema, prefix-order constraints, exact arithmetic, symbol-policy, repeated-definition regression and output-order checks | None for deterministic checks. High for independent semantic review when needed, with human review possible | Tool checks executed; independent semantic review pending |
+| Verify fidelity | Schema, exact quote offsets, prefix-order constraints, arithmetic, symbol policy, repeated-definition regression and output-order checks | None for deterministic checks. High for separate automated semantic verification | Tool checks executed. Local model runner preflight passed. No model installed for provider calls. |
 | Produce review diff, inline and clean copies | Render preselected text and formula references, apply visual styling, assemble PDF and text | None | Executed |
 
-For a successful low-effort verbalization, the generator can take a resolved context packet and a reader profile as input. An unresolved symbol, ambiguous intent or missing dependency should be handled by the grounding stage or flagged explicitly, so the rendering stage does not silently invent a meaning. An independent semantic review remains separate from successful PDF production.
+For a successful low-effort verbalization, the generator can take a resolved context packet and a reader profile as input. An unresolved symbol, ambiguous intent or missing dependency should be handled by the grounding stage or flagged explicitly, so the rendering stage does not silently invent a meaning. A separate automated LLM verifier returns pass, repair or withhold. The runner retries at most twice and withholds unresolved replacements. No mandatory human gate is part of this pipeline. See the [semantic contract](semantic-contract.md).
 
 ## Execution and observed results
 
@@ -65,7 +66,7 @@ The selector uses each displayed equation number and the centered line geometry 
 
 The matched beginner profiles differ in page access only. The visual reading refers to the numerator and denominator as locations in the displayed fraction. The nonvisual reading expresses the same arithmetic operation in execution order without relying on the display. A compact third profile varies mathematical familiarity and requested detail. Spatial concepts are part of mathematics and can be stated in a self-contained way. Visual page-dependent directions are a choice conditioned on access. The profile is an input to the generator, while only the selected spoken text enters the clean export. This separation also allows user preference changes without modifying the PDF or its mathematical evidence.
 
-The clean text is checked for absence of Greek or mathematical glyphs and operators, and against the two chosen scripts in source order. The six readings were verified as text records and the PDF displays inspected. The fixture has explicit writer goals in P1 and P2. The schema also supports inferred or unknown purpose with separately marked evidence.
+The clean text is checked for absence of Greek or mathematical glyphs and operators, and against the two chosen scripts in source order. The six readings were verified as text records and the PDF displays inspected. P1 and P2 contain stated-goal cues. The contextual writer purposes are LLM-generated hypotheses grounded by those quotes. The schema also supports unknown purpose.
 
 ## Revision: fit each replacement into the surrounding prose
 
@@ -103,3 +104,5 @@ This prototype demonstrates the proposed artifact structure and local pipeline o
 🤖 AI author of sample, code, context annotations and analysis: Codex (OpenAI).
 
 The instance field `selected_clean_profile` controls the independent clean export. It defaults to `audio-beginner`. The selection is validated against the profile records and requires a profile whose scripts do not depend on page cues. The alternate concise profile is also available.
+
+Packet schema v2 records typed claim IDs, source-stated or derived status, normalized expressions, derivation warrants, target scope, exact evidence quotes with machine-resolved offsets, LLM intention hypotheses and explicit audio delivery parameters. The automatic semantic runner is implemented in `semantic.py`, with the report validated against `semantic-run.schema.json`. Preflight passes, but live model calls could not be executed because the local model list is empty. Deterministic verification and output production are executed for the authored fixture.
